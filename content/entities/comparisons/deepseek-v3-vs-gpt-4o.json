@@ -1,0 +1,12 @@
+{
+  "id": "deepseek-v3-vs-gpt-4o",
+  "kind": "models",
+  "items": [
+    "deepseek-v3",
+    "gpt-4o"
+  ],
+  "intro": {
+    "en": "DeepSeek-V3 drew attention in early 2025 largely because of its price next to GPT-4o. DeepSeek released it on December 26, 2024 under the deepseek-chat API name, as a 671-billion-parameter mixture-of-experts with 37 billion active and published weights. Its list price was $0.27 per million input tokens and $1.10 per million output tokens, although until February 8, 2025 DeepSeek billed it at the older V2 rates. GPT-4o, out since May 13, 2024, cost $2.50 / $10 after its August 2024 price cut, roughly nine times as much on both sides. The API context was 64,000 tokens for V3 and 128,000 for GPT-4o, and V3 handled text only while GPT-4o also read images. V3 has since left DeepSeek's API. DeepSeek-V3-0324 updated it in March 2025, and DeepSeek-V3.1 took over deepseek-chat in August 2025. GPT-4o remains callable, deprecated, until January 14, 2027, with GPT-6 Luna as its named replacement. DeepSeek published benchmark tables setting V3 against GPT-4o at launch; they are not reproduced or checked here.",
+    "tr": "DeepSeek-V3, 2025'in başında büyük ölçüde GPT-4o'ya göre fiyatı nedeniyle dikkat çekti. DeepSeek onu 26 Aralık 2024'te deepseek-chat API adıyla, 671 milyar parametreli, 37 milyarı etkin ve ağırlıkları yayımlanmış bir uzmanlar karışımı modeli olarak çıkardı. Liste fiyatı milyon girdi tokenı başına 0,27 $, milyon çıktı tokenı başına 1,10 $'dı; ancak DeepSeek 8 Şubat 2025'e kadar onu eski V2 fiyatlarıyla faturaladı. 13 Mayıs 2024'ten beri sunulan GPT-4o ise Ağustos 2024 indiriminden sonra 2,50 $ / 10 $'dı, yani iki yönde de kabaca dokuz kat pahalı. API bağlamı V3'te 64.000, GPT-4o'da 128.000 tokendı; V3 yalnızca metinle çalışırken GPT-4o görsel de okuyordu. V3 o zamandan beri DeepSeek API'sinden ayrıldı. DeepSeek-V3-0324 onu Mart 2025'te güncelledi, DeepSeek-V3.1 de Ağustos 2025'te deepseek-chat adını devraldı. GPT-4o ise kullanımdan kaldırılmış olarak 14 Ocak 2027'ye kadar çağrılabiliyor; yerine GPT-6 Luna gösteriliyor. DeepSeek, çıkışta V3'ü GPT-4o ile karşılaştıran benchmark tabloları yayımlamıştı; bunlar burada aktarılmıyor ya da doğrulanmıyor."
+  }
+}

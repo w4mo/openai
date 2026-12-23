@@ -1,0 +1,22 @@
+{
+  "id": "grok-4-7",
+  "slug": "grok-4-7",
+  "name": "Grok 4.7",
+  "aliases": ["grok-4.7"],
+  "companyId": "xai",
+  "status": "current",
+  "releaseDate": "2026-09-21",
+  "contextWindowTokens": 500000,
+  "modalities": ["text", "image"],
+  "pricing": {
+    "inputPerMTok": 2,
+    "outputPerMTok": 6,
+    "currency": "USD",
+    "asOf": "2026-12-22",
+    "sourceUrl": "https://docs.grok.com/developers/models"
+  },
+  "summary": {
+    "en": "The newest Grok model on the Grok API, introduced on September 21, 2026 as a coding and agent model at the same price as Grok 4.6. It accepts text and images, returns text, has a 500,000-token context window and supports reasoning effort from low to xhigh. Prompts under 200K tokens cost $2 input and $6 output per million tokens; a prompt of 200K or more is billed at double those rates for the whole request. Its knowledge cut-off is May 2026.",
+    "tr": "Grok API'deki en yeni Grok modeli; 21 Eylül 2026'da, Grok 4.6 ile aynı fiyata sunulan bir kodlama ve ajan modeli olarak tanıtıldı. Metin ve görsel alıp metin üretiyor, 500 bin tokenlık bağlam penceresi var ve akıl yürütme düzeyi low'dan xhigh'a kadar ayarlanabiliyor. 200 bin tokenın altındaki istemlerde milyon token başına girdi 2, çıktı 6 dolar; istem 200 bin tokene ulaşırsa isteğin tamamı bu fiyatların iki katından faturalanıyor. Bilgi kesim tarihi Mayıs 2026."
+  }
+}

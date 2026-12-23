@@ -1,0 +1,12 @@
+{
+  "id": "gemini-2-5-pro-vs-gpt-5",
+  "kind": "models",
+  "items": [
+    "gemini-2-5-pro",
+    "gpt-5"
+  ],
+  "intro": {
+    "en": "Gemini 2.5 Pro and GPT-5 were priced identically: $1.25 per million input tokens and $10 per million output tokens, in Gemini's case for prompts up to 200,000 tokens. Google first showed 2.5 Pro as an experiment on March 25, 2025 and made it stable on June 17; OpenAI released GPT-5 on August 7, 2025. Behind the matching price sat quite different limits. Gemini 2.5 Pro accepted up to 1,048,576 input tokens and read audio and video as well as text and images, while GPT-5 had a 400,000-token context, 272,000 of it input, and read text and images. Neither can be called as itself any more, but they ended differently. OpenAI shut GPT-5 down on December 11, 2026 and points users to GPT-6.2 Sol. Since December 1, 2026 the Gemini API has sent requests addressed to gemini-2.5-pro to Gemini 3.8 Flash and billed them at that model's rates, $0.75 / $3.75 until December 31. Release benchmarks for both were vendor-reported and are left out of this record of prices and limits.",
+    "tr": "Gemini 2.5 Pro ve GPT-5'in fiyatı aynıydı: milyon girdi tokenı başına 1,25 $, milyon çıktı tokenı başına 10 $; Gemini'de bu fiyat 200.000 tokena kadar istemler için geçerliydi. Google, 2.5 Pro'yu ilk olarak 25 Mart 2025'te deneysel olarak gösterdi ve 17 Haziran'da kararlı sürüme geçirdi; OpenAI ise GPT-5'i 7 Ağustos 2025'te yayımladı. Aynı fiyatın arkasında oldukça farklı sınırlar vardı. Gemini 2.5 Pro 1.048.576 girdi tokenına kadar kabul ediyor, metin ve görselin yanında ses ve video da okuyordu; GPT-5'in bağlamı 400.000 tokendı (272.000'i girdi) ve metin ile görsel okuyordu. İkisi de artık kendi adıyla çağrılamıyor, ama sonları farklı oldu. OpenAI, GPT-5'i 11 Aralık 2026'da kapattı ve kullanıcıları GPT-6.2 Sol'e yönlendiriyor. Gemini API ise 1 Aralık 2026'dan beri gemini-2.5-pro adına gelen istekleri Gemini 3.8 Flash'a gönderiyor ve o modelin fiyatıyla, 31 Aralık'a kadar 0,75 $ / 3,75 $'dan faturalıyor. İki modelin çıkış benchmark'ları şirketlerin kendi açıklamalarıydı ve bu fiyat ve sınır kaydının dışında tutuluyor."
+  }
+}

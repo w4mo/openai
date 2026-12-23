@@ -1,0 +1,63 @@
+---
+title: "Orbit 2 vs Orbit 2 Mini: what the pricing page lists"
+description: "A sourced comparison of the fixture models Orbit 2 and Orbit 2 Mini: input and output prices, context windows, release dates and the cost of one request."
+lang: en
+translationKey: orbit-2-vs-mini-prices
+type: comparison
+publishedAt: 2026-12-10
+updatedAt: 2026-12-10
+companies:
+  - openai
+models:
+  - orbit-2
+  - orbit-2-mini
+topics:
+  - pricing-notes
+summary:
+  - "Orbit 2 lists $2 input and $8 output per million tokens; Orbit 2 Mini lists $0.25 and $1."
+  - "Orbit 2 accepts 400K tokens of context and Orbit 2 Mini accepts 128K."
+  - "A request of 3,000 input and 800 output tokens costs $0.0124 on Orbit 2 and $0.00155 on Orbit 2 Mini."
+sources:
+  - title: "OpenAI API pricing"
+    url: "https://openai.com/api/pricing"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-10
+  - title: "OpenAI API models"
+    url: "https://openai.com/api/models"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-10
+---
+
+Orbit 2 is priced at $2 per million input tokens and $8 per million output tokens, while Orbit 2 Mini is priced at $0.25 input and $1 output. The larger model also accepts a longer prompt, 400K tokens against 128K, and it was released two weeks earlier.
+
+All figures come from the vendor's pricing and models pages, read on 10 December 2026. Prices are US dollars per million tokens at the standard tier. This page compares published specifications only. It says nothing about answer quality, because neither page gives a benchmark result that could be cited here.
+
+## The two models side by side
+
+The table lists what each page states about each model. Rows are in order of price, not capability, so reading down the table shows how the bill changes and nothing else. For the full record of each model, see [Orbit 2](/models/orbit-2/) and [OpenAI](/openai/).
+
+| Model | Input / output per 1M tokens | Context window | Released |
+| --- | --- | --- | --- |
+| Orbit 2 | $2 / $8 | 400K | 1 September 2026 |
+| Orbit 2 Mini | $0.25 / $1 | 128K | 15 September 2026 |
+| Difference | 8 times | 3.1 times | 14 days |
+
+The price ratio is the same on both sides of the rate card: input is eight times more expensive on Orbit 2, and output is also eight times more expensive. That makes the choice between the two simple to budget, because a change of model scales the whole bill by one factor.
+
+## A worked example
+
+Take a request with 3,000 input tokens and 800 output tokens, which is roughly a short document, a question and a medium-length answer. The cost on Orbit 2 is 3,000 / 1,000,000 × $2 = $0.006 for input plus 800 / 1,000,000 × $8 = $0.0064 for output, which makes $0.0124 per request. The same request on Orbit 2 Mini costs 3,000 / 1,000,000 × $0.25 = $0.00075 for input plus 800 / 1,000,000 × $1 = $0.0008 for output, which makes $0.00155.
+
+Over 100,000 such requests a month, the difference is $1,240 on Orbit 2 against $155 on Orbit 2 Mini. A team can use this arithmetic with its own token counts, taken from the usage field the API returns with each response, before choosing a model.
+
+## How the prices changed
+
+Orbit 2 launched at a higher price. The pricing page history shows $3 input and $12 output on release, then $2 and $8 from the first of December. Anyone who budgeted from the launch figures would have overestimated the bill by half. Orbit 2 Mini has no recorded change, so its rate card is the same today as at release. The history is also the reason this page quotes the date next to every price.
+
+- 1 September 2026: Orbit 2 released at $3 / $12 per million tokens
+- 15 September 2026: Orbit 2 Mini released at $0.25 / $1 per million tokens
+- 1 December 2026: Orbit 2 reduced to $2 / $8 per million tokens
+
+## What this comparison does not establish
+
+The pages used here list no benchmark results, latency figures or rate limits, so this page makes no statement about speed or quality. Context windows are the limits the vendor states, and real prompts that approach them can behave differently. Prices change, so check the dated sources before relying on any figure. The sources are listed in the frontmatter with their retrieval date, and each figure above can be traced to one of them.

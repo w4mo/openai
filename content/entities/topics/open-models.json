@@ -1,0 +1,11 @@
+{
+  "slug": "open-models",
+  "name": {
+    "en": "Open models",
+    "tr": "Açık modeller"
+  },
+  "description": {
+    "en": "Models released as downloadable weights, their licences and how they compare with API-only models.",
+    "tr": "Ağırlıkları indirilebilir olarak yayımlanan modeller, lisansları ve yalnızca API ile sunulan modellerle karşılaştırmaları."
+  }
+}

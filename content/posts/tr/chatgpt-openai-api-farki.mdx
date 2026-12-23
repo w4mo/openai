@@ -1,0 +1,110 @@
+---
+title: "ChatGPT ve OpenAI API farkı: iki ürün, iki ayrı fatura"
+description: "ChatGPT aylık abonelikle, OpenAI API token başına faturalanıyor. Güncel plan fiyatları, içerikleri ve Plus planının neden API kullanımını kapsamadığı."
+lang: tr
+translationKey: chatgpt-vs-openai-api
+type: explainer
+publishedAt: 2026-12-22
+updatedAt: 2026-12-22
+companies:
+  - openai
+models:
+  - gpt-6-sol
+  - gpt-6-luna
+  - gpt-6-3-astra
+  - gpt-6-2-sol
+topics:
+  - api-pricing
+  - model-guides
+  - products
+summary:
+  - "ChatGPT abonelikle satılan bir uygulama: Free, ayda 6 $ ile Go, 20 $ ile Plus ve kullanıcı başına aylık 120 $'dan başlayan Pro; kurumlar için Business ve Enterprise."
+  - "OpenAI API ayrı bir hesapla, token başına faturalanan bir geliştirici hizmeti; OpenAI, API kullanımının ChatGPT aboneliğine dahil olmadığını söylüyor."
+  - "Bazı Pro ve Business planları aylık API kredisi içeriyor, ancak OpenAI'ın fiyat sayfası ile yardım merkezi farklı tutarlar veriyor."
+  - "İkisi de aynı model ailelerini kullanıyor: ChatGPT varsayılan olarak GPT-6 Sol ve Luna'yı çalıştırıyor, API ise GPT-6.2 Sol'ü milyon token başına 2 $ / 10 $'a satıyor."
+sources:
+  - title: "ChatGPT pricing"
+    url: "https://chatgpt.com/pricing"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-22
+  - title: "Managing billing for ChatGPT and the API platform"
+    url: "https://help.openai.com/en/articles/9039756-managing-billing-for-chatgpt-and-the-api-platform"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-22
+  - title: "What is ChatGPT Plus?"
+    url: "https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-22
+  - title: "API credits benefit for eligible ChatGPT subscriptions"
+    url: "https://help.openai.com/en/articles/20001626-api-credits-benefit-for-eligible-chatgpt-subscriptions"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-22
+  - title: "OpenAI API pricing"
+    url: "https://developers.openai.com/api/docs/pricing"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-22
+  - title: "GPT-6 for everyone"
+    url: "https://openai.com/index/gpt-6-for-everyone/"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-22
+  - title: "ChatGPT release notes"
+    url: "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-22
+draft: false
+---
+
+ChatGPT ve OpenAI API, aynı şirketin iki ayrı ürünü; hesapları da faturaları da ayrı. ChatGPT, insanların kullandığı ve aylık abonelikle satılan bir uygulama. API ise OpenAI modellerini kendi yazılımlarına yerleştiren geliştiricilere yönelik bir hizmet ve token başına faturalanıyor. OpenAI'ın yardım merkezi bunu açıkça söylüyor: ChatGPT ile API platformunun faturalama sistemleri birbirinden ayrı.
+
+Bu yazı, OpenAI'ın 22 Aralık 2026'da okunan kendi fiyat sayfalarına ve yardım makalelerine dayanarak her birinin neye mal olduğunu ve neleri içerdiğini anlatıyor. OpenAI'ın daha geniş model yelpazesi için [OpenAI genel bakış sayfamıza](/tr/openai/) bakabilirsiniz.
+
+## ChatGPT planları ve fiyatları
+
+OpenAI'ın ChatGPT fiyat sayfası şu planları listeliyordu:
+
+| Plan | Fiyat | OpenAI sayfalarındaki notlar |
+| --- | --- | --- |
+| Free | Aylık 0 $ | Varsayılan model GPT-6 Luna |
+| Go | Aylık 6 $ | Plan reklam içerebilir; varsayılan model GPT-6 Luna |
+| Plus | Aylık 20 $ | Varsayılan model GPT-6 Sol; GPT-6.3 Astra kademeli açılıyor |
+| Pro | Aylık 120 $'dan başlayan | Üç kullanım katmanı (Pro 100, Pro 200, Pro 500); aylık API kredisi içeriyor |
+| Business, Standard koltuk | Yıllık ödemede aylık 20 $, aylık ödemede 25 $ | Çalışma alanı başına 1 ile 200 arası koltuk |
+| Business, Premium koltuk | Yıllık ödemede aylık 100 $, aylık ödemede 125 $ | Standard'dan fazla kullanım, 5 saatlik sınır yok |
+| Enterprise | Satış ekibiyle iletişim | Yıllık planlar |
+
+Ücretli planlar kullanıcı başına aylık fiyatlandırılıyor. Aynı sayfadaki SSS bölümüne göre Go, Plus ve Business için aylık, Business ve Enterprise için yıllık planlar var. Business koltuk fiyatları sayfanın Business sekmesinde yer alıyor; özet kartlarda Business için rakam yok. Pro kartı her katmanın fiyatını değil, yalnızca başlangıç fiyatını gösteriyor.
+
+Varsayılan modeller OpenAI'ın 7 Ekim 2026 tarihli duyurusundan: Free ve Go için [GPT-6 Luna](/tr/models/gpt-6-luna/), Plus, Pro, Business ve Enterprise için [GPT-6 Sol](/tr/models/gpt-6-sol/). Sürüm notlarına göre 14 Aralık 2026'dan beri ChatGPT ve Codex tek bir kullanım hakkını paylaşıyor; aynı notlar [GPT-6.3 Astra](/tr/models/gpt-6-3-astra/) modelinin 11 Aralık 2026'dan itibaren uygun Plus, Pro, Business, Enterprise ve Edu hesaplarına kademeli olarak açıldığını da söylüyor.
+
+## API nasıl faturalanıyor
+
+API'de ChatGPT'deki anlamda plan yok. Geliştirici bir API organizasyonu oluşturuyor, bir ödeme yöntemi ekliyor veya ön ödemeli kredi alıyor ve her isteğin kullandığı tokenlar için ödüyor. Fiyatlar milyon token başına ve modele göre, yöne göre (girdi veya çıktı) değişiyor. OpenAI'ın API fiyat sayfasında [GPT-6.2 Sol](/tr/models/gpt-6-2-sol/) milyon girdi / çıktı tokenı başına 2 $ / 10 $, GPT-6.3 Astra 8 $ / 40 $ ve GPT-6 Luna 0,10 $ / 0,50 $. Tüm modeller [fiyat tablomuzda](/tr/pricing/).
+
+Bir hesap örneği ölçeği gösteriyor. GPT-6.2 Sol üzerinde 3.000 girdi ve 800 çıktı tokenlık tek bir istek şu kadar tutuyor:
+
+3.000 / 1.000.000 × 2 $ + 800 / 1.000.000 × 10 $ = 0,006 $ + 0,008 $ = 0,014 $
+
+Bu boyutta 20 $'lık API kullanımı yaklaşık 1.430 isteğe yetiyor. Bu, 20 $'lık Plus aboneliğiyle birebir bir karşılaştırma değil: ChatGPT uygulamayı, araçlarını ve kullanım haklarını içeriyor; API kullanımı ise yalnızca geliştiricinin yaptığı model çağrılarını kapsıyor. Önbellekli girdi, toplu işlem ve uzun bağlam oranlarını [yapay zekâ API fiyatları nasıl okunur](/tr/blog/yapay-zeka-api-fiyatlari-nasil-okunur/) rehberimiz anlatıyor.
+
+## İkisinin karşılaştırması
+
+| | ChatGPT | OpenAI API |
+| --- | --- | --- |
+| Kimin için | ChatGPT uygulamasını kullananlar | Kendi yazılımını geliştirenler |
+| Nasıl ödeniyor | Kullanıcı başına sabit aylık veya yıllık ücret | Token başına, modele göre |
+| Hesap | ChatGPT hesabı veya çalışma alanı | API organizasyonu |
+| Faturalama nereden yönetiliyor | ChatGPT ayarları | API hesabının faturalama ayarları |
+| Varsayılan model seçimi | Plana göre belirleniyor (Luna veya Sol) | Her istekte seçiliyor |
+| API kredisi | Yalnızca bazı Pro ve Business planlarında | API organizasyonu başına satın alınıyor veya tanımlanıyor |
+
+## Aboneliğin kapsamadıkları
+
+OpenAI, aboneliğin API kullanımını karşılamadığını açıkça belirtiyor. Plus yardım sayfasına göre API kullanımı ayrı ve bağımsız olarak faturalanıyor. Faturalama makalesi, API kredilerinin bir API organizasyonuna bağlı olduğunu ve ChatGPT aboneliğinden ve ChatGPT içinde kullanılan kredi bakiyelerinden ayrı tutulduğunu ekliyor. OpenAI'ın API fiyat sayfası görseller için de aynısını söylüyor: görsel üretme API kullanımı ChatGPT aboneliğinden ayrı faturalanıyor.
+
+Tek kesişim bazı planlardaki API kredisi avantajı ve burada OpenAI'ın kendi sayfaları birbirini tutmuyor. ChatGPT fiyat sayfası aylık API kredisi olarak Pro 100 ile 120 $, Pro 200 ile 200 $, Pro 500 ile 600 $; Business için Standard koltuk başına 20 $, Premium koltuk başına 120 $ ve çalışma alanı başına en fazla 600 $ listeliyor. Bu avantajı anlatan yardım makalesi ise üç Pro katmanı için 100 $, 200 $ ve 500 $; Business için Standard koltuk başına 20 $, Premium koltuk başına 100 $ ve en fazla 500 $ veriyor. İki sayfa da kullanılmayan kredilerin faturalama döneminin sonunda sona erdiğini söylüyor. Yardım makalesi ayrıca Plus, Go, Free, Enterprise ve Edu planlarının bu avantajdan yararlanamadığını ve kredilerin ChatGPT kullanım sınırlarını artırmadığını ekliyor. OpenAI iki sayfayı birbiriyle uyumlu hâle getirene kadar geçerli olan, kendi faturalama ayarlarınızda görünen tutardır.
+
+## Hangisine ihtiyacınız var
+
+Bir uygulamada sohbet etmek, yazmak veya dosya incelemek istiyorsanız ürün bir ChatGPT planı. Bir modeli koddan çağırmak istiyorsanız, örneğin kendi web sitenize bir sohbet özelliği eklemek veya belgeleri otomatik işlemek için, ChatGPT'ye zaten ödeme yapıyor olsanız bile bir API hesabına ihtiyacınız var. Bir şirket ikisini birden kullanabilir, ama iki ayrı fatura alır.
+
+Model Ledger bağımsızdır ve OpenAI ile bağlantılı değildir. İki ürünün hesapları ve faturalaması OpenAI'ın kendi sitelerinde yürütülüyor. API yelpazesini daha ayrıntılı anlatan yazımız: [OpenAI'ın güncel API modelleri](/tr/blog/openai-guncel-api-modelleri-aciklandi/).

@@ -1,0 +1,30 @@
+{
+  "id": "claude-opus-4",
+  "slug": "claude-opus-4",
+  "name": "Claude Opus 4",
+  "companyId": "anthropic",
+  "status": "retired",
+  "replacedBy": {
+    "modelId": "claude-opus-4-8",
+    "sourceUrl": "https://platform.claude.com/docs/en/about-claude/model-deprecations#deprecation-history"
+  },
+  "releaseDate": "2025-05-22",
+  "retirementDate": "2026-06-15",
+  "contextWindowTokens": 200000,
+  "modalities": [
+    "text",
+    "image"
+  ],
+  "priceHistory": [
+    {
+      "date": "2025-05-22",
+      "inputPerMTok": 15,
+      "outputPerMTok": 75,
+      "sourceUrl": "https://www.anthropic.com/news/claude-4"
+    }
+  ],
+  "summary": {
+    "en": "Claude Opus 4 launched with Claude Sonnet 4 on May 22, 2025, opening the Claude 4 generation with extended thinking. It cost $15 per million input tokens and $75 per million output tokens, had a 200K token context window and 32K output tokens, and Anthropic reported 72.5% on SWE-bench Verified. It was deprecated on April 14, 2026 and retired on the Claude API on June 15, 2026, with Claude Opus 4.8 as the recommended replacement.",
+    "tr": "Claude Opus 4, 22 Mayıs 2025'te Claude Sonnet 4 ile birlikte çıktı ve genişletilmiş düşünme özellikli Claude 4 kuşağını başlattı. Fiyatı milyon girdi token için 15 $, milyon çıktı token için 75 $ idi; 200K token bağlam penceresi ve 32K token çıktı sınırı vardı. Anthropic SWE-bench Verified'da yüzde 72,5 sonuç bildirdi. 14 Nisan 2026'da kullanımdan kaldırma süreci başladı ve 15 Haziran 2026'da Claude API'de emekliye ayrıldı; yerine Claude Opus 4.8 önerildi."
+  }
+}

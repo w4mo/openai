@@ -1,0 +1,16 @@
+{
+  "id": "anthropic-vs-deepseek",
+  "kind": "companies",
+  "items": [
+    "anthropic",
+    "deepseek"
+  ],
+  "title": {
+    "en": "Anthropic vs DeepSeek: Claude and DeepSeek API prices",
+    "tr": "Anthropic ile DeepSeek: Claude ve DeepSeek API fiyatları"
+  },
+  "intro": {
+    "en": "DeepSeek's API offers two models, while Anthropic lists sixteen current Claude models, older versions included (count as of December 23, 2026). DeepSeek-V4.1-Flash costs $0.30 / $1.20 per million input / output tokens and DeepSeek-V4-Pro $1.32 / $3.96, both at peak hours, with half those rates off-peak. The latest Claude release in each tier is priced as follows: Haiku 5.5 $0.10 / $0.50 for prompts up to 100,000 tokens, Sonnet 5.6 $2 / $10, Opus 5.6 $4 / $20, Fable 5.2 $8 / $40 (all December 22, 2026). On short prompts Haiku 5.5 is cheaper than DeepSeek's Flash even at DeepSeek's off-peak rate, while every larger Claude tier costs more than V4-Pro. DeepSeek publishes its models' weights, and its API accepts Anthropic-style requests as well as OpenAI-style ones. Context is a million tokens across the board, with Claude Haiku 4.5's 200,000 the one exception. Images are where V4-Pro falls out: it is text-only, unlike V4.1-Flash and the Claude models. Which side writes better answers is not examined.",
+    "tr": "DeepSeek API'sinde iki model var; Anthropic ise eski sürümler dahil 16 güncel Claude modeli listeliyor (sayı 23 Aralık 2026 itibarıyla). DeepSeek-V4.1-Flash milyon girdi / çıktı tokenı başına 0,30 $ / 1,20 $, DeepSeek-V4-Pro 1,32 $ / 3,96 $ alıyor; bu rakamlar yoğun saatler için, diğer saatlerde yarıya düşüyor. Her katmandaki en yeni Claude sürümünün fiyatı şöyle: Haiku 5.5 100.000 tokena kadar istemlerde 0,10 $ / 0,50 $, Sonnet 5.6 2 $ / 10 $, Opus 5.6 4 $ / 20 $, Fable 5.2 8 $ / 40 $ (tümü 22 Aralık 2026). Kısa istemlerde Haiku 5.5, DeepSeek'in yoğun olmayan saat fiyatına göre bile Flash'tan ucuz; daha büyük Claude katmanlarının her biri ise V4-Pro'dan pahalı. DeepSeek modellerinin ağırlıklarını yayımlıyor ve API'si OpenAI biçiminin yanında Anthropic biçimindeki istekleri de kabul ediyor. Bağlam her yerde 1 milyon token; tek istisna 200.000 tokenlık Claude Haiku 4.5. Görselde ise V4-Pro ayrışıyor: V4.1-Flash ve Claude modellerinin aksine yalnızca metinle çalışıyor. Hangi tarafın daha iyi yanıt yazdığı incelenmiyor."
+  }
+}

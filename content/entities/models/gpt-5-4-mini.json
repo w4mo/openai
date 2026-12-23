@@ -1,0 +1,27 @@
+{
+  "id": "gpt-5-4-mini",
+  "slug": "gpt-5-4-mini",
+  "name": "GPT-5.4 mini",
+  "aliases": [
+    "gpt-5.4-mini"
+  ],
+  "companyId": "openai",
+  "status": "current",
+  "releaseDate": "2026-03-17",
+  "contextWindowTokens": 400000,
+  "modalities": [
+    "text",
+    "image"
+  ],
+  "pricing": {
+    "inputPerMTok": 0.75,
+    "outputPerMTok": 4.5,
+    "currency": "USD",
+    "asOf": "2026-12-22",
+    "sourceUrl": "https://developers.openai.com/api/docs/models/gpt-5.4-mini"
+  },
+  "summary": {
+    "en": "Small GPT-5.4 model released on 17 March 2026 for coding sub-tasks, computer use and high-volume work. It has a 400,000-token context and costs $0.75 per million input and $4.50 per million output tokens, three times GPT-5 mini's input price. In ChatGPT it served Free and Go users through the Thinking option. It is still available in the API with no announced shutdown.",
+    "tr": "17 Mart 2026'da kodlama alt görevleri, bilgisayar kullanımı ve yüksek hacimli işler için çıkan küçük GPT-5.4 modeli. Bağlamı 400.000 token, fiyatı milyon token başına 0,75 dolar girdi ve 4,50 dolar çıktı; girdi fiyatı GPT-5 mini'nin üç katı. ChatGPT'de Free ve Go kullanıcılarına Thinking seçeneğiyle sunuldu. API'de hâlâ kullanılabiliyor ve duyurulmuş bir kapanış tarihi yok."
+  }
+}

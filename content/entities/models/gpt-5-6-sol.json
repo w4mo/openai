@@ -1,0 +1,47 @@
+{
+  "id": "gpt-5-6-sol",
+  "slug": "gpt-5-6-sol",
+  "name": "GPT-5.6 Sol",
+  "aliases": [
+    "gpt-5.6-sol"
+  ],
+  "companyId": "openai",
+  "status": "current",
+  "releaseDate": "2026-07-09",
+  "contextWindowTokens": 1050000,
+  "modalities": [
+    "text",
+    "image"
+  ],
+  "pricing": {
+    "inputPerMTok": 5,
+    "outputPerMTok": 30,
+    "currency": "USD",
+    "asOf": "2026-12-22",
+    "sourceUrl": "https://developers.openai.com/api/docs/models/gpt-5.6-sol"
+  },
+  "priceHistory": [
+    {
+      "date": "2026-07-09",
+      "inputPerMTok": 5,
+      "outputPerMTok": 30,
+      "sourceUrl": "https://openai.com/index/gpt-5-6/"
+    },
+    {
+      "date": "2026-08-21",
+      "inputPerMTok": 4,
+      "outputPerMTok": 20,
+      "sourceUrl": "https://developers.openai.com/api/docs/changelog"
+    },
+    {
+      "date": "2026-12-01",
+      "inputPerMTok": 5,
+      "outputPerMTok": 30,
+      "sourceUrl": "https://developers.openai.com/api/docs/pricing"
+    }
+  ],
+  "summary": {
+    "en": "Top tier of the GPT-5.6 family, released on 9 July 2026, when OpenAI split its flagship release into Sol, Terra and Luna. It launched at $5 input and $30 output per million tokens; a promotion from 21 August 2026 cut that to $4 and $20 until 30 November, and the standard price is $5 and $30 again. It has a 1.05-million-token context. GPT-6 models have since replaced it at the top of the line-up.",
+    "tr": "GPT-5.6 ailesinin en üst katmanı; OpenAI'ın amiral gemisini Sol, Terra ve Luna olarak üçe böldüğü 9 Temmuz 2026'da çıktı. Milyon token başına 5 dolar girdi ve 30 dolar çıktıyla başladı; 21 Ağustos 2026'daki kampanya fiyatı 30 Kasım'a kadar 4 ve 20 dolara indirdi, standart fiyat yeniden 5 ve 30 dolar. Bağlamı 1,05 milyon token. Serinin zirvesinde artık GPT-6 modelleri var."
+  }
+}

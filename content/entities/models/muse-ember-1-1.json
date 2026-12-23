@@ -1,0 +1,22 @@
+{
+  "id": "muse-ember-1-1",
+  "slug": "muse-ember-1-1",
+  "name": "Muse Ember 1.1",
+  "aliases": ["muse-ember-1.1"],
+  "companyId": "meta",
+  "status": "current",
+  "releaseDate": "2026-12-08",
+  "contextWindowTokens": 1048576,
+  "modalities": ["text", "image", "audio", "video"],
+  "pricing": {
+    "inputPerMTok": 0.07,
+    "outputPerMTok": 0.35,
+    "currency": "USD",
+    "asOf": "2026-12-22",
+    "sourceUrl": "https://dev.meta.ai/docs/pricing-rate-limits"
+  },
+  "summary": {
+    "en": "Meta's smallest and cheapest Muse model for agent work such as tool calls, routing and extraction. Version 1.1 was released on December 8, 2026, a month after Muse Ember 1.0, and after a free period to December 15 costs $0.07 input and $0.35 output per million tokens at any prompt length, 30% below Ember 1.0. It accepts text, images, audio and video, has a 1,048,576-token context window and can write up to 512K tokens. Its weights are not published.",
+    "tr": "Meta'nın araç çağırma, yönlendirme ve veri çıkarma gibi ajan işleri için en küçük ve en ucuz Muse modeli. 1.1 sürümü, Muse Ember 1.0'dan bir ay sonra, 8 Aralık 2026'da çıktı; 15 Aralık'a kadarki ücretsiz dönemin ardından istem uzunluğundan bağımsız olarak milyon token başına 0,07 dolar girdi ve 0,35 dolar çıktı, yani Ember 1.0'dan yüzde 30 daha ucuz. Metin, görsel, ses ve video alıyor, 1.048.576 tokenlık bağlam penceresi var ve 512 bin tokene kadar yazabiliyor. Ağırlıkları yayımlanmadı."
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "id": "claude-sonnet-5-5",
+  "slug": "claude-sonnet-5-5",
+  "name": "Claude Sonnet 5.5",
+  "companyId": "anthropic",
+  "status": "current",
+  "releaseDate": "2026-09-28",
+  "contextWindowTokens": 1000000,
+  "modalities": [
+    "text",
+    "image"
+  ],
+  "pricing": {
+    "inputPerMTok": 2,
+    "outputPerMTok": 10,
+    "currency": "USD",
+    "asOf": "2026-12-22",
+    "sourceUrl": "https://platform.claude.com/docs/en/about-claude/pricing"
+  },
+  "summary": {
+    "en": "Claude Sonnet 5.5 was launched on September 28, 2026 and costs $2 per million input tokens and $10 per million output tokens, with a 1M token context window and 128K output tokens. On October 7, 2026 Anthropic halved its prompt cache read price from $0.20 to $0.10 per million tokens. Anthropic names it as the replacement for the retired Claude Sonnet 4, Sonnet 3.7 and Sonnet 3.5. Claude Sonnet 5.6 succeeded it on December 21, 2026.",
+    "tr": "Claude Sonnet 5.5, 28 Eylül 2026'da çıktı; milyon girdi token için 2 $, milyon çıktı token için 10 $ fiyatı, 1M token bağlam penceresi ve 128K token çıktı sınırı var. Anthropic 7 Ekim 2026'da bu modelin önbellek okuma ücretini milyon token başına 0,20 $'dan 0,10 $'a indirdi. Anthropic onu emekliye ayrılan Claude Sonnet 4, Sonnet 3.7 ve Sonnet 3.5'in yerine öneriyor. 21 Aralık 2026'da halefi Claude Sonnet 5.6 çıktı."
+  }
+}

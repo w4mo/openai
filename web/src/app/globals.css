@@ -1,0 +1,550 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ink: #191919;
+  --color-soft: #6b6b6b;
+  --color-line: #f2f2f2;
+  --color-chip: #f2f2f2;
+}
+
+/*
+ * The two self-hosted families (src/app/_shared/fonts.ts declares their
+ * @font-face rules under these exact names) and their metric-adjusted
+ * fallbacks. The fallback overrides are the values next/font/google generated
+ * for these files (Arial / Times New Roman), kept verbatim so the swap shifts
+ * nothing; next/font/local would compute slightly different ones.
+ */
+@font-face {
+  font-family: "Inter Fallback";
+  src: local("Arial");
+  ascent-override: 90.44%;
+  descent-override: 22.52%;
+  line-gap-override: 0%;
+  size-adjust: 107.12%;
+}
+@font-face {
+  font-family: "Source Serif 4 Fallback";
+  src: local("Times New Roman");
+  ascent-override: 87.87%;
+  descent-override: 28.41%;
+  line-gap-override: 0%;
+  size-adjust: 117.91%;
+}
+
+@theme inline {
+  --font-sans: "Inter", "Inter Fallback", system-ui, sans-serif;
+  --font-serif: "Source Serif 4", "Source Serif 4 Fallback", Georgia, serif;
+}
+
+@layer base {
+  html {
+    -webkit-text-size-adjust: 100%;
+  }
+  body {
+    background: #fff;
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    overflow-x: clip;
+  }
+  /* Visible keyboard focus everywhere. Never remove outlines. */
+  :focus-visible {
+    outline: 2px solid var(--color-ink);
+    outline-offset: 2px;
+  }
+  input[type="search"]::-webkit-search-cancel-button {
+    appearance: none;
+  }
+  /* Long words (Turkish compounds, URLs in sources) wrap instead of widening the page. */
+  :where(h1, h2, h3, h4, p, li, dd, dt, figcaption) {
+    overflow-wrap: anywhere;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    ::before,
+    ::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      scroll-behavior: auto !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+/*
+ * Article prose. Plain HTML produced by MDX is styled through descendant
+ * selectors (zero specificity via :where), so no per-element classes are
+ * needed. Wrap anything that must opt out in `.not-prose`.
+ */
+@layer components {
+  .prose {
+    font-family: var(--font-serif);
+    font-size: 1.3rem;
+    line-height: 1.6;
+    overflow-wrap: break-word;
+  }
+  .prose > :where(* + *) {
+    margin-top: 1.75rem;
+  }
+
+  .prose :where(h2, h3):not(:where(.not-prose, .not-prose *)) {
+    font-family: var(--font-sans);
+    font-weight: 700;
+    letter-spacing: -0.025em;
+    scroll-margin-top: 1rem;
+  }
+  .prose :where(h2):not(:where(.not-prose, .not-prose *)) {
+    font-size: 1.5rem;
+    line-height: 2rem;
+    padding-top: 1rem;
+  }
+  .prose :where(h3):not(:where(.not-prose, .not-prose *)) {
+    font-size: 1.25rem;
+    line-height: 1.75rem;
+    padding-top: 0.5rem;
+  }
+
+  .prose :where(a):not(:where(.not-prose, .not-prose *)) {
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 4px;
+  }
+  .prose :where(a):not(:where(.not-prose, .not-prose *)):hover {
+    text-decoration-thickness: 2px;
+  }
+  .prose :where(sup):not(:where(.not-prose, .not-prose *)) {
+    font-size: 0.75em;
+    line-height: 0;
+  }
+  .prose :where(sup a):not(:where(.not-prose, .not-prose *)) {
+    font-family: var(--font-sans);
+    font-size: 0.875rem;
+    color: var(--color-soft);
+    text-decoration: none;
+  }
+  .prose :where(sup a):not(:where(.not-prose, .not-prose *)):hover {
+    text-decoration: underline;
+  }
+
+  .prose :where(strong):not(:where(.not-prose, .not-prose *)) {
+    font-weight: 700;
+  }
+  .prose :where(em):not(:where(.not-prose, .not-prose *)) {
+    font-style: italic;
+  }
+
+  .prose :where(ul, ol):not(:where(.not-prose, .not-prose *)) {
+    padding-left: 1.5rem;
+  }
+  .prose :where(ul):not(:where(.not-prose, .not-prose *)) {
+    list-style: disc;
+  }
+  .prose :where(ol):not(:where(.not-prose, .not-prose *)) {
+    list-style: decimal;
+  }
+  .prose :where(li):not(:where(.not-prose, .not-prose *)) {
+    margin-top: 0.5rem;
+    padding-left: 0.25rem;
+  }
+  .prose :where(li > ul, li > ol):not(:where(.not-prose, .not-prose *)) {
+    margin-top: 0.5rem;
+  }
+
+  .prose :where(blockquote):not(:where(.not-prose, .not-prose *)) {
+    border-left: 2px solid var(--color-ink);
+    padding-left: 1.25rem;
+    font-style: italic;
+  }
+  .prose :where(blockquote > * + *):not(:where(.not-prose, .not-prose *)) {
+    margin-top: 1rem;
+  }
+
+  .prose :where(hr):not(:where(.not-prose, .not-prose *)) {
+    border: 0;
+    border-top: 1px solid var(--color-line);
+    margin-block: 2.5rem;
+  }
+
+  .prose :where(figure):not(:where(.not-prose, .not-prose *)) {
+    font-family: var(--font-sans);
+  }
+  .prose :where(figcaption):not(:where(.not-prose, .not-prose *)) {
+    font-size: 0.875rem;
+    line-height: 1.25rem;
+    color: var(--color-soft);
+    margin-top: 0.75rem;
+  }
+  .prose :where(img, video):not(:where(.not-prose, .not-prose *)) {
+    max-width: 100%;
+    height: auto;
+  }
+
+  /* Raw tables scroll inside themselves instead of widening the page. */
+  .prose :where(table):not(:where(.not-prose, .not-prose *)) {
+    display: block;
+    position: relative;
+    max-width: 100%;
+    overflow-x: auto;
+    font-family: var(--font-sans);
+    font-size: 1rem;
+    line-height: 1.5rem;
+    text-align: left;
+    font-variant-numeric: tabular-nums;
+  }
+  .prose :where(th):not(:where(.not-prose, .not-prose *)) {
+    padding: 0.75rem 1rem 0.75rem 0;
+    font-size: 0.875rem;
+    font-weight: 500;
+    color: var(--color-soft);
+    border-bottom: 1px solid var(--color-neutral-300);
+    white-space: nowrap;
+  }
+  .prose :where(td):not(:where(.not-prose, .not-prose *)) {
+    padding: 0.75rem 1rem 0.75rem 0;
+    border-top: 1px solid var(--color-line);
+  }
+  .prose :where(thead + tbody tr:first-child td):not(:where(.not-prose, .not-prose *)) {
+    border-top: 0;
+  }
+  /* GFM column alignment (rehypeTableAlign in lib/content/mdx.ts): an attribute,
+     never an inline style (the CSP has no style-src-attr 'unsafe-inline').
+     Applies to raw prose tables and to MdxTable (which is not-prose). */
+  :where(th, td)[data-align="left"] {
+    text-align: left;
+  }
+  :where(th, td)[data-align="center"] {
+    text-align: center;
+  }
+  :where(th, td)[data-align="right"] {
+    text-align: right;
+  }
+
+  /*
+   * Figures (src/components/charts). Static HTML + inline SVG drawn at build time: horizontal
+   * positions are percentages, heights fixed (no layout shift), text never scales. Category
+   * names are HTML: they wrap, and sit above their bar when the figure is narrower than 34rem.
+   */
+  .chart {
+    container-type: inline-size;
+    font-family: var(--font-sans);
+    break-inside: avoid;
+    margin-block: 2.25rem;
+  }
+  .prose > .chart {
+    margin-block: 2.5rem;
+  }
+  .chart figcaption {
+    margin-top: 0.875rem;
+    font-size: 0.875rem;
+    line-height: 1.35rem;
+    color: var(--color-soft);
+    max-width: 680px;
+  }
+  .chart figcaption a {
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+  .chart-svg {
+    display: block;
+    width: 100%;
+    overflow: visible;
+    font-family: var(--font-sans);
+    font-variant-numeric: tabular-nums;
+  }
+  .chart-legend {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.25rem 1.25rem;
+    margin-bottom: 1rem;
+    font-size: 0.8125rem;
+    line-height: 1.25rem;
+    color: var(--color-soft);
+  }
+  .chart-legend li {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+  }
+  .chart-bars {
+    display: grid;
+    row-gap: 0.625rem;
+    position: relative;
+    isolation: isolate;
+  }
+  /* Gridlines / reference rule: one layer behind every row (Bars.tsx GridOverlay). */
+  .chart-grid {
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    grid-template-rows: 100%;
+  }
+  .chart-bars--axis > .chart-grid {
+    bottom: 1.625rem; /* stop above the axis row (16px + row gap) */
+  }
+  .chart-bars--compact > .chart-grid {
+    bottom: 1.375rem;
+  }
+  .chart-grid > span:first-child {
+    display: none;
+  }
+  .chart-grid.chart-grid {
+    align-items: stretch;
+  }
+  .chart-grid > div,
+  .chart-grid .chart-svg {
+    height: 100%;
+  }
+  .chart-row {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    row-gap: 0.25rem;
+  }
+  .chart-row--note > span:first-child,
+  .chart-row--axis > span:first-child {
+    display: none;
+  }
+  .chart-label {
+    font-size: 0.875rem;
+    line-height: 1.2rem;
+    overflow-wrap: anywhere;
+  }
+  .chart-row--em .chart-label {
+    font-weight: 600;
+  }
+  .chart-track {
+    min-width: 0;
+  }
+  /* Space beside a plot for labels drawn past its edge, sized by the chart (geometry.ts reserveClass). */
+  .chart-r-1 { padding-right: 1rem; }
+  .chart-r-2 { padding-right: 2rem; }
+  .chart-r-3 { padding-right: 3rem; }
+  .chart-r-4 { padding-right: 4rem; }
+  .chart-r-5 { padding-right: 5rem; }
+  .chart-r-6 { padding-right: 6rem; }
+  .chart-r-7 { padding-right: 7rem; }
+  .chart-r-8 { padding-right: 8rem; }
+  .chart-r-9 { padding-right: 9rem; }
+  .chart-r-10 { padding-right: 10rem; }
+  .chart-l-1 { padding-left: 1rem; }
+  .chart-l-2 { padding-left: 2rem; }
+  .chart-l-3 { padding-left: 3rem; }
+  .chart-l-4 { padding-left: 4rem; }
+  .chart-l-5 { padding-left: 5rem; }
+  .chart-l-6 { padding-left: 6rem; }
+  .chart-l-7 { padding-left: 7rem; }
+  .chart-l-8 { padding-left: 8rem; }
+  .chart-l-9 { padding-left: 9rem; }
+  .chart-l-10 { padding-left: 10rem; }
+  @container (min-width: 34rem) {
+    .chart-row {
+      grid-template-columns: 11rem minmax(0, 1fr);
+      column-gap: 1rem;
+      align-items: center;
+    }
+    .chart-row--note > span:first-child,
+    .chart-row--axis > span:first-child,
+    .chart-grid > span:first-child {
+      display: block;
+    }
+    .chart-label {
+      text-align: right;
+    }
+  }
+  /* Small multiples: panels in a grid, compact rows, label always beside the bar. */
+  .chart-multiples {
+    display: grid;
+    gap: 1.75rem 2.5rem;
+    grid-template-columns: minmax(0, 1fr);
+  }
+  @container (min-width: 36rem) {
+    .chart-multiples {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+  @container (min-width: 60rem) {
+    .chart-multiples--3 {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+  }
+  /* Two drawings of one figure (pricing overview): a short one for narrow figures, the panels from 36rem. */
+  .chart-wide {
+    display: none;
+  }
+  @container (min-width: 36rem) {
+    .chart-narrow {
+      display: none;
+    }
+    .chart-wide {
+      display: block;
+    }
+  }
+  .chart-panel {
+    container-type: inline-size;
+    min-width: 0;
+  }
+  .chart-panel-title {
+    font-size: 0.875rem;
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+  }
+  .chart-bars--compact {
+    row-gap: 0.375rem;
+  }
+  /* Dense small-multiple panel: a names SVG beside a bars SVG (Bars.tsx). */
+  .chart-dense {
+    display: grid;
+    grid-template-columns: 9.5rem minmax(0, 1fr);
+    column-gap: 0.75rem;
+  }
+  .chart-bars--compact .chart-row {
+    grid-template-columns: minmax(0, 9.5rem) minmax(0, 1fr);
+    column-gap: 0.75rem;
+    align-items: center;
+  }
+  .chart-bars--compact .chart-row--axis > span:first-child,
+  .chart-bars--compact .chart-grid > span:first-child {
+    display: block;
+  }
+  .chart-bars--compact .chart-label {
+    font-size: 0.8125rem;
+    line-height: 1.1rem;
+    text-align: right;
+  }
+  /* Time charts: a y-axis column and the plot. */
+  .chart-plot {
+    display: grid;
+    grid-template-columns: 3rem minmax(0, 1fr);
+  }
+  .chart-plot--axis {
+    margin-top: 0.25rem;
+  }
+  .chart-timeline {
+    max-width: 36rem;
+  }
+  /* Modality matrix: a real table. */
+  .chart-matrix-scroll {
+    max-width: 100%;
+    overflow-x: auto;
+  }
+  .chart-matrix {
+    border-collapse: collapse;
+    font-size: 0.875rem;
+  }
+  .chart-matrix th,
+  .chart-matrix td {
+    padding: 0.5rem 1.25rem 0.5rem 0;
+    text-align: left;
+    border-bottom: 1px solid var(--color-line);
+  }
+  .chart-matrix thead th {
+    font-weight: 500;
+    color: var(--color-soft);
+    border-bottom-color: var(--color-neutral-300);
+  }
+  .chart-matrix tbody th {
+    font-weight: 400;
+  }
+  .chart-matrix td {
+    text-align: center;
+  }
+  .chart-matrix td svg {
+    display: inline-block;
+  }
+  /* The numbers behind a figure. */
+  .chart-data {
+    margin-top: 0.75rem;
+    font-size: 0.875rem;
+  }
+  .chart-data summary {
+    display: inline-flex;
+    min-height: 2.75rem;
+    align-items: center;
+    cursor: pointer;
+    color: var(--color-ink);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+  .chart-data-scroll {
+    max-width: 100%;
+    overflow-x: auto;
+  }
+  .chart-data table {
+    width: 100%;
+    border-collapse: collapse;
+    font-variant-numeric: tabular-nums;
+  }
+  .chart-data th,
+  .chart-data td {
+    padding: 0.4rem 1rem 0.4rem 0;
+    text-align: left;
+    border-bottom: 1px solid var(--color-line);
+    font-weight: 400;
+  }
+  .chart-data thead th {
+    color: var(--color-soft);
+    font-weight: 500;
+    border-bottom-color: var(--color-neutral-300);
+  }
+  .chart-data-link {
+    margin-top: 0.5rem;
+    font-size: 0.875rem;
+  }
+  .chart-data-link a {
+    display: inline-flex;
+    min-height: 2.75rem;
+    align-items: center;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+  .chart-source-table {
+    margin-top: 1rem;
+  }
+  @media print {
+    .chart-data::details-content {
+      content-visibility: visible;
+      display: contents;
+    }
+    .chart-data summary {
+      text-decoration: none;
+      font-weight: 600;
+    }
+  }
+
+  .prose :where(code):not(:where(.not-prose, .not-prose *)) {
+    font-family: var(--font-mono, ui-monospace, SFMono-Regular, Menlo, monospace);
+    font-size: 0.85em;
+    background: var(--color-chip);
+    border-radius: 0.25rem;
+    padding: 0.1em 0.35em;
+  }
+  .prose :where(pre):not(:where(.not-prose, .not-prose *)) {
+    background: var(--color-chip);
+    border-radius: 0.5rem;
+    position: relative;
+    padding: 1rem 1.25rem;
+    overflow-x: auto;
+    font-size: 0.95rem;
+    line-height: 1.6;
+  }
+  .prose :where(pre code):not(:where(.not-prose, .not-prose *)) {
+    background: none;
+    padding: 0;
+    font-size: inherit;
+  }
+}
+
+/*
+ * A data figure's own table (the numbers it charts): compact and phone-narrow. In the utilities
+ * layer with longer selectors than MdxTable's classes, so it wins without !important.
+ */
+@layer utilities {
+  .chart-source-table div[role="region"] > table {
+    min-width: 0;
+    font-size: 0.9375rem;
+  }
+  .chart-source-table div[role="region"] > table :is(th, td) {
+    padding-top: 0.5rem;
+    padding-bottom: 0.5rem;
+  }
+}

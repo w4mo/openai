@@ -1,0 +1,166 @@
+---
+title: "Long-context pricing: which AI APIs charge more, and when"
+description: "Which AI APIs raise the per-token price for long prompts, where each threshold sits (100K, 200K, 256K, 272K) and what the surcharge does to a real bill."
+lang: en
+translationKey: long-context-pricing-surcharges
+type: explainer
+publishedAt: 2026-12-22
+updatedAt: 2026-12-23
+companies:
+  - openai
+  - anthropic
+  - google
+  - xai
+  - alibaba
+  - meta
+  - deepseek
+  - mistral
+models:
+  - gpt-6-3-astra
+  - gpt-6-2-sol
+  - gpt-6-1-terra
+  - gpt-6-luna
+  - claude-haiku-5-5
+  - claude-opus-5-6
+  - gemini-3-1-pro
+  - gemini-4-carbon
+  - grok-4-3
+  - grok-4-7
+  - qwen3-7-plus
+  - muse-ember-1-1
+  - gemini-1-5-pro
+  - gemini-2-5-pro
+  - gemini-3-pro
+  - qwen3-max
+topics:
+  - api-pricing
+  - model-guides
+summary:
+  - "Five labs we track charge a higher per-token rate once a prompt passes a size threshold: OpenAI, Anthropic, Google, xAI and Alibaba Cloud."
+  - "The thresholds are 100,000 tokens (Claude Haiku 5.5), 200,000 (Gemini 3.1 Pro, Grok), 256,000 (Qwen3.7-Plus) and 272,000 (OpenAI)."
+  - "In every case the higher rate applies to the whole request, not only to the tokens above the line."
+  - "A 300,000-token prompt to GPT-6.3 Astra costs about twice what a 270,000-token prompt does."
+sources:
+  - title: "OpenAI API pricing"
+    url: "https://developers.openai.com/api/docs/pricing"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-22
+  - title: "OpenAI API changelog"
+    url: "https://developers.openai.com/api/docs/changelog"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-22
+  - title: "Claude API pricing"
+    url: "https://platform.claude.com/docs/en/about-claude/pricing"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-22
+  - title: "Claude API pricing, snapshot of 9 December 2025"
+    url: "https://web.archive.org/web/20251209044621/https://platform.claude.com/docs/en/about-claude/pricing"
+    publisher: "Anthropic, via Internet Archive"
+    retrievedAt: 2026-12-22
+  - title: "Gemini API pricing"
+    url: "https://aistudio.google.com/docs/pricing"
+    publisher: "Google"
+    retrievedAt: 2026-12-22
+  - title: "Gemini API pricing, snapshot of 22 May 2024"
+    url: "https://web.archive.org/web/20240522205945/https://ai.google.dev/pricing"
+    publisher: "Google, via Internet Archive"
+    retrievedAt: 2026-12-22
+  - title: "Gemini API pricing, snapshot of 26 December 2025"
+    url: "https://web.archive.org/web/20251226023945/https://ai.google.dev/gemini-api/docs/pricing"
+    publisher: "Google, via Internet Archive"
+    retrievedAt: 2026-12-22
+  - title: "Grok API pricing"
+    url: "https://docs.grok.com/developers/pricing"
+    publisher: "SpaceX Super Intelligence"
+    retrievedAt: 2026-12-22
+  - title: "Grok models and pricing"
+    url: "https://docs.grok.com/developers/models"
+    publisher: "SpaceX Super Intelligence"
+    retrievedAt: 2026-12-22
+  - title: "Alibaba Cloud Model Studio pricing"
+    url: "https://www.alibabacloud.com/help/en/model-studio/model-pricing"
+    publisher: "Alibaba Cloud"
+    retrievedAt: 2026-12-22
+  - title: "Alibaba Cloud Model Studio models, snapshot of 2 October 2025"
+    url: "https://web.archive.org/web/20251002105154/https://www.alibabacloud.com/help/en/model-studio/models"
+    publisher: "Alibaba Cloud, via Internet Archive"
+    retrievedAt: 2026-12-22
+  - title: "Meta Model API pricing"
+    url: "https://dev.meta.ai/docs/pricing-rate-limits"
+    publisher: "Meta"
+    retrievedAt: 2026-12-22
+  - title: "Mistral AI API pricing"
+    url: "https://docs.mistral.ai/inference/pricing"
+    publisher: "Mistral AI"
+    retrievedAt: 2026-12-22
+  - title: "DeepSeek models and pricing"
+    url: "https://api-docs.deepseek.com/quick_start/pricing"
+    publisher: "DeepSeek"
+    retrievedAt: 2026-12-22
+draft: false
+---
+
+Five of the labs we track charge more per token when a prompt is very long: OpenAI above 272,000 input tokens, Anthropic above 100,000 on Claude Haiku 5.5, Google above 200,000 on Gemini 3.1 Pro, xAI from 200,000 on its Grok models and Alibaba Cloud above 256,000 on Qwen3.7-Plus. In each case, crossing the threshold reprices the whole request, so one extra token can double the bill. This explainer lists every documented threshold and shows the arithmetic.
+
+All thresholds and rates below were read on the vendors' pricing pages on 22 December 2026, except the historical ones, which come from archived copies of those pages. Rates are US dollars per million tokens, input / output. The basics of token pricing are in our guide on [how to read AI API pricing](/blog/how-to-read-ai-api-pricing/).
+
+## How a long-context surcharge works
+
+The vendors that use one publish two price rows for the same model: one for requests below a prompt-size threshold, one for requests above it. Three rules are shared by every vendor listed here:
+
+- The threshold counts input tokens in the request, including cached tokens. Anthropic says a Haiku 5.5 prompt's length "counts all of its input tokens, including cache reads and cache writes".
+- Above the threshold, the higher rate applies to all input and output tokens of that request. OpenAI's page says "Long rates apply to all input and output tokens in that request"; xAI's says models with long context pricing "bill the long context rates for all tokens in a request once its prompt reaches the model's long context threshold"; Alibaba Cloud's says "all tokens in that request are billed at the unit price of the corresponding tier".
+- Each request is priced on its own. A conversation that grows past the threshold pays the higher rate only on the turns whose prompt is over it.
+
+## Current thresholds by vendor
+
+| Model | Threshold | Standard price below it | Long-context price above it | Input / output multiplier |
+| --- | --- | --- | --- | --- |
+| Claude Haiku 5.5 | over 100,000 tokens | $0.10 / $0.50 | $0.50 / $2.50 | 5 × / 5 × |
+| Gemini 3.1 Pro | over 200,000 tokens | $2 / $12 | $4 / $18 | 2 × / 1.5 × |
+| Grok 4.3 | 200,000 tokens or more | $1.25 / $2.50 | $2.50 / $5 | 2 × / 2 × |
+| Grok 4.7 | 200,000 tokens or more | $2 / $6 | $4 / $12 | 2 × / 2 × |
+| Qwen3.7-Plus | over 256,000 tokens | $0.40 / $1.60 | $1.20 / $4.80 | 3 × / 3 × |
+| GPT-6 Luna | over 272,000 tokens | $0.10 / $0.50 | $0.20 / $0.75 | 2 × / 1.5 × |
+| GPT-6.1 Terra | over 272,000 tokens | $1 / $5 | $2 / $7.50 | 2 × / 1.5 × |
+| GPT-6.2 Sol | over 272,000 tokens | $2 / $10 | $4 / $15 | 2 × / 1.5 × |
+| GPT-6.3 Astra | over 272,000 tokens | $8 / $40 | $16 / $60 | 2 × / 1.5 × |
+
+The xAI rule covers all of its current text models: Grok 4.5 and Grok 4.6 have the same rates as Grok 4.7, and the three Grok 4.20 variants the same as Grok 4.3. OpenAI's pricing page lists long rates for GPT-6.3 Astra, GPT-6.2 Sol, GPT-6.1 Terra and GPT-6 Luna, and the multipliers are the same for each. Meta's Muse Ember 1.0, which we do not track as a separate model, charges $0.30 / $1.50 instead of $0.10 / $0.50 above 200,000 input tokens; its successor, Muse Ember 1.1, has one rate at any length.
+
+## Labs and models with one rate at any length
+
+Most current models now carry no surcharge across their full context window:
+
+- Anthropic: every Claude model from Claude 4.6 on except Haiku 5.5. Anthropic's page says "a 900k-token request is billed at the same per-token rate as a 9k-token request", which covers Claude Opus 5.6 and the rest of the current line-up.
+- Google: the Gemini 4 models, including Gemini 4 Carbon, list a single rate.
+- Meta: Muse Wonder, Muse Spark 1.3 and Muse Ember 1.1. The pricing page says Ember 1.1 "charges the same rate at any context length".
+- DeepSeek and Mistral AI: DeepSeek's pricing page lists one rate per model with a 1M-token context, and Mistral AI's lists one rate per model with no size tier.
+
+Moonshot AI's pricing tables did not load when we checked, so we cannot say whether Kimi K3 has a size tier.
+
+## A worked example
+
+Take two requests to GPT-6.3 Astra, each producing 5,000 output tokens.
+
+- A 270,000-token prompt stays under the threshold: 0.27 × $8 + 0.005 × $40 = $2.16 + $0.20 = $2.36.
+- A 300,000-token prompt is over it, so every token moves to the long rate: 0.3 × $16 + 0.005 × $60 = $4.80 + $0.30 = $5.10.
+
+The second prompt is 11 percent longer and costs 116 percent more. The jump is sharper on Claude Haiku 5.5, where the multiplier is five: a 99,000-token prompt with 2,000 output tokens costs 0.099 × $0.10 + 0.002 × $0.50 = $0.0109, while a 120,000-token prompt with the same output costs 0.12 × $0.50 + 0.002 × $2.50 = $0.065, six times as much.
+
+If a workload sits near a threshold, trimming the prompt, splitting a document across requests or choosing a model without a surcharge can matter more than the headline rate. Prompt caching does not avoid the surcharge, because cached tokens count towards the threshold; our guide to [Batch API discounts and prompt caching](/blog/batch-api-discount-prompt-caching-pricing/) covers how the two interact by vendor.
+
+## Thresholds in the past
+
+Long-context tiers are older than the current line-ups. Google has used them since 2024, and Alibaba Cloud once used three tiers on one model.
+
+| Model | Period on archived pricing page | Threshold | Standard price | Long-context price |
+| --- | --- | --- | --- | --- |
+| Gemini 1.5 Pro | May 2024 | over 128,000 tokens | $3.50 / $10.50 | $7 / $21 |
+| Gemini 2.5 Pro | December 2025 | over 200,000 tokens | $1.25 / $10 | $2.50 / $15 |
+| Gemini 3 Pro | December 2025 | over 200,000 tokens | $2 / $12 | $4 / $18 |
+| Qwen3-Max | October 2025 | over 32,000 and over 128,000 tokens | $1.20 / $6 | $2.40 / $12, then $3 / $15 |
+
+Gemini 1.5 Flash had the same 128,000-token line in 2024. The direction since then is towards fewer surcharges: Anthropic, which charged Claude Sonnet 4 and Sonnet 4.5 a premium above 200,000 input tokens, includes the full window at standard pricing from Claude 4.6 on, Google's Gemini 4 models have none, and Meta removed the tier between Muse Ember 1.0 and 1.1.
+
+Our [pricing table](/pricing/) lists the standard rates of every tracked model, and the [OpenAI overview](/openai/) and [Anthropic overview](/anthropic/) describe each company's other pricing rules. For the cheapest models at short prompt lengths, see our [ranking of the cheapest LLM APIs](/blog/cheapest-llm-api-december-2026/).

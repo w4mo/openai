@@ -1,0 +1,12 @@
+{
+  "id": "gemini-4-carbon-vs-gpt-6-3-astra",
+  "kind": "models",
+  "items": [
+    "gpt-6-3-astra",
+    "gemini-4-carbon"
+  ],
+  "intro": {
+    "en": "Gemini 4 Carbon is the model Google describes as its most powerful, and GPT-6.3 Astra holds the top place in OpenAI's API. Carbon came first, on November 10, 2026, at an introductory $2 / $10 per million input / output tokens that ran until November 30; since December 1 it costs $4 / $20. Astra followed on December 11 at $8 / $40, so at the prices listed on December 22, 2026 Carbon costs half as much per token in both directions. Google publishes a single Carbon rate with no prompt-size tiers, while OpenAI moves Astra to $16 / $60 for requests above 272,000 input tokens. Carbon reads text, images, audio, video and documents in a 1,048,576-token window that it shares with its output, and by default returns up to 65,536 tokens. Astra reads text, images and audio in a 1,050,000-token window and returns up to 128,000 tokens. Carbon also replaced Gemini 4 Argon, whose requests have been routed to it since December 15. Which of the two gives better results is not addressed here; the page sticks to published specifications.",
+    "tr": "Gemini 4 Carbon, Google'ın en güçlü modeli olarak tanımladığı model; GPT-6.3 Astra da OpenAI API'sinin en üst basamağında. Önce Carbon geldi: 10 Kasım 2026'da, 30 Kasım'a kadar geçerli olan milyon girdi / çıktı tokenı başına 2 $ / 10 $'lık tanıtım fiyatıyla; 1 Aralık'tan beri fiyatı 4 $ / 20 $. Astra 11 Aralık'ta 8 $ / 40 $ ile çıktı; yani 22 Aralık 2026'daki liste fiyatlarıyla Carbon hem girdide hem çıktıda token başına yarı fiyatına. Google, Carbon için istem boyutuna göre kademe olmayan tek bir fiyat yayımlıyor; OpenAI ise 272.000 girdi tokenını aşan Astra isteklerini 16 $ / 60 $'dan faturalıyor. Carbon metin, görsel, ses, video ve belge okuyor; 1.048.576 tokenlık penceresini çıktıyla paylaşıyor ve varsayılan olarak 65.536 tokena kadar yanıt veriyor. Astra metin, görsel ve ses okuyor, penceresi 1.050.000 token, çıktısı 128.000 tokena kadar. Carbon ayrıca Gemini 4 Argon'un yerini aldı; Argon istekleri 15 Aralık'tan beri Carbon'a yönlendiriliyor. Hangisinin daha iyi sonuç verdiği burada ele alınmıyor; sayfa yayımlanmış özelliklerle sınırlı."
+  }
+}

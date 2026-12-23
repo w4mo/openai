@@ -1,0 +1,23 @@
+{
+  "id": "deepseek-v2-5",
+  "slug": "deepseek-v2-5",
+  "name": "DeepSeek-V2.5",
+  "aliases": ["DeepSeek V2.5"],
+  "companyId": "deepseek",
+  "status": "retired",
+  "releaseDate": "2024-09-05",
+  "contextWindowTokens": 128000,
+  "modalities": ["text"],
+  "priceHistory": [
+    {
+      "date": "2024-09-05",
+      "inputPerMTok": 0.14,
+      "outputPerMTok": 0.28,
+      "sourceUrl": "https://api-docs.deepseek.com/quick_start/pricing"
+    }
+  ],
+  "summary": {
+    "en": "DeepSeek-V2.5, released on September 5, 2024, merged DeepSeek-V2-0628 and DeepSeek-Coder-V2-0724 into one open-source model, served through both the deepseek-chat and deepseek-coder API names with a 128K context window. It cost $0.14 per million input tokens and $0.28 per million output tokens. An update, DeepSeek-V2.5-1210, followed in December 2024, and DeepSeek-V3 replaced it behind deepseek-chat on December 26, 2024. It is no longer served by DeepSeek's API.",
+    "tr": "DeepSeek-V2.5, 5 Eylül 2024'te çıktı ve DeepSeek-V2-0628 ile DeepSeek-Coder-V2-0724'ü tek bir açık kaynak modelde birleştirdi. API'de hem deepseek-chat hem deepseek-coder adıyla, 128K bağlam penceresiyle sunuldu. Milyon girdi tokeni 0,14 dolar, milyon çıktı tokeni 0,28 dolardı. Aralık 2024'te DeepSeek-V2.5-1210 güncellemesi geldi; 26 Aralık 2024'te deepseek-chat adının arkasındaki model DeepSeek-V3 oldu. Bugün DeepSeek API'sinde sunulmuyor."
+  }
+}

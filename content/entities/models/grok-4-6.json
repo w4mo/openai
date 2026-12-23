@@ -1,0 +1,22 @@
+{
+  "id": "grok-4-6",
+  "slug": "grok-4-6",
+  "name": "Grok 4.6",
+  "aliases": ["grok-4.6"],
+  "companyId": "xai",
+  "status": "current",
+  "releaseDate": "2026-08-12",
+  "contextWindowTokens": 500000,
+  "modalities": ["text", "image"],
+  "pricing": {
+    "inputPerMTok": 2,
+    "outputPerMTok": 6,
+    "currency": "USD",
+    "asOf": "2026-12-22",
+    "sourceUrl": "https://docs.grok.com/developers/pricing"
+  },
+  "summary": {
+    "en": "A Grok model released on August 12, 2026, first in Cursor and Grok Build and on the Grok API, and within two weeks also on GitHub Copilot, Amazon Bedrock, Google's Gemini Enterprise Agent Platform and Microsoft Foundry. It takes text and images, has a 500,000-token context window and costs $2 / $6 per million input / output tokens below 200K prompt tokens. Grok 4.7 followed in September 2026 at the same price; Grok 4.6 is still listed on the API.",
+    "tr": "12 Ağustos 2026'da önce Cursor, Grok Build ve Grok API'de çıkan, iki hafta içinde GitHub Copilot, Amazon Bedrock, Google'ın Gemini Enterprise Agent Platform'u ve Microsoft Foundry'ye de gelen bir Grok modeli. Metin ve görsel alıyor, 500 bin tokenlık bağlam penceresi var; 200 bin tokenın altındaki istemlerde milyon girdi / çıktı tokeni başına 2 / 6 dolar. Eylül 2026'da aynı fiyatla Grok 4.7 geldi; Grok 4.6 API'de hâlâ listeleniyor."
+  }
+}

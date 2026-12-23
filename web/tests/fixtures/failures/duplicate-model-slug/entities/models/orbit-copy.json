@@ -1,0 +1,22 @@
+{
+  "id": "orbit-copy",
+  "slug": "orbit-2",
+  "name": "Orbit Copy",
+  "companyId": "openai",
+  "status": "current",
+  "releaseDate": "2026-09-01",
+  "contextWindowTokens": 400000,
+  "modalities": ["text", "image"],
+  "pricing": {
+    "inputPerMTok": 2,
+    "outputPerMTok": 8,
+    "currency": "USD",
+    "asOf": "2026-12-01",
+    "sourceUrl": "https://openai.com/api/pricing"
+  },
+  "priceHistory": [
+    { "date": "2026-09-01", "inputPerMTok": 3, "outputPerMTok": 12, "sourceUrl": "https://openai.com/api/pricing" },
+    { "date": "2026-12-01", "inputPerMTok": 2, "outputPerMTok": 8, "sourceUrl": "https://openai.com/api/pricing" }
+  ],
+  "summary": { "en": "Fixture model with every field recorded.", "tr": "Tüm alanları kayıtlı test modeli." }
+}

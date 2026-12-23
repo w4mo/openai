@@ -1,0 +1,163 @@
+---
+title: "OpenAI o1, o3 and o4-mini: what happened to the o-series"
+description: "OpenAI's o-series reasoning models from o1-preview to o4-mini: release dates, launch prices, shutdown dates and the replacement OpenAI names for each."
+lang: en
+translationKey: openai-o-series
+type: explainer
+publishedAt: 2026-12-22
+updatedAt: 2026-12-22
+companies:
+  - openai
+models:
+  - o1-preview
+  - o1
+  - o3-mini
+  - o3
+  - o4-mini
+  - gpt-5
+  - gpt-5-mini
+  - gpt-5-6-sol
+  - gpt-5-6-terra
+  - gpt-6-2-sol
+topics:
+  - history
+  - model-guides
+summary:
+  - "OpenAI's o-series were separate reasoning models, released from September 2024 (o1-preview) to April 2025 (o3 and o4-mini)."
+  - "GPT-5 replaced o3 and o4-mini as ChatGPT's default on 7 August 2025 and brought reasoning into the main GPT line."
+  - "Every o-series model is now shut down in the API; the last, o3 and o3-pro, closed on 11 December 2026."
+  - "OpenAI's deprecations page names GPT-6.2 Sol as the replacement for o3, and GPT-5.6 Sol or Terra for the older ones."
+sources:
+  - title: "Introducing OpenAI o1-preview"
+    url: "https://openai.com/index/introducing-openai-o1-preview/"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-22
+  - title: "OpenAI o1 and new tools for developers"
+    url: "https://openai.com/index/o1-and-new-tools-for-developers/"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-22
+  - title: "OpenAI o3-mini"
+    url: "https://openai.com/index/openai-o3-mini/"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-22
+  - title: "Introducing OpenAI o3 and o4-mini"
+    url: "https://openai.com/index/introducing-o3-and-o4-mini/"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-22
+  - title: "o3 is 80% cheaper and introducing o3-pro"
+    url: "https://community.openai.com/t/o3-is-80-cheaper-and-introducing-o3-pro/1284925"
+    publisher: "OpenAI Developer Community"
+    retrievedAt: 2026-12-22
+  - title: "Introducing GPT-5"
+    url: "https://openai.com/index/introducing-gpt-5/"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-22
+  - title: "Deprecations"
+    url: "https://developers.openai.com/api/docs/deprecations"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-22
+  - title: "o3 model page"
+    url: "https://developers.openai.com/api/docs/models/o3"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-22
+  - title: "o4-mini model page"
+    url: "https://developers.openai.com/api/docs/models/o4-mini"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-22
+  - title: "OpenAI API changelog"
+    url: "https://developers.openai.com/api/docs/changelog"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-22
+  - title: "o1-preview model page"
+    url: "https://developers.openai.com/api/docs/models/o1-preview"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-22
+  - title: "o1 model page"
+    url: "https://developers.openai.com/api/docs/models/o1"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-22
+  - title: "o3-mini model page"
+    url: "https://developers.openai.com/api/docs/models/o3-mini"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-22
+  - title: "GPT-5.6 Sol model page"
+    url: "https://developers.openai.com/api/docs/models/gpt-5.6-sol"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-22
+  - title: "GPT-5.6 Terra model page"
+    url: "https://developers.openai.com/api/docs/models/gpt-5.6-terra"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-22
+  - title: "GPT-6.2 Sol model page"
+    url: "https://developers.openai.com/api/docs/models/gpt-6.2-sol"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-22
+  - title: "OpenAI API pricing (archived 17 October 2024)"
+    url: "https://web.archive.org/web/20241017141009/https://openai.com/api/pricing/"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-22
+  - title: "OpenAI API pricing (archived 21 March 2025)"
+    url: "https://web.archive.org/web/20250321002735/https://openai.com/api/pricing/"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-22
+  - title: "OpenAI API pricing (archived 12 May 2025)"
+    url: "https://web.archive.org/web/20250512064648/https://openai.com/api/pricing/"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-22
+draft: false
+---
+
+OpenAI's o-series (o1, o3, o4-mini and their variants) was a separate line of reasoning models that ran from September 2024 to April 2025, and all of it is now shut down in the API. GPT-5 absorbed the o-series in August 2025: it replaced o3 and o4-mini as ChatGPT's default, and OpenAI has released no new o-model since. The last two, o3 and o3-pro, stopped working in the API on 11 December 2026.
+
+This explainer lists each o-series model with its dates and launch price, and the replacement OpenAI's deprecations page names for it. All facts come from OpenAI's announcements, model pages and deprecations page, and from archived copies of its pricing page, retrieved on 22 December 2026. Prices are US dollars per million input / output tokens.
+
+## What the o-series was
+
+OpenAI introduced o1-preview on 12 September 2024 as a series "designed to spend more time thinking before they respond", aimed at hard problems in science, coding and maths. The announcement said OpenAI was "resetting the counter back to 1", which is why the line was called o1 and not GPT-5. The models produce internal reasoning tokens before answering, and those tokens are billed as output.
+
+Through 2025 OpenAI ran two lines side by side: GPT models such as [GPT-4o](/models/gpt-4o/) and GPT-4.1 for fast general use, and o-models for slower step-by-step reasoning. ChatGPT users picked between them in a model menu. The full order of both lines is in our [list of GPT models in order](/blog/gpt-models-list-in-order/).
+
+## Every o-series model, with dates and prices
+
+| Model | Released | Launch price | Context / max output | API shutdown | Replacement named by OpenAI |
+| --- | --- | --- | --- | --- | --- |
+| [o1-preview](/models/o1-preview/) | 12 September 2024 | $15 / $60 | 128K / 32,768 | 28 July 2025 | o3 |
+| o1-mini | 12 September 2024 | not sourced | not sourced | 27 October 2025 | o4-mini |
+| [o1](/models/o1/) | 17 December 2024 | $15 / $60 | 200K / 100K | 23 October 2026 | gpt-5.6-sol |
+| o1-pro | 19 March 2025 | not sourced | not sourced | 23 October 2026 | gpt-5.6-sol in pro reasoning mode |
+| [o3-mini](/models/o3-mini/) | 31 January 2025 | $1.10 / $4.40 | 200K / 100K | 23 October 2026 | gpt-5.6-sol |
+| [o3](/models/o3/) | 16 April 2025 | $10 / $40 | 200K / 100K | 11 December 2026 | gpt-6.2-sol |
+| [o4-mini](/models/o4-mini/) | 16 April 2025 | $1.10 / $4.40 | 200K / 100K | 23 October 2026 | gpt-5.6-terra |
+| o3-pro | 10 June 2025 | $20 / $80 | not sourced | 11 December 2026 | gpt-6.2-sol in pro reasoning mode |
+
+Release dates come from OpenAI's announcements and API changelog; shutdown dates and replacements from the deprecations page; context and output limits from each model's page. The launch announcements print no per-token prices, so the prices come from archived copies of OpenAI's pricing page: October 2024 for o1-preview, March 2025 for o1 and o3-mini, and May 2025 for o3 and o4-mini. OpenAI said o1-mini cost about 80% less than o1-preview, but we found no official per-token figure for it or for o1-pro, so the table leaves those blank. In ChatGPT, o1-mini made way earlier: the o3-mini announcement says o3-mini "will replace OpenAI o1-mini in the model picker". The first two rows show a pattern that repeated: a retired o-model was pointed to a newer o-model until the o-line itself ran out.
+
+## How each model changed the line
+
+- 12 September 2024: o1-preview and o1-mini launched for ChatGPT Plus and Team, and for API developers on usage tier 5 with a 20 requests-per-minute limit. OpenAI described o1-mini as "a faster, cheaper reasoning model that is particularly effective at coding."
+- 17 December 2024: o1 reached the API with function calling, Structured Outputs, developer messages, image input and a new `reasoning_effort` parameter "to control how long the model thinks before answering." Its context grew from o1-preview's 128K tokens to 200K.
+- 31 January 2025: o3-mini added low, medium and high reasoning effort. OpenAI's announcement says free ChatGPT users could try it through a "Reason" button, the first time a reasoning model was offered on the free plan. It had no image input; OpenAI pointed users to o1 for visual reasoning.
+- 16 April 2025: o3 and o4-mini. OpenAI wrote that "for the first time, our reasoning models can agentically use and combine every tool within ChatGPT", including web search, Python and image generation, and could put images into their reasoning.
+- 10 June 2025: o3's API price fell 80% to $2 / $8. OpenAI's forum post called it the "same exact model, just cheaper" and launched o3-pro at $20 / $80.
+
+The o3 launch price of $10 / $40 is implied by the 80% cut to $2 / $8; OpenAI's post does not print the old price in its text. The archived pricing page of May 2025 lists o3 at $10 / $40. Our [o3 page](/models/o3/) keeps both price points with their dates.
+
+## What replaced the o-series
+
+On 7 August 2025 OpenAI made [GPT-5](/models/gpt-5/) the default ChatGPT model, "replacing GPT-4o, OpenAI o3, OpenAI o4-mini, GPT-4.1, and GPT-4.5". GPT-5 put both kinds of model behind one name: OpenAI calls it "a unified system" with a fast model for most questions, a deeper reasoning model ("GPT-5 thinking") for harder ones, and a real-time router that chooses between them. In the API, GPT-5 took a `reasoning_effort` setting, the control the o-series introduced. Since then every GPT model has carried reasoning settings, and OpenAI has named no new o-model.
+
+The shutdowns came in two waves. On 22 April 2026 OpenAI gave notice for o1, o1-pro, o3-mini and o4-mini, which closed on 23 October 2026, and for the o3 and o4-mini deep research models, which closed on 23 July 2026. On 11 June 2026 it gave notice for o3 and o3-pro, which closed on 11 December 2026 alongside GPT-5, GPT-5 mini and GPT-5 nano. The full schedule, including the shutdowns still to come in 2027, is in our [list of OpenAI model shutdown dates](/blog/openai-model-deprecations-shutdown-dates/).
+
+## The replacements today
+
+The two pages OpenAI keeps for these models do not agree on a successor. The o3 model page says it is "succeeded by GPT-5" and the o4-mini page says "succeeded by GPT-5 mini", but GPT-5 and [GPT-5 mini](/models/gpt-5-mini/) were themselves shut down on 11 December 2026. The deprecations page gives the replacements that still work:
+
+| Shut-down model | Replacement on the deprecations page | Replacement's price today |
+| --- | --- | --- |
+| o3, o3-pro | [GPT-6.2 Sol](/models/gpt-6-2-sol/) | $2 / $10 |
+| o1, o1-pro, o3-mini | [GPT-5.6 Sol](/models/gpt-5-6-sol/) | $5 / $30 |
+| o4-mini | [GPT-5.6 Terra](/models/gpt-5-6-terra/) | $2 / $12 |
+
+Prices are OpenAI's standard short-context rates on its pricing page on 22 December 2026. The newer models are not like-for-like: GPT-6.2 Sol and the GPT-5.6 models have a 1.05M-token context window against the o-series' 200K, and they accept reasoning effort levels that the o-models did not have. For what OpenAI sells now, see our overview of [OpenAI](/openai/) and the [pricing table](/pricing/).
+
+How the effort settings of today's reasoning models compare is in [reasoning effort levels compared](/blog/reasoning-effort-comparison/).

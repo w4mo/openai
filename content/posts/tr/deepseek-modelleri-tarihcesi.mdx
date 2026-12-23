@@ -1,0 +1,159 @@
+---
+title: "DeepSeek modelleri tarihçesi: V2.5'ten V4.1'e tüm sürümler"
+description: "Eylül 2024'teki DeepSeek-V2.5'ten DeepSeek-V4.1-Flash'a DeepSeek modelleri: çıkış tarihleri, API adları, bağlam pencereleri ve yerini aldıkları modeller."
+lang: tr
+translationKey: deepseek-model-history
+type: timeline
+publishedAt: 2026-12-22
+updatedAt: 2026-12-23
+companies:
+  - deepseek
+models:
+  - deepseek-v2-5
+  - deepseek-v3
+  - deepseek-r1
+  - deepseek-v3-1
+  - deepseek-v3-2
+  - deepseek-v4-flash
+  - deepseek-v4-pro
+  - deepseek-v4-1-flash
+topics:
+  - history
+  - model-guides
+  - open-models
+summary:
+  - "DeepSeek, Eylül 2024 ile Eylül 2026 arasında sekiz ana model sürümü ve bunların birçoğu için tarihli ara sürümler yayımladı."
+  - "Temmuz 2026'ya kadar API iki sabit ad kullandı, deepseek-chat ve deepseek-reasoner; DeepSeek bu adların arkasındaki modeli değiştirdi."
+  - "Bugün API'de DeepSeek-V4.1-Flash (deepseek-flash) ve DeepSeek-V4-Pro var; ikisinin de bağlam penceresi 1 milyon token."
+  - "Her nesil açık ağırlıklarla da yayımlandı; güncel Flash sürümü Hugging Face'te MIT lisansıyla duruyor."
+sources:
+  - title: "Change Log"
+    url: "https://api-docs.deepseek.com/updates"
+    publisher: "DeepSeek"
+    retrievedAt: 2026-12-22
+  - title: "Models & Pricing"
+    url: "https://api-docs.deepseek.com/quick_start/pricing"
+    publisher: "DeepSeek"
+    retrievedAt: 2026-12-22
+  - title: "DeepSeek-V2.5 release"
+    url: "https://api-docs.deepseek.com/news/news0905"
+    publisher: "DeepSeek"
+    retrievedAt: 2026-12-22
+  - title: "Introducing DeepSeek-V3"
+    url: "https://api-docs.deepseek.com/news/news1226"
+    publisher: "DeepSeek"
+    retrievedAt: 2026-12-22
+  - title: "DeepSeek-R1 Release"
+    url: "https://api-docs.deepseek.com/news/news250120"
+    publisher: "DeepSeek"
+    retrievedAt: 2026-12-22
+  - title: "Models & Pricing, archived 11 September 2024"
+    url: "https://web.archive.org/web/20240911172527/https://platform.deepseek.com/api-docs/pricing/"
+    publisher: "Internet Archive"
+    retrievedAt: 2026-12-22
+  - title: "Models & Pricing, archived 2 March 2025"
+    url: "https://web.archive.org/web/20250302032242/https://api-docs.deepseek.com/quick_start/pricing"
+    publisher: "Internet Archive"
+    retrievedAt: 2026-12-22
+  - title: "DeepSeek-V3-0324 Release"
+    url: "https://api-docs.deepseek.com/news/news250325"
+    publisher: "DeepSeek"
+    retrievedAt: 2026-12-22
+  - title: "DeepSeek-V3.1 Release"
+    url: "https://api-docs.deepseek.com/news/news250821"
+    publisher: "DeepSeek"
+    retrievedAt: 2026-12-22
+  - title: "Introducing DeepSeek-V3.2-Exp"
+    url: "https://api-docs.deepseek.com/news/news250929"
+    publisher: "DeepSeek"
+    retrievedAt: 2026-12-22
+  - title: "DeepSeek-V3.2 Release"
+    url: "https://api-docs.deepseek.com/news/news251201"
+    publisher: "DeepSeek"
+    retrievedAt: 2026-12-22
+  - title: "DeepSeek V4 Preview Release"
+    url: "https://api-docs.deepseek.com/news/news260424"
+    publisher: "DeepSeek"
+    retrievedAt: 2026-12-22
+  - title: "DeepSeek-V4.1-Flash Release"
+    url: "https://api-docs.deepseek.com/news/news260910"
+    publisher: "DeepSeek"
+    retrievedAt: 2026-12-22
+  - title: "DeepSeek-V4.1-Flash-1214 Update"
+    url: "https://api-docs.deepseek.com/news/news261214"
+    publisher: "DeepSeek"
+    retrievedAt: 2026-12-22
+  - title: "deepseek-ai/DeepSeek-V4.1-Flash-1214 model card"
+    url: "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
+    publisher: "Hugging Face"
+    retrievedAt: 2026-12-22
+  - title: "DeepSeek-R1-Lite-Preview is now live: unleashing supercharged reasoning power!"
+    url: "https://api-docs.deepseek.com/news/news1120"
+    publisher: "DeepSeek"
+    retrievedAt: 2026-12-23
+draft: false
+---
+
+DeepSeek modelleri sırasıyla şunlar: DeepSeek-V2.5 (Eylül 2024), DeepSeek-V3 (Aralık 2024), DeepSeek-R1 (Ocak 2025), DeepSeek-V3.1 (Ağustos 2025), DeepSeek-V3.2 (Aralık 2025), DeepSeek-V4-Flash ile DeepSeek-V4-Pro (Nisan 2026) ve DeepSeek-V4.1-Flash (Eylül 2026). Bu tarihçe her sürümün çıkış tarihini, hangi API adıyla sunulduğunu ve hangi modelin yerini aldığını, DeepSeek'in 22 Aralık 2026'da okunan kendi sürüm notlarına ve değişiklik günlüğüne dayanarak veriyor.
+
+## Sürüm geçmişini takip etmek neden zor?
+
+DeepSeek API'si ömrünün büyük bölümünde iki sabit model adı kullandı: `deepseek-chat` ve `deepseek-reasoner`. DeepSeek bu adların arkasındaki modeli, adı değiştirmeden yeniledi. Kasım 2024'te `deepseek-chat` çağıran bir geliştirici V2.5'e, Ocak 2025'te V3'e, Eylül 2025'te V3.1'e, Aralık 2025'te ise V3.2'ye ulaşıyordu. Sürümlerin çoğu ayrıca tarihli ara sürümler aldı (V3-0324, R1-0528, V4.1-Flash-1214); her yeni ara sürüm aynı adla sunulmaya başlayınca önceki yapı kullanımdan çıktı. DeepSeek eski sürümler için ayrı bir kullanımdan kaldırma tarihi yayımlamıyor: her model, halefi aynı adı devraldığında sunulmaz hale geldi.
+
+V4 ile bu düzen değişti. DeepSeek iki eski adı 24 Temmuz 2026'da kapattı ve API'yi modele özgü adlara taşıdı: `deepseek-flash` ve `deepseek-v4-pro`. DeepSeek'in bugün sattığı modeller yalnızca bu ikisi; fiyatlarını diğer laboratuvarların modelleriyle birlikte [yapay zekâ API fiyat tablomuzda](/tr/pricing/) görebilirsiniz.
+
+## Ana sürümler tek bakışta
+
+| Sürüm | Çıkış tarihi | API adı | API'deki bağlam | Yerini aldığı model |
+| --- | --- | --- | --- | --- |
+| DeepSeek-V2.5 | 5 Eylül 2024 | deepseek-chat ve deepseek-coder | 128K | DeepSeek-V2-0628 ile DeepSeek-Coder-V2-0724, birleştirilerek |
+| DeepSeek-V3 | 26 Aralık 2024 | deepseek-chat | 64K | deepseek-chat arkasındaki V2.5 |
+| DeepSeek-R1 | 20 Ocak 2025 | deepseek-reasoner (yeni) | 64K | Yok; API'deki ilk akıl yürütme modeli |
+| DeepSeek-V3.1 | 21 Ağustos 2025 | deepseek-chat ve deepseek-reasoner | 128K | Tek hibrit modelde V3 ve R1 |
+| DeepSeek-V3.2 | 1 Aralık 2025 | deepseek-chat ve deepseek-reasoner | 128K | V3.2-Exp (29 Eylül 2025); o da V3.1-Terminus'un yerini almıştı |
+| DeepSeek-V4-Flash | 24 Nisan 2026 | deepseek-v4-flash | 1M | V3.2 |
+| DeepSeek-V4-Pro | 24 Nisan 2026 | deepseek-v4-pro | 1M | Yok; yeni üst katman |
+| DeepSeek-V4.1-Flash | 10 Eylül 2026 | deepseek-flash | 1M | V4-Flash ve V4-Flash-Vision-Exp |
+
+Bağlam pencereleri, DeepSeek fiyat sayfasının ilgili dönemde verdiği değerler; DeepSeek'in yazdığı biçimde ("64K", "128K", "1M") gösteriliyor. Açık ağırlıklı sürümlerin kendisi, API'de sunulandan farklı olabilir.
+
+## 2024'ten 2026'ya tarihçe
+
+### 2024
+
+- 5 Eylül 2024: [DeepSeek-V2.5](/tr/models/deepseek-v2-5/), DeepSeek-V2-0628 ile DeepSeek-Coder-V2-0724'ü tek modelde birleştirdi ve hem `deepseek-chat` hem `deepseek-coder` adıyla sunuldu. Lansman fiyatı milyon girdi tokeni için 0,14 dolar, milyon çıktı tokeni için 0,28 dolardı.
+- 10 Aralık 2024: `deepseek-chat`, DeepSeek-V2.5-1210 ara sürümüne yükseltildi.
+- 26 Aralık 2024: `deepseek-chat` adını [DeepSeek-V3](/tr/models/deepseek-v3/) devraldı. DeepSeek onu, token başına 37 milyar parametresi etkin olan 671 milyar parametreli bir uzman karışımı modeli olarak tanımlıyor.
+
+### 2025
+
+- 20 Ocak 2025: [DeepSeek-R1](/tr/models/deepseek-r1/) yeni bir adla, `deepseek-reasoner` olarak ve açık ağırlıklarla çıktı. Bu, DeepSeek'in API'deki ilk akıl yürütme modeliydi; 20 Kasım 2024'te duyurulan DeepSeek-R1-Lite-Preview yalnızca DeepSeek'in sohbet uygulamasında sunulmuş, API için "yakında" denmişti.
+- 24 Mart 2025: DeepSeek-V3-0324 ara sürümü `deepseek-chat` arkasında V3'ün yerini aldı ve MIT lisansıyla yayımlandı.
+- 28 Mayıs 2025: DeepSeek-R1-0528, `deepseek-reasoner` arkasında R1'in yerini aldı; JSON çıktısı ve fonksiyon çağırma ekledi.
+- 21 Ağustos 2025: [DeepSeek-V3.1](/tr/models/deepseek-v3-1/) ilk hibrit model oldu: `deepseek-chat` onun düşünmesiz modu, `deepseek-reasoner` düşünme moduydu. Böylece V3 ve R1 ayrı modeller olarak sunulmaz oldu. API bağlamı 128K'ya çıktı.
+- 22 Eylül 2025: DeepSeek-V3.1-Terminus; daha az dil karışması ve daha iyi kodlama ile arama ajanları hedefleyen bir güncelleme.
+- 29 Eylül 2025: DeepSeek-V3.2-Exp, V3.1-Terminus'un yerini aldı; Terminus 15 Ekim 2025'e kadar geçici bir uç noktada kaldı.
+- 1 Aralık 2025: [DeepSeek-V3.2](/tr/models/deepseek-v3-2/), V3.2-Exp'in halefi oldu. DeepSeek'e göre araç çağrıları içinde düşünmeyi kullanan ilk modeli. Araç çağrısı desteklemeyen, akıl yürütmeye odaklı V3.2-Speciale, 15 Aralık 2025'e kadar geçici bir uç noktada sunuldu.
+
+### 2026
+
+- 24 Nisan 2026: V4 önizlemesi, açık ağırlıklı ve 1 milyon tokenlık bağlam penceresine sahip iki model getirdi: [DeepSeek-V4-Pro](/tr/models/deepseek-v4-pro/) (1,6 trilyon parametre, 49 milyarı etkin) ve [DeepSeek-V4-Flash](/tr/models/deepseek-v4-flash/) (284 milyar, 13 milyarı etkin). DeepSeek, `deepseek-chat` ve `deepseek-reasoner` adlarının kapatılacağını duyurdu ve o güne kadar bu adları V4-Flash'a yönlendirdi.
+- 24 Temmuz 2026: `deepseek-chat` ve `deepseek-reasoner` UTC 15.59'da kapatıldı.
+- 31 Temmuz 2026: aynı mimariyle yeniden son eğitimden geçirilmiş DeepSeek-V4-Flash-0731.
+- 13 Ağustos 2026: V4-Pro, DeepSeek-V4-Pro-0813 adıyla genel kullanıma açıldı; DeepSeek düşünme eforu için düşük, yüksek ve en yüksek seviyeleri ekledi.
+- 21 Ağustos 2026: deneysel görsel model DeepSeek-V4-Flash-Vision-Exp.
+- 10 Eylül 2026: [DeepSeek-V4.1-Flash](/tr/models/deepseek-v4-1-flash/), yerleşik görsel anlama özelliğiyle `deepseek-flash` adıyla çıktı. V4-Flash ve V4-Flash-Vision-Exp kullanımdan kaldırıldı, eski adları V4.1-Flash'a yönlendirildi. DeepSeek, V4-Pro isteklerini de 14 Eylül'den itibaren V4.1-Flash'a yönlendireceğini duyurmuş, sonra bu karardan dönüp V4-Pro'yu sunmaya devam etmişti.
+- 17 Ekim 2026: şirket içi arama API'siyle birlikte DeepSeek-V4.1-Flash-1017 ara sürümü.
+- 14 Aralık 2026: DeepSeek-V4.1-Flash-1214 ara sürümü paralel araç çağrıları ve bilgisayar kullanımı ekledi; ağırlıkları Hugging Face ve ModelScope'ta yayımlandı.
+
+## V4.1-Flash nedir ve uyuşmayan bir rakam
+
+DeepSeek'in sürüm notu V4.1-Flash'ı, nedensel kodlayıcı-kod çözücü tasarımıyla girdi için 8 milyar, çıktı için 16 milyar parametreyi etkinleştiren 552 milyar parametreli bir uzman karışımı modeli olarak tanımlıyor. 1214 ara sürümünün Hugging Face model kartı ise 763 milyar parametre ve MIT lisansı gösteriyor. Bu yazı için okunan sayfalarda DeepSeek aradaki farkı açıklamıyor; bu yüzden iki rakam da yayımlandığı haliyle veriliyor.
+
+## Model yelpazesi bugün nerede?
+
+DeepSeek API'sinde bugün iki model var: DeepSeek fiyat sayfasında `deepseek-flash` olarak geçen V4.1-Flash ve V4-Pro. İkisi de düşünmeli ve düşünmesiz modlar, 1 milyon tokenlık bağlam penceresi ve 384K tokene kadar çıktı sunuyor; görselleri yalnızca Flash okuyor. Güncel teklifi [DeepSeek özetimizde](/tr/deepseek/) bulabilirsiniz; 2024'ten bu yana her fiyat değişikliğini [DeepSeek API fiyatları](/tr/blog/deepseek-api-fiyatlari/) yazımız listeliyor. OpenAI modelleriyle maliyet karşılaştırması için [DeepSeek ve OpenAI API fiyat karşılaştırması](/tr/blog/deepseek-openai-api-fiyat-karsilastirmasi/) yazısına bakabilirsiniz.
+
+Bu tarihçe DeepSeek'in yayımladığı tarih ve özellikleri listeliyor. DeepSeek sürüm notlarındaki kıyaslama sonuçları şirketin kendi ölçümleri olduğu için burada tekrarlanmıyor.
+
+DeepSeek'in güncel modellerinin OpenAI ve Alibaba modelleriyle karşılaştırması [Çin ve ABD yapay zekâ modelleri karşılaştırması](/tr/blog/cin-ve-abd-yapay-zeka-modelleri-karsilastirma/) yazısında.

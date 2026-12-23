@@ -1,0 +1,16 @@
+{
+  "id": "deepseek-vs-moonshot",
+  "kind": "companies",
+  "items": [
+    "deepseek",
+    "moonshot"
+  ],
+  "title": {
+    "en": "DeepSeek vs Moonshot AI: DeepSeek and Kimi API prices",
+    "tr": "DeepSeek ile Moonshot AI: DeepSeek ve Kimi fiyatları"
+  },
+  "intro": {
+    "en": "DeepSeek and Moonshot AI are both Chinese labs that publish open weights and sell API access, and each now has a large model plus a cheap one, released or announced. Large first: Kimi K3.1 Pro charges $2 per million input tokens and $10 per million output tokens, and the older Kimi K3 $3 / $15, while DeepSeek-V4-Pro asks $1.32 / $3.96 in peak hours and half that the rest of the day. At the cheap end the two are about to collide on price. DeepSeek-V4.1-Flash costs $0.30 / $1.20 at peak, and Moonshot announced Kimi K3.2 Flash on December 22, 2026 at that very price, though developers cannot call it on the Kimi API yet (prices December 22, 2026). Both labs offer roughly a million tokens of context, 1,000,000 at DeepSeek and 1,048,576 on Kimi's K3 models. Inputs differ more: Kimi's K3 models take text, images and video, V4.1-Flash takes text and images, and V4-Pro takes text only. Both have recently cleared out older models: Moonshot is winding down its K2 line, and DeepSeek retired V4-Flash when V4.1-Flash replaced it on September 10, 2026. Neither lab's models are scored for quality here.",
+    "tr": "DeepSeek ve Moonshot AI, ikisi de açık ağırlık yayımlayan ve API erişimi satan Çinli laboratuvarlar; her birinin artık büyük bir modelinin yanında, çıkmış ya da duyurulmuş ucuz bir modeli var. Önce büyükler: Kimi K3.1 Pro milyon girdi tokenı başına 2 $, milyon çıktı tokenı başına 10 $, daha eski Kimi K3 ise 3 $ / 15 $ alıyor; DeepSeek-V4-Pro yoğun saatlerde 1,32 $ / 3,96 $, günün geri kalanında bunun yarısını istiyor. Ucuz uçta ise iki şirket fiyatta çakışmak üzere. DeepSeek-V4.1-Flash yoğun saatte 0,30 $ / 1,20 $; Moonshot da Kimi K3.2 Flash'ı 22 Aralık 2026'da tam bu fiyatla duyurdu, ancak geliştiriciler onu Kimi API'de henüz çağıramıyor (fiyatlar 22 Aralık 2026). İki laboratuvar da kabaca 1 milyon tokenlık bağlam sunuyor: DeepSeek'te 1.000.000, Kimi'nin K3 modellerinde 1.048.576. Girdiler daha çok ayrışıyor: Kimi'nin K3 modelleri metin, görsel ve video alıyor; V4.1-Flash metin ve görsel, V4-Pro yalnızca metin. İkisi de yakın zamanda eski modellerini ayıkladı: Moonshot K2 serisini kademeli olarak kapatıyor, DeepSeek de 10 Eylül 2026'da V4.1-Flash yerine geçince V4-Flash'ı kullanımdan kaldırdı. İki laboratuvarın modelleri de burada kaliteye göre puanlanmıyor."
+  }
+}

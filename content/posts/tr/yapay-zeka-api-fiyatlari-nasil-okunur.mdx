@@ -1,0 +1,119 @@
+---
+title: "Yapay zekâ API fiyatları nasıl okunur: token, girdi, çıktı ve maliyet"
+seoTitle: "Yapay zekâ API fiyatları nasıl okunur?"
+description: "Yapay zekâ API fiyat tablolarının rehberi: token nedir, girdi ve çıktı neden ayrı fiyatlanır ve güncel fiyatlarla bir isteğin maliyeti nasıl tahmin edilir."
+lang: tr
+translationKey: how-to-read-ai-api-pricing
+type: guide
+publishedAt: 2026-12-22
+updatedAt: 2026-12-22
+companies:
+  - openai
+  - anthropic
+  - google
+models:
+  - gpt-6-3-astra
+  - gpt-6-2-sol
+  - gpt-6-luna
+  - claude-opus-5-6
+  - claude-sonnet-5-6
+  - gemini-4-carbon
+topics:
+  - api-pricing
+  - methodology
+summary:
+  - "API fiyatları milyon token başına ABD doları olarak verilir; girdi ve çıktının birim fiyatları ayrıdır."
+  - "İstek maliyeti = girdi tokenı x girdi birim fiyatı + çıktı tokenı x çıktı birim fiyatı; her biri bir milyona bölünür."
+  - "3.000 girdi ve 800 çıktılık aynı istekte güncel fiyatlar istek başına yaklaşık 0,0007 ile 0,056 dolar arasında değişir."
+  - "Önbellekli girdi, toplu işlem ve uzun bağlam kademeleri birim fiyatı değiştirir; dipnotları okuyun."
+sources:
+  - title: "OpenAI API pricing"
+    url: "https://developers.openai.com/api/docs/pricing"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-22
+  - title: "GPT-6.3 Astra model page"
+    url: "https://developers.openai.com/api/docs/models/gpt-6.3-astra"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-22
+  - title: "Claude models overview"
+    url: "https://platform.claude.com/docs/en/models/overview"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-22
+  - title: "Gemini API pricing"
+    url: "https://aistudio.google.com/docs/pricing"
+    publisher: "Google"
+    retrievedAt: 2026-12-22
+  - title: "Claude pricing"
+    url: "https://platform.claude.com/docs/en/about-claude/pricing"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-22
+draft: false
+---
+
+Yapay zekâ model API'leri token başına ücret alır: gönderdiğiniz metin için bir birim fiyat, modelin döndürdüğü metin için genellikle daha yüksek başka bir birim fiyat vardır. Bir isteği tahmin etmek için her token sayısını kendi birim fiyatıyla çarpıp bir milyona bölersiniz. Bu rehber, hesabı güncel fiyatlarla gösteriyor.
+
+Aşağıdaki tüm fiyatlar, 22.12.2026 tarihinde sağlayıcıların kendi fiyat ve model sayfalarından okundu (kaynaklar yazının sonunda). Fiyatlar değişir; dolar tutarlarını bir anlık görüntü, yöntemi ise kalıcı kısım olarak düşünün. Takip ettiğimiz tüm modellerin güncel fiyatları [fiyat tablomuzda](/tr/pricing/).
+
+## Token nedir
+
+Token, modelin okuduğu ya da yazdığı bir metin parçasıdır. Çoğu zaman birkaç karakter ya da bir kelimenin parçasıdır; bölünme biçimi modelin tokenleştiricisine bağlıdır. Farklı tokenleştiriciler aynı metni farklı sayabilir; bir modelde 1.000 token tutan istem başka bir modelde farklı bir sayı olabilir. Anthropic belgeleri bunu açıkça belirtir: güncel tokenleştirici için yaklaşık bir dönüşüm verir ve önceki modellerin aynı token sayısına daha fazla kelime sığdırdığını söyler.[^tok]
+
+Bütçe yaparken kelime sayısından tahmin yürütmek yerine API'nin her yanıtla birlikte döndürdüğü token sayılarını kullanın. Tek bir isteğe kaç token sığdığı ise ayrı bir sınır; bunu [bağlam penceresi nedir](/tr/blog/baglam-penceresi-nedir/) yazımız anlatıyor.
+
+## Girdi ve çıktı ayrı fiyatlanır
+
+Her fiyat tablosunda en az iki sütun vardır.
+
+- **Girdi**, gönderdiğiniz her şeyi kapsar: sistem istemi, konuşma geçmişi, belgeler ve kullanıcının sorusu.
+- **Çıktı**, modelin ürettiklerini kapsar. Yanıtlamadan önce akıl yürüten modellerde sağlayıcı bu akıl yürütme tokenlarını çıktı olarak faturalayabilir. Örneğin Google'ın sayfası çıktı fiyatını düşünme tokenlarını da içeren fiyat olarak etiketler.
+
+Burada ele alınan tüm modellerde çıktı, girdiden pahalıdır; hepsinde oran beş katıdır. Bu oran, token başına maliyette uzun istemlerden çok uzun yanıtları belirleyici kılar.
+
+## Fiyatlar milyon token başınadır
+
+"2 $ / 10 $" ifadesi, her milyon girdi tokenı için 2 dolar, her milyon çıktı tokenı için 10 dolar demektir. Formül şöyledir:
+
+maliyet = (girdi tokenı / 1.000.000 x girdi birim fiyatı) + (çıktı tokenı / 1.000.000 x çıktı birim fiyatı)
+
+## Çözümlü örnek
+
+3.000 girdi ve 800 çıktı tokenı olan bir isteği düşünün; örneğin kısa bir belge, bir soru ve orta uzunlukta bir yanıt. Tablo, sağlayıcı sayfalarındaki güncel standart fiyatları kullanır.
+
+| Model | 1 milyon token başına girdi / çıktı | Tek istek maliyeti | 1.000 istek maliyeti |
+| --- | --- | ---: | ---: |
+| GPT-6 Luna | 0,10 $ / 0,50 $ | 0,0007 $ | 0,70 $ |
+| GPT-6.2 Sol | 2 $ / 10 $ | 0,0140 $ | 14,00 $ |
+| Claude Sonnet 5.6 | 2 $ / 10 $ | 0,0140 $ | 14,00 $ |
+| Claude Opus 5.6 | 4 $ / 20 $ | 0,0280 $ | 28,00 $ |
+| Gemini 4 Carbon | 4 $ / 20 $ | 0,0280 $ | 28,00 $ |
+| GPT-6.3 Astra | 8 $ / 40 $ | 0,0560 $ | 56,00 $ |
+
+GPT-6.2 Sol için hesap: 3.000 / 1.000.000 × 2 $ = girdi için 0,006 $, 800 / 1.000.000 × 10 $ = çıktı için 0,008 $; toplam 0,014 $. Aynı istek GPT-6.3 Astra'da GPT-6 Luna'dan 80 kat pahalıdır. Fiyat tek başına kalite hakkında bir şey söylemez; bu tablo bir sıralama değil, bütçeleme aracıdır. [En ucuz yapay zekâ API'leri](/tr/blog/en-ucuz-yapay-zeka-api-aralik-2026/) listemiz aynı iş yükünü fiyatı yayımlanmış tüm güncel modellere uyguluyor.
+
+## Birim fiyatı değiştiren düzenlemeler
+
+Etiket fiyatı nadiren tek fiyattır. Tahmine güvenmeden önce şunlara bakın.
+
+### Önbellekli girdi
+
+İsteminizin başı istekler arasında tekrar ediyorsa sağlayıcılar tekrar eden kısmı daha düşük bir önbellek fiyatıyla faturalar. OpenAI, GPT-6.2 Sol için önbellekli girdiyi milyon token başına 0,10 $ olarak listeler; normal girdi 2 $'dır. Yukarıdaki 3.000 girdi tokenından 2.000'i önbellekteyse istek, milyon başına 1.000 × 2 $ + 2.000 × 0,10 $ + 800 × 10 $ ile 0,0140 $ yerine 0,0102 $ tutar. Anthropic aynı fikri önbellek okuma fiyatı olarak belgeler: Claude Sonnet 5.6 için milyon başına 0,10 $, Claude Opus 5.6 için 0,20 $. Önbelleğe yazmanın kendi, daha yüksek bir fiyatı olabilir.
+
+### Toplu işlem
+
+OpenAI, GPT-6.3 Astra'da toplu işlemin standart fiyatın yarısı olduğunu belirtir; Anthropic de Batch API için girdi ve çıktıda yüzde 50 indirim belirtir. Toplu işler eşzamansızdır, bu yüzden beklemeye uygun işlere uyar. Laboratuvarların kurallarını [Batch API indirimi ve önbellek fiyatları](/tr/blog/batch-api-indirimi-onbellek-fiyatlari/) rehberimiz karşılaştırıyor.
+
+### Uzun bağlam kademeleri
+
+Bazı modeller çok büyük isteklerde daha fazla ücret alır. GPT-6.3 Astra'da 272.000 girdi tokenını aşan istekler, tüm istek için 8 $ ve 40 $ yerine 16 $ girdi ve 60 $ çıktı birim fiyatıyla faturalanır. Google'ın sayfası bazı diğer Gemini modelleri için istem boyutu kademeleri listeler, ancak Gemini 4 Carbon için tek fiyat verir. Her sağlayıcının eşiklerini [uzun bağlam fiyatlandırması](/tr/blog/uzun-baglam-fiyatlandirmasi/) yazımız topluyor.
+
+## Kısa kontrol listesi
+
+1. Birimi doğrulayın (bin değil, milyon token başına).
+2. Girdi ve çıktı birim fiyatlarını ayrı okuyun.
+3. Pahalı taraf olduğu için çıktı uzunluğunu tahmin edin.
+4. İş yükünüze uyan önbellek, toplu işlem ve uzun bağlam kurallarına bakın.
+5. Fiyatın tarihine dikkat edin. Tarihsiz fiyat doğrulanamaz.
+
+[^tok]: Anthropic'in model genel bakışı, güncel tokenleştiricide 1 milyon tokenın yaklaşık 555 bin kelime ettiğini, ondan önceki modellerde ise 1 milyon tokena yaklaşık 750 bin kelime sığdığını belirtir.
+
+Aynı hesabın güncel modellerde önbellek ve batch indirimlerine uygulanmış hali [gerçek API maliyeti](/tr/blog/gercek-api-maliyeti-onbellek-batch/) yazısında.

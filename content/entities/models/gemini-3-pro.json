@@ -1,0 +1,28 @@
+{
+  "id": "gemini-3-pro",
+  "slug": "gemini-3-pro",
+  "name": "Gemini 3 Pro",
+  "aliases": ["Gemini 3 Pro Preview", "gemini-3-pro-preview"],
+  "companyId": "google",
+  "status": "retired",
+  "replacedBy": {
+    "modelId": "gemini-3-1-pro",
+    "sourceUrl": "https://ai.google.dev/gemini-api/docs/deprecations"
+  },
+  "releaseDate": "2025-11-18",
+  "retirementDate": "2026-03-09",
+  "contextWindowTokens": 1048576,
+  "modalities": ["text", "image", "audio", "video"],
+  "priceHistory": [
+    {
+      "date": "2025-11-18",
+      "inputPerMTok": 2,
+      "outputPerMTok": 12,
+      "sourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+    }
+  ],
+  "summary": {
+    "en": "The first Gemini 3 model, released in preview as gemini-3-pro-preview on November 18, 2025, with a 1,048,576-token input limit. It cost $2 / $12 per million input / output tokens for prompts up to 200K tokens. It never left preview: Google shut it down on March 9, 2026 and redirected its requests to Gemini 3.1 Pro.",
+    "tr": "İlk Gemini 3 modeli; 18 Kasım 2025'te gemini-3-pro-preview kimliğiyle önizleme olarak çıktı, girdi sınırı 1.048.576 tokendı. 200K tokena kadar istemlerde milyon girdi / çıktı tokenı başına 2 $ / 12 $ tutuyordu. Önizlemeden hiç çıkmadı: Google modeli 9 Mart 2026'da kapattı ve isteklerini Gemini 3.1 Pro'ya yönlendirdi."
+  }
+}

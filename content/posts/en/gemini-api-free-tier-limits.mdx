@@ -1,0 +1,123 @@
+---
+title: "Gemini API free tier: what is free, the limits, the catch"
+description: "Which Gemini models the free tier covers in December 2026, how its rate limits work, how Google uses free-tier data, and what changes once billing is on."
+lang: en
+translationKey: gemini-free-tier
+type: guide
+publishedAt: 2026-12-23
+updatedAt: 2026-12-23
+companies:
+  - google
+models:
+  - gemini-4-carbon
+  - gemini-4-neon
+  - gemini-helium
+  - gemini-4-hydrogen
+  - gemini-3-8-flash
+  - gemini-3-6-flash
+  - gemini-3-5-flash-lite
+  - gemini-3-1-flash-lite
+  - gemini-3-1-pro
+  - gemini-3-flash
+  - gemini-2-5-flash-lite
+topics:
+  - api-pricing
+  - model-guides
+summary:
+  - "Yes, the Gemini API has a free tier: Helium, Hydrogen, 3.8 Flash and the Flash-Lite models cost nothing within their limits, while Carbon, Neon and 3.1 Pro are paid only."
+  - "Free-tier limits are set per project in requests per minute, tokens per minute and requests per day; Google shows each project's numbers in AI Studio rather than in its docs."
+  - "On the free tier Google may use prompts and responses to improve its products, and human reviewers may read them; on the paid tier it does not."
+  - "Turning billing on means a prepaid balance of usually at least $5, Tier 1 rate limits and a $250 monthly spend cap, rising with Tiers 2 and 3."
+sources:
+  - title: "Gemini Developer API pricing"
+    url: "https://aistudio.google.com/docs/pricing"
+    publisher: "Google"
+    retrievedAt: 2026-12-23
+  - title: "Rate limits"
+    url: "https://aistudio.google.com/docs/rate-limits"
+    publisher: "Google"
+    retrievedAt: 2026-12-23
+  - title: "Billing"
+    url: "https://aistudio.google.com/docs/billing"
+    publisher: "Google"
+    retrievedAt: 2026-12-23
+  - title: "Gemini API Additional Terms of Service"
+    url: "https://aistudio.google.com/docs/terms"
+    publisher: "Google"
+    retrievedAt: 2026-12-23
+draft: false
+---
+
+Yes, the Gemini API can be used free of charge. Google's pricing page lists a Free tier that gives "free input & output tokens" on a set of models, up to per-project rate limits, with no billing account needed. The free tier does not cover every model: [Gemini 4 Carbon](/models/gemini-4-carbon/), [Gemini 4 Neon](/models/gemini-4-neon/) and [Gemini 3.1 Pro](/models/gemini-3-1-pro/) are paid only. Free use also has a condition the paid tier does not: Google may use what you send to improve its products.
+
+This guide uses only Google's own pricing, rate-limit, billing and terms pages, all read on 23 December 2026. For the paid prices of every model, see our [AI model pricing table](/pricing/) and the [Gemini API pricing history](/blog/gemini-api-pricing-history/).
+
+## Which models are free
+
+Each model on Google's pricing page has a Free Tier column next to the paid price. In the Standard tier it reads either "Free of charge" or "Not available". The table below covers the text models we track.
+
+| Model | Free tier (Standard) | Free tier (Batch) | Paid input / output per 1M tokens |
+| --- | --- | --- | --- |
+| Gemini 4 Carbon | Not available | Not available | $4 / $20 |
+| Gemini 4 Neon | Not available | Not available | $3 / $15 |
+| Gemini Helium | Free of charge | Not available | $1.50 / $7.50 |
+| Gemini 4 Hydrogen | Free of charge | Not available | $1.50 / $7.50 |
+| Gemini 3.1 Pro (preview) | Not available | Not available | $2 / $12 |
+| Gemini 3.8 Flash | Free of charge | Not available | $0.75 / $3.75 until 31 December 2026 |
+| Gemini 3.6 Flash | Free of charge | Not available | $0.75 / $3.75 until 31 December 2026 |
+| Gemini 3 Flash (preview) | Free of charge | Not available | $0.50 / $3 |
+| Gemini 3.5 Flash-Lite | Free of charge | Free of charge | $0.30 / $2.50 |
+| Gemini 3.1 Flash-Lite (deprecated, shuts down 7 May 2027) | Free of charge | Free of charge | $0.25 / $1.50 |
+| Gemini 2.5 Flash-Lite | Free of charge | Not available | $0.10 / $0.40 |
+
+Paid prices are the Standard rates for prompts up to 200,000 tokens. The two Flash models' current paid rate runs until 31 December 2026. The same page shows it doubling to $1.50 / $7.50 on 1 January 2027, a change that does not affect their free tier.
+
+The free tier also covers several specialised models: the Gemini Live 1 and Gemini 4 Live audio models, Gemini Transcribe 1, the Gemini Decision models, Gemini Embedding 2 and the Gemma 4 open model. Gemma 4 is the reverse of Carbon: the page lists it as free of charge and its paid tier as "Not available". Image generation (the Nano Banana models), music (Lyria) and video (Omni Flash) are not available on the free tier.
+
+Two smaller points from the same page. Context caching is free on some free-tier models, such as Helium and 3.8 Flash, and "Not available" on others, such as the Flash-Lite models. Grounding with Google Search is listed as "Not available" on the free tier for Gemini 3 and newer models; for Gemini 2.5 Flash-Lite the free tier includes up to 500 grounded requests per day.
+
+## How the free-tier limits work
+
+Google's rate-limit page says limits are measured in requests per minute (RPM), input tokens per minute (TPM) and requests per day (RPD). Exceeding any one of them returns an error, even if the others are not reached. Limits apply "per project, not per API key", and daily quotas reset at midnight Pacific time. Preview and experimental models have tighter limits.
+
+For the main text models the page does not print numbers. It says limits "can be viewed in Google AI Studio" and change with your tier and account status, so the figure that applies is the one on your project's rate-limit screen. The page does print tables for some specialised models, which show how much smaller the Free tier is than the first paid tier:
+
+| Model | Free tier RPM / TPM / RPD | Tier 1 RPM / TPM / RPD |
+| --- | --- | --- |
+| Gemini Transcribe 1 | 30 / 100,000 / 300 | 150 / 1,000,000 / 1,500 |
+| Gemini Live 1 | 5 / 65,000 / 20 | 150 / 250,000 / 5,000 |
+| Gemini Decision 2 | 200 / 50,000 / 10,000 | 4,500 / 3,000,000 / 150,000 |
+| Gemini Nano Banana 3 | Not supported | 100 / 500,000 / 1,000 |
+
+Google adds that its specified rate limits "are not guaranteed and actual capacity may vary".
+
+## What Google does with free-tier data
+
+This is the main practical difference. Google's Gemini API Additional Terms, effective 23 March 2026, define free use of AI Studio and the "unpaid quota" of the API as Unpaid Services. For those, Google says it uses submitted content and generated responses "to provide, improve, and develop Google products and services and machine learning technologies". Human reviewers may read, annotate and process API input and output after Google disconnects it from the account, API key and project, and the terms tell users not to submit "sensitive, confidential, or personal information".
+
+For Paid Services, the terms say Google does not use prompts or responses to improve its products, and logs them for a limited period only to detect policy violations and for legal reasons. The pricing page repeats this in a row on every model: "Used to improve our products" reads Yes on the free tier and No on the paid tier.
+
+There is one regional exception. For users in the European Economic Area, Switzerland and the United Kingdom, the terms apply the paid-service data rules to all services, including AI Studio and unpaid API quota. The terms also say developers may use only Paid Services when making API clients available to users in those countries, so an app for users there cannot run on the free tier.
+
+## What changes when you turn billing on
+
+Moving to the paid tier means linking a Cloud Billing account to the project in AI Studio. New users default to Prepay: you buy credits first, and the minimum purchase is "usually $5", with a maximum of $5,000. Usage is drawn from that balance, and when it reaches $0 every API key on the billing account stops working with an HTTP 402 error. Prepay credits expire after 12 months and are not refundable, except when an account switches to Postpay.
+
+Billing also moves the project into a usage tier with its own rate limits and a monthly spend cap:
+
+| Usage tier | How to qualify on Prepay | Monthly spend cap | Spend limit per 10 minutes |
+| --- | --- | --- | --- |
+| Free | Active project or free trial | N/A | N/A |
+| Tier 1 | Set up billing and make the minimum purchase | $250 | $10 |
+| Tier 2 | $100 of total credit purchases | $2,000 | $200 |
+| Tier 3 | $1,000 of total credit purchases | $20,000 to $100,000+ | $200 |
+
+On Postpay, Tiers 2 and 3 need $100 or $1,000 of cumulative Google Cloud payments plus 3 or 30 days since the first payment. When a billing account reaches its tier cap, service pauses for all linked projects until the first of the next month.
+
+Billing has other effects that are easy to miss. AI Studio itself stays free unless you use a paid API key there, in which case that usage is charged. The paid tier opens Batch and Flex processing at half the Standard rate on most models, context caching where the free tier lacks it, and the models with no free tier. And the $300 Google Cloud welcome credit does not pay for Gemini API or AI Studio usage for accounts opened after 2 March 2026. To go back to the free tier, Google's billing FAQ says to disable billing on the project.
+
+## Free tier or paid: a short checklist
+
+The free tier suits trying models, prototypes and personal projects that send nothing confidential. Choose the paid tier when you need Carbon, Neon or 3.1 Pro, higher rate limits, Batch processing on most models, or a guarantee that prompts are not used for training. Google's own page frames the trade the same way: the Free plan is "for developers and small projects getting started", the Paid plan for production.
+
+If you plan to run Gemini inside Google Cloud with enterprise controls instead, our comparison of [Google AI Studio and Vertex AI](/blog/google-ai-studio-vs-vertex-ai/) covers that route. Google's models and company history are on the [Google DeepMind page](/google/). Model Ledger is independent and not affiliated with Google.

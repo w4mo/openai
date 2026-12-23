@@ -1,0 +1,206 @@
+---
+title: "DeepSeek vs ChatGPT vs Qwen vs Kimi: benchmarks and prices"
+seoTitle: "DeepSeek vs ChatGPT vs Qwen: benchmarks and prices"
+description: "Chinese and US AI models compared in December 2026: DeepSeek, Qwen and Kimi against OpenAI, Anthropic and Google on independent indexes, prices and inputs."
+lang: en
+translationKey: deepseek-vs-chatgpt-vs-qwen-benchmarks
+type: comparison
+publishedAt: 2026-12-23
+updatedAt: 2026-12-23
+companies:
+  - deepseek
+  - alibaba
+  - moonshot
+  - openai
+  - anthropic
+  - google
+models:
+  - deepseek-v4-pro
+  - deepseek-v4-1-flash
+  - qwen4-max
+  - qwen3-8-max
+  - kimi-k3-1-pro
+  - kimi-k3-2-flash
+  - gpt-6-3-astra
+  - gpt-6-2-sol
+  - claude-opus-5-6
+  - claude-sonnet-5-6
+  - claude-fable-5-2
+  - gemini-4-neon
+  - gpt-5-6-sol
+  - gpt-5-6-terra
+  - claude-opus-4-8
+topics:
+  - comparisons
+  - model-guides
+summary:
+  - "On Epoch AI's capability index the top-scoring Chinese model, Kimi K3.1 Pro (161.1), sits between OpenAI's GPT-5.6 Terra and GPT-5.6 Sol, both released in July 2026."
+  - "Artificial Analysis scores Kimi K3.1 Pro 43, Qwen4 Max 39 and DeepSeek V4.1 Flash 38, against 59 to 65 for the US flagships."
+  - "Where makers and Artificial Analysis both report Terminal-Bench, their figures are within about 2.5 points, though Kimi's figure uses an older version and Google's is cheating-adjusted."
+  - "Chinese APIs cost less: Qwen4-Max is $1.50 / $4.50 per million tokens, GPT-6.3 Astra $8 / $40."
+sources:
+  - title: "Epoch Capabilities Index"
+    url: "https://epoch.ai/eci"
+    publisher: "Epoch AI"
+    retrievedAt: 2026-12-23
+  - title: "ECI scores (CSV)"
+    url: "https://epoch.ai/data/eci_scores.csv"
+    publisher: "Epoch AI"
+    retrievedAt: 2026-12-23
+  - title: "ECI documentation – Overview"
+    url: "https://epoch.ai/data/eci-documentation"
+    publisher: "Epoch AI"
+    retrievedAt: 2026-12-23
+  - title: "LLM Leaderboard - Comparison of AI models from OpenAI, Anthropic, Google, Meta & others"
+    url: "https://artificialanalysis.ai/leaderboards/models"
+    publisher: "Artificial Analysis"
+    retrievedAt: 2026-12-23
+  - title: "Intelligence Benchmarking"
+    url: "https://artificialanalysis.ai/methodology/intelligence-benchmarking"
+    publisher: "Artificial Analysis"
+    retrievedAt: 2026-12-23
+  - title: "Kimi K3.1 Pro Tech Blog: Advancing Open Intelligence"
+    url: "https://www.kimi.com/en/blog/kimi-k3-1-pro"
+    publisher: "Moonshot AI"
+    retrievedAt: 2026-12-23
+  - title: "Introducing GPT‑6.3 Astra"
+    url: "https://openai.com/index/introducing-gpt-6-3-astra/"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+  - title: "Introducing Claude Opus 5.6 and Claude Sonnet 5.6"
+    url: "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-23
+  - title: "Gemini 4 Neon - Model Card"
+    url: "https://deepmind.google/models/model-cards/gemini-4-neon/"
+    publisher: "Google DeepMind"
+    retrievedAt: 2026-12-23
+  - title: "Introducing Gemini 4 Neon"
+    url: "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/"
+    publisher: "Google"
+    retrievedAt: 2026-12-23
+  - title: "DeepSeek-V4.1-Flash-1214: More Autonomy, Less Effort"
+    url: "https://api-docs.deepseek.com/news/news261214/"
+    publisher: "DeepSeek"
+    retrievedAt: 2026-12-23
+  - title: "Models & Pricing"
+    url: "https://api-docs.deepseek.com/quick_start/pricing"
+    publisher: "DeepSeek"
+    retrievedAt: 2026-12-23
+  - title: "Model pricing"
+    url: "https://www.alibabacloud.com/help/en/model-studio/model-pricing"
+    publisher: "Alibaba Cloud"
+    retrievedAt: 2026-12-23
+  - title: "Model pricing"
+    url: "https://platform.kimi.ai/docs/pricing/chat"
+    publisher: "Moonshot AI"
+    retrievedAt: 2026-12-23
+  - title: "GPT-6.3 Astra model page"
+    url: "https://developers.openai.com/api/docs/models/gpt-6.3-astra"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+  - title: "Pricing"
+    url: "https://developers.openai.com/api/docs/pricing"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+  - title: "Pricing"
+    url: "https://platform.claude.com/docs/en/about-claude/pricing"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-23
+---
+
+The Chinese models from DeepSeek, Alibaba's Qwen team and Moonshot AI's Kimi score below the newest US flagships from OpenAI, Anthropic and Google on both independent indexes we could read in December 2026, and cost a fraction as much. [Epoch AI's capability index](https://epoch.ai/eci) puts the top-scoring Chinese model, Kimi K3.1 Pro, at the level OpenAI's models reached in July 2026. Artificial Analysis's index shows a wider gap, 43 for Kimi K3.1 Pro against 61 for GPT-6.3 Astra, OpenAI's flagship, which also runs in ChatGPT's paid plans.
+
+This article compares labs by country. For the Chinese APIs against each other on price and billing rules, see our [Chinese LLM API comparison](/blog/chinese-llm-api-comparison/); for open weights against closed models regardless of country, see [open-source LLMs vs GPT](/blog/open-source-llm-vs-gpt-benchmarks/).
+
+## The models compared
+
+China: [DeepSeek V4 Pro](/models/deepseek-v4-pro/) and [DeepSeek V4.1 Flash](/models/deepseek-v4-1-flash/) from [DeepSeek](/deepseek/), [Qwen4-Max](/models/qwen4-max/) and the older Qwen3.8-Max from [Alibaba](/alibaba/), and [Kimi K3.1 Pro](/models/kimi-k3-1-pro/) from [Moonshot AI](/moonshot/). Moonshot announced Kimi K3.2 Flash on 22 December 2026, the day before this comparison, so we mention it only where an evaluator has scored it.
+
+United States: [GPT-6.3 Astra](/models/gpt-6-3-astra/) and GPT-6.2 Sol from [OpenAI](/openai/), Claude Opus 5.6, Claude Sonnet 5.6 and Claude Fable 5.2 from [Anthropic](/anthropic/), and Gemini 4 Neon from [Google](/google/).
+
+## Prices by lab
+
+<PriceRanges companies="deepseek,alibaba,moonshot,openai,anthropic,google" caption="Input price per million tokens of each current priced model of six labs, one dot per model, on each lab's own API as of 22 December 2026." />
+
+DeepSeek's default API model, V4.1 Flash, costs $0.30 per million input tokens and $1.20 per million output tokens at DeepSeek's peak-hour rate, and half that off-peak. Qwen4-Max costs $1.50 and $4.50 in Alibaba Cloud's international region, below the $2 and $6 of the older Qwen3.8-Max. Kimi K3.1 Pro costs $2 and $10, the same as GPT-6.2 Sol. At the top of the US line-ups, GPT-6.3 Astra and Claude Fable 5.2 each cost $8 and $40, and Claude Opus 5.6 costs $4 and $20. Our [DeepSeek vs OpenAI pricing comparison](/blog/deepseek-vs-openai-api-pricing/) works these rates through defined workloads.
+
+## Inputs and context
+
+<ModalityMatrix models="deepseek-v4-pro,deepseek-v4-1-flash,qwen4-max,kimi-k3-1-pro,gpt-6-3-astra,claude-opus-5-6,gemini-4-neon" caption="Which inputs each model accepts according to its maker's documentation, as recorded on 22 December 2026." />
+
+The inputs differ more than the context windows. DeepSeek V4 Pro reads text only and V4.1 Flash adds images; Qwen4-Max and Kimi K3.1 Pro read video too. Among the US models, GPT-6.3 Astra takes audio, and video through OpenAI's video understanding tool rather than as a native input, and Gemini 4 Neon takes text, images, audio and video. The windows are close: DeepSeek lists 1M tokens for both its models and Alibaba 1 million for Qwen4-Max, in the same range as the US flagships; our [context window comparison](/blog/llm-context-window-comparison/) has the exact figures.
+
+## Epoch AI: top model per lab, and when the US was there
+
+Epoch AI's Capabilities Index (ECI) combines scores from over 50 benchmarks into one scale, and models score higher when they do better on harder benchmarks. It is useful here because it covers older US models too, so a Chinese score can be placed on a timeline.
+
+<BarChart caption="Epoch Capabilities Index of the highest-scoring generally available model of each lab in Epoch AI's data file, retrieved 23 December 2026, with release dates (OpenAI's limited-access GPT-Ada scores 177.4)." unit="score" source="https://epoch.ai/eci https://epoch.ai/data/eci_scores.csv">
+
+| Lab: model (release) | ECI |
+| --- | ---: |
+| OpenAI: GPT-6.3 Astra (11 Dec 2026) | 174.8 |
+| Anthropic: Claude Fable 5.2 (9 Nov 2026) | 172.1 |
+| Google: Gemini 4 Neon (18 Nov 2026) | 170.9 |
+| Moonshot AI: Kimi K3.1 Pro (23 Oct 2026) | 161.1 |
+| Alibaba: Qwen4-Max (16 Nov 2026) | 159.6 |
+| DeepSeek: V4.1 Flash 1017 (17 Oct 2026) | 158.8 |
+
+</BarChart>
+
+Comparing these scores with the US models in the same file:
+
+| Chinese model | ECI | US models with the nearest ECI | Their release |
+| --- | ---: | --- | --- |
+| Kimi K3.1 Pro | 161.1 | GPT-5.6 Terra (160.5), GPT-5.6 Sol (162.9) | 9 July 2026 |
+| Qwen4-Max | 159.6 | Claude Opus 4.8 (159.6) | 28 May 2026 |
+| DeepSeek V4.1 Flash 1017 | 158.8 | Claude Opus 4.8 (159.6), GPT-5.4 (157.7) | 28 May and 5 March 2026 |
+| DeepSeek V4 Pro 0813 | 155.7 | Gemini 3.1 Pro (155.8) | 19 February 2026 |
+
+On this measure the newest Chinese models score where the US labs stood roughly three to eight months before them. Epoch publishes a confidence interval for each score and neighbouring intervals overlap, so these are ranges, not exact matches. Claude Opus 5.6 and Sonnet 5.6, released on 21 December, have no ECI score yet. Both appear in the Artificial Analysis chart below; Opus 5.6 has its own [model page](/models/claude-opus-5-6/).
+
+## Artificial Analysis: the same models on one test suite
+
+The Artificial Analysis Intelligence Index v5.1 averages nine evaluations across knowledge work, coding, science and general knowledge, run by Artificial Analysis under the same conditions for every model. The chart shows each model's highest-scoring effort setting.
+
+<BarChart caption="Artificial Analysis Intelligence Index v5.1 score at each model's highest-scoring setting, as listed on 23 December 2026." unit="score" source="https://artificialanalysis.ai/leaderboards/models">
+
+| Model (setting) | Index score |
+| --- | ---: |
+| Claude Opus 5.6 (max) | 65 |
+| GPT-6.3 Astra (max) | 61 |
+| Claude Sonnet 5.6 (max) | 59 |
+| Gemini 4 Neon (xhigh) | 59 |
+| GPT-6.2 Sol (max) | 54 |
+| Kimi K3.1 Pro (max) | 43 |
+| Qwen4 Max | 39 |
+| DeepSeek V4.1 Flash 1214 (max) | 38 |
+
+</BarChart>
+
+On the [Artificial Analysis leaderboard](https://artificialanalysis.ai/leaderboards/models) the top Chinese score, 43, is 11 points below GPT-6.2 Sol, the US mid-tier model at the same price as Kimi K3.1 Pro. Artificial Analysis has also scored the announced Kimi K3.2 Flash at 43. It shows DeepSeek V4 Pro without a v5.1 index score, so that model is absent here. DeepSeek's own release note for V4.1 Flash 1214 says that "a gap remains with leading proprietary models".
+
+## Makers' numbers against measured numbers
+
+Launch posts publish their own scores. Terminal-Bench, a test of command-line tasks, is a benchmark that the three US labs, Moonshot AI and Artificial Analysis all report for these models.
+
+<BarChart caption="Terminal-Bench score reported by each maker (highest effort; Kimi's is Terminal-Bench 4.0, the others 4.1; Google's is cheating-adjusted) and Terminal-Bench 4.1 as measured by Artificial Analysis, in percent." unit="percent" source="https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6 https://openai.com/index/introducing-gpt-6-3-astra/ https://deepmind.google/models/model-cards/gemini-4-neon/ https://www.kimi.com/en/blog/kimi-k3-1-pro https://artificialanalysis.ai/leaderboards/models">
+
+| Model | Maker's figure | Artificial Analysis |
+| --- | ---: | ---: |
+| Claude Opus 5.6 | 73.0% | 73.2% |
+| GPT-6.3 Astra | 67.3% | 66.2% |
+| Kimi K3.1 Pro (maker: version 4.0) | 65.7% | 68.2% |
+| Gemini 4 Neon (Google: cheating-adjusted) | 65.2% | 65.2% |
+
+</BarChart>
+
+Moonshot AI reports 65.7% for Kimi K3.1 Pro on Terminal-Bench 4.0 at max effort with the Claude Code harness; Artificial Analysis measured 68.2% on Terminal-Bench 4.1, which uses updated verifiers on the same 66 tasks, so the two figures are not strictly comparable. Google's model card labels its Neon figure cheating-adjusted, a label the other makers do not use. On this one benchmark Kimi K3.1 Pro scores in the same range as the US flagships, which its general index score does not suggest. We found no Terminal-Bench figure for Qwen4-Max on an Alibaba page we could open, and DeepSeek's release note shows its Terminal-Bench 4.1 results only in a chart without figures in the text, so neither model is in the chart.
+
+## What leads, and what the numbers leave out
+
+On both general indexes the US flagships lead: Claude Opus 5.6 on Artificial Analysis's, GPT-6.3 Astra on Epoch's among generally available models. Among the Chinese models compared here, Moonshot AI's Kimi K3.1 Pro leads both. On price, DeepSeek V4.1 Flash is the cheapest of the models compared in the charts.
+
+The indexes are mostly English and text-based, so they say little about Chinese-language work, and they do not measure data handling or where a provider stores requests. The company side is covered in [who owns DeepSeek](/blog/who-owns-deepseek/). Benchmark scores also move with each index version; see [why benchmark claims need context](/blog/ai-benchmark-claims-criticism/). For two-model views, see [DeepSeek V4 Pro vs GPT-6.2 Sol](/compare/deepseek-v4-pro-vs-gpt-6-2-sol/), [GPT-6.2 Sol vs Qwen4-Max](/compare/gpt-6-2-sol-vs-qwen4-max/), [GPT-6.1 Sol vs Kimi K3.1 Pro](/compare/gpt-6-1-sol-vs-kimi-k3-1-pro/) and [DeepSeek vs OpenAI](/compare/deepseek-vs-openai/); the model histories are in our [Qwen timeline](/blog/qwen-models-timeline/) and [Kimi history](/blog/kimi-model-history/), and every price is in the [pricing table](/pricing/).
+
+Human-preference rankings for the same models are in [the LMArena leaderboard](/blog/lmarena-leaderboard-2026/), and cost against score in [LLM price-performance](/blog/llm-price-performance-best-value/).

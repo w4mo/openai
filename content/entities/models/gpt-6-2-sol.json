@@ -1,0 +1,21 @@
+{
+  "id": "gpt-6-2-sol",
+  "slug": "gpt-6-2-sol",
+  "name": "GPT-6.2 Sol",
+  "companyId": "openai",
+  "status": "current",
+  "releaseDate": "2026-11-17",
+  "contextWindowTokens": 1050000,
+  "modalities": ["text", "image"],
+  "pricing": {
+    "inputPerMTok": 2,
+    "outputPerMTok": 10,
+    "currency": "USD",
+    "asOf": "2026-12-22",
+    "sourceUrl": "https://developers.openai.com/api/docs/pricing"
+  },
+  "summary": {
+    "en": "OpenAI's general-purpose model for everyday work, from coding to running agents at scale. OpenAI released it on November 17, 2026. It takes text and images, writes text, has a 1,050,000-token context window and costs $2 per million input tokens and $10 per million output tokens.",
+    "tr": "OpenAI'ın kodlamadan ölçekli ajanlara kadar günlük işler için tanımladığı genel amaçlı modeli. OpenAI onu 17 Kasım 2026'da yayımladı. Metin ve görsel alıp metin yazıyor, bağlam penceresi 1.050.000 token; milyon girdi tokeni için 2 dolar, milyon çıktı tokeni için 10 dolar."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "id": "xai",
+  "slug": "xai",
+  "name": "xAI",
+  "aliases": [
+    "SpaceX Super Intelligence",
+    "SpaceXSI"
+  ],
+  "tagline": {
+    "en": "The maker of the Grok models, part of SpaceX since 2026; its websites now carry the name SpaceX Super Intelligence (SpaceXSI).",
+    "tr": "Grok modellerinin geliştiricisi, 2026'dan beri SpaceX'in parçası; siteleri bugün SpaceX Super Intelligence (SpaceXSI) adını taşıyor."
+  },
+  "description": {
+    "en": "xAI introduced Grok in November 2023 and released the weights of Grok-1 in March 2024. It announced on February 2, 2026 that it was joining SpaceX, and its website and developer pages now carry the name SpaceX Super Intelligence (SpaceXSI). The Grok models are sold per token through the Grok API, documented at docs.grok.com; the current line-up runs from Grok 4.20 to Grok 4.7. Model Ledger is independent and not affiliated with xAI, SpaceX or SpaceX Super Intelligence.",
+    "tr": "xAI, Grok'u Kasım 2023'te tanıttı ve Grok-1'in ağırlıklarını Mart 2024'te yayımladı. 2 Şubat 2026'da SpaceX'e katıldığını duyurdu; web sitesi ve geliştirici sayfaları artık SpaceX Super Intelligence (SpaceXSI) adını taşıyor. Grok modelleri, belgeleri docs.grok.com adresinde bulunan Grok API üzerinden token başına ücretle satılıyor; güncel seri Grok 4.20'den Grok 4.7'ye uzanıyor. Model Ledger bağımsızdır ve xAI, SpaceX ya da SpaceX Super Intelligence ile bağlantılı değildir."
+  },
+  "website": "https://spacexsi.com",
+  "officialDomains": [
+    "spacexsi.com",
+    "x.ai",
+    "grok.com"
+  ]
+}

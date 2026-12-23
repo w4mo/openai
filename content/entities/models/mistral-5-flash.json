@@ -1,0 +1,22 @@
+{
+  "id": "mistral-5-flash",
+  "slug": "mistral-5-flash",
+  "name": "Mistral 5 Flash",
+  "aliases": ["mistral-5-flash"],
+  "companyId": "mistral",
+  "status": "current",
+  "releaseDate": "2026-12-17",
+  "contextWindowTokens": 1000000,
+  "modalities": ["text", "image"],
+  "pricing": {
+    "inputPerMTok": 0.21,
+    "outputPerMTok": 0.6,
+    "currency": "USD",
+    "asOf": "2026-12-22",
+    "sourceUrl": "https://docs.mistral.ai/inference/pricing"
+  },
+  "summary": {
+    "en": "The larger of the two Mistral 5 models, released as a public preview on December 17, 2026. It is a mixture-of-experts with 422 billion total and about 24 billion active parameters, pretrained jointly with NVIDIA and post-trained by Mistral AI. It reads text and images, has a 1M-token context window and can write up to 256K output tokens. The weights are on Hugging Face under the Mistral Ecosystem Open-Weight licence, and the model is also sold on the Mistral API at $0.21 per million input tokens and $0.60 per million output tokens.",
+    "tr": "İki Mistral 5 modelinin büyüğü; 17 Aralık 2026'da herkese açık önizleme olarak yayımlandı. Toplam 422 milyar, etkin yaklaşık 24 milyar parametreli bir uzmanlar karışımı (MoE) modeli; ön eğitimi NVIDIA ile birlikte yapıldı, sonraki eğitimini Mistral AI üstlendi. Metin ve görsel okuyor, 1 milyon tokenlık bağlam penceresi var ve 256 bin tokene kadar çıktı üretebiliyor. Ağırlıkları Mistral Ecosystem Open-Weight lisansıyla Hugging Face'te; model ayrıca Mistral API'de milyon girdi tokeni için 0,21 dolar, milyon çıktı tokeni için 0,60 dolara satılıyor."
+  }
+}

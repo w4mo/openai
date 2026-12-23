@@ -1,0 +1,12 @@
+{
+  "id": "gemini-3-8-flash-vs-gpt-6-luna",
+  "kind": "models",
+  "items": [
+    "gpt-6-luna",
+    "gemini-3-8-flash"
+  ],
+  "intro": {
+    "en": "Gemini 3.8 Flash and GPT-6 Luna are both pitched at high-volume API work, yet they are priced several steps apart. Luna costs $0.10 input and $0.50 output per million tokens. Gemini 3.8 Flash has an introductory price of $0.75 / $3.75 that runs through December 31, 2026, after which Google lists $1.50 / $7.50 from January 1, 2027 (prices checked December 22, 2026). Google positions 3.8 Flash, generally available since September 2, 2026, for long-running software engineering and agents, and since December 1 it also answers requests sent to Gemini 2.5 Pro. OpenAI released Luna on September 22, 2026 for focused, repetitive tasks. Flash reads text, images, audio, video and PDFs, while Luna reads text and images. Their context windows are about equal at 1,048,576 and 1,050,000 tokens, but Flash returns up to 65,536 tokens per response against Luna's 128,000. Google's Flash-Lite models, such as Gemini 3.5 Flash-Lite at $0.30 / $2.50, sit closer to Luna on price and have their own pages. Nothing here rates the answers of either model.",
+    "tr": "Gemini 3.8 Flash ve GPT-6 Luna, ikisi de yüksek hacimli API işleri için konumlanıyor, ama fiyatları arasında birkaç basamak var. Luna milyon girdi tokenı başına 0,10 $, milyon çıktı tokenı başına 0,50 $. Gemini 3.8 Flash'ın 31 Aralık 2026'ya kadar geçerli tanıtım fiyatı 0,75 $ / 3,75 $; Google 1 Ocak 2027'den itibaren 1,50 $ / 7,50 $ listeliyor (fiyatlar 22 Aralık 2026'da kontrol edildi). Google, 2 Eylül 2026'dan beri genel kullanımda olan 3.8 Flash'ı uzun soluklu yazılım mühendisliği ve ajanlar için konumluyor; model 1 Aralık'tan beri Gemini 2.5 Pro'ya gönderilen istekleri de yanıtlıyor. OpenAI, Luna'yı 22 Eylül 2026'da odaklı ve tekrarlanan işler için çıkardı. Flash metin, görsel, ses, video ve PDF okuyor; Luna metin ve görsel. Bağlam pencereleri hemen hemen eşit (1.048.576 ve 1.050.000 token), ancak Flash yanıt başına en fazla 65.536 token verirken Luna 128.000 tokena kadar çıkıyor. Google'ın 0,30 $ / 2,50 $'lık Gemini 3.5 Flash-Lite gibi Flash-Lite modelleri fiyatta Luna'ya daha yakın ve kendi sayfaları var. Burada iki modelin yanıtları değerlendirilmiyor."
+  }
+}

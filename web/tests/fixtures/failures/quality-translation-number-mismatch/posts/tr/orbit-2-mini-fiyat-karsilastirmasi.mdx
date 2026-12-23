@@ -1,0 +1,63 @@
+---
+title: "Orbit 2 ve Orbit 2 Mini: fiyat sayfasında ne yazıyor"
+description: "Test modelleri Orbit 2 ile Orbit 2 Mini'nin kaynaklı karşılaştırması: girdi ve çıktı fiyatları, bağlam pencereleri, yayın tarihleri ve tek bir isteğin maliyeti."
+lang: tr
+translationKey: orbit-2-vs-mini-prices
+type: comparison
+publishedAt: 2026-12-10
+updatedAt: 2026-12-10
+companies:
+  - openai
+models:
+  - orbit-2
+  - orbit-2-mini
+topics:
+  - pricing-notes
+summary:
+  - "Orbit 2 milyon token başına 2 $ girdi ve 8 $ çıktı fiyatı listeliyor; Orbit 2 Mini için bu değerler 0,25 $ ve 1 $."
+  - "Orbit 2 400 bin token bağlam kabul ediyor, Orbit 2 Mini ise 128 bin."
+  - "3.000 girdi ve 800 çıktı tokenlik bir istek Orbit 2'de 0,0124 $, Orbit 2 Mini'de 0,00155 $ tutuyor."
+sources:
+  - title: "OpenAI API pricing"
+    url: "https://openai.com/api/pricing"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-10
+  - title: "OpenAI API models"
+    url: "https://openai.com/api/models"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-10
+---
+
+Orbit 2'nin fiyatı milyon girdi tokeni için 2 $ ve milyon çıktı tokeni için 8 $; Orbit 2 Mini için bu değerler 0,25 $ ve 1 $. Büyük model ayrıca daha uzun bir istemi kabul ediyor, 128 bine karşılık 400 bin token, ve iki hafta önce yayımlandı.
+
+Tüm veriler sağlayıcının fiyat ve model sayfalarından, 10 Aralık 2026 tarihinde alındı. Fiyatlar ABD doları cinsinden, standart katmanda milyon token başınadır. Bu sayfa yalnızca yayımlanmış özellikleri karşılaştırır. Yanıt kalitesi hakkında bir şey söylemez, çünkü iki sayfa da burada alıntılanabilecek bir kıyaslama sonucu vermiyor.
+
+## İki model yan yana
+
+Tablo, her sayfanın her model için belirttiği bilgileri listeliyor. Satırlar yeteneğe göre değil fiyata göre sıralı; bu yüzden tabloyu aşağı doğru okumak faturanın nasıl değiştiğini gösterir, başka bir şeyi göstermez. Her modelin tam kaydı için [Orbit 2](/tr/models/orbit-2/) ve [OpenAI](/tr/openai/) sayfalarına bakın.
+
+| Model | Milyon token başına girdi / çıktı | Bağlam penceresi | Yayın tarihi |
+| --- | --- | --- | --- |
+| Orbit 2 | 2 $ / 8 $ | 40 bin | 1 Eyl 2026 |
+| Orbit 2 Mini | 0,25 $ / 1 $ | 128 bin | 15 Eyl 2026 |
+| Fark | 8 kat | 3,1 kat | 14 gün |
+
+Fiyat oranı fiyat listesinin iki tarafında da aynı: girdi Orbit 2'de sekiz kat pahalı, çıktı da sekiz kat pahalı. Bu, iki model arasındaki seçimi bütçelemeyi kolaylaştırır; çünkü model değiştirmek tüm faturayı tek bir katsayıyla ölçekler.
+
+## Çalışılmış örnek
+
+3.000 girdi ve 800 çıktı tokeni olan bir isteği düşünelim; kabaca kısa bir belge, bir soru ve orta uzunlukta bir yanıt. Orbit 2'de maliyet, girdi için 3.000 / 1.000.000 × 2 $ = 0,006 $ ile çıktı için 800 / 1.000.000 × 8 $ = 0,0064 $ toplamı olan 0,0124 $ eder. Aynı istek Orbit 2 Mini'de girdi için 3.000 / 1.000.000 × 0,25 $ = 0,00075 $ ile çıktı için 800 / 1.000.000 × 1 $ = 0,0008 $ toplamı olan 0,00155 $ tutar.
+
+Ayda 100.000 böyle istekte fark, Orbit 2'de 1.240 $, Orbit 2 Mini'de 155 $ olur. Bir ekip, model seçmeden önce bu hesabı API'nin her yanıtla döndürdüğü kullanım alanından aldığı kendi token sayılarıyla yapabilir.
+
+## Fiyatlar nasıl değişti
+
+Orbit 2 daha yüksek bir fiyatla çıktı. Fiyat sayfasındaki geçmiş, yayın sırasında 3 $ girdi ve 12 $ çıktı, ardından aralığın birinci gününden itibaren 2 $ ve 8 $ olduğunu gösteriyor. Bütçesini ilk çıkış rakamlarından yapan biri faturayı yarı oranında olduğundan yüksek tahmin ederdi. Orbit 2 Mini için kayıtlı bir değişiklik yok.
+
+- 1 Eylül 2026: Orbit 2 milyon token başına 3 $ / 12 $ fiyatıyla yayımlandı
+- 15 Eylül 2026: Orbit 2 Mini milyon token başına 0,25 $ / 1 $ fiyatıyla yayımlandı
+- 1 Aralık 2026: Orbit 2 milyon token başına 2 $ / 8 $ fiyatına indirildi
+
+## Bu karşılaştırmanın kanıtlamadığı şeyler
+
+Burada kullanılan sayfalar kıyaslama sonucu, gecikme değeri ya da hız sınırı listelemiyor; bu yüzden bu sayfa hız ya da kalite hakkında bir şey söylemiyor. Bağlam pencereleri sağlayıcının belirttiği sınırlardır ve bu sınırlara yaklaşan gerçek istemler farklı davranabilir. Fiyatlar değişir, bu yüzden herhangi bir rakama güvenmeden önce tarihli kaynakları kontrol edin.

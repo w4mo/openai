@@ -1,0 +1,34 @@
+{
+  "id": "gemini-4-argon",
+  "slug": "gemini-4-argon",
+  "name": "Gemini 4 Argon",
+  "aliases": ["Gemini Argon", "gemini-4-argon"],
+  "companyId": "google",
+  "status": "retired",
+  "replacedBy": {
+    "modelId": "gemini-4-carbon",
+    "sourceUrl": "https://ai.google.dev/gemini-api/docs/deprecations"
+  },
+  "releaseDate": "2026-10-13",
+  "retirementDate": "2026-12-15",
+  "contextWindowTokens": 1048576,
+  "modalities": ["text", "image", "audio", "video"],
+  "priceHistory": [
+    {
+      "date": "2026-10-13",
+      "inputPerMTok": 2,
+      "outputPerMTok": 10,
+      "sourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+    },
+    {
+      "date": "2026-12-01",
+      "inputPerMTok": 4,
+      "outputPerMTok": 20,
+      "sourceUrl": "https://aistudio.google.com/docs/changelog"
+    }
+  ],
+  "summary": {
+    "en": "The first Gemini 4 model, generally available on October 13, 2026 for complex coding, agent, math and science work, with a 1,048,576-token context window. Its introductory price of $2 / $10 per million input / output tokens ran to November 30, 2026, then rose to $4 / $20. Gemini 4 Carbon replaced it within weeks: since December 15, 2026 requests to gemini-4-argon go to Carbon at Carbon's rates.",
+    "tr": "İlk Gemini 4 modeli; karmaşık kodlama, ajan, matematik ve bilim işleri için 13 Ekim 2026'da genel kullanıma açıldı, bağlam penceresi 1.048.576 token. Milyon girdi / çıktı tokenı başına 2 $ / 10 $ olan tanıtım fiyatı 30 Kasım 2026'ya kadar sürdü, ardından 4 $ / 20 $'a çıktı. Birkaç hafta içinde yerini Gemini 4 Carbon aldı: 15 Aralık 2026'dan beri gemini-4-argon istekleri Carbon'a, Carbon fiyatından gidiyor."
+  }
+}

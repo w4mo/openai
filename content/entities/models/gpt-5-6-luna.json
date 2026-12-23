@@ -1,0 +1,41 @@
+{
+  "id": "gpt-5-6-luna",
+  "slug": "gpt-5-6-luna",
+  "name": "GPT-5.6 Luna",
+  "aliases": [
+    "gpt-5.6-luna"
+  ],
+  "companyId": "openai",
+  "status": "current",
+  "releaseDate": "2026-07-09",
+  "contextWindowTokens": 1050000,
+  "modalities": [
+    "text",
+    "image"
+  ],
+  "pricing": {
+    "inputPerMTok": 0.2,
+    "outputPerMTok": 1.2,
+    "currency": "USD",
+    "asOf": "2026-12-22",
+    "sourceUrl": "https://developers.openai.com/api/docs/models/gpt-5.6-luna"
+  },
+  "priceHistory": [
+    {
+      "date": "2026-07-09",
+      "inputPerMTok": 1,
+      "outputPerMTok": 6,
+      "sourceUrl": "https://openai.com/index/gpt-5-6/"
+    },
+    {
+      "date": "2026-07-30",
+      "inputPerMTok": 0.2,
+      "outputPerMTok": 1.2,
+      "sourceUrl": "https://developers.openai.com/api/docs/changelog"
+    }
+  ],
+  "summary": {
+    "en": "Lowest-cost tier of GPT-5.6, released on 9 July 2026 for high-volume workloads. Three weeks later, on 30 July 2026, OpenAI cut its price by 80%, from $1 to $0.20 per million input tokens and from $6 to $1.20 per million output tokens. In August 2026 it became the default model for ChatGPT Free and Go users. GPT-6 Luna, released in September 2026, now costs half as much.",
+    "tr": "GPT-5.6'nın en düşük maliyetli katmanı; 9 Temmuz 2026'da yüksek hacimli işler için çıktı. Üç hafta sonra, 30 Temmuz 2026'da OpenAI fiyatı yüzde 80 indirdi: girdi milyon token başına 1 dolardan 0,20 dolara, çıktı 6 dolardan 1,20 dolara düştü. Ağustos 2026'da ChatGPT Free ve Go kullanıcılarının varsayılan modeli oldu. Eylül 2026'da çıkan GPT-6 Luna bunun yarı fiyatına."
+  }
+}

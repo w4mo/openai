@@ -1,0 +1,23 @@
+{
+  "id": "deepseek-v3-1",
+  "slug": "deepseek-v3-1",
+  "name": "DeepSeek-V3.1",
+  "aliases": ["DeepSeek V3.1"],
+  "companyId": "deepseek",
+  "status": "retired",
+  "releaseDate": "2025-08-21",
+  "contextWindowTokens": 128000,
+  "modalities": ["text"],
+  "priceHistory": [
+    {
+      "date": "2025-09-05",
+      "inputPerMTok": 0.56,
+      "outputPerMTok": 1.68,
+      "sourceUrl": "https://api-docs.deepseek.com/news/news250821"
+    }
+  ],
+  "summary": {
+    "en": "DeepSeek-V3.1, released on August 21, 2025, was DeepSeek's first hybrid model: one model served deepseek-chat as its non-thinking mode and deepseek-reasoner as its thinking mode, both with a 128K context window. It replaced the separate V3 and R1 models. From September 5, 2025 it was priced at $0.56 per million input tokens and $1.68 per million output tokens, and the earlier off-peak discount ended. DeepSeek-V3.1-Terminus followed in September 2025 and DeepSeek-V3.2-Exp replaced it at the end of that month.",
+    "tr": "21 Ağustos 2025'te çıkan DeepSeek-V3.1, DeepSeek'in ilk hibrit modeliydi: tek model deepseek-chat adında düşünmesiz modda, deepseek-reasoner adında düşünme modunda çalışıyordu; ikisinin de bağlam penceresi 128K idi. Ayrı V3 ve R1 modellerinin yerini aldı. 5 Eylül 2025'ten itibaren fiyatı milyon girdi tokeni için 0,56 dolar, milyon çıktı tokeni için 1,68 dolardı ve önceki gece saati indirimi sona erdi. Eylül 2025'te DeepSeek-V3.1-Terminus geldi, ay sonunda yerini DeepSeek-V3.2-Exp aldı."
+  }
+}

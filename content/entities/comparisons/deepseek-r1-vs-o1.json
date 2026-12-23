@@ -1,0 +1,16 @@
+{
+  "id": "deepseek-r1-vs-o1",
+  "kind": "models",
+  "items": [
+    "o1",
+    "deepseek-r1"
+  ],
+  "title": {
+    "en": "DeepSeek-R1 vs OpenAI o1: reasoning model prices compared",
+    "tr": "DeepSeek-R1 ile OpenAI o1 karşılaştırması: fiyat ve sınırlar"
+  },
+  "intro": {
+    "en": "OpenAI's o1 and DeepSeek-R1 are two early reasoning models that are still compared, mostly because of the price gap between them. o1 reached the API on December 17, 2024 at $15 per million input tokens and $60 per million output tokens, with a 200,000-token context, image input and a 100,000-token output limit. DeepSeek released R1 about a month later, on January 20, 2025, under the deepseek-reasoner API name and with open weights, at $0.55 input and $2.19 output. Its API context was 64,000 tokens, text only, with up to 32,000 tokens of chain of thought billed as output. At those list prices o1 cost roughly 27 times as much per token, for input and output alike. Neither is served by its maker's API today. DeepSeek moved deepseek-reasoner to the hybrid DeepSeek-V3.1 in August 2025, and OpenAI, after o3 succeeded o1, shut o1 down on October 23, 2026. The published prices and limits are set out here; the benchmark comparisons from R1's launch are not repeated or assessed.",
+    "tr": "OpenAI'ın o1'i ve DeepSeek-R1, aralarındaki fiyat farkı nedeniyle hâlâ karşılaştırılan iki erken akıl yürütme modeli. o1, 17 Aralık 2024'te API'ye milyon girdi tokenı başına 15 $, milyon çıktı tokenı başına 60 $ fiyatla, 200.000 tokenlık bağlam, görsel girdisi ve 100.000 tokenlık çıktı sınırıyla geldi. DeepSeek, R1'i yaklaşık bir ay sonra, 20 Ocak 2025'te deepseek-reasoner API adıyla ve açık ağırlıklarla yayımladı; fiyatı 0,55 $ girdi, 2,19 $ çıktıydı. API'deki bağlamı 64.000 token ve yalnızca metindi; 32.000 tokena kadar düşünce zinciri çıktı olarak faturalanıyordu. Bu liste fiyatlarıyla o1, hem girdide hem çıktıda token başına kabaca 27 kat pahalıydı. Bugün ikisi de kendi şirketinin API'sinde sunulmuyor. DeepSeek, deepseek-reasoner'ı Ağustos 2025'te hibrit DeepSeek-V3.1'e devretti; OpenAI ise o1'in yerini o3 aldıktan sonra o1'i 23 Ekim 2026'da kapattı. Burada yayımlanmış fiyatlar ve sınırlar yer alıyor; R1'in çıkışındaki benchmark karşılaştırmaları tekrarlanmıyor ya da değerlendirilmiyor."
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "id": "claude-opus-4-8",
+  "slug": "claude-opus-4-8",
+  "name": "Claude Opus 4.8",
+  "companyId": "anthropic",
+  "status": "current",
+  "releaseDate": "2026-05-28",
+  "contextWindowTokens": 1000000,
+  "modalities": [
+    "text",
+    "image"
+  ],
+  "pricing": {
+    "inputPerMTok": 5,
+    "outputPerMTok": 25,
+    "currency": "USD",
+    "asOf": "2026-12-22",
+    "sourceUrl": "https://platform.claude.com/docs/en/about-claude/pricing"
+  },
+  "summary": {
+    "en": "Claude Opus 4.8 was released on May 28, 2026 as the last Opus of the fourth generation, with a 1M token context window by default, 128K output tokens and the same $5 / $25 per million input / output token price as Opus 4.7. Its fast mode was removed on November 30, 2026, but the model itself is still active. Anthropic recommended it as the replacement for Claude Opus 4 and Opus 4.1; Claude Opus 5 followed in July 2026.",
+    "tr": "Claude Opus 4.8, 28 Mayıs 2026'da dördüncü kuşağın son Opus modeli olarak yayımlandı. Varsayılan 1M token bağlam penceresi, 128K token çıktı sınırı ve Opus 4.7 ile aynı fiyatı, yani milyon girdi / çıktı token başına 5 $ / 25 $ var. Fast mode özelliği 30 Kasım 2026'da kaldırıldı, model ise hâlâ etkin. Anthropic onu Claude Opus 4 ve Opus 4.1'in yerine önerdi; Temmuz 2026'da Claude Opus 5 geldi."
+  }
+}

@@ -1,0 +1,67 @@
+---
+lang: tr
+company: alibaba
+updatedAt: 2026-12-23
+description: "Alibaba Cloud ve Qwen modelleri kısaca: Model Studio'daki güncel metin modelleri, bölgeye ve kademeye göre fiyatlandırma ve kullanımdan kalkan Qwen nesilleri."
+summary:
+  - "Alibaba Cloud, Qwen (Tongyi Qianwen) modellerini ve DeepSeek, Kimi gibi başka şirketlerin modellerini Alibaba Cloud Model Studio üzerinden sunuyor."
+  - "Model Studio varsayılan olarak Qwen3.7-Plus'ı, en zor işler için Qwen4-Max'i, maliyet öncelikliyse Qwen3.8-Flash'ı öneriyor."
+  - "Fiyatlar dağıtım bölgesine göre değişiyor; bu sayfa ABD doları cinsinden uluslararası (Singapur) liste fiyatlarını kullanıyor."
+  - "2025'in Max katmanı modelleri Qwen2.5-Max ve Qwen3-Max, 2026'da kullanımdan kaldırıldı."
+sources:
+  - title: "Model Studio: Select Model"
+    url: "https://www.alibabacloud.com/help/en/model-studio/models"
+    publisher: "Alibaba Cloud"
+    retrievedAt: 2026-12-22
+  - title: "Model Studio: Model invocation price"
+    url: "https://www.alibabacloud.com/help/en/model-studio/model-pricing"
+    publisher: "Alibaba Cloud"
+    retrievedAt: 2026-12-22
+  - title: "Model Studio: Text generation models"
+    url: "https://www.alibabacloud.com/help/en/model-studio/text-generation-model"
+    publisher: "Alibaba Cloud"
+    retrievedAt: 2026-12-22
+  - title: "Model Studio: Newly released models"
+    url: "https://www.alibabacloud.com/help/en/model-studio/newly-released-models"
+    publisher: "Alibaba Cloud"
+    retrievedAt: 2026-12-22
+  - title: "Model Studio: Notes on the model offline mechanism"
+    url: "https://www.alibabacloud.com/help/en/model-studio/model-depreciation"
+    publisher: "Alibaba Cloud"
+    retrievedAt: 2026-12-22
+  - title: "Qwen2.5-Max: Exploring the Intelligence of Large-scale MoE Model"
+    url: "https://qwenlm.github.io/blog/qwen2.5-max/"
+    publisher: "Qwen Team"
+    retrievedAt: 2026-12-22
+draft: false
+---
+
+Alibaba Cloud, Alibaba'nın bulut bilişim kolu ve Çince adı Tongyi Qianwen olan Qwen dil modellerinin sağlayıcısı. Geliştiriciler bu modellere Alibaba Cloud Model Studio üzerinden erişiyor. Bu sayfa güncel metin modellerini, Model Studio'nun bunları nasıl fiyatladığını ve hangi eski Qwen modellerinin kullanımdan kalktığını Alibaba Cloud'un 22 Aralık 2026'da okunan belgelerine dayanarak özetliyor.
+
+## Alibaba Cloud neler sunuyor?
+
+Model Studio'da metin, görüntü anlama, ses ve gömme (embedding) için Qwen modelleri, görsel ve video üretimi için Wan modelleri ve DeepSeek, Kimi, GLM ile MiniMax gibi başka şirketlerin modelleri bulunuyor. Qwen4-Max ve Qwen3.8-Flash, OpenAI ve Anthropic uyumlu istek biçimlerini kabul ediyor; yani [OpenAI API'si](/tr/openai/) için yazılmış kod, uç nokta ve model adı değiştirilerek bu modellere bağlanabiliyor. Qwen ekibi ayrıca açık ağırlıklı modeller de yayımlıyor; Aralık 2026'da çıkan Qwen4-35B-A3B bunlardan biri.
+
+## Güncel metin modelleri
+
+Model Studio'nun metin üretimi rehberi üç Qwen modelini öne çıkarıyor. Üçünün de bağlam penceresi 1 milyon token; hepsinde düşünme modu, görsel ve video anlama var:
+
+- **[Qwen4-Max](/tr/models/qwen4-max/)** (`qwen4-max`): amiral gemisi. 16 Kasım 2026'da uluslararası bölgede yayımlandı ve akıl yürütme gereksinimi en yüksek işler için öneriliyor.
+- **[Qwen3.7-Plus](/tr/models/qwen3-7-plus/)** (`qwen3.7-plus`): yetenek ile maliyet arasında denge için varsayılan seçenek; 1 Haziran 2026'dan beri uluslararası bölgede kullanılabiliyor.
+- **[Qwen3.8-Flash](/tr/models/qwen3-8-flash/)** (`qwen3.8-flash`): maliyetin öncelikli olduğu işler için; 26 Ağustos 2026'da çıktı.
+
+Ağustos 2026'nın amiral gemisi [Qwen3.8-Max](/tr/models/qwen3-8-max/) hâlâ kullanılabiliyor ama artık eski modeller arasında listeleniyor.
+
+## API fiyatlandırması nasıl işler?
+
+Model Studio girdi ve çıktı tokeni başına ücret alıyor; fiyat, dağıtım bölgesine göre değişiyor: uluslararası (Singapur), Global, ABD, Çin anakarası ve diğerleri. Bu site uluslararası liste fiyatlarını kaydediyor. Bazı modellerde uzunluk kademeleri var: isteğin tamamı, girdisinin düştüğü kademenin fiyatından faturalanıyor. Toplu çağrıyı (batch) destekleyen modellerde fiyat yarıya iniyor, önbellekten okunan girdi ise girdi fiyatının yüzde 10'u üzerinden ücretlendiriliyor.
+
+Uluslararası bölgede Qwen4-Max için milyon girdi tokeni 1,50 dolar, milyon çıktı tokeni 4,50 dolar. Qwen3.8-Flash için milyon girdi tokeni 0,15 dolar, milyon çıktı tokeni 0,47 dolar. Qwen3.7-Plus'ta 256K tokene kadar istemler için milyon girdi tokeni 0,40 dolar, milyon çıktı tokeni 1,60 dolar; daha uzun istemler daha pahalı. Model Studio, tablolarında indirimsiz fiyatları gösterdiğini, süreli indirimlerin konsolda yer aldığını belirtiyor. Bu fiyatları diğer laboratuvarların modelleriyle karşılaştırmak için [fiyat tablomuza](/tr/pricing/) bakabilirsiniz.
+
+## Önceki Qwen nesilleri
+
+Qwen ekibi [Qwen2.5-Max](/tr/models/qwen2-5-max/) modelini 28 Ocak 2025'te, 20 trilyonu aşkın token üzerinde ön eğitimden geçmiş bir uzman karışımı modeli olarak duyurdu. Eylül 2025'te serinin tepesinde yerini 262.144 tokenlık bağlam penceresine sahip [Qwen3-Max](/tr/models/qwen3-max/) aldı. Model Studio, modelleri yayımlanmış bir takvime göre kullanımdan kaldırıyor: genel kullanımdaki modeller için hizmet durmadan en az üç ay önce duyuru yapılıyor. Qwen2.5-Max sürümü 13 Mayıs 2026'da, Qwen3-Max 10 Ekim 2026'da kapandı. Qwen3.5-Plus sürümlerinin 19 Ocak 2027'de kapanması planlanıyor. Tüm sürümler sırasıyla [Qwen modelleri tarihçemizde](/tr/blog/alibaba-qwen-modelleri-tarihcesi/). Altı Qwen modelini takip ediyoruz: dördü güncel, ikisi kapatıldı. Qwen uygulaması, Qwen Chat ve Model Studio'nun birbirine nasıl bağlandığı [Qwen Chat ve Alibaba Model Studio](/tr/blog/qwen-chat-tongyi-qianwen-model-studio/) yazısında, Qwen fiyatlarının DeepSeek ve Kimi ile karşılaştırması ise [Çin yapay zekâ API'leri karşılaştırmasında](/tr/blog/cin-yapay-zeka-api-karsilastirmasi/) anlatılıyor.
+
+## Bu sayfada neler yok?
+
+Daha düşük Global ve Çin anakarası fiyatları dahil diğer bölgelerin fiyatları, Model Studio'nun abonelik planları ve ücretsiz kotaları burada izlenmiyor. Sürüm notlarındaki kıyaslama sonuçları üreticinin kendi ölçümleri. Model Ledger bağımsızdır ve Alibaba Cloud ile bağlantılı değildir.

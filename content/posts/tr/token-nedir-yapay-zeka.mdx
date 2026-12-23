@@ -1,0 +1,132 @@
+---
+title: "Token nedir? Yapay zekâ şirketleri tokenı nasıl sayıyor"
+description: "Token, yapay zekâ modellerinin okuduğu, yazdığı ve faturaladığı birimdir. Her şirketin token-kelime dönüşüm kuralı yan yana ve tokenların nasıl sayılacağı."
+lang: tr
+translationKey: what-is-a-token-in-ai
+type: explainer
+publishedAt: 2026-12-23
+updatedAt: 2026-12-23
+companies:
+  - openai
+  - anthropic
+  - google
+  - deepseek
+  - mistral
+  - xai
+models:
+  - claude-opus-4-6
+  - claude-opus-4-7
+topics:
+  - concepts
+  - api-pricing
+summary:
+  - "Token, modelin okuyup yazdığı, çoğu zaman bir kelimenin parçası olan metin parçasıdır; şirketler bağlam penceresini ve fiyatı kelimeyle değil tokenla ölçer."
+  - "OpenAI ve Google bir tokenın yaklaşık 4 İngilizce karakter olduğunu söylüyor; DeepSeek İngilizce karakter başına 0,3 token, Qwen token başına 3-4 karakter veriyor."
+  - "Anthropic'in güncel tokenizer'ı 1 milyon tokena yaklaşık 555.000 kelime sığdırıyor; Claude Opus 4.7 öncesi modellerde bu sayı yaklaşık 750.000'di."
+  - "Şirketler bu oranları tahmin olarak sunuyor; OpenAI, Anthropic ve Google sayım uç noktası, DeepSeek, Mistral AI ve OpenAI yerel sayım için tokenizer sunuyor."
+sources:
+  - title: "Understanding and counting tokens"
+    url: "https://help.openai.com/en/articles/4936856-what-are-tokens-and-how-to-count-them"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+  - title: "Counting tokens"
+    url: "https://developers.openai.com/api/docs/guides/token-counting"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+  - title: "Models overview"
+    url: "https://platform.claude.com/docs/en/about-claude/models/overview"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-23
+  - title: "Token counting"
+    url: "https://platform.claude.com/docs/en/build-with-claude/token-counting"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-23
+  - title: "Claude API pricing"
+    url: "https://platform.claude.com/docs/en/about-claude/pricing"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-23
+  - title: "Understand and count tokens"
+    url: "https://aistudio.google.com/docs/tokens"
+    publisher: "Google"
+    retrievedAt: 2026-12-23
+  - title: "Token & Token Usage"
+    url: "https://api-docs.deepseek.com/quick_start/token_usage"
+    publisher: "DeepSeek"
+    retrievedAt: 2026-12-23
+  - title: "Key Concepts"
+    url: "https://qwen.readthedocs.io/en/latest/getting_started/concepts.html"
+    publisher: "Qwen team, Alibaba"
+    retrievedAt: 2026-12-23
+  - title: "Open-source tokenizers released in mistral-common"
+    url: "https://docs.mistral.ai/resources/release-notes/2024-04-17-mistral-common-tokenizers-release"
+    publisher: "Mistral AI"
+    retrievedAt: 2026-12-23
+  - title: "Tokens and pricing"
+    url: "https://docs.grok.com/build/agents-window/learn/tokens-pricing"
+    publisher: "SpaceX Super Intelligence"
+    retrievedAt: 2026-12-23
+draft: false
+---
+
+Token, bir dil modelinin okuduğu ve yazdığı metin birimidir. Bir token tam bir kelime, bir kelimenin parçası, tek bir karakter ya da bir noktalama işareti olabilir; yapay zekâ şirketleri hem bağlam pencerelerini hem de API fiyatlarını kelimeyle değil tokenla ölçer. OpenAI'ın pratik kuralına göre bir token, İngilizce metinde yaklaşık dört karaktere, yani bir kelimenin dörtte üçüne denk geliyor. Diğer şirketler farklı oranlar yayımlıyor ve aynı cümle her şirketin modelinde farklı sayıda token tutuyor.
+
+Bu yazı, şirketlerin kendi belge sayfalarında 23 Aralık 2026 itibarıyla yayımladığı dönüşüm kurallarını yan yana koyuyor ve kesin sayının nasıl alınacağını gösteriyor. Tokenların faturaya nasıl yansıdığı [yapay zekâ API fiyatları nasıl okunur](/tr/blog/yapay-zeka-api-fiyatlari-nasil-okunur/) rehberinde anlatılıyor.
+
+## Tokenizer metni nasıl böler
+
+Model bir istemi görmeden önce tokenizer adı verilen bir araç metni sabit bir sözcük dağarcığındaki parçalara ayırır. Sık kullanılan kelimeler genellikle tek token olur; nadir ya da uzun kelimeler bölünür. xAI'ın token konusundaki giriş dersi, "hello" kelimesinin tek token olabileceğini, "understanding" kelimesinin ise "under", "stand" ve "ing" parçalarına ayrılabileceğini örnek veriyor. Noktalama işaretleri ve boşluklar da kendi başına token olabilir.
+
+Küçük farklar önemli. OpenAI'ın token yardım makalesi, "red", "Red" ve başında boşluk olan " red" yazımlarının aynı metin olmadığını, bu yüzden farklı tokenlara karşılık gelebileceğini belirtiyor. Qwen ekibinin belgeleri kendi tokenizer'ını bayt düzeyinde Byte Pair Encoding olarak tanımlıyor; bu, sözcük dağarcığını sık geçen karakter dizilerinden kuran bir alt kelime yöntemi.
+
+Her şirket kendi tokenizer'ını eğittiği için token, şirketler arasında sabit bir metin miktarı değil. Aşağıdaki Anthropic örneğinin gösterdiği gibi, aynı şirketin modelleri arasında bile sabit değil.
+
+## Her şirketin pratik kuralı
+
+Tablo, her şirketin yayımladığı dönüşümü kendi ifadesiyle ve bundan çıkan oranla topluyor. Son iki sütun, yayımlanan rakamlardan yaptığımız hesaptır; şirketlerin yazdığı sayılar değildir.
+
+| Şirket | Yayımlanan pratik kural | Yayımlandığı yer | Token başına İngilizce karakter (hesaplanan) | 1 milyon tokendaki kelime (hesaplanan) |
+| --- | --- | --- | --- | --- |
+| OpenAI | 1 token yaklaşık 4 karakter ya da bir kelimenin dörtte üçü; 100 token yaklaşık 75 kelime | Yardım Merkezi, "Understanding and counting tokens" | yaklaşık 4 | yaklaşık 750.000 |
+| Google | Bir token yaklaşık 4 karakter; 100 token yaklaşık 60 ila 80 İngilizce kelime | Gemini API belgeleri, "Understand and count tokens" | yaklaşık 4 | yaklaşık 600.000 ila 800.000 |
+| Anthropic | Güncel tokenizer'da 1 milyon token kabaca 555 bin kelime ya da 2,5 milyon Unicode karakter | Model genel bakış sayfası | yaklaşık 2,5 (tüm Unicode metin) | yaklaşık 555.000 |
+| Anthropic, Claude Opus 4.7 öncesi modeller | 1 milyon tokende yaklaşık 750 bin kelime | Model genel bakış sayfası | belirtilmemiş | yaklaşık 750.000 |
+| DeepSeek | 1 İngilizce karakter yaklaşık 0,3 token; 1 Çince karakter yaklaşık 0,6 token | API belgeleri, "Token & Token Usage" | yaklaşık 3,3 | belirtilmemiş |
+| Qwen (Alibaba) | 1 token İngilizcede 3 ila 4, Çincede 1,5 ila 1,8 karakter | Qwen belgeleri, "Key Concepts" | 3 ila 4 | belirtilmemiş |
+
+Bu kaynakların hepsi rakamını tahmin olarak sunuyor. OpenAI oranlarının kesin sayım olmadığını, diğer dillerde karakter, kelime ve token arasındaki ilişkinin farklı olabileceğini yazıyor. DeepSeek, tokenizasyon yöntemleri farklı olduğu için oranların modelden modele değiştiğini ve gerçek sayının API'nin kullanım sonuçlarındaki sayı olduğunu söylüyor. Mistral AI ve xAI, incelediğimiz sayfalarda bir oran yayımlamıyor; Mistral bunun yerine geliştiricilerin yerelde sayabilmesi için tokenizer'larını yayımlıyor.
+
+Türkçe, Çince ya da İngilizce dışındaki herhangi bir dilde yazanlar için yukarıdaki İngilizce oranlar geçerli değil. Tablodaki sayfalardan yalnızca DeepSeek'inki ve Qwen'inki ikinci bir dil için rakam veriyor; ikisinde de o dil Çince.
+
+## Aynı metin, farklı sayım
+
+Tokenizer'ın sayımı değiştirdiği en açık örnek Anthropic'te. Şirketin model genel bakış sayfası, [Claude Opus 4.7](/tr/models/claude-opus-4-7/) ile gelen güncel tokenizer'ın bir milyon tokena yaklaşık 555.000 kelime sığdırdığını, önceki modellerin ise yaklaşık 750.000 kelime sığdırdığını söylüyor. Token sayımı rehberi etkiyi başka türlü anlatıyor: aynı girdi önceki modellere göre yaklaşık yüzde 30 daha fazla token üretiyor, kesin artış içeriğe bağlı.
+
+Token başına fiyat bununla birlikte değişmedi. Anthropic'in fiyat sayfası [Claude Opus 4.6](/tr/models/claude-opus-4-6/) ve Claude Opus 4.7'yi milyon girdi tokeni için aynı 5 dolar, milyon çıktı tokeni için aynı 25 dolarla listeliyor. Opus 4.6'da 1 milyon girdi tokeni tutan bir metin, yüzde 30'luk ortalama o metin için de geçerliyse Opus 4.7'de kabaca 1,3 milyon token tutar; girdi maliyeti 5 dolar yerine yaklaşık 6,50 dolar olur. Anthropic, eski modellerden geçen geliştiricilere maliyet tahmininde eski token sayımlarını yeniden kullanmamalarını söylüyor.
+
+Ders, şirketler arası her karşılaştırma için geçerli: milyon token başına daha düşük bir fiyat, ancak iki tokenizer metni aynı biçimde bölüyorsa kelime başına da daha düşüktür. OpenAI'ın yardım makalesi de milyon token başına düşük fiyatın toplam maliyeti mutlaka düşürmediğini yazıyor. [Fiyat tablomuz](/tr/pricing/) fiyatları her şirketin yayımladığı gibi token başına listeliyor.
+
+## Görseller, ses ve diğer girdiler
+
+Tokenlar yalnızca metin değil. Google'ın belgeleri Gemini API'ye giden her girdinin, görseller, video ve ses dahil, tokenlara dönüştürüldüğünü belirtiyor. İki kenarı da 384 pikseli aşmayan bir görsel 258 token sayılıyor; daha büyük görseller her biri 258 token olan 768'e 768 piksellik karolara bölünüyor, ses ise saniyede 32 token sayılıyor. Google'ın sayfası video için işleme moduna göre iki farklı rakam verdiğinden videoyu burada dışarıda bırakıyoruz.
+
+OpenAI'ın sayım rehberi, görselleri ve dosyaları karakter sayısını dörde bölmek gibi bir formülle tahmin etmenin yanlış sonuç verdiğini, araç tanımları ve şemaların da yerelde sayılması zor tokenlar eklediğini belirtiyor. İstekler ayrıca, sizin metninizde hiç görünmeyen mesaj rolleri ve sınırları için biçimlendirme tokenları taşıyor.
+
+Hangi modellerin görsel ve ses kabul ettiği [multimodal yapay zekâ modelleri listemizde](/tr/blog/multimodal-yapay-zeka-modelleri-listesi/) yer alıyor.
+
+## Tokenlar tam olarak nasıl sayılır
+
+Her şirket, gerçek sayıyı istekten önce ya da sonra almanın bir yolunu sunuyor:
+
+- OpenAI'ın girdi token sayım uç noktası, görseller, dosyalar ve araçlar dahil Responses API ile aynı girdiyi alıyor ve modelin alacağı sayıyı döndürüyor. Düz metin için açık kaynaklı tiktoken kütüphanesini öneriyor.
+- Anthropic'in token sayım uç noktası kendi hız sınırlarına tabi olarak ücretsiz ve adını verdiğiniz modelin tokenizer'ıyla sayıyor. Anthropic sonucun bir tahmin olduğunu ve faturalanan sayıdan küçük bir miktar farklı olabileceğini söylüyor.
+- Google'ın Gemini API'sinde bir `count_tokens` yöntemi var ve yanıtlar token kullanımını bildiriyor.
+- DeepSeek indirilebilir bir demo tokenizer sunuyor ve her yanıttaki kullanım alanının gerçek sayı olduğunu söylüyor.
+- Mistral AI, tokenların API'deki gibi yerelde sayılabilmesi için tokenizer'larının üç sürümünü 17 Nisan 2024'te `mistral-common` kütüphanesinde açık kaynak olarak yayımladı.
+
+Sonradan bütçe hesabı için başvuru noktası, her yanıtla dönen kullanım rakamları; DeepSeek'in sayfası bunu açıkça söylüyor.
+
+## Görmediğiniz tokenlar
+
+Faturalanan bazı tokenlar hiçbir zaman metin olarak görünmüyor. OpenAI'ın yardım makalesine göre akıl yürütme tokenları yanıt metninde görünmüyor, ama çıktı kullanımına sayılıyor ve çıktı tokeni olarak faturalanıyor. Şirketlerin bu düşünme sürecini nasıl ölçüp faturaladığı, [akıl yürütme modeli nedir](/tr/blog/akil-yurutme-modeli-nedir/) yazımızın konusu.
+
+Tokenlar bir isteğin boyut sınırını da belirliyor: [bağlam penceresi](/tr/blog/baglam-penceresi-nedir/) bir token bütçesi, dolayısıyla kaç kelimenin sığacağına tokenizer karar veriyor. Bir istemin başındaki tekrar eden tokenlar daha düşük bir oranla faturalanabiliyor; bu, [prompt caching nedir](/tr/blog/prompt-caching-nedir/) yazısında anlatılıyor. OpenAI'ın güncel modelleri ve fiyatları için [OpenAI sayfasına](/tr/openai/) bakabilirsiniz.

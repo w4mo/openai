@@ -1,0 +1,12 @@
+{
+  "id": "claude-sonnet-4-5-vs-gpt-5",
+  "kind": "models",
+  "items": [
+    "gpt-5",
+    "claude-sonnet-4-5"
+  ],
+  "intro": {
+    "en": "GPT-5 and Claude Sonnet 4.5 were a pair often weighed against each other in the autumn of 2025, and both have since left their makers' APIs. GPT-5 came out on August 7, 2025 as OpenAI's flagship reasoning model at $1.25 per million input tokens and $10 per million output tokens, with a 400,000-token context of which 272,000 could be input. Anthropic launched Sonnet 4.5 on September 29, 2025 at the unchanged Sonnet price of $3 / $15, calling it its best model for complex agents and coding; its window was 200,000 tokens, or 1M in beta, and it wrote up to 64,000 tokens. Image input worked on both. At launch each company reported a SWE-bench Verified score, 74.9% for GPT-5 and 77.2% for Sonnet 4.5; these vendor figures come from different setups and are not re-tested here. Anthropic retired Sonnet 4.5 on November 30, 2026 in favour of Claude Sonnet 5.6, and OpenAI shut GPT-5 down on December 11, 2026, naming GPT-6.2 Sol. Those two successors share a $2 / $10 price and have their own comparison page.",
+    "tr": "GPT-5 ve Claude Sonnet 4.5, 2025 sonbaharında sık sık birbiriyle tartılan bir ikiliydi ve ikisi de o zamandan beri kendi şirketinin API'sinden ayrıldı. GPT-5, 7 Ağustos 2025'te OpenAI'ın amiral gemisi akıl yürütme modeli olarak, milyon girdi tokenı başına 1,25 $ ve milyon çıktı tokenı başına 10 $ fiyatla çıktı; bağlamı 400.000 tokendı ve bunun 272.000'i girdi olabiliyordu. Anthropic, Sonnet 4.5'i 29 Eylül 2025'te değişmeyen Sonnet fiyatıyla, 3 $ / 15 $'dan, karmaşık ajanlar ve kodlama için en iyi modeli olarak tanıttı; penceresi 200.000 token (betada 1 milyon) ve çıktısı 64.000 tokena kadardı. Görsel girdi ikisinde de çalışıyordu. Çıkışta iki şirket de bir SWE-bench Verified skoru açıkladı: GPT-5 için %74,9, Sonnet 4.5 için %77,2. Bunlar farklı düzeneklerden gelen şirket rakamları ve burada yeniden test edilmiyor. Anthropic, Sonnet 4.5'i 30 Kasım 2026'da Claude Sonnet 5.6 lehine kullanımdan kaldırdı; OpenAI de GPT-5'i 11 Aralık 2026'da kapatıp yerine GPT-6.2 Sol'ü gösterdi. Bu iki ardıl aynı 2 $ / 10 $ fiyatı paylaşıyor ve kendi karşılaştırma sayfaları var."
+  }
+}

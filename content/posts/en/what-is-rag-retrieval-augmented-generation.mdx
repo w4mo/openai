@@ -1,0 +1,140 @@
+---
+title: "What is RAG? Retrieval-augmented generation explained"
+description: "RAG retrieves passages from your documents and adds them to the prompt. How it works, and what OpenAI, Google, xAI and Anthropic charge for retrieval tools."
+lang: en
+translationKey: what-is-rag-retrieval-augmented-generation
+type: explainer
+publishedAt: 2026-12-23
+updatedAt: 2026-12-23
+companies:
+  - openai
+  - google
+  - xai
+  - anthropic
+  - mistral
+models:
+  - gpt-6-3-astra
+  - gemini-helium
+topics:
+  - concepts
+  - api-pricing
+summary:
+  - "Retrieval-augmented generation (RAG) searches your documents at request time and puts the most relevant passages into the prompt, so the model answers from them and can cite them."
+  - "OpenAI, Google and xAI sell hosted retrieval tools: OpenAI and xAI charge $2.50 per 1,000 searches plus storage, while Google charges only for embeddings when files are indexed."
+  - "Anthropic does not offer its own embedding model; developers run the search themselves and pass the results to Claude, which cites them."
+  - "Anthropic's guidance is that a knowledge base under 200,000 tokens can simply go into the prompt without RAG."
+sources:
+  - title: "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks"
+    url: "https://arxiv.org/abs/2005.11401"
+    publisher: "arXiv"
+    retrievedAt: 2026-12-23
+  - title: "File search"
+    url: "https://developers.openai.com/api/docs/guides/tools-file-search"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+  - title: "Retrieval"
+    url: "https://developers.openai.com/api/docs/guides/retrieval"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+  - title: "API pricing"
+    url: "https://developers.openai.com/api/docs/pricing"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+  - title: "File search"
+    url: "https://aistudio.google.com/docs/file-search"
+    publisher: "Google"
+    retrievedAt: 2026-12-23
+  - title: "Gemini Developer API pricing"
+    url: "https://aistudio.google.com/docs/pricing"
+    publisher: "Google"
+    retrievedAt: 2026-12-23
+  - title: "Collections search tool"
+    url: "https://docs.grok.com/developers/tools/collections-search"
+    publisher: "SpaceX Super Intelligence"
+    retrievedAt: 2026-12-23
+  - title: "Pricing"
+    url: "https://docs.grok.com/developers/pricing"
+    publisher: "SpaceX Super Intelligence"
+    retrievedAt: 2026-12-23
+  - title: "Search results"
+    url: "https://platform.claude.com/docs/en/build-with-claude/search-results"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-23
+  - title: "Embeddings"
+    url: "https://platform.claude.com/docs/en/build-with-claude/embeddings"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-23
+  - title: "Introducing Contextual Retrieval"
+    url: "https://www.anthropic.com/news/contextual-retrieval"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-23
+  - title: "Beta Libraries"
+    url: "https://docs.mistral.ai/api/endpoint/beta/libraries"
+    publisher: "Mistral AI"
+    retrievedAt: 2026-12-23
+  - title: "Citations & References"
+    url: "https://docs.mistral.ai/inference/conversations/citations"
+    publisher: "Mistral AI"
+    retrievedAt: 2026-12-23
+  - title: "Deprecations"
+    url: "https://developers.openai.com/api/docs/deprecations"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+draft: false
+---
+
+Retrieval-augmented generation, or RAG, is a way of answering questions from your own documents: before the model replies, a search step finds the passages most relevant to the question and adds them to the prompt. The model then answers from that text and can cite it, instead of relying only on what it learned in training. The name appears in the title of a research paper by Patrick Lewis and eleven co-authors, first submitted to arXiv on 22 May 2020.
+
+This explainer covers how RAG works, the hosted retrieval tools that OpenAI, Google, xAI, Anthropic and Mistral AI document today, and what they cost as of 23 December 2026.
+
+## How RAG works
+
+A RAG system has two phases. The first happens once, when documents are added:
+
+1. Chunking: each document is split into short passages. OpenAI's file search splits files into chunks of 800 tokens by default, with 400 tokens of overlap between neighbouring chunks.
+2. Embedding: each chunk is turned into an embedding, a list of numbers that represents its meaning, by an embedding model.
+3. Indexing: the embeddings are stored in a searchable index, usually called a vector store.
+
+The second phase runs on every question. The question is embedded the same way, the index returns the chunks closest in meaning, and those chunks are inserted into the prompt next to the question. Many systems also match keywords: OpenAI's file search combines "semantic and keyword search", and lets developers weight one against the other.
+
+The retrieved chunks are ordinary input tokens. They take room in the [context window](/blog/what-is-a-context-window/) and are billed at the model's input rate, which is why vendors let you cap how many results come back. OpenAI's `max_num_results` setting accepts 1 to 50 and its guide notes that a lower limit can cut token use and latency but "can also exclude relevant results".
+
+## Hosted retrieval tools by vendor
+
+Building the steps above yourself needs an embedding model, a vector database and code to glue them together. Several labs now sell the whole pipeline as a tool the model calls on its own. The table compares what each vendor's documentation and pricing page showed on 23 December 2026.
+
+| Vendor | Tool | Search charge | Storage charge | Limits on the vendor page |
+| --- | --- | --- | --- | --- |
+| OpenAI | File search with vector stores (Responses API) | $2.50 per 1,000 tool calls | $0.10 per GB per day, first 1 GB free | 512 MB and 5,000,000 tokens per file |
+| Google | File Search tool (Gemini API) | Embeddings charged once at indexing, $0.15 per million tokens with Gemini Embedding, $0.20 for text with Gemini Embedding 2; query-time embeddings free | Free | 100 MB per file; 1 GB of stores on the free tier up to 1 TB on Tier 3 |
+| xAI | Collections search (`collections_search`) | $2.50 per 1,000 calls | $0.10 per GiB per day for collections | Not stated on the pages used |
+| Anthropic | Search result content blocks (you run the search) | None beyond tokens | Your own index | Anthropic offers no embedding model and points to Voyage AI |
+| Mistral AI | Libraries API (beta) | No separate price found on the pages used | No separate price found | Beta |
+
+At every vendor in the table, the retrieved text is then billed as input tokens at the chosen model's rate. Google's page says so directly: retrieved document tokens are "charged as regular context tokens". The per-token rates of each model are in our [pricing table](/pricing/).
+
+### OpenAI
+
+[OpenAI](/openai/) calls file search "a hosted tool managed by OpenAI": you upload files to a vector store, add the `file_search` tool to a request, and the model decides when to search. Answers carry `file_citation` annotations pointing to the source file. OpenAI's own examples use [GPT-6.3 Astra](/models/gpt-6-3-astra/). Files in a vector store are chunked and embedded automatically; developers can change the chunk size and overlap, filter by file metadata and set the store to expire after a period of inactivity so that storage stops being billed.
+
+### Google
+
+[Google](/google/)'s File Search tool "imports, chunks, and indexes your data", and its documentation describes it as the Gemini API's way to do RAG. Its pricing works differently from OpenAI's: storage and query-time embeddings are free, and the only retrieval-specific charge is for creating embeddings when a file is first indexed. Google notes that a store takes about three times the size of the input data once embeddings are added, and recommends keeping each store under 20 GB for latency. Its code samples query stores with [Gemini Helium](/models/gemini-helium/).
+
+### xAI
+
+[xAI](/xai/), whose websites and developer pages now carry the name SpaceX Super Intelligence (SpaceXSI), documents collections search as a tool for "RAG Applications" that lets Grok search uploaded document collections. It is billed per call like OpenAI's, at the same $2.50 per 1,000 calls, and collection storage costs $0.10 per GiB per day. Plain file storage outside a collection costs $0.025 per GiB per day.
+
+### Anthropic and Mistral AI
+
+[Anthropic](/anthropic/) leaves retrieval to the developer. Its embeddings page states that "Anthropic does not offer its own embedding model" and walks through Voyage AI instead. What the Claude API adds is the search result content block: your own search tool returns results in that format and Claude cites them "the same way it cites web search results", with the source and title you provided. Mistral AI's documentation lists a beta Libraries API to "index your documents to enhance agent capabilities", and a citations feature that returns references from documents supplied through tool calls.
+
+## RAG or a long prompt
+
+RAG suits collections too large to fit in a prompt. Many current models accept a million tokens per request, and Anthropic says a smaller collection does not need retrieval at all. In its September 2024 post introducing Contextual Retrieval, Anthropic wrote that if a knowledge base is smaller than 200,000 tokens, "about 500 pages of material", you can include all of it in the prompt with no need for RAG. Repeating a long prompt on every request is what prompt caching makes cheaper; see our explainer on [what prompt caching is](/blog/what-is-prompt-caching/).
+
+The same post reported Anthropic's own measurements of a technique it calls Contextual Retrieval, which prepends a short explanatory context, usually 50 to 100 tokens, to each chunk before it is embedded and indexed. Anthropic said this cut failed retrievals by 49 percent, and by 67 percent when combined with reranking the results. Those figures come from Anthropic's tests on its chosen datasets, not from an independent benchmark.
+
+## RAG or fine-tuning
+
+The two solve different problems. RAG supplies facts at request time, so updating an answer means updating a document. [Fine-tuning](/blog/what-is-fine-tuning/) trains behaviour, such as a format or tone, into the model itself and has become harder to buy: OpenAI's deprecations page says its self-serve fine-tuning API shut down on 15 December 2026, while every vendor in the table above still sells or documents retrieval.

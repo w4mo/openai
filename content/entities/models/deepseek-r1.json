@@ -1,0 +1,23 @@
+{
+  "id": "deepseek-r1",
+  "slug": "deepseek-r1",
+  "name": "DeepSeek-R1",
+  "aliases": ["DeepSeek R1"],
+  "companyId": "deepseek",
+  "status": "retired",
+  "releaseDate": "2025-01-20",
+  "contextWindowTokens": 64000,
+  "modalities": ["text"],
+  "priceHistory": [
+    {
+      "date": "2025-01-20",
+      "inputPerMTok": 0.55,
+      "outputPerMTok": 2.19,
+      "sourceUrl": "https://api-docs.deepseek.com/news/news250120"
+    }
+  ],
+  "summary": {
+    "en": "DeepSeek-R1 is DeepSeek's first reasoning model on its API, released on January 20, 2025 under the deepseek-reasoner name with open weights, after the chat-only R1-Lite-Preview of November 2024. On the API it had a 64K context window and up to 32K tokens of chain of thought, priced at $0.55 per million input tokens and $2.19 per million output tokens, with reasoning tokens billed as output. DeepSeek-R1-0528 updated it in May 2025; in August 2025 the hybrid DeepSeek-V3.1 took over deepseek-reasoner as its thinking mode. It is no longer served by DeepSeek's API.",
+    "tr": "DeepSeek-R1, DeepSeek'in API'deki ilk akıl yürütme modelidir; Kasım 2024'te yalnızca sohbette sunulan R1-Lite-Preview'un ardından 20 Ocak 2025'te deepseek-reasoner adıyla ve açık ağırlıklarla yayımlandı. API'de 64K bağlam penceresi ve en fazla 32K tokenlık düşünce zinciri sunuyordu. Fiyatı milyon girdi tokeni için 0,55 dolar, milyon çıktı tokeni için 2,19 dolardı; akıl yürütme tokenleri çıktı olarak faturalanıyordu. Mayıs 2025'te DeepSeek-R1-0528 ile güncellendi, Ağustos 2025'te deepseek-reasoner adını düşünme modu olarak DeepSeek-V3.1 devraldı. Bugün DeepSeek API'sinde sunulmuyor."
+  }
+}

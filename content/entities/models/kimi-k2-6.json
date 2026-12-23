@@ -1,0 +1,25 @@
+{
+  "id": "kimi-k2-6",
+  "slug": "kimi-k2-6",
+  "name": "Kimi K2.6",
+  "companyId": "moonshot",
+  "status": "deprecated",
+  "releaseDate": "2026-04-20",
+  "contextWindowTokens": 262144,
+  "modalities": [
+    "text",
+    "image",
+    "video"
+  ],
+  "pricing": {
+    "inputPerMTok": 0.95,
+    "outputPerMTok": 4,
+    "currency": "USD",
+    "asOf": "2026-12-22",
+    "sourceUrl": "https://platform.kimi.ai/docs/pricing/chat"
+  },
+  "summary": {
+    "en": "Kimi K2.6 was released by Moonshot AI on April 20, 2026 as an open-weight model with 1 trillion total and 32 billion active parameters, a 262,144 token context window and image and video input. Its API price is $0.95 per million input tokens and $4 per million output tokens. New users have not been able to choose it since October 31, 2026, Moonshot plans to retire the K2 series by the end of December 2026, and it points users to Kimi K3.1 Pro.",
+    "tr": "Kimi K2.6, Moonshot AI tarafından 20 Nisan 2026'da 1 trilyon toplam ve 32 milyar etkin parametreli, ağırlıkları açık bir model olarak yayımlandı; 262.144 token bağlam penceresi var ve görsel ile video girdisi alıyor. API fiyatı milyon girdi token için 0,95 $, milyon çıktı token için 4 $. 31 Ekim 2026'dan beri yeni kullanıcılar bu modeli seçemiyor; Moonshot K2 serisini Aralık 2026 sonuna kadar emekliye ayırmayı planlıyor ve kullanıcıları Kimi K3.1 Pro'ya yönlendiriyor."
+  }
+}

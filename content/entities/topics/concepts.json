@@ -1,0 +1,11 @@
+{
+  "slug": "concepts",
+  "name": {
+    "en": "Concepts",
+    "tr": "Kavramlar"
+  },
+  "description": {
+    "en": "Plain explanations of the terms used in AI model documentation and pricing pages.",
+    "tr": "Yapay zekâ model belgelerinde ve fiyat sayfalarında geçen terimlerin sade açıklamaları."
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "mixtral-8x7b",
+  "slug": "mixtral-8x7b",
+  "name": "Mixtral 8x7B",
+  "aliases": ["open-mixtral-8x7b"],
+  "companyId": "mistral",
+  "status": "retired",
+  "replacedBy": {
+    "modelId": "mistral-small-4",
+    "sourceUrl": "https://docs.mistral.ai/getting-started/models/models_overview/"
+  },
+  "releaseDate": "2023-12-11",
+  "retirementDate": "2025-03-30",
+  "contextWindowTokens": 32000,
+  "modalities": ["text"],
+  "summary": {
+    "en": "Mistral AI's first sparse mixture-of-experts model, released on December 11, 2023 under Apache 2.0. It has 46.7 billion parameters but uses 12.9 billion per token, and handles a 32K-token context. Mistral claimed it beat Llama 2 70B on most benchmarks and matched or beat GPT-3.5 on most standard ones. It first ran behind the mistral-small API endpoint, later as open-mixtral-8x7b, which Mistral's docs list as retired on March 30, 2025. The open weights remain available. Mistral's documentation lists Mistral Small 4 as the replacement.",
+    "tr": "Mistral AI'nin ilk seyrek uzmanlar karışımı (MoE) modeli; 11 Aralık 2023'te Apache 2.0 lisansıyla yayımlandı. 46,7 milyar parametresi var ama her token için 12,9 milyarını kullanıyor; 32 bin tokenlık bağlamı işleyebiliyor. Mistral, çoğu testte Llama 2 70B'yi geçtiğini ve GPT-3.5 ile eşit ya da daha iyi olduğunu söyledi. Önce mistral-small API uç noktasının arkasında, sonra open-mixtral-8x7b adıyla sunuldu; Mistral'in belgeleri bu uç noktayı 30 Mart 2025'te emekliye ayrılmış gösteriyor. Açık ağırlıklar hâlâ indirilebiliyor. Mistral'in belgelerinde gösterilen yeni model: Mistral Small 4."
+  }
+}

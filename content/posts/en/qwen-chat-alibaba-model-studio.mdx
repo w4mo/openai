@@ -1,0 +1,131 @@
+---
+title: "Qwen Chat, the Qwen app and Alibaba Model Studio explained"
+seoTitle: "Qwen Chat, Qwen app and Alibaba Model Studio explained"
+description: "How Alibaba packages its Qwen models: the Qwen app in China (formerly Tongyi), Qwen Chat abroad, and Model Studio for developers, with regions and prices."
+lang: en
+translationKey: qwen-chat-alibaba-model-studio
+type: explainer
+publishedAt: 2026-12-23
+updatedAt: 2026-12-23
+companies:
+  - alibaba
+models:
+  - qwen4-max
+  - qwen3-7-plus
+  - qwen3-8-flash
+topics:
+  - products
+  - api-pricing
+summary:
+  - "Alibaba sells Qwen in three forms: the Qwen app for consumers in China, Qwen Chat at chat.qwen.ai, and Alibaba Cloud Model Studio for developers."
+  - "The Qwen app entered public beta on 17 November 2025; Alibaba's annual report says consumer-facing Qwen passed 295 million monthly active users in March 2026."
+  - "Model Studio's featured models are Qwen4-Max, Qwen3.7-Plus and Qwen3.8-Flash, from $0.15 / $0.47 per million tokens in the International scope."
+  - "Model Studio runs in six regions, gives new users a free quota only in Singapore, and also resells DeepSeek, Kimi, GLM and MiniMax models."
+sources:
+  - title: "Alibaba to roll out its rival to ChatGPT across all its products"
+    url: "https://www.cnbc.com/2023/04/11/alibaba-to-roll-out-its-rival-to-chatgpt-across-all-its-products.html"
+    publisher: "CNBC"
+    retrievedAt: 2026-12-23
+  - title: "Alibaba' Qwen App Surpasses 10 Million Downloads within the First Week of Public Beta Launch"
+    url: "https://www.alibabagroup.com/en-US/document-1928528945544691712"
+    publisher: "Alibaba Group"
+    retrievedAt: 2026-12-23
+  - title: "Alibaba's Qwen App Advances Agentic AI Strategy by Turning Core Ecosystem Services into Executable AI Capabilities"
+    url: "https://www.alibabagroup.com/en-US/document-1948497434959151104"
+    publisher: "Alibaba Group"
+    retrievedAt: 2026-12-23
+  - title: "Alibaba Group Holding Limited annual report on Form 20-F for the fiscal year ended March 31, 2026"
+    url: "https://www.sec.gov/Archives/edgar/data/0001577552/000119312526231755/baba-20260331.htm"
+    publisher: "U.S. Securities and Exchange Commission"
+    retrievedAt: 2026-12-23
+  - title: "千问-阿里 AI 助手"
+    url: "https://www.qianwen.com/"
+    publisher: "Alibaba Group"
+    retrievedAt: 2026-12-23
+  - title: "Qwen"
+    url: "https://chat.qwen.ai/"
+    publisher: "Alibaba Cloud"
+    retrievedAt: 2026-12-23
+  - title: "Qwen"
+    url: "https://qwen.ai/"
+    publisher: "Alibaba Cloud"
+    retrievedAt: 2026-12-23
+  - title: "Text, vision, and speech model API calling and training"
+    url: "https://www.alibabacloud.com/help/en/model-studio/what-is-model-studio"
+    publisher: "Alibaba Cloud"
+    retrievedAt: 2026-12-23
+  - title: "Alibaba Cloud Model Studio model prices"
+    url: "https://www.alibabacloud.com/help/en/model-studio/model-pricing"
+    publisher: "Alibaba Cloud"
+    retrievedAt: 2026-12-23
+  - title: "Region and service deployment scope"
+    url: "https://www.alibabacloud.com/help/en/model-studio/regions/"
+    publisher: "Alibaba Cloud"
+    retrievedAt: 2026-12-23
+  - title: "Explore Qwen3, Wan2.6 & Latest Models on Model Studio"
+    url: "https://www.alibabacloud.com/help/en/model-studio/newly-released-models"
+    publisher: "Alibaba Cloud"
+    retrievedAt: 2026-12-23
+  - title: "Coding Plan multi-model fixed monthly coding package"
+    url: "https://www.alibabacloud.com/help/en/model-studio/coding-plan"
+    publisher: "Alibaba Cloud"
+    retrievedAt: 2026-12-23
+  - title: "AI model subscription Token Plan"
+    url: "https://www.alibabacloud.com/help/en/model-studio/token-plan-overview"
+    publisher: "Alibaba Cloud"
+    retrievedAt: 2026-12-23
+draft: false
+---
+
+Alibaba packages its Qwen models in three ways: the Qwen app (千问, Qianwen) for consumers in China, Qwen Chat at chat.qwen.ai for users elsewhere, and Alibaba Cloud Model Studio, also called Bailian, where developers pay per token or by subscription. Tongyi Qianwen is the original name of the model family, announced in April 2023. This explainer sets out what each product is, who it is for and how it is paid for, from Alibaba's own pages, press releases and annual report, read on 23 December 2026.
+
+It does not repeat the model-by-model history, which is in our [Qwen models timeline](/blog/qwen-models-timeline/).
+
+## The products at a glance
+
+| Product | Who it is for | Where | How it is paid for |
+| --- | --- | --- | --- |
+| Qwen app (千问) | Consumers in China | qianwen.com, mobile and PC apps | No subscription price found on the pages read |
+| Qwen Chat | Consumers outside China | chat.qwen.ai and mobile apps | No price list on the page read |
+| Model Studio, pay as you go | Developers and companies | Six cloud regions, with OpenAI- and Anthropic-compatible APIs | Per million tokens, by model and deployment scope |
+| Coding Plan Pro | Developers using AI coding tools | International site | $50 a month, capped by request counts |
+| Token Plan | Developers using AI tools interactively | Model Studio | Monthly subscription billed in Credits |
+| Open-weight Qwen models | Anyone who runs models themselves | Hugging Face and other hubs | Free download, under each model's licence |
+
+## From Tongyi Qianwen to the Qwen app
+
+Alibaba Cloud revealed Tongyi Qianwen at its 2023 Alibaba Cloud Summit in April 2023, CNBC reported, with Chinese and English capabilities, a beta for enterprise customers in China and first deployments planned in DingTalk and Tmall Genie, its smart-home device brand. The Tongyi name survives inside the company: Alibaba's annual report lists Jingren Zhou as head of its "Tongyi Foundation Model Division".
+
+The consumer app took the Qwen name in November 2025. Alibaba says the Qwen app entered public beta on 17 November 2025, passed 10 million downloads in its first week, and passed 100 million monthly active users within two months. In its annual report on Form 20-F for the year to 31 March 2026, Alibaba describes the Qwen app as its "flagship consumer-facing AI application" and says that in March 2026 "consumer-facing Qwen has surpassed 295 million monthly active users across all platforms". On 23 December 2026 the old tongyi.com address redirects to qianwen.com, which presents itself as Alibaba's official AI assistant.
+
+What sets the app apart, in Alibaba's account, is its links to the rest of the group. The January 2026 release says it connects to Taobao, Taobao Instant Commerce, Alipay, Fliggy and Amap, can pay through Alipay with explicit user confirmation, and was being tested in China. The annual report adds Tmall and Damai to the list.
+
+## Qwen Chat outside China
+
+For users outside China, the same models are reached at chat.qwen.ai, with mobile apps. On 23 December 2026 the sign-in page shows [Qwen3.7-Plus](/models/qwen3-7-plus/) as its selected model, and qwen.ai describes the service as covering chat, image and video understanding, image generation, document processing, web search, tool use and artifacts. We found no subscription price on either page, and Alibaba's materials read for this article give no usage limits for it, so this article does not state whether, or how far, Qwen Chat is free.
+
+## Model Studio for developers
+
+Model Studio is Alibaba Cloud's paid API service. Its overview page covers text, vision, speech, omni-modal and embedding models, with batch inference, reserved throughput, dedicated deployments and fine-tuning, and its code samples call Qwen through both OpenAI-compatible and Anthropic-compatible endpoints. The page features three Qwen models:
+
+| Model | How Model Studio describes it | International price per 1M tokens (input / output) |
+| --- | --- | --- |
+| [Qwen4-Max](/models/qwen4-max/) | "Flagship model for the best quality" | $1.50 / $4.50 |
+| [Qwen3.7-Plus](/models/qwen3-7-plus/) | "A balanced choice" | $0.40 / $1.60 for prompts up to 256K tokens |
+| [Qwen3.8-Flash](/models/qwen3-8-flash/) | "Maximum speed and great value" | $0.15 / $0.47 |
+
+All three have a context window of 1M tokens. Prices are list prices for the International deployment scope (Singapore), read on 23 December 2026; the pricing page notes that promotional discounts appear only in the console, and on that date it showed a limited-time 20% discount on the Plus model. Batch calls cost half the real-time price on models that support them.
+
+Model Studio separates two settings. The region decides where requests are received and data is stored; the "service deployment scope" decides where the model actually runs. The regions page lists six regions: Beijing, Singapore, US (Virginia), Germany (Frankfurt), Japan (Tokyo) and Hong Kong. Virginia supports a Global and a United States scope, and Frankfurt a Global and a European Union scope. Prices differ by scope: Qwen4-Max is about 6% cheaper in the Global scope than in the International one, for example.
+
+New accounts get a free quota of one million tokens per eligible model for 90 days, but only in the Singapore region; the pricing page says other regions have none.
+
+Model Studio also resells models from other Chinese labs. On 23 December 2026 its price list includes DeepSeek's V4 models, Moonshot's Kimi models, GLM and MiniMax models, in several regions. How those routes compare with buying from [DeepSeek](/deepseek/) or [Moonshot AI](/moonshot/) directly is in our [Chinese LLM API comparison](/blog/chinese-llm-api-comparison/).
+
+## Subscriptions for coding tools
+
+For developers who use tools such as Claude Code or Qwen Code, Model Studio sells flat monthly plans as an alternative to paying per token. The Coding Plan, now listed as legacy, costs $50 a month on the international site for its Pro tier (the page says the offer runs for a limited time, with a limited purchase quota), with limits of 6,000 requests every five hours, 45,000 a week and 90,000 a month; it covers Qwen3.7-Plus, Qwen3.6-Plus, Kimi K2.5, GLM-5 and MiniMax-M2.5, among others. Its Lite tier stopped taking new purchases on 20 March 2026. The newer Token Plan is billed in Credits; its overview page, updated on 3 December 2026, does not list prices, so none is given here.
+
+## Where the open models fit
+
+The Qwen team also publishes open-weight models, such as Qwen4-35B-A3B, which Model Studio's release list dates 4 December 2026 and describes as the open-source version of its latest flagship series. Open-weight models can be downloaded and run without Model Studio. The licences and sizes are in our [Qwen models timeline](/blog/qwen-models-timeline/) and our guide to [open-weight AI models in 2026](/blog/open-weight-ai-models-2026/). Current Model Studio prices for all tracked Qwen models sit in our [pricing table](/pricing/), and the [Alibaba Cloud page](/alibaba/) lists every Qwen model we track.

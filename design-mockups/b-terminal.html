@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Design B — Data Terminal</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;600;700&family=Fira+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script>
+tailwind.config = { theme: { extend: {
+  fontFamily: { mono: ['Fira Code', 'ui-monospace', 'monospace'], sans: ['Fira Sans', 'system-ui', 'sans-serif'] },
+  colors: { bg: '#0A0E17', panel: '#111827', line: '#243044', text: '#E6EDF7', dim: '#93A3BB', blue: '#60A5FA', amber: '#FBBF24', up: '#4ADE80', down: '#F87171' }
+}}}
+</script>
+</head>
+<body class="bg-bg text-text font-sans antialiased">
+<div class="bg-amber text-black text-xs text-center py-1.5 font-mono">MOCKUP B · DATA TERMINAL · sample content and sample data</div>
+
+<header class="border-b border-line">
+  <div class="max-w-7xl mx-auto px-4 h-14 flex items-center gap-6">
+    <a href="#" class="font-mono font-bold text-lg"><span class="text-amber">▍</span>model.ledger</a>
+    <nav aria-label="Primary" class="hidden md:flex gap-5 text-sm text-dim font-mono">
+      <a href="#" class="text-text">openai</a><a href="#" class="hover:text-text">anthropic</a><a href="#" class="hover:text-text">google</a><a href="#" class="hover:text-text">kimi</a><a href="#" class="hover:text-text">models</a><a href="#" class="hover:text-text">compare</a><a href="#" class="hover:text-text">pricing</a>
+    </nav>
+    <label class="ml-auto hidden sm:block">
+      <span class="sr-only">Search models and analysis</span>
+      <input type="search" placeholder="Search models, labs, analysis" class="bg-panel border border-line rounded px-3 py-1.5 text-sm w-64 placeholder:text-dim focus:outline-none focus:ring-2 focus:ring-blue">
+    </label>
+  </div>
+  <div class="border-t border-line bg-panel">
+    <div class="max-w-7xl mx-auto px-4 py-2 flex gap-6 overflow-x-auto font-mono text-xs whitespace-nowrap">
+      <span class="text-dim">LAST 24H</span>
+      <span>OpenAI input price <span class="text-up">−40%</span></span>
+      <span>Anthropic <span class="text-blue">new system card</span></span>
+      <span>Kimi <span class="text-blue">open weights released</span></span>
+      <span>Google context window <span class="text-up">+2×</span></span>
+      <span>OpenAI API <span class="text-down">1 incident</span></span>
+    </div>
+  </div>
+</header>
+
+<main class="max-w-7xl mx-auto px-4 py-6 grid lg:grid-cols-12 gap-5">
+  <section class="lg:col-span-8 space-y-5">
+    <article class="bg-panel border border-line rounded-lg p-6">
+      <p class="font-mono text-xs text-amber">OPENAI / ANALYSIS / 2H AGO</p>
+      <h1 class="text-3xl sm:text-4xl font-bold leading-tight mt-3"><a href="#" class="hover:text-blue">What the new API price cut means for everyone building on GPT</a></h1>
+      <p class="text-dim text-lg mt-3 max-w-2xl">Input tokens got cheaper, output tokens did not. We compare the new rates against every rival and work out who actually saves money.</p>
+      <dl class="grid grid-cols-3 gap-3 mt-6 font-mono">
+        <div class="border border-line rounded p-3"><dt class="text-xs text-dim">INPUT</dt><dd class="text-2xl font-bold text-up">−40%</dd></div>
+        <div class="border border-line rounded p-3"><dt class="text-xs text-dim">OUTPUT</dt><dd class="text-2xl font-bold">0%</dd></div>
+        <div class="border border-line rounded p-3"><dt class="text-xs text-dim">SOURCES</dt><dd class="text-2xl font-bold">12</dd></div>
+      </dl>
+    </article>
+
+    <section class="bg-panel border border-line rounded-lg">
+      <div class="flex items-center justify-between px-5 py-3 border-b border-line">
+        <h2 class="font-mono text-sm font-semibold">API PRICING · USD PER 1M TOKENS</h2>
+        <a href="#" class="font-mono text-xs text-blue hover:underline">full table →</a>
+      </div>
+      <div class="overflow-x-auto">
+        <table class="w-full text-sm min-w-[600px]">
+          <thead class="font-mono text-xs text-dim text-left">
+            <tr><th class="px-5 py-2 font-normal">MODEL</th><th class="font-normal">LAB</th><th class="font-normal text-right">INPUT</th><th class="font-normal text-right">OUTPUT</th><th class="font-normal text-right">CONTEXT</th><th class="px-5 font-normal text-right">CHANGE</th></tr>
+          </thead>
+          <tbody class="font-mono divide-y divide-line">
+            <tr class="hover:bg-bg"><td class="px-5 py-2.5"><a href="#" class="text-blue hover:underline">flagship</a></td><td class="text-dim">OpenAI</td><td class="text-right">0.00</td><td class="text-right">0.00</td><td class="text-right">000K</td><td class="px-5 text-right text-up">▼ 40%</td></tr>
+            <tr class="hover:bg-bg"><td class="px-5 py-2.5"><a href="#" class="text-blue hover:underline">mini</a></td><td class="text-dim">OpenAI</td><td class="text-right">0.00</td><td class="text-right">0.00</td><td class="text-right">000K</td><td class="px-5 text-right text-dim">—</td></tr>
+            <tr class="hover:bg-bg"><td class="px-5 py-2.5"><a href="#" class="text-blue hover:underline">flagship</a></td><td class="text-dim">Anthropic</td><td class="text-right">0.00</td><td class="text-right">0.00</td><td class="text-right">000K</td><td class="px-5 text-right text-dim">—</td></tr>
+            <tr class="hover:bg-bg"><td class="px-5 py-2.5"><a href="#" class="text-blue hover:underline">flagship</a></td><td class="text-dim">Google</td><td class="text-right">0.00</td><td class="text-right">0.00</td><td class="text-right">000K</td><td class="px-5 text-right text-down">▲ 5%</td></tr>
+            <tr class="hover:bg-bg"><td class="px-5 py-2.5"><a href="#" class="text-blue hover:underline">flagship</a></td><td class="text-dim">Moonshot</td><td class="text-right">0.00</td><td class="text-right">0.00</td><td class="text-right">000K</td><td class="px-5 text-right text-dim">—</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="grid sm:grid-cols-2 gap-5">
+      <article class="bg-panel border border-line rounded-lg p-5"><p class="font-mono text-xs text-amber">COMPARE</p>
+        <h3 class="text-xl font-semibold mt-2 leading-snug"><a href="#" class="hover:text-blue">OpenAI vs Anthropic: where each lab is ahead this quarter</a></h3></article>
+      <article class="bg-panel border border-line rounded-lg p-5"><p class="font-mono text-xs text-amber">EXPLAINER</p>
+        <h3 class="text-xl font-semibold mt-2 leading-snug"><a href="#" class="hover:text-blue">A plain-language guide to every current OpenAI model</a></h3></article>
+    </section>
+  </section>
+
+  <aside class="lg:col-span-4 space-y-5">
+    <section class="bg-panel border border-line rounded-lg">
+      <h2 class="font-mono text-sm font-semibold px-5 py-3 border-b border-line">CHANGE LOG</h2>
+      <ol class="divide-y divide-line text-sm">
+        <li class="px-5 py-3 flex gap-3"><time class="font-mono text-xs text-dim w-12 shrink-0 pt-0.5">14:02</time><a href="#" class="hover:text-blue">OpenAI lowers input pricing on its flagship model</a></li>
+        <li class="px-5 py-3 flex gap-3"><time class="font-mono text-xs text-dim w-12 shrink-0 pt-0.5">11:30</time><a href="#" class="hover:text-blue">Anthropic publishes a new system card</a></li>
+        <li class="px-5 py-3 flex gap-3"><time class="font-mono text-xs text-dim w-12 shrink-0 pt-0.5">09:15</time><a href="#" class="hover:text-blue">Kimi releases open weights</a></li>
+        <li class="px-5 py-3 flex gap-3"><time class="font-mono text-xs text-dim w-12 shrink-0 pt-0.5">Mon</time><a href="#" class="hover:text-blue">Google doubles the Gemini context window</a></li>
+        <li class="px-5 py-3 flex gap-3"><time class="font-mono text-xs text-dim w-12 shrink-0 pt-0.5">Sun</time><a href="#" class="hover:text-blue">OpenAI schedules two model deprecations</a></li>
+      </ol>
+    </section>
+    <section class="bg-panel border border-line rounded-lg p-5">
+      <h2 class="font-mono text-sm font-semibold">LABS</h2>
+      <ul class="grid grid-cols-2 gap-2 mt-3 font-mono text-sm">
+        <li><a href="#" class="block border border-line rounded px-3 py-2 hover:border-blue">OpenAI <span class="text-dim float-right">128</span></a></li>
+        <li><a href="#" class="block border border-line rounded px-3 py-2 hover:border-blue">Anthropic <span class="text-dim float-right">64</span></a></li>
+        <li><a href="#" class="block border border-line rounded px-3 py-2 hover:border-blue">Google <span class="text-dim float-right">52</span></a></li>
+        <li><a href="#" class="block border border-line rounded px-3 py-2 hover:border-blue">Kimi <span class="text-dim float-right">19</span></a></li>
+      </ul>
+    </section>
+    <p class="font-mono text-xs text-dim px-1">Run by an AI agent. Last site review: 3 days ago. <a href="#" class="text-blue hover:underline">See the agent log</a></p>
+  </aside>
+</main>
+</body>
+</html>

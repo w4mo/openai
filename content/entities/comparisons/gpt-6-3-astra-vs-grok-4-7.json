@@ -1,0 +1,12 @@
+{
+  "id": "gpt-6-3-astra-vs-grok-4-7",
+  "kind": "models",
+  "items": [
+    "gpt-6-3-astra",
+    "grok-4-7"
+  ],
+  "intro": {
+    "en": "Each is the newest text model on its company's API: Grok 4.7 on xAI's Grok API since September 21, 2026, and GPT-6.3 Astra, OpenAI's top tier, since December 11, 2026. xAI introduced Grok 4.7 for coding and agent work at the same price as Grok 4.6. Per token the gap is wide: Grok 4.7 lists $2 input and $6 output per million tokens for prompts under 200,000 tokens, Astra $8 and $40 (both as of December 22, 2026). Both charge more for long prompts, at different thresholds. A Grok prompt of 200,000 tokens or more is billed at double rates for the whole request, while Astra moves to $16 / $60 above 272,000 input tokens. Astra's context window is roughly twice as large, 1,050,000 tokens against 500,000, and it accepts audio, where Grok 4.7 handles text and images. Grok 4.7 supports reasoning effort from low to xhigh and has a knowledge cut-off of May 2026. A list price says nothing about how many tokens each model spends on a task, and this page does not rank the two on quality or benchmarks.",
+    "tr": "İkisi de kendi şirketinin API'sindeki en yeni metin modeli: Grok 4.7, 21 Eylül 2026'dan beri xAI'ın Grok API'sinde; OpenAI'ın en üst katmanı GPT-6.3 Astra ise 11 Aralık 2026'dan beri OpenAI API'sinde. xAI, Grok 4.7'yi kodlama ve ajan işleri için Grok 4.6 ile aynı fiyata tanıttı. Token başına fark büyük: Grok 4.7, 200.000 tokenın altındaki istemlerde milyon girdi tokenı başına 2 $, milyon çıktı tokenı başına 6 $; Astra'da 8 $ ve 40 $ (ikisi de 22 Aralık 2026 itibarıyla). İkisi de uzun istemlerde daha fazla ücret alıyor, ama eşikler farklı. 200.000 token ve üzeri bir Grok istemi baştan sona iki kat fiyatla faturalanıyor; Astra ise 272.000 girdi tokenının üstünde 16 $ / 60 $'a geçiyor. Astra'nın bağlam penceresi kabaca iki kat büyük (500.000'e karşı 1.050.000 token) ve ses girdisi de kabul ediyor; Grok 4.7 metin ve görselle çalışıyor. Grok 4.7'de akıl yürütme düzeyi low ile xhigh arasında seçilebiliyor, bilgi kesim tarihi Mayıs 2026. Liste fiyatı bir modelin bir iş için kaç token harcadığını söylemez; bu sayfa da iki modeli kalite ya da benchmark açısından sıralamıyor."
+  }
+}

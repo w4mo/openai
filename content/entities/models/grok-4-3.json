@@ -1,0 +1,21 @@
+{
+  "id": "grok-4-3",
+  "slug": "grok-4-3",
+  "name": "Grok 4.3",
+  "aliases": ["grok-4.3"],
+  "companyId": "xai",
+  "status": "current",
+  "contextWindowTokens": 1000000,
+  "modalities": ["text", "image"],
+  "pricing": {
+    "inputPerMTok": 1.25,
+    "outputPerMTok": 2.5,
+    "currency": "USD",
+    "asOf": "2026-12-22",
+    "sourceUrl": "https://docs.grok.com/developers/pricing"
+  },
+  "summary": {
+    "en": "One of the two lowest-priced current Grok text models (with Grok 4.20), on the API by May 2026, at $1.25 input and $2.50 output per million tokens for prompts under 200K tokens and a 1M-token context window. It takes text and images. When xAI retired eight older API models on May 15, 2026, including grok-4-0709 and grok-3, requests to those text model names were redirected to Grok 4.3 and billed at its rates.",
+    "tr": "Grok 4.20 ile birlikte güncel Grok metin modellerinin en ucuz ikisinden biri; Mayıs 2026'da API'de kullanılabiliyordu. 200 bin tokenın altındaki istemlerde milyon token başına 1,25 dolar girdi ve 2,50 dolar çıktı fiyatı var, bağlam penceresi 1 milyon token. Metin ve görsel alıyor. xAI, grok-4-0709 ve grok-3 dahil sekiz eski API modelini 15 Mayıs 2026'da emekliye ayırdığında bu metin modeli adlarına gelen istekler Grok 4.3'e yönlendirildi ve onun fiyatından faturalanmaya başladı."
+  }
+}

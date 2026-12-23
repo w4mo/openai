@@ -1,0 +1,33 @@
+{
+  "id": "claude-3-5-sonnet",
+  "slug": "claude-3-5-sonnet",
+  "name": "Claude Sonnet 3.5",
+  "aliases": [
+    "Claude 3.5 Sonnet"
+  ],
+  "companyId": "anthropic",
+  "status": "retired",
+  "replacedBy": {
+    "modelId": "claude-sonnet-5-5",
+    "sourceUrl": "https://platform.claude.com/docs/en/about-claude/model-deprecations#deprecation-history"
+  },
+  "releaseDate": "2024-06-20",
+  "retirementDate": "2025-10-28",
+  "contextWindowTokens": 200000,
+  "modalities": [
+    "text",
+    "image"
+  ],
+  "priceHistory": [
+    {
+      "date": "2024-06-20",
+      "inputPerMTok": 3,
+      "outputPerMTok": 15,
+      "sourceUrl": "https://www.anthropic.com/news/claude-3-5-sonnet"
+    }
+  ],
+  "summary": {
+    "en": "Claude Sonnet 3.5, first released as Claude 3.5 Sonnet on June 20, 2024, was the model that put a mid-tier Claude ahead of Claude 3 Opus at twice its speed, according to Anthropic. It cost $3 / $15 per million input / output tokens with a 200K token context window. An upgraded version on October 22, 2024 added computer use at the same price. Both versions were retired on October 28, 2025. Anthropic's deprecation page names Claude Sonnet 5.5 as the recommended replacement.",
+    "tr": "Claude Sonnet 3.5, ilk olarak 20 Haziran 2024'te Claude 3.5 Sonnet adıyla çıktı. Anthropic'e göre orta katmandaki bir Claude modeli ilk kez Claude 3 Opus'u geçti ve onun iki katı hızda çalıştı. Fiyatı milyon girdi / çıktı token başına 3 $ / 15 $, bağlam penceresi 200K token idi. 22 Ekim 2024'teki güncellenmiş sürüm aynı fiyatla bilgisayar kullanımı (computer use) özelliğini getirdi. İki sürüm de 28 Ekim 2025'te emekliye ayrıldı. Anthropic'in kullanımdan kaldırma sayfasında önerilen yeni model: Claude Sonnet 5.5."
+  }
+}

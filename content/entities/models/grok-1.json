@@ -1,0 +1,13 @@
+{
+  "id": "grok-1",
+  "slug": "grok-1",
+  "name": "Grok-1",
+  "companyId": "xai",
+  "status": "deprecated",
+  "releaseDate": "2024-03-17",
+  "modalities": ["text"],
+  "summary": {
+    "en": "The model behind the first version of Grok, announced in November 2023. On March 17, 2024 xAI published its weights under the Apache 2.0 licence, with instructions at github.com/xai-org/grok: a 314-billion-parameter mixture-of-experts with about 25% of the weights active per token, released as the raw base checkpoint from pre-training that ended in October 2023, without fine-tuning. Grok-1.5 followed in March 2024 and Grok-2 in August 2024; the weights remain downloadable.",
+    "tr": "Kasım 2023'te duyurulan Grok'un ilk sürümünün arkasındaki model. xAI, 17 Mart 2024'te ağırlıklarını Apache 2.0 lisansıyla yayımladı; talimatlar github.com/xai-org/grok adresinde. 314 milyar parametreli, her token için ağırlıkların yaklaşık yüzde 25'ini kullanan bir uzmanlar karışımı (MoE). Ekim 2023'te biten ön eğitimin ham temel kontrol noktası olarak, ince ayar yapılmadan yayımlandı. Ardından Mart 2024'te Grok-1.5, Ağustos 2024'te Grok-2 geldi; ağırlıklar hâlâ indirilebiliyor."
+  }
+}

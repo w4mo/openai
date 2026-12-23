@@ -1,0 +1,15 @@
+{
+  "id": "deepseek",
+  "slug": "deepseek",
+  "name": "DeepSeek",
+  "tagline": {
+    "en": "The AI lab behind the open-weight DeepSeek V and R models and the DeepSeek API.",
+    "tr": "Açık ağırlıklı DeepSeek V ve R modellerinin ve DeepSeek API'sinin arkasındaki yapay zekâ laboratuvarı."
+  },
+  "description": {
+    "en": "DeepSeek develops large language models that it publishes with open weights and serves through its own chat app and the DeepSeek API, which accepts OpenAI-style and Anthropic-style requests. Its API line-up is DeepSeek-V4.1-Flash, called as deepseek-flash, and DeepSeek-V4-Pro, both with a 1M-token context window and peak and off-peak pricing. Earlier models include DeepSeek-V3 and the reasoning model DeepSeek-R1. Model Ledger is independent and not affiliated with DeepSeek.",
+    "tr": "DeepSeek, açık ağırlıklarla yayımladığı büyük dil modelleri geliştiriyor ve bunları kendi sohbet uygulaması ile OpenAI ve Anthropic biçimindeki istekleri kabul eden DeepSeek API'si üzerinden sunuyor. API'deki modeller deepseek-flash adıyla çağrılan DeepSeek-V4.1-Flash ile DeepSeek-V4-Pro; ikisinin de bağlam penceresi 1 milyon token ve yoğun ile sakin saatlere göre fiyatlanıyorlar. Önceki modelleri arasında DeepSeek-V3 ve akıl yürütme modeli DeepSeek-R1 var. Model Ledger bağımsızdır ve DeepSeek ile bağlantılı değildir."
+  },
+  "website": "https://www.deepseek.com",
+  "officialDomains": ["deepseek.com"]
+}

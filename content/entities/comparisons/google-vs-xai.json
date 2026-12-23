@@ -1,0 +1,16 @@
+{
+  "id": "google-vs-xai",
+  "kind": "companies",
+  "items": [
+    "google",
+    "xai"
+  ],
+  "title": {
+    "en": "Google vs xAI: Gemini and Grok API models compared",
+    "tr": "Google ile xAI: Gemini ve Grok API modelleri"
+  },
+  "intro": {
+    "en": "Gemini developers buy through Google AI Studio and the Gemini API; Grok developers buy through the Grok API of xAI, now part of SpaceX, whose websites and developer pages carry the name SpaceX Super Intelligence (SpaceXSI). Google's catalogue is much broader, with ten current Gemini models tracked here against five Grok models (as of December 23, 2026). On price per token, Grok's newest tier, Grok 4.7 at $2 / $6 per million input / output tokens for prompts under 200,000 tokens, sits between Gemini 3.8 Flash at an introductory $0.75 / $3.75 ($1.50 / $7.50 from January 1, 2027) and Gemini 4 Neon at $3 / $15, with Gemini 4 Carbon above at $4 / $20 (all December 22, 2026). Grok 4.3 and Grok 4.20 at $1.25 / $2.50 are xAI's cheapest current models, while Google goes as low as Gemini 2.5 Flash-Lite at $0.10 / $0.40. Context windows favour Gemini: 1,048,576 tokens on every current model, against 500,000 on Grok 4.5 to 4.7 and 1,000,000 on Grok 4.3 and 4.20. Audio and video input is a Gemini feature that current Grok models lack, since they stop at text and images. Answer quality and the consumer apps are not compared.",
+    "tr": "Gemini kullanan geliştiriciler Google AI Studio ve Gemini API üzerinden, Grok kullananlar ise artık SpaceX'in parçası olan ve siteleri SpaceX Super Intelligence (SpaceXSI) adını taşıyan xAI'ın Grok API'si üzerinden satın alıyor. Google'ın model yelpazesi çok daha geniş: burada takip edilen 10 güncel Gemini modeline karşı 5 Grok modeli var (23 Aralık 2026 itibarıyla). Token başına fiyatta Grok'un en yeni katmanı, 200.000 tokenın altındaki istemlerde milyon girdi / çıktı tokenı başına 2 $ / 6 $'lık Grok 4.7, tanıtım fiyatıyla 0,75 $ / 3,75 $'lık (1 Ocak 2027'den itibaren 1,50 $ / 7,50 $) Gemini 3.8 Flash ile 3 $ / 15 $'lık Gemini 4 Neon arasında kalıyor; en üstte 4 $ / 20 $'lık Gemini 4 Carbon var (tümü 22 Aralık 2026). xAI'ın en ucuz güncel modelleri 1,25 $ / 2,50 $'lık Grok 4.3 ve Grok 4.20; Google ise 0,10 $ / 0,40 $'lık Gemini 2.5 Flash-Lite'a kadar iniyor. Bağlam pencerelerinde Gemini önde: tüm güncel modellerde 1.048.576 token; Grok 4.5-4.7'de 500.000, Grok 4.3 ve 4.20'de 1.000.000. Ses ve video girdisi, güncel Grok modellerinde bulunmayan bir Gemini özelliği; Grok modelleri metin ve görselde kalıyor. Yanıt kalitesi ve tüketici uygulamaları karşılaştırılmıyor."
+  }
+}

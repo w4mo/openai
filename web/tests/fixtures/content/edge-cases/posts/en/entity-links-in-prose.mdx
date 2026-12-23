@@ -1,0 +1,37 @@
+---
+title: "Entity links in prose: first mentions become links"
+description: "Fixture post for the automatic entity linker: first mentions of tracked companies and models link to their pages, headings and code never do."
+lang: en
+translationKey: entity-links-in-prose
+type: explainer
+publishedAt: 2026-12-08
+updatedAt: 2026-12-08
+companies:
+  - openai
+  - acme
+models:
+  - orbit-2
+  - orbit-2-mini
+topics:
+  - guides
+summary:
+  - "OpenAI in the summary box is never linked."
+  - "Only the first mention in the body is."
+sources:
+  - title: "OpenAI pricing"
+    url: "https://openai.com/api/pricing"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-08
+  - title: "Acme AI pricing"
+    url: "https://www.acme-ai.dev/pricing"
+    publisher: "Acme AI"
+    retrievedAt: 2026-12-08
+---
+
+## OpenAI and Orbit 2 in a heading
+
+OpenAI's Orbit 2 Mini costs less than Orbit 2. Later mentions of OpenAI, Orbit 2 Mini and Orbit 2 stay plain text.
+
+Acme AI sells Acme One. Acme Ghost has a thin page, so it is never linked. Code such as `OpenAI` stays code.
+
+The [pricing table](/pricing/) lists every priced model.

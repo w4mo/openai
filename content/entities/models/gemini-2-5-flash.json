@@ -1,0 +1,28 @@
+{
+  "id": "gemini-2-5-flash",
+  "slug": "gemini-2-5-flash",
+  "name": "Gemini 2.5 Flash",
+  "aliases": ["gemini-2.5-flash"],
+  "companyId": "google",
+  "status": "retired",
+  "replacedBy": {
+    "modelId": "gemini-3-5-flash-lite",
+    "sourceUrl": "https://ai.google.dev/gemini-api/docs/deprecations"
+  },
+  "releaseDate": "2025-06-17",
+  "retirementDate": "2026-12-01",
+  "contextWindowTokens": 1048576,
+  "modalities": ["text", "image", "audio", "video"],
+  "priceHistory": [
+    {
+      "date": "2025-06-17",
+      "inputPerMTok": 0.3,
+      "outputPerMTok": 2.5,
+      "sourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+    }
+  ],
+  "summary": {
+    "en": "The mid-priced thinking model of the Gemini 2.5 family. A preview launched on April 17, 2025 and the stable version on June 17, 2025 at $0.30 / $2.50 per million input / output tokens, with a 1,048,576-token input limit. Google deprecated it in November 2026; since December 1, 2026 its requests are routed to Gemini 3.5 Flash-Lite and billed at that model's rates.",
+    "tr": "Gemini 2.5 ailesinin orta fiyatlı düşünen modeli. Önizlemesi 17 Nisan 2025'te, kararlı sürümü 17 Haziran 2025'te milyon girdi / çıktı tokenı başına 0,30 $ / 2,50 $ fiyatla çıktı; girdi sınırı 1.048.576 tokendı. Google Kasım 2026'da modeli kullanımdan kaldırdı; 1 Aralık 2026'dan bu yana istekleri Gemini 3.5 Flash-Lite'a gidiyor ve o modelin fiyatından faturalanıyor."
+  }
+}

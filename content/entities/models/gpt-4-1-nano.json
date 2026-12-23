@@ -1,0 +1,33 @@
+{
+  "id": "gpt-4-1-nano",
+  "slug": "gpt-4-1-nano",
+  "name": "GPT-4.1 nano",
+  "aliases": [
+    "gpt-4.1-nano"
+  ],
+  "companyId": "openai",
+  "status": "retired",
+  "replacedBy": {
+    "modelId": "gpt-5-6-luna",
+    "sourceUrl": "https://developers.openai.com/api/docs/deprecations#past-deprecations"
+  },
+  "releaseDate": "2025-04-14",
+  "retirementDate": "2026-10-23",
+  "contextWindowTokens": 1047576,
+  "modalities": [
+    "text",
+    "image"
+  ],
+  "priceHistory": [
+    {
+      "date": "2025-04-14",
+      "inputPerMTok": 0.1,
+      "outputPerMTok": 0.4,
+      "sourceUrl": "https://openai.com/index/gpt-4-1/"
+    }
+  ],
+  "summary": {
+    "en": "The smallest and cheapest GPT-4.1 model, released on 14 April 2025 at $0.10 per million input and $0.40 per million output tokens with a context of about 1 million tokens. OpenAI reported 80.1% on MMLU for it. It was retired earlier than the rest of its family, on 23 October 2026, with GPT-5.6 Luna named as the replacement.",
+    "tr": "GPT-4.1 ailesinin en küçük ve en ucuz modeli; 14 Nisan 2025'te yaklaşık 1 milyon token bağlamla, milyon token başına 0,10 dolar girdi ve 0,40 dolar çıktı fiyatıyla çıktı. OpenAI bu model için MMLU'da yüzde 80,1 bildirdi. Ailesinin geri kalanından önce, 23 Ekim 2026'da kapatıldı; önerilen geçiş modeli GPT-5.6 Luna."
+  }
+}

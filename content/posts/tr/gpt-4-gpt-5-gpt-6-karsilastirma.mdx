@@ -1,0 +1,200 @@
+---
+title: "GPT-4, GPT-5 ve GPT-6 karşılaştırma: üç nesil yan yana"
+description: "GPT-4, GPT-5 ve GPT-6 yan yana: lansman fiyatları, bağlam pencereleri, girdi türleri, her neslin ömrü ve OpenAI'ın lansmanlarda yayımladığı benchmark sonuçları."
+lang: tr
+translationKey: gpt-4-vs-gpt-5-vs-gpt-6
+type: comparison
+publishedAt: 2026-12-23
+updatedAt: 2026-12-23
+companies:
+  - openai
+models:
+  - gpt-4
+  - gpt-4-turbo
+  - gpt-4o
+  - gpt-4-1
+  - gpt-5
+  - gpt-5-mini
+  - gpt-5-nano
+  - gpt-5-1
+  - gpt-5-6-sol
+  - gpt-6-astra
+  - gpt-6-sol
+  - gpt-6-luna
+  - gpt-6-3-astra
+topics:
+  - comparisons
+  - history
+  - model-guides
+summary:
+  - "Lansman fiyatı ve pencere: GPT-4 (Mart 2023) 30 $ / 60 $ ve 8.192 token, GPT-5 (Ağustos 2025) 1,25 $ / 10 $ ve 400.000, GPT-6 Astra (Eylül 2026) 10 $ / 50 $ ve 1.050.000."
+  - "GPT-4 lansmanda API'de yalnızca metin alıyordu; GPT-5 ve GPT-6 Astra metin ve görsel alıyor, GPT-6.3 Astra ise Aralık 2026'da ses girdisini ekledi."
+  - "GPT-4 API'de 1.319 gün, GPT-5 491 gün kaldı. OpenAI her lansmanda farklı testler kullandı; skorlar tek bir çizgi değil, her adımı ayrı ayrı gösteriyor."
+sources:
+  - title: "GPT-4"
+    url: "https://openai.com/index/gpt-4-research/"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+  - title: "New models and developer products announced at DevDay"
+    url: "https://openai.com/index/new-models-and-developer-products-announced-at-devday/"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+  - title: "Introducing GPT-5 for developers"
+    url: "https://openai.com/index/introducing-gpt-5-for-developers/"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+  - title: "GPT-6 Astra: A new generation of intelligence"
+    url: "https://openai.com/index/gpt-6-astra/"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+  - title: "OpenAI API changelog"
+    url: "https://developers.openai.com/api/docs/changelog"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+  - title: "Deprecations"
+    url: "https://developers.openai.com/api/docs/deprecations"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+  - title: "GPT-4 model page"
+    url: "https://developers.openai.com/api/docs/models/gpt-4"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+  - title: "GPT-5 model page"
+    url: "https://developers.openai.com/api/docs/models/gpt-5"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+  - title: "GPT-6 Astra model page"
+    url: "https://developers.openai.com/api/docs/models/gpt-6-astra"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+  - title: "GPT-6.3 Astra model page"
+    url: "https://developers.openai.com/api/docs/models/gpt-6.3-astra"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+  - title: "OpenAI API pricing"
+    url: "https://developers.openai.com/api/docs/pricing"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+draft: false
+---
+
+GPT-4, GPT-5 ve GPT-6, OpenAI'ın GPT modellerinin en yeni üç numaralı nesli. GPT-4, 14 Mart 2023'te milyon girdi tokeni başına 30 $, milyon çıktı tokeni başına 60 $ fiyatla, 8.192 tokenlık bağlam penceresi ve API'de yalnızca metin girdisiyle geldi. GPT-5, 7 Ağustos 2025'te 1,25 $ / 10 $ fiyat, 400.000 token ve görsel girdisiyle izledi. OpenAI'ın API değişiklik günlüğündeki ilk GPT-6 modeli olan GPT-6 Astra ise 3 Eylül 2026'da 10 $ / 50 $ ve 1.050.000 tokenla çıktı. Bu sayfa üç nesli fiyat, bağlam, girdi türleri, ömür ve OpenAI'ın her lansmanda yayımladığı sonuçlar açısından yan yana koyuyor.
+
+Rakamlar OpenAI'ın lansman yazılarından, model sayfalarından, değişiklik günlüğünden ve kullanımdan kaldırma sayfasından geliyor; hepsi 23 Aralık 2026'da açıldı. Benchmark rakamları OpenAI'ın kendi ölçümleri ve OpenAI'ın belirttiği ayarlarla alınmış. Tüm GPT modellerini sırasıyla görmek için [GPT modelleri listemize](/tr/blog/gpt-modelleri-listesi/), GPT-5 serisinin iç adımları için [GPT-5 sürümleri karşılaştırmasına](/tr/blog/gpt-5-surumleri-karsilastirma/) bakın.
+
+## Üç nesil bir bakışta
+
+| | GPT-4 | GPT-5 | GPT-6 Astra |
+| --- | --- | --- | --- |
+| API'de çıkış | 14 Mart 2023 | 7 Ağustos 2025 | 3 Eylül 2026 |
+| Lansman fiyatı, 1 milyon token başına girdi / çıktı | 30 $ / 60 $ | 1,25 $ / 10 $ | 10 $ / 50 $ |
+| Bağlam penceresi (token) | 8.192 | 400.000 | 1.050.000 |
+| Azami çıktı (token) | 8.192 | 128.000 | 128.000 |
+| API'de girdi türleri | metin | metin, görsel | metin, görsel |
+| Akıl yürütme eforu ayarı | sunulmuyor | minimal'den high'a | low'dan max'e |
+| 23 Aralık 2026 itibarıyla durum | 23 Ekim 2026'da kapatıldı | 11 Aralık 2026'da kapatıldı | güncel |
+
+GPT-4'ün çıktı sınırı ve bağlamı, varsayılan `gpt-4-0613` anlık görüntüsünü tanımlayan model sayfasından alındı. OpenAI ayrıca iki katı fiyatla 32.768 tokenlık bir sürüm olan gpt-4-32k'yı da sattı. Efor seviyeleri GPT-5 ve GPT-6 Astra model sayfalarından.
+
+## Lansman fiyatları: her neslin her katmanı
+
+Her nesil bir aile olarak geldi. GPT-4 tek model olarak çıktı. GPT-5 aynı gün mini ve nano sürümleriyle birlikte geldi. GPT-6 ailesi ise iki adımda tamamlandı: OpenAI'ın değişiklik günlüğüne göre önce 3 Eylül 2026'da Astra, ardından 22 Eylül'de GPT-6 Sol ve GPT-6 Luna.
+
+<BarChart caption="Her modelin lansmanda OpenAI'ın yayımladığı fiyatı, milyon token başına ABD doları; girdi (gri) ve çıktı (siyah)." unit="usd-per-mtok" sort="none" source="https://openai.com/index/gpt-4-research/ https://openai.com/index/introducing-gpt-5-for-developers/ https://developers.openai.com/api/docs/changelog">
+
+| Model (lansman) | Girdi | Çıktı |
+| --- | ---: | ---: |
+| GPT-4 (Mart 2023) | 30 $ | 60 $ |
+| GPT-5 (Ağustos 2025) | 1,25 $ | 10 $ |
+| GPT-5 mini (Ağustos 2025) | 0,25 $ | 2 $ |
+| GPT-5 nano (Ağustos 2025) | 0,05 $ | 0,40 $ |
+| GPT-6 Astra (Eylül 2026) | 10 $ | 50 $ |
+| GPT-6 Sol (Eylül 2026) | 2 $ | 10 $ |
+| GPT-6 Luna (Eylül 2026) | 0,10 $ | 0,50 $ |
+
+</BarChart>
+
+Hesap, lansman fiyatlarının basit bölümü. GPT-5'in girdi fiyatı GPT-4'ünkünden 24 kat düşüktü (30 $ ÷ 1,25 $), çıktı fiyatı 6 kat (60 $ ÷ 10 $). GPT-6 Astra yeniden yukarı çıktı: girdide GPT-5'in 8 katı, çıktıda 5 katı; yine de girdi fiyatı GPT-4'ün üçte biri. GPT-6 Sol, çıktıda GPT-5'le aynı 10 $ fiyatta. Kayıtlarımıza göre bu yedi modelin hiçbirinin fiyatı lansmandan sonra değişmedi. [Amiral model lansman fiyatlarının seyri](/tr/blog/yapay-zeka-api-fiyatlari-2023-2026/) bu rakamları diğer laboratuvarlarınkiyle birlikte gösteriyor; güncel fiyatlar [fiyat tablomuzda](/tr/pricing/).
+
+## Bağlam pencereleri: 8.192'den 1.050.000 tokena
+
+<ContextScale models="gpt-4,gpt-4-turbo,gpt-5,gpt-6-astra" sort="none" caption="GPT-4, GPT-4 Turbo, GPT-5 ve GPT-6 Astra'nın bağlam penceresi, token; çıkış sırasına göre, çubuk uzunlukları ölçekli." />
+
+Pencere, GPT-5 gelmeden GPT-4 nesli içinde büyüdü. 6 Kasım 2023'teki DevDay'de duyurulan GPT-4 Turbo 128.000 token aldı; OpenAI bunu 300 sayfadan fazla metin olarak tarif etti. GPT-5'in 400.000 tokenına çıktı da dahil: OpenAI'ın geliştirici yazısına göre GPT-5 modelleri en fazla 272.000 girdi tokeni kabul ediyor ve en fazla 128.000 akıl yürütme ve çıktı tokeni üretiyor. GPT-6 Astra'nın model sayfası 1.050.000 tokenlık bir pencere ve en fazla 128.000 çıktı tokenı gösteriyor; yani girdi en fazla 922.000 token olabiliyor. İki durumda da başlıktaki rakam toplam, istem sınırı değil.
+
+## Girdi türleri: önce metin, sonra görsel, sonra ses
+
+<ModalityMatrix models="gpt-4,gpt-4-turbo,gpt-5,gpt-6-astra,gpt-6-3-astra" caption="OpenAI'ın model sayfalarına ve lansman yazılarına göre her modelin OpenAI API'de kabul ettiği girdi türleri." />
+
+OpenAI lansmanda GPT-4'ün görsel girdisinin hâlâ bir araştırma önizlemesi olduğunu ve herkese açık olmadığını belirtti. Görsel girdi API'ye, yine DevDay 2023'te duyurulan GPT-4 Turbo with Vision ile geldi. Takip ettiğimiz tüm GPT-5 ve GPT-6 modelleri metin ve görsel alıyor. 11 Aralık 2026'da çıkan GPT-6.3 Astra, kayıtlarımızda model sayfası sesi girdi olarak listeleyen tek GPT-6 modeli. Hepsi yalnızca metin üretiyor; görsel ve konuşma OpenAI'ın ayrı modellerinden geliyor.
+
+## Her nesil ne kadar yaşadı
+
+<LifespanBars models="gpt-4,gpt-4-turbo,gpt-4o,gpt-4-1,gpt-5,gpt-5-1,gpt-6-astra" caption="GPT-4, GPT-4 Turbo ve GPT-5 için API'de çıkıştan kapanışa, hâlâ çalışan modeller için 23 Aralık 2026'ya kadar geçen gün; GPT-4o, GPT-4.1 ve GPT-5.1'in kapanış tarihi belli." />
+
+Model kayıtlarımızdaki tarihlere göre GPT-4, 14 Mart 2023'ten 23 Ekim 2026'daki kapanışına kadar 1.319 gün çalıştı. GPT-5, 7 Ağustos 2025'ten 11 Aralık 2026'ya kadar 491 gün çalıştı. OpenAI'ın kullanımdan kaldırma sayfası GPT-5'in yerine GPT-6.2 Sol'u, GPT-4'ün yerine GPT-5.6 Sol'u gösteriyor. GPT-6 Astra 23 Aralık 2026'da 111 gündür yayındaydı ve OpenAI onun için bir kapanış duyurmadı. [Yapay zekâ modellerinin ömrü](/tr/blog/yapay-zeka-modellerinin-omru/) incelememiz bu süreleri diğer laboratuvarlarınkiyle karşılaştırıyor.
+
+## OpenAI her lansmanda ne yayımladı
+
+OpenAI her lansmanda farklı benchmark'lar seçti; üç nesli baştan sona kesen tek bir test yok. Aşağıdaki her grafik, bir lansman yazısının yerini aldığı modelle yaptığı karşılaştırmayı o yazının ayarlarıyla aktarıyor.
+
+GPT-4'ün lansmanında karşılaştırma GPT-3.5'leydi; akademik testler few-shot çalıştırıldı:
+
+<BarChart caption="OpenAI'ın 14 Mart 2023'te yayımladığı haliyle GPT-4 (siyah) ve GPT-3.5 (gri); MMLU 5-shot, HellaSwag 10-shot, ARC 25-shot, WinoGrande 5-shot, HumanEval 0-shot." unit="percent" sort="none" source="https://openai.com/index/gpt-4-research/">
+
+| Benchmark | GPT-3.5 | GPT-4 |
+| --- | ---: | ---: |
+| MMLU | %70,0 | %86,4 |
+| HellaSwag | %85,5 | %95,3 |
+| AI2 Reasoning Challenge | %85,2 | %96,3 |
+| WinoGrande | %81,6 | %87,5 |
+| HumanEval | %48,1 | %67,0 |
+
+</BarChart>
+
+GPT-5'in geliştirici yazısı onu, aralarında GPT-4.1 ve o3'ün de bulunduğu önceki OpenAI modelleriyle karşılaştırdı. Grafik GPT-4.1 sütununu alıyor; aynı tabloda o3, SWE-bench Verified'da %69,1, GPQA Diamond'da %83,3 aldı.
+
+<BarChart caption="OpenAI'ın 7 Ağustos 2025'te yayımladığı haliyle yüksek akıl yürütme eforunda GPT-5 (siyah) ve GPT-4.1 (gri); GPQA Diamond ve AIME 2025 araçsız; SWE-bench Verified, OpenAI'ın çalıştırdığı 500 problemin 477'si üzerinde." unit="percent" sort="none" source="https://openai.com/index/introducing-gpt-5-for-developers/">
+
+| Benchmark | GPT-4.1 | GPT-5 (high) |
+| --- | ---: | ---: |
+| SWE-bench Verified | %54,6 | %74,9 |
+| Aider polyglot (diff) | %52,9 | %88,0 |
+| GPQA Diamond | %66,3 | %85,7 |
+| AIME 2025 | %46,4 | %94,6 |
+
+</BarChart>
+
+GPT-6 Astra'nın lansman yazısı onu, ardından geldiği GPT-5 modeli GPT-5.6 Sol'la karşılaştırdı. OpenAI bu skorların "the maximum at any effort" (herhangi bir efordaki en yüksek değer) olduğunu belirtiyor.
+
+<BarChart caption="OpenAI'ın Eylül 2026'da yayımladığı haliyle GPT-6 Astra (siyah) ve GPT-5.6 Sol (gri); herhangi bir efordaki en iyi skor, OSWorld 2.0 çevrimdışı set ve kısmi puan." unit="percent" sort="none" source="https://openai.com/index/gpt-6-astra/">
+
+| Benchmark | GPT-5.6 Sol | GPT-6 Astra |
+| --- | ---: | ---: |
+| GPQA Diamond | %94,6 | %96,0 |
+| Terminal-Bench 4.0 | %37,3 | %57,9 |
+| OSWorld 2.0 | %65,7 | %72,6 |
+| BrowseComp | %90,4 | %91,5 |
+| ARC-AGI-2 | %92,5 | %95,0 |
+
+</BarChart>
+
+Hem GPT-5 hem GPT-6 Astra tablosunda yer alan tek test GPQA Diamond: yüksek eforda GPT-5 için %85,7, en yüksek skorunu verdiği eforda GPT-6 Astra için %96,0. Ayarlar farklı olduğu için aradaki fark yalnızca fikir veriyor. GPT-6 Astra tablosu üçüncü taraf bir ölçümü de aktarıyor: Artificial Analysis Intelligence Index v4.1.1'de OpenAI, GPT-6 Astra için 61,2, GPT-5.6 Sol için 60,9 gösteriyor.
+
+## Nesilden nesle ne değişti
+
+| Değişiklik | GPT-4'ten GPT-5'e | GPT-5'ten GPT-6 Astra'ya |
+| --- | --- | --- |
+| Lansmanda girdi fiyatı | 30 $'dan 1,25 $'a | 1,25 $'dan 10 $'a |
+| Lansmanda çıktı fiyatı | 60 $'dan 10 $'a | 10 $'dan 50 $'a |
+| Bağlam penceresi | 8.192'den 400.000'e | 400.000'den 1.050.000'e |
+| Girdi türleri | metinden metin ve görsele | GPT-6.3 Astra'daki sese kadar aynı |
+| OpenAI'ın öne çıkardığı benchmark'lar | sınavlar ve MMLU'dan SWE-bench Verified'a | SWE-bench Verified'dan Terminal-Bench ve ARC-AGI'ye |
+
+OpenAI'ın öne çıkardığı benchmark'lar okul tipi sınavlardan yazılım mühendisliğine, oradan uzun ajan görevlerine kaydı. Bu kayma, modeller kadar OpenAI'ın neyi göstermek istediğini de anlatıyor; lansman yazılarındaki skorlar satıcının kendi rakamları. Bu tür rakamlara neden temkinle bakmak gerektiğini [yapay zekâ benchmark iddiaları](/tr/blog/yapay-zeka-benchmark-iddialari-elestirisi/) yazımız anlatıyor. Güncel model ailesinin tamamı için [OpenAI genel bakışına](/tr/openai/), ikili karşılaştırmalar için [GPT-4 ve GPT-4o](/tr/compare/gpt-4-vs-gpt-4o/), [GPT-4o ve GPT-5](/tr/compare/gpt-4o-vs-gpt-5/) ile [GPT-5.6 Sol ve GPT-6.2 Sol](/tr/compare/gpt-5-6-sol-vs-gpt-6-2-sol/) sayfalarına bakın.
+
+## Rakamların göstermedikleri
+
+Tablolar lansman sürümlerini karşılaştırıyor. Her nesil lansmandan sonra değişti: GPT-4, GPT-4 Turbo ile 128.000 tokenlık pencereye kavuştu; GPT-5'i GPT-5.1'den GPT-5.6'ya kadar sürümler, GPT-6 Astra'yı GPT-6.1, 6.2 ve 6.3 izledi. Fiyatlar token başına; bir akıl yürütme modeli aynı iş için GPT-4'ün harcadığından çok daha fazla token harcayabilir, bu yüzden daha düşük token fiyatı her zaman daha düşük fatura anlamına gelmiyor. Buradaki hiçbir rakam hızı, güvenilirliği ya da modellerin belirli bir iş yükündeki davranışını ölçmüyor.
+
+Aynı karşılaştırma iki laboratuvar için daha [Claude 3, Claude 4 ve Claude 5](/tr/blog/claude-3-claude-4-claude-5-karsilastirma/) ile [Gemini 2.5, Gemini 3 ve Gemini 4](/tr/blog/gemini-2-5-gemini-3-gemini-4-karsilastirma/) yazılarında, bugünkü GPT modelleri arasında seçim ise [hangi GPT modeli](/tr/blog/hangi-gpt-modeli/) yazısında.

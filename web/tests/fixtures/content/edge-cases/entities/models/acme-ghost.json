@@ -1,0 +1,12 @@
+{
+  "id": "acme-ghost",
+  "slug": "acme-ghost",
+  "name": "Acme Ghost",
+  "companyId": "acme",
+  "status": "announced",
+  "modalities": ["text"],
+  "summary": {
+    "en": "Fixture model with no price, no release date and no context window. No post mentions it.",
+    "tr": "Fiyatı, çıkış tarihi ve bağlam penceresi olmayan test modeli. Hiçbir yazı ondan bahsetmiyor."
+  }
+}

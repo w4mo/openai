@@ -1,0 +1,16 @@
+{
+  "id": "openai-vs-xai",
+  "kind": "companies",
+  "items": [
+    "openai",
+    "xai"
+  ],
+  "title": {
+    "en": "OpenAI vs xAI: GPT and Grok API models compared",
+    "tr": "OpenAI ile xAI karşılaştırması: GPT ve Grok modelleri"
+  },
+  "intro": {
+    "en": "xAI introduced Grok in November 2023 and announced on February 2, 2026 that it was joining SpaceX; its websites and developer pages now carry the name SpaceX Super Intelligence (SpaceXSI), and the Grok models are sold through the Grok API. The two companies share a history: Elon Musk co-chaired OpenAI when it was founded in 2015, and in May 2026 an advisory jury found the claims he took to trial against OpenAI time-barred and the judge adopted its verdict; Musk said he would appeal, and his antitrust claims went to mediation in July 2026. On price per token, Grok sits below OpenAI's upper tiers. Grok 4.7, released on September 21, 2026, costs $2 / $6 per million input / output tokens for prompts under 200,000 tokens, and Grok 4.3 costs $1.25 / $2.50, against $8 / $40 for GPT-6.3 Astra and $2 / $10 for GPT-6.2 Sol (December 22, 2026). Context windows differ more than prices suggest: 500,000 tokens on Grok 4.5 through 4.7, 1,000,000 on Grok 4.3 and 4.20, and 1,050,000 on OpenAI's GPT-6 models. xAI released the weights of Grok-1 in March 2024. Only published specifications and prices are compared; model quality is not.",
+    "tr": "xAI, Grok'u Kasım 2023'te tanıttı ve 2 Şubat 2026'da SpaceX'e katıldığını duyurdu; web siteleri ve geliştirici sayfaları artık SpaceX Super Intelligence (SpaceXSI) adını taşıyor, Grok modelleri de Grok API üzerinden satılıyor. İki şirketin ortak bir geçmişi var: Elon Musk 2015'te OpenAI kurulurken eş başkanlardan biriydi; Mayıs 2026'da danışma niteliğindeki bir jüri Musk'ın OpenAI'a karşı duruşmaya getirdiği iddiaları zaman aşımına uğramış buldu ve yargıç kararı benimsedi; Musk temyize gideceğini söyledi, antitröst iddiaları ise Temmuz 2026'da arabulucuya gönderildi. Token başına fiyatta Grok, OpenAI'ın üst katmanlarının altında kalıyor. 21 Eylül 2026'da çıkan Grok 4.7, 200.000 tokenın altındaki istemlerde milyon girdi / çıktı tokenı başına 2 $ / 6 $, Grok 4.3 ise 1,25 $ / 2,50 $; GPT-6.3 Astra'da bu rakam 8 $ / 40 $, GPT-6.2 Sol'de 2 $ / 10 $ (22 Aralık 2026). Bağlam pencerelerindeki fark fiyatlardan daha belirgin: Grok 4.5-4.7 arasında 500.000, Grok 4.3 ve 4.20'de 1.000.000, OpenAI'ın GPT-6 modellerinde 1.050.000 token. xAI, Grok-1'in ağırlıklarını Mart 2024'te yayımlamıştı. Burada yalnızca yayımlanmış özellikler ve fiyatlar karşılaştırılıyor, model kalitesi değil."
+  }
+}

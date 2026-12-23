@@ -1,0 +1,154 @@
+---
+title: "What is fine-tuning? Which AI models you can still tune"
+description: "Fine-tuning retrains a model on your own examples. OpenAI closed its self-serve fine-tuning API on 15 December 2026; who still sells it, and at what price."
+lang: en
+translationKey: what-is-fine-tuning
+type: explainer
+publishedAt: 2026-12-23
+updatedAt: 2026-12-23
+companies:
+  - openai
+  - microsoft
+  - google
+  - anthropic
+  - mistral
+  - alibaba
+models:
+  - gpt-4-1
+  - gpt-4-1-mini
+  - gpt-4-1-nano
+  - gpt-4o
+  - gpt-4o-mini
+  - o4-mini
+  - gemini-3-8-flash
+  - gemini-3-5-flash
+  - gemini-3-5-flash-lite
+  - gemini-3-1-flash-lite
+  - claude-3-haiku
+topics:
+  - concepts
+  - api-pricing
+summary:
+  - "Fine-tuning trains an existing model further on your own examples so it follows a format, tone or task without long instructions in every prompt."
+  - "OpenAI shut down its self-serve fine-tuning API on 15 December 2026; existing fine-tuned models keep working until their base models shut down, 14 January 2027 for the GPT-4.1 family."
+  - "Microsoft Foundry still trains GPT-4.1 models at $25 per million training tokens (Global), and Google Cloud tunes Gemini 3.8 Flash at $10 per million."
+  - "Anthropic's Claude API documents no fine-tuning, and Mistral AI marks its fine-tuning API as deprecated."
+sources:
+  - title: "Deprecations"
+    url: "https://developers.openai.com/api/docs/deprecations"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+  - title: "API changelog"
+    url: "https://developers.openai.com/api/docs/changelog"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+  - title: "API pricing"
+    url: "https://developers.openai.com/api/docs/pricing"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+  - title: "GPT-4.1 model page"
+    url: "https://developers.openai.com/api/docs/models/gpt-4.1"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+  - title: "Training in Microsoft Foundry"
+    url: "https://learn.microsoft.com/en-us/azure/foundry/fine-tuning/overview"
+    publisher: "Microsoft"
+    retrievedAt: 2026-12-23
+  - title: "Azure Retail Prices API: gpt-4.1 fine-tuning training meters"
+    url: "https://prices.azure.com/api/retail/prices?$filter=contains(meterName,'4.1')%20and%20contains(meterName,'FT')"
+    publisher: "Microsoft"
+    retrievedAt: 2026-12-23
+  - title: "Gemini platform pricing"
+    url: "https://docs.cloud.google.com/vertex-ai/generative-ai/pricing"
+    publisher: "Google Cloud"
+    retrievedAt: 2026-12-23
+  - title: "Fine-tuning with the Gemini API"
+    url: "https://aistudio.google.com/docs/model-tuning"
+    publisher: "Google"
+    retrievedAt: 2026-12-23
+  - title: "Fine-tune Claude 3 Haiku in Amazon Bedrock"
+    url: "https://www.anthropic.com/news/fine-tune-claude-3-haiku"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-23
+  - title: "Claude Developer Platform documentation index"
+    url: "https://platform.claude.com/llms.txt"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-23
+  - title: "Model deprecations"
+    url: "https://platform.claude.com/docs/en/about-claude/model-deprecations"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-23
+  - title: "Supported models and Regions for fine-tuning and continued pre-training"
+    url: "https://docs.aws.amazon.com/bedrock/latest/userguide/custom-model-supported.html"
+    publisher: "Amazon Web Services"
+    retrievedAt: 2026-12-23
+  - title: "Fine-tuning (deprecated features)"
+    url: "https://docs.mistral.ai/resources/deprecated/finetuning"
+    publisher: "Mistral AI"
+    retrievedAt: 2026-12-23
+  - title: "Model training and deployment billing"
+    url: "https://www.alibabacloud.com/help/en/model-studio/model-training-and-deployment-billing"
+    publisher: "Alibaba Cloud"
+    retrievedAt: 2026-12-23
+draft: false
+---
+
+Fine-tuning is further training of an existing AI model on your own examples, so that it learns a format, a tone or a narrow task and no longer needs long instructions in every prompt. You pay once to train, then call the tuned copy like any other model. As of 23 December 2026 the option has narrowed: OpenAI shut down its self-serve fine-tuning API on 15 December 2026, while Microsoft Foundry and Google Cloud still sell tuning with published per-token prices.
+
+This explainer covers how fine-tuning works and is billed, and which tracked models can be tuned today. For the alternative that adds knowledge at request time instead of training it in, see our explainer on [retrieval-augmented generation](/blog/what-is-rag-retrieval-augmented-generation/).
+
+## How fine-tuning works
+
+You prepare a dataset of example conversations or prompt and answer pairs, upload it, and the vendor runs a training job that adjusts a copy of the base model. The result gets its own model ID. Vendors name three main methods in their docs:
+
+- Supervised fine-tuning (SFT): the model learns to reproduce the answers in your examples. Mistral AI's documentation calls it "the most common fine-tuning method".
+- Preference tuning, also called direct preference optimization (DPO): each example pairs a preferred and a rejected answer. OpenAI added it on 17 December 2024; Microsoft Foundry lists it for GPT-4o and GPT-4.1.
+- Reinforcement fine-tuning (RFT): a grader scores the model's answers during training. OpenAI launched it on 7 May 2025; Foundry and Google Cloud list it for some models.
+
+Mistral AI's docs give the usual reasons to tune: a fixed format and tone, a specialised domain, distilling a larger model into a smaller one, and replacing a long prompt so that each request uses fewer tokens. The same page recommends starting with prompt engineering, because it is faster and needs no training data.
+
+## How fine-tuning is billed
+
+Fine-tuning has two separate costs.
+
+Training is charged per training token. Google Cloud and Alibaba Cloud both define training tokens as the tokens in your dataset multiplied by the number of epochs (passes over the data), so a 2-million-token dataset trained for three epochs bills 6 million tokens.
+
+Using the tuned model can cost more than using the base model. OpenAI's pricing page lists a fine-tuned GPT-4.1 at 50 percent above the base model's per-token rates shown on the [GPT-4.1 model page](/models/gpt-4-1/). Google Cloud charges tuned Gemini 3.1 Flash-Lite, 3.5 Flash and 3.5 Flash-Lite endpoints 1.5 times the base price in non-global regions and the base price in the global region. Mistral AI charges $2 a month to store each tuned model, and Alibaba Cloud bills deployment of a tuned model separately from training.
+
+## Which models can be fine-tuned today
+
+Prices are US dollars per million training tokens as each vendor's page showed them on 23 December 2026. Where a page lists the price per 1,000 tokens, we multiplied by 1,000.
+
+| Vendor | Where | Models listed for tuning | Published training price | Status |
+| --- | --- | --- | --- | --- |
+| OpenAI | OpenAI API | GPT-4.1, GPT-4.1 mini (both marked deprecated) | $25 (GPT-4.1), $5 (GPT-4.1 mini) | Closed to new jobs since 15 December 2026 |
+| Microsoft | Microsoft Foundry | GPT-4.1, GPT-4.1 mini, GPT-4.1 nano, GPT-4o, GPT-4o mini, o4-mini (RFT), GPT-5 (RFT, by invitation), gpt-oss, Llama, Qwen and Ministral models | $25 (GPT-4.1), $5 (GPT-4.1 mini), $1.50 (GPT-4.1 nano), Global training | Available |
+| Google | Google Cloud | Gemini 3.8 Flash, Gemini 3.5 Flash, Gemini 3.5 Flash-Lite, Gemini 3.1 Flash-Lite, plus Gemini 2.5, Gemma, Llama and Qwen models | $10 (3.8 Flash, 3.5 Flash), $3 (3.5 Flash-Lite, 3.1 Flash-Lite) | Available; not offered in the Gemini API or AI Studio |
+| Alibaba Cloud | Model Studio | Open Qwen models such as Qwen3.8-27B, Qwen3.5-9B and Qwen3-14B | $7.50, $3 and $1.60 (Singapore region) | Available |
+| Mistral AI | Mistral API | Text, vision and classifier fine-tuning | $4 minimum per job, $2 per model per month | Deprecated, "no longer actively supported" |
+| Anthropic | Amazon Bedrock | Claude 3 Haiku only | Billed by AWS | Anthropic retired Claude 3 Haiku from its own API on 20 April 2026 |
+
+Three points from the table. Microsoft now sells the GPT-4.1 tuning that OpenAI itself has closed, at the same $25 and $5 training prices; our comparison of [Azure OpenAI and the OpenAI API](/blog/azure-openai-vs-openai-api/) covers other differences between the two routes. Google's tuning lives on Google Cloud only: the Gemini API documentation notes the deprecation of Gemini 1.5 Flash-001 in May 2025 and says "we no longer have a model available which supports fine-tuning in the Gemini API or AI Studio". And Anthropic's documentation index for the Claude API lists no fine-tuning feature. AWS's list of supported models still shows Claude 3 Haiku in the US West (Oregon) region; we could not confirm on an Anthropic or AWS page whether new jobs are still accepted.
+
+## How OpenAI wound down fine-tuning
+
+The dates below come from OpenAI's API changelog and deprecations page; they cover the main additions to its fine-tuning service and the steps that closed it.
+
+| Date | Event |
+| --- | --- |
+| 6 October 2023 | Function calling support added to the fine-tuning API |
+| 23 July 2024 | Fine-tuning launched for GPT-4o mini |
+| 20 August 2024 | GPT-4o fine-tuning generally available to all API users |
+| 17 December 2024 | Preference fine-tuning (DPO) launched |
+| 14 April 2025 | GPT-4.1 and GPT-4.1 mini available for supervised fine-tuning |
+| 7 May 2025 | Reinforcement fine-tuning launched; GPT-4.1 nano added |
+| 7 May 2026 | Organisations that had never run a fine-tuning job can no longer create one |
+| 2 July 2026 | Organisations without inference on a fine-tuned model in the past 60 days can no longer train |
+| 15 December 2026 | Self-serve fine-tuning API and dashboard tab shut down, ahead of the original 6 January 2027 cutoff |
+| 14 January 2027 | Scheduled shutdown of GPT-4.1, GPT-4.1 mini, GPT-4o and GPT-4o mini, which ends their fine-tuned versions too |
+
+Since 15 December, the `/v1/fine_tuning` endpoints return an HTTP 410 error and job history is no longer available. OpenAI's deprecations page says fine-tuned models "follow the same shutdown schedule as their underlying base models", so a tuned GPT-4.1 stops working when GPT-4.1 does. The [OpenAI deprecations list](/blog/openai-model-deprecations-shutdown-dates/) has the replacement OpenAI names for each base model, and our [OpenAI overview](/openai/) covers the current line-up.
+
+## Fine-tuning or something else
+
+The vendors' own guidance points to cheaper options first. Mistral AI recommends starting with prompting. For facts that change, retrieval tools fetch documents at request time instead of training them into the model. Long prompts can also be made cheaper with caching, explained in our guide to [batch and prompt caching discounts](/blog/batch-api-discount-prompt-caching-pricing/). Open-weight models remain the option for teams that want to train on their own hardware; our [open-weight models guide](/blog/open-weight-ai-models-2026/) lists who publishes weights and under which licence.

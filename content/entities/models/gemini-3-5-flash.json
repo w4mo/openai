@@ -1,0 +1,27 @@
+{
+  "id": "gemini-3-5-flash",
+  "slug": "gemini-3-5-flash",
+  "name": "Gemini 3.5 Flash",
+  "aliases": ["gemini-3.5-flash"],
+  "companyId": "google",
+  "status": "deprecated",
+  "replacedBy": {
+    "modelId": "gemini-3-6-flash",
+    "sourceUrl": "https://ai.google.dev/gemini-api/docs/deprecations"
+  },
+  "releaseDate": "2026-05-19",
+  "contextWindowTokens": 1048576,
+  "modalities": ["text", "image", "audio", "video"],
+  "priceHistory": [
+    {
+      "date": "2026-05-19",
+      "inputPerMTok": 1.5,
+      "outputPerMTok": 9,
+      "sourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+    }
+  ],
+  "summary": {
+    "en": "A Flash model for agent and coding tasks, generally available from May 19, 2026 at $1.50 / $9 per million input / output tokens, with a 1,048,576-token input limit. Two months later Gemini 3.6 Flash arrived at a lower price, and on October 8, 2026 Google deprecated 3.5 Flash: requests to gemini-3.5-flash are now routed to gemini-3.6-flash.",
+    "tr": "Ajan ve kodlama işleri için bir Flash modeli; 19 Mayıs 2026'dan itibaren milyon girdi / çıktı tokenı başına 1,50 $ / 9 $ fiyatla genel kullanıma açıldı, girdi sınırı 1.048.576 token. İki ay sonra daha düşük fiyatlı Gemini 3.6 Flash geldi ve Google 8 Ekim 2026'da 3.5 Flash'ı kullanımdan kaldırdı: gemini-3.5-flash istekleri artık gemini-3.6-flash'a yönlendiriliyor."
+  }
+}

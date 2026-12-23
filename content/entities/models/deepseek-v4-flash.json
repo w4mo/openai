@@ -1,0 +1,34 @@
+{
+  "id": "deepseek-v4-flash",
+  "slug": "deepseek-v4-flash",
+  "name": "DeepSeek-V4-Flash",
+  "aliases": ["DeepSeek V4 Flash"],
+  "companyId": "deepseek",
+  "status": "retired",
+  "replacedBy": {
+    "modelId": "deepseek-v4-1-flash",
+    "sourceUrl": "https://api-docs.deepseek.com/updates"
+  },
+  "releaseDate": "2026-04-24",
+  "retirementDate": "2026-09-10",
+  "contextWindowTokens": 1000000,
+  "modalities": ["text"],
+  "priceHistory": [
+    {
+      "date": "2026-04-24",
+      "inputPerMTok": 0.14,
+      "outputPerMTok": 0.28,
+      "sourceUrl": "https://api-docs.deepseek.com/quick_start/pricing"
+    },
+    {
+      "date": "2026-08-16",
+      "inputPerMTok": 0.44,
+      "outputPerMTok": 1.32,
+      "sourceUrl": "https://api-docs.deepseek.com/quick_start/pricing"
+    }
+  ],
+  "summary": {
+    "en": "DeepSeek-V4-Flash is the smaller V4 model (284B parameters, 13B active) that DeepSeek launched on April 24, 2026 with a 1M-token context window and open weights. It launched at $0.14 per million input tokens and $0.28 per million output tokens; with peak and off-peak pricing from August 16, 2026 its peak rate became $0.44 input and $1.32 output. A re-trained version followed in July 2026. DeepSeek retired it on September 10, 2026 and routes the old model name to DeepSeek-V4.1-Flash.",
+    "tr": "DeepSeek-V4-Flash, DeepSeek'in 24 Nisan 2026'da açık ağırlıklarla ve 1 milyon tokenlık bağlam penceresiyle çıkardığı küçük V4 modelidir (284 milyar parametre, 13 milyarı etkin). Çıkışta milyon girdi tokeni 0,14 dolar, milyon çıktı tokeni 0,28 dolardı; 16 Ağustos 2026'da yoğun ve sakin saat fiyatlandırmasına geçilince yoğun saat fiyatı girdi için 0,44, çıktı için 1,32 dolar oldu. Temmuz 2026'da yeniden eğitilmiş bir sürümü geldi. DeepSeek modeli 10 Eylül 2026'da emekliye ayırdı; eski model adı artık DeepSeek-V4.1-Flash'a yönleniyor."
+  }
+}

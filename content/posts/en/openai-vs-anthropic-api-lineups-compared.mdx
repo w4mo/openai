@@ -1,0 +1,125 @@
+---
+title: "OpenAI vs Anthropic: how the current API line-ups compare"
+description: "A sourced side-by-side of OpenAI's GPT-6 tiers and Anthropic's Claude 5 models: prices, context windows, modalities and release dates as of December 2026."
+lang: en
+translationKey: openai-vs-anthropic-api-lineups-compared
+type: comparison
+publishedAt: 2026-12-22
+updatedAt: 2026-12-22
+companies:
+  - openai
+  - anthropic
+models:
+  - gpt-6-3-astra
+  - gpt-6-2-sol
+  - gpt-6-1-terra
+  - gpt-6-luna
+  - claude-opus-5-6
+  - claude-sonnet-5-6
+  - claude-fable-5-2
+  - claude-haiku-5-5
+topics:
+  - comparisons
+  - api-pricing
+summary:
+  - "Both labs publish prices per million tokens, and their top and mid tiers land on the same rates: $8 / $40 and $2 / $10."
+  - "Anthropic has a $4 / $20 tier (Opus 5.6) between them; OpenAI's nearest step is $1 / $5 (Terra) below."
+  - "Context windows are close: about 1.05M tokens for OpenAI, 1M for Anthropic, and every model compared here can return up to 128K output tokens."
+  - "This compares published specifications and prices only, not quality or benchmark results."
+sources:
+  - title: "OpenAI API models"
+    url: "https://developers.openai.com/api/docs/models"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-22
+  - title: "OpenAI API pricing"
+    url: "https://developers.openai.com/api/docs/pricing"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-22
+  - title: "OpenAI API changelog"
+    url: "https://developers.openai.com/api/docs/changelog"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-22
+  - title: "Claude models overview"
+    url: "https://platform.claude.com/docs/en/models/overview"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-22
+  - title: "Claude Opus 5.6 model page"
+    url: "https://platform.claude.com/docs/en/models/opus-5-6/overview"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-22
+  - title: "Claude Sonnet 5.6 model page"
+    url: "https://platform.claude.com/docs/en/models/sonnet-5-6/overview"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-22
+  - title: "Claude API pricing"
+    url: "https://platform.claude.com/docs/en/about-claude/pricing"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-22
+draft: false
+---
+
+OpenAI and Anthropic price their current API models on the same unit, dollars per million tokens, and at the top and middle of their ranges the published rates are identical: $8 / $40 for the top tier and $2 / $10 for the mainstream tier. The differences show up in the number of steps, in cache and context rules, and in release timing.
+
+All figures come from the two vendors' own pricing, model and changelog pages, retrieved on 22 December 2026. Prices are standard-tier input / output per million tokens in US dollars. This article compares specifications that the vendors publish. It makes no claim about quality, because neither vendor's pages used here provide a primary benchmark we can cite.
+
+## The line-ups
+
+OpenAI's models page lists four flagship tiers. Anthropic's overview lists four current models (Fable, Opus, Sonnet and Haiku) plus a limited-availability Mythos line, which this article leaves out because access requires verification.
+
+| Provider | Model | Input / output per 1M tokens | Context window | Released |
+| --- | --- | --- | --- | --- |
+| OpenAI | [GPT-6.3 Astra](/models/gpt-6-3-astra/) | $8 / $40 | 1.05M | 11 December 2026 |
+| Anthropic | [Claude Fable 5.2](/models/claude-fable-5-2/) | $8 / $40 | 1M | 9 November 2026 |
+| Anthropic | [Claude Opus 5.6](/models/claude-opus-5-6/) | $4 / $20 | 1M | 21 December 2026 |
+| OpenAI | [GPT-6.2 Sol](/models/gpt-6-2-sol/) | $2 / $10 | 1.05M | 17 November 2026 |
+| Anthropic | [Claude Sonnet 5.6](/models/claude-sonnet-5-6/) | $2 / $10 | 1M | 21 December 2026 |
+| OpenAI | [GPT-6.1 Terra](/models/gpt-6-1-terra/) | $1 / $5 | 1.05M | 26 October 2026 |
+| OpenAI | [GPT-6 Luna](/models/gpt-6-luna/) | $0.10 / $0.50 | 1.05M | 22 September 2026 |
+| Anthropic | [Claude Haiku 5.5](/models/claude-haiku-5-5/) | $0.10 / $0.50 | 1M | 7 October 2026 |
+
+All eight models share the same maximum output of 128K tokens per request. The Haiku 5.5 rate applies to prompts of up to 100,000 tokens. The rows are ordered by price, not by capability. Placing models side by side at a price point shows what you pay, not which model does better work at that point.
+
+## What each vendor says the tiers are for
+
+OpenAI describes Astra as its flagship for the hardest projects, Sol as its go-to model for everyday work and agents, Terra as a fast model for visual reasoning and computer use, and Luna as its most efficient model for high-volume tasks.
+
+Anthropic describes Fable 5.2 as for demanding reasoning and long-horizon agentic work, Opus 5.6 as for long-running agentic coding and knowledge work, Sonnet 5.6 as the best combination of speed and intelligence, and Haiku 5.5 as for high-volume, latency-sensitive tasks such as classification, extraction and routing. Anthropic also says to start with Opus 5.6 for most workloads, which makes its $4 / $20 tier the default, one step below its top tier.
+
+## Context windows and modalities
+
+| | OpenAI (four tiers) | Anthropic (four models) |
+| --- | --- | --- |
+| Context window | 1.05M tokens | 1M tokens |
+| Max output | 128K tokens | 128K tokens |
+| Input | Text and image; audio listed on Astra's page | Text and image |
+| Output | Text | Text |
+| Knowledge cutoff | 18 May and 1 June 2026 | Oct 2026 (Opus, Sonnet), Jun 2026 (Fable, Haiku) |
+
+Anthropic's overview states that all current models support text and image input and text output. OpenAI's model page for GPT-6.2 Sol lists audio and video as unsupported, while Astra's page lists audio input. Neither vendor's pages used here list video input for these models.
+
+## Pricing rules beyond the headline rate
+
+| Rule | OpenAI | Anthropic |
+| --- | --- | --- |
+| Cached or cache-read input | $0.40 on Astra, $0.10 on Sol (5 percent of input) | $0.20 on Opus 5.6, $0.10 on Sonnet 5.6 (5 percent of input) |
+| Batch discount | Half the standard rate (stated on Astra's page) | 50 percent off input and output |
+| Long-context surcharge | Astra: above 272,000 input tokens, $16 / $60 for the whole request | None on Fable 5.2, Opus 5.6 and Sonnet 5.6; Haiku 5.5 costs $0.50 / $2.50 above 100,000 input tokens |
+
+At the two matching price points, the cache and batch rules are therefore the same in proportion. A request of 3,000 input and 800 output tokens costs $0.056 on either vendor's $8 / $40 tier and $0.014 on either $2 / $10 tier. Very long prompts are where the two diverge: Anthropic's pricing page says "a 900k-token request is billed at the same per-token rate as a 9k-token request", while OpenAI's long rates apply to all four of its tiers compared here above 272,000 input tokens. Our explainer on [long-context pricing](/blog/long-context-pricing-surcharges/) compares the thresholds.
+
+## Where they differ
+
+- **Granularity.** Anthropic has a $4 / $20 step that OpenAI does not list among its four flagships. OpenAI has a $1 / $5 step (Terra) between its mainstream and efficient tiers.
+- **Release timing.** Opus 5.6 and Sonnet 5.6 were released on 21 December 2026, a day before this article's retrieval date. OpenAI's newest, Astra, is dated 11 December on its changelog.
+- **Retirement commitments.** Anthropic publishes "not sooner than" retirement dates for its current models, for example 21 December 2027 for Opus 5.6 and Sonnet 5.6. The OpenAI models and pricing pages used here do not state retirement dates for current models, so this article makes no comparison.
+- **Lowest tier.** Luna's $0.10 / $0.50 matches Haiku 5.5's rate for prompts of up to 100,000 tokens. For prompts over 100,000 tokens, Haiku 5.5 costs $0.50 / $2.50. Luna keeps its standard rate up to 272,000 input tokens; its long-context rate above that is $0.20 / $0.75.
+
+## Beyond the four tiers
+
+The table covers each lab's newest model per tier, but both sell more. On 22 December 2026 our records list 15 current OpenAI models, including GPT-5.x models still on sale, and 16 current Anthropic models, including Claude Mythos 5.2 and earlier Opus and Sonnet versions. The [OpenAI overview](/openai/) and [Anthropic overview](/anthropic/) list them, our [explainer of OpenAI's current API models](/blog/openai-current-api-models-explained/) and [guide to Opus, Sonnet, Haiku, Fable and Mythos](/blog/claude-opus-sonnet-haiku-fable-mythos-explained/) set out what each tier is for, and the [Anthropic vs OpenAI comparison](/compare/anthropic-vs-openai/) puts the two companies side by side.
+
+## Limits of this comparison
+
+This compares published prices and specifications only. Model line-ups at both labs change often, so check the linked pages and our [pricing table](/pricing/) for the current state.
+
+All ten labs side by side are in [AI labs compared](/blog/ai-labs-compared-2026/), and the mid-priced tiers of OpenAI, Anthropic and Google in [GPT Sol vs Claude Sonnet vs Gemini Flash](/blog/gpt-sol-vs-claude-sonnet-vs-gemini-flash/).

@@ -1,0 +1,12 @@
+{
+  "id": "claude-opus-5-5-vs-kimi-k3-1-pro",
+  "kind": "models",
+  "items": [
+    "claude-opus-5-5",
+    "kimi-k3-1-pro"
+  ],
+  "intro": {
+    "en": "Kimi K3.1 Pro arrived on October 24, 2026, a month after Claude Opus 5.5, and much of the coverage that followed set the two against each other. Moonshot AI calls K3.1 Pro its most capable 3T-class open-weight model to date, a post-trained version of Kimi K3. Opus 5.5, released on September 22, 2026, was the first Opus priced at $4 per million input tokens and $20 per million output tokens. Kimi K3.1 Pro costs half that, $2 / $10 (December 22, 2026). Kimi's window is marginally larger, 1,048,576 tokens to Opus's 1,000,000, and it accepts video on top of the text and images both take. The Anthropic side has moved since October. Claude Opus 5.6 replaced Opus 5.5 as the recommended Opus on December 21 at the same price, and Anthropic now names Opus 5.5 as the fallback for organizations that cannot meet Opus 5.6's data retention requirement. As an open-weight release, Moonshot's model can be self-hosted as well as called through Moonshot's own API. Quality is left out of this comparison.",
+    "tr": "Kimi K3.1 Pro, Claude Opus 5.5'ten bir ay sonra, 24 Ekim 2026'da geldi ve ardından çıkan yazıların çoğu ikisini karşı karşıya koydu. Moonshot AI, Kimi K3'ün sonradan eğitilmiş bir sürümü olan K3.1 Pro'yu bugüne kadarki en yetenekli 3T sınıfı açık ağırlıklı modeli olarak tanımlıyor. 22 Eylül 2026'da çıkan Opus 5.5 ise milyon girdi tokenı başına 4 $, milyon çıktı tokenı başına 20 $ fiyatlanan ilk Opus'tu. Kimi K3.1 Pro bunun yarısı, 2 $ / 10 $ (22 Aralık 2026). Kimi'nin penceresi biraz daha büyük, Opus'un 1.000.000 tokenına karşı 1.048.576 token; ayrıca ikisinin de aldığı metin ve görselin üstüne video da kabul ediyor. Ekim'den bu yana Anthropic tarafı değişti. Claude Opus 5.6, 21 Aralık'ta aynı fiyatla önerilen Opus olarak Opus 5.5'in yerini aldı; Anthropic artık Opus 5.5'i, Opus 5.6'nın veri saklama gereksinimini karşılayamayan kuruluşlar için yedek model olarak gösteriyor. Açık ağırlıklı yayımlanan Moonshot modeli, Moonshot'ın kendi API'si üzerinden çağrılabildiği gibi kullanıcının kendi altyapısında da çalıştırılabiliyor. Kalite bu karşılaştırmanın dışında."
+  }
+}

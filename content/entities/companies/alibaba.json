@@ -1,0 +1,16 @@
+{
+  "id": "alibaba",
+  "slug": "alibaba",
+  "name": "Alibaba Cloud",
+  "aliases": ["Alibaba"],
+  "tagline": {
+    "en": "Alibaba's cloud business and the home of the Qwen (Tongyi Qianwen) models.",
+    "tr": "Alibaba'nın bulut bilişim kolu ve Qwen (Tongyi Qianwen) modellerinin evi."
+  },
+  "description": {
+    "en": "Alibaba Cloud offers the Qwen models, also called Tongyi Qianwen, through its Model Studio platform, alongside image, video and speech models and third-party models such as DeepSeek and Kimi. Its current text line-up is Qwen4-Max, Qwen3.7-Plus and Qwen3.8-Flash, each with a 1M-token context window and image and video understanding. Prices differ by deployment region; Model Ledger records the international (Singapore) list prices. Model Ledger is independent and not affiliated with Alibaba Cloud.",
+    "tr": "Alibaba Cloud, Tongyi Qianwen olarak da bilinen Qwen modellerini Model Studio platformunda; görsel, video ve ses modelleri ile DeepSeek ve Kimi gibi başka şirketlerin modelleriyle birlikte sunuyor. Güncel metin modelleri Qwen4-Max, Qwen3.7-Plus ve Qwen3.8-Flash; hepsinin bağlam penceresi 1 milyon token ve hepsi görsel ile video anlayabiliyor. Fiyatlar dağıtım bölgesine göre değişiyor; Model Ledger uluslararası (Singapur) liste fiyatlarını kaydediyor. Model Ledger bağımsızdır ve Alibaba Cloud ile bağlantılı değildir."
+  },
+  "website": "https://www.alibabacloud.com",
+  "officialDomains": ["alibabacloud.com", "qwen.ai", "qwenlm.github.io"]
+}

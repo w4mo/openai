@@ -1,0 +1,36 @@
+{
+  "id": "gemini-4-carbon",
+  "slug": "gemini-4-carbon",
+  "name": "Gemini 4 Carbon",
+  "aliases": ["Gemini Carbon", "gemini-4-carbon"],
+  "companyId": "google",
+  "status": "current",
+  "releaseDate": "2026-11-10",
+  "contextWindowTokens": 1048576,
+  "modalities": ["text", "image", "audio", "video"],
+  "pricing": {
+    "inputPerMTok": 4,
+    "outputPerMTok": 20,
+    "currency": "USD",
+    "asOf": "2026-12-22",
+    "sourceUrl": "https://aistudio.google.com/docs/pricing"
+  },
+  "priceHistory": [
+    {
+      "date": "2026-11-10",
+      "inputPerMTok": 2,
+      "outputPerMTok": 10,
+      "sourceUrl": "https://aistudio.google.com/docs/changelog"
+    },
+    {
+      "date": "2026-12-01",
+      "inputPerMTok": 4,
+      "outputPerMTok": 20,
+      "sourceUrl": "https://aistudio.google.com/docs/changelog"
+    }
+  ],
+  "summary": {
+    "en": "Google's most capable Gemini reasoning model, built for complex software engineering, scientific problem solving and multi-step agents. Released on November 10, 2026 at an introductory $2 / $10 per million input / output tokens, it moved to $4 / $20 on December 1, 2026 and replaced Gemini 4 Argon on December 15. Accepts text, image, audio, video and documents and returns text. The pricing page lists one rate with no prompt-size tiers.",
+    "tr": "Google'ın karmaşık yazılım mühendisliği, bilimsel problem çözme ve çok adımlı ajanlar için geliştirdiği en yetenekli Gemini akıl yürütme modeli. 10 Kasım 2026'da milyon girdi / çıktı tokenı başına 2 $ / 10 $ tanıtım fiyatıyla çıktı, 1 Aralık 2026'da 4 $ / 20 $'a geçti ve 15 Aralık'ta Gemini 4 Argon'un yerini aldı. Metin, görsel, ses, video ve belge alır, metin üretir. Fiyat sayfasında istem boyutuna göre kademe olmayan tek bir fiyat listelenir."
+  }
+}

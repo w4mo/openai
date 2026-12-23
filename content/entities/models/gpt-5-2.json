@@ -1,0 +1,27 @@
+{
+  "id": "gpt-5-2",
+  "slug": "gpt-5-2",
+  "name": "GPT-5.2",
+  "aliases": [
+    "gpt-5.2"
+  ],
+  "companyId": "openai",
+  "status": "current",
+  "releaseDate": "2025-12-11",
+  "contextWindowTokens": 400000,
+  "modalities": [
+    "text",
+    "image"
+  ],
+  "pricing": {
+    "inputPerMTok": 1.75,
+    "outputPerMTok": 14,
+    "currency": "USD",
+    "asOf": "2026-12-22",
+    "sourceUrl": "https://developers.openai.com/api/docs/models/gpt-5.2"
+  },
+  "summary": {
+    "en": "OpenAI's flagship from 11 December 2025, priced 40% above GPT-5.1 at $1.75 per million input and $14 per million output tokens. It added the xhigh reasoning effort level, and OpenAI reported 70.9% wins or ties on GDPval and 80.0% on SWE-bench Verified. It is still available in the API with no shutdown date, but OpenAI now calls it a previous flagship and recommends GPT-6.3 Astra for new projects.",
+    "tr": "OpenAI'ın 11 Aralık 2025'te çıkan amiral gemisi; GPT-5.1'den yüzde 40 pahalı, milyon token başına 1,75 dolar girdi ve 14 dolar çıktı. xhigh akıl yürütme seviyesini ekledi; OpenAI GDPval'da yüzde 70,9 kazanma ya da beraberlik, SWE-bench Verified'da yüzde 80,0 bildirdi. API'de hâlâ kullanılabiliyor ve kapanış tarihi yok, ancak OpenAI onu önceki amiral gemisi sayıyor ve yeni projeler için GPT-6.3 Astra'yı öneriyor."
+  }
+}

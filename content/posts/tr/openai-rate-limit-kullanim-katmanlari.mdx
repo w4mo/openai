@@ -1,0 +1,119 @@
+---
+title: "OpenAI rate limit ve kullanım katmanları nedir"
+description: "Aralık 2026'da OpenAI rate limitleri: Free, Build, Launch ve Grow katmanları, modele göre dakikalık istek ve token sınırı, 429 hata kodları ve eski Tier 1-5."
+lang: tr
+translationKey: openai-rate-limits
+type: explainer
+publishedAt: 2026-12-23
+updatedAt: 2026-12-23
+companies:
+  - openai
+models:
+  - gpt-6-3-astra
+  - gpt-6-2-sol
+  - gpt-6-1-terra
+  - gpt-6-luna
+topics:
+  - products
+  - api-pricing
+summary:
+  - "OpenAI API kullanımını organizasyon ve proje başına dakikalık veya günlük istek ve token sayısıyla, bazı modellerde görsel ve ses dakikasıyla sınırlıyor; önce hangi sınıra ulaşılırsa o geçerli."
+  - "6 Ekim 2026'dan beri üç ücretli kullanım katmanı var: toplam 5 $, 100 $ ve 500 $ kredi alımıyla ulaşılan Build, Launch ve Grow; bunlar Tier 1-5'in yerini aldı."
+  - "OpenAI, Build katmanında Astra, Sol ve Terra modelleri için dakikada 5.000 istek ve 1.000.000 token, Grow'da 15.000 istek ve 40.000.000 token listeliyor."
+  - "429 hatası rate limit, fazla hızlı trafik artışı, harcama sınırı veya biten kredi bakiyesi anlamına gelebilir; hangisi olduğunu hata kodu gösteriyor."
+sources:
+  - title: "Rate limits"
+    url: "https://developers.openai.com/api/docs/guides/rate-limits"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+  - title: "Updates"
+    url: "https://developers.openai.com/api/docs/changelog"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+  - title: "Troubleshooting API usage and spend limits"
+    url: "https://help.openai.com/en/articles/6614457-troubleshooting-api-usage-and-spend-limits"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+  - title: "Rate limits (archived 6 February 2026)"
+    url: "https://web.archive.org/web/20260206082407/https://platform.openai.com/docs/guides/rate-limits"
+    publisher: "Internet Archive"
+    retrievedAt: 2026-12-23
+  - title: "Rate limits (archived 1 October 2026)"
+    url: "https://web.archive.org/web/20261001232729/https://developers.openai.com/api/docs/guides/rate-limits"
+    publisher: "Internet Archive"
+    retrievedAt: 2026-12-23
+  - title: "Setting up and managing prepaid API billing"
+    url: "https://help.openai.com/en/articles/8264644-how-can-i-set-up-prepaid-billing"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+draft: false
+---
+
+OpenAI'ın rate limitleri bir organizasyonun belirli bir sürede API'yi ne kadar kullanabileceğini sınırlıyor; kullanım katmanları ise bu sınırların ne kadar yüksek olacağını belirliyor. 6 Ekim 2026'dan beri dört katman var: Free ve ardından Build, Launch ve Grow adlı üç ücretli katman. Organizasyon bu katmanlara toplam 5 $, 100 $ ve 500 $ kredi alımından sonra otomatik olarak geçiyor. Bu yazı OpenAI'ın rate limit kılavuzunun 23 Aralık 2026'da listelediği sınırları, eski Tier 1-5 sisteminden bu yana neyin değiştiğini ve her 429 hatasının ne anlama geldiğini anlatıyor.
+
+Hesap açma ve ilk kredileri alma adımları için [OpenAI API key nasıl alınır](/tr/blog/openai-api-key-nasil-alinir/) rehberimize, şirket ve modelleri için [OpenAI genel bakış sayfamıza](/tr/openai/) bakabilirsiniz.
+
+## OpenAI rate limitleri nasıl ölçüyor
+
+OpenAI'ın kılavuzu altı ölçü sayıyor: dakikadaki istek (RPM), gündeki istek (RPD), dakikadaki token (TPM), gündeki token (TPD), dakikadaki görsel (IPM) ve bazı akışlı ses modellerinde dakikadaki ses dakikası. Bir istek önce hangi sınıra ulaşırsa o sınırda durduruluyor. OpenAI'ın kendi örneği: 100'er tokenlık 20 istek, 150.000'lik TPM sınırının çok küçük bir kısmını kullansa da 20'lik RPM sınırını dolduruyor.
+
+Sınırlar organizasyonlara ve projelere uygulanıyor ve modele göre değişiyor. Bazı model aileleri tek bir sınırı paylaşıyor; ortak sınır grubundaki herhangi bir modele yapılan çağrılar aynı toplamdan düşülüyor. GPT-5.5 gibi modellerde uzun bağlamlı isteklerin ayrı bir sınırı var. Batch API işleri ile iki veya sekiz saatlik pencereli arka plan istekleri, girdi tokenları için ayrı bir kuyruk sınırına sayılıyor ve bu tokenlar batch işi tamamlanınca sınırdan düşüyor. Bu modların fiyat tarafı [Batch API indirimleri](/tr/blog/batch-api-indirimi-onbellek-fiyatlari/) yazımızda.
+
+## Bugünkü kullanım katmanları
+
+| Katman | Koşul | Aylık kullanım sınırı |
+| --- | --- | --- |
+| Free | Kullanıcı izin verilen bir coğrafyada olmalı | 100 $ |
+| Build | Toplam 5 $ kredi alımı | 500 $ |
+| Launch | Toplam 100 $ kredi alımı | 5.000 $ |
+| Grow | Toplam 500 $ kredi alımı | 200.000 $ |
+
+Aylık kullanım sınırını OpenAI belirliyor. Bu, organizasyonun kendisi için ayarlayabildiği harcama sınırlarından ayrı. OpenAI'ın yardım merkezi, bir organizasyonun kullanım geçmişi ve diğer hesap etkenlerine göre 500 $ alıma ulaşmadan da Grow'a geçirilebileceğini ekliyor.
+
+## Katman ve modele göre rate limitler
+
+OpenAI'ın kılavuzu güncel GPT-6 modellerini her katmanda iki satırda topluyor: [GPT-6.3 Astra](/tr/models/gpt-6-3-astra/), [GPT-6.2 Sol](/tr/models/gpt-6-2-sol/) ve [GPT-6.1 Terra](/tr/models/gpt-6-1-terra/) aynı rakamları paylaşıyor, [GPT-6 Luna](/tr/models/gpt-6-luna/) ise ayrı.
+
+| Katman | Modeller | Dakikada istek | Dakikada token |
+| --- | --- | --- | --- |
+| Build | Astra, Sol, Terra | 5.000 | 1.000.000 |
+| Build | Luna | 5.000 | 2.000.000 |
+| Launch | Astra, Sol, Terra | 10.000 | 4.000.000 |
+| Launch | Luna | 10.000 | 10.000.000 |
+| Grow | Astra, Sol, Terra | 15.000 | 40.000.000 |
+| Grow | Luna | 30.000 | 180.000.000 |
+
+Bunlar Standard sınırlar; OpenAI Ultrafast için sınırların farklı olduğunu söylüyor. Kılavuz Free katmanı için satır yayımlamıyor. Organizasyonunuzun gerçek sınırları Settings, Organization, Limits altında görünüyor ve OpenAI, bir modelin rate limit satırının o modele erişimi doğrulamadığını belirtiyor.
+
+## Beş katmandan üç katmana
+
+OpenAI'ın 6 Ekim 2026 tarihli değişiklik günlüğü kaydı, API kullanım katmanlarının beşten üçe, Build, Launch ve Grow'a indirildiğini söylüyor. Arşivlenmiş kılavuz önceki durumu gösteriyor.
+
+| Eski katman (Şubat 2026) | O zamanki koşul | O zamanki aylık sınır | Yeni katman |
+| --- | --- | --- | --- |
+| Tier 1 | 5 $ ödeme | 100 $ | Build |
+| Tier 2 | 50 $ ödeme ve ilk başarılı ödemeden bu yana 7+ gün | 500 $ | Build |
+| Tier 3 | 100 $ ödeme ve ilk başarılı ödemeden bu yana 7+ gün | 1.000 $ | Launch |
+| Tier 4 | 250 $ ödeme ve ilk başarılı ödemeden bu yana 14+ gün | 5.000 $ | Launch |
+| Tier 5 | 1.000 $ ödeme ve ilk başarılı ödemeden bu yana 30+ gün | 200.000 $ | Grow |
+
+Son sütundaki eşleştirme OpenAI'ın yardım merkezinden; yardım merkezi mevcut ücretli organizasyonların otomatik olarak taşındığını ve API fiyatları ile özel rate limitlerin değişmediğini söylüyor. 1 Ekim 2026 tarihli arşiv kopyasında bekleme süreleri beş katmanın yanında artık görünmüyordu. Tablolarda görülen iki pratik etki var: 5 $'lık alım artık 100 $ yerine 500 $'lık aylık sınır açıyor ve Grow 1.000 $ yerine 500 $ alımla başlıyor.
+
+## Sınıra ulaşınca: 429 ve 503 hataları
+
+Birbirinden farklı birkaç sorun HTTP 429 döndürüyor, bu yüzden OpenAI geliştiricilere hata koduna bakmalarını söylüyor:
+
+| Hata kodu | Durum | Anlamı |
+| --- | --- | --- |
+| `rate_limit_exceeded` | 429 | İstek veya token rate limitine ulaşıldı |
+| `slow_down` | 429 | Trafik RPM ve TPM içinde olsa bile çok hızlı arttı |
+| `credit_balance_exhausted` | 429 | Organizasyonun ön ödemeli kredisi kalmadı |
+| `organization_usage_limit_exceeded` | 429 | OpenAI'ın belirlediği aylık kullanım sınırına ulaşıldı |
+| `project_spend_limit_exceeded` | 429 | Projenin kendi kesin harcama sınırına ulaşıldı |
+| `server_is_overloaded` | 503 | Model geçici olarak aşırı yüklü |
+
+`slow_down` kodu bir artış hızı sınırı. OpenAI'ın genel kuralına göre trafik dakikada 1 milyon girdi tokenına veya Live API'de 100 eşzamanlı oturuma ulaştığında, her 15 dakikada yüzde 50'den fazla artmamalı. Yeniden denemek faturalama hatalarını çözmüyor; kredi eklemek veya harcama sınırını yükseltmek gerekiyor. OpenAI'ın resmi SDK'ları geçici hataları otomatik olarak yeniden deniyor: Python, TypeScript, Go, Java ve Ruby'de varsayılan iki, .NET'te üç kez.
+
+Yanıtlar ayrıca mevcut sınırdan ne kaldığını gösteren `x-ratelimit-remaining-requests` ve `x-ratelimit-remaining-tokens` gibi başlıklar taşıyor. Aylık sınırın ne hızla dolacağını belirleyen model bazında token fiyatları [fiyat tablomuzda](/tr/pricing/).
+
+Model Ledger bağımsızdır ve OpenAI ile bağlantılı değildir. Belirli bir organizasyonun sınırları yalnızca o organizasyonun kendi OpenAI panelinde görünür.

@@ -1,0 +1,30 @@
+{
+  "id": "claude-sonnet-4",
+  "slug": "claude-sonnet-4",
+  "name": "Claude Sonnet 4",
+  "companyId": "anthropic",
+  "status": "retired",
+  "replacedBy": {
+    "modelId": "claude-sonnet-5-5",
+    "sourceUrl": "https://platform.claude.com/docs/en/about-claude/model-deprecations#deprecation-history"
+  },
+  "releaseDate": "2025-05-22",
+  "retirementDate": "2026-06-15",
+  "contextWindowTokens": 200000,
+  "modalities": [
+    "text",
+    "image"
+  ],
+  "priceHistory": [
+    {
+      "date": "2025-05-22",
+      "inputPerMTok": 3,
+      "outputPerMTok": 15,
+      "sourceUrl": "https://www.anthropic.com/news/claude-4"
+    }
+  ],
+  "summary": {
+    "en": "Claude Sonnet 4 was released with Claude Opus 4 on May 22, 2025 at $3 / $15 per million input / output tokens and was also offered to free Claude users. Anthropic reported 72.7% on SWE-bench Verified. It had a 200K token context window, 64K output tokens and, from August 2025, a 1M token context window in beta. It was deprecated on April 14, 2026 and retired on the Claude API on June 15, 2026. Anthropic's deprecation page names Claude Sonnet 5.5 as the recommended replacement.",
+    "tr": "Claude Sonnet 4, 22 Mayıs 2025'te Claude Opus 4 ile birlikte milyon girdi / çıktı token başına 3 $ / 15 $ fiyatla çıktı ve ücretsiz Claude kullanıcılarına da sunuldu. Anthropic SWE-bench Verified'da yüzde 72,7 sonuç bildirdi. 200K token bağlam penceresi, 64K token çıktı sınırı ve Ağustos 2025'ten itibaren beta olarak 1M token bağlam desteği vardı. 14 Nisan 2026'da kullanımdan kaldırma süreci başladı ve 15 Haziran 2026'da Claude API'de emekliye ayrıldı. Anthropic'in kullanımdan kaldırma sayfasında önerilen yeni model: Claude Sonnet 5.5."
+  }
+}

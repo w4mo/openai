@@ -1,0 +1,69 @@
+---
+lang: en
+company: xai
+updatedAt: 2026-12-23
+description: "xAI, now SpaceX Super Intelligence, in brief: the Grok models from Grok-1 to Grok 4.7, Grok API prices per million tokens and the May 2026 model retirements."
+summary:
+  - "xAI makes the Grok models; it joined SpaceX in February 2026 and its sites now use the name SpaceX Super Intelligence (SpaceXSI)."
+  - "The current Grok API text models run from Grok 4.20 and Grok 4.3 at $1.25 / $2.50 to Grok 4.5, 4.6 and 4.7 at $2 / $6 per million input / output tokens."
+  - "On May 15, 2026 eight older API models, including grok-4-0709 and grok-3, were retired; six of them were redirected to Grok 4.3."
+  - "Model Ledger is independent and not affiliated with xAI, SpaceX or SpaceX Super Intelligence."
+sources:
+  - title: "Grok API: models and pricing"
+    url: "https://docs.grok.com/developers/models"
+    publisher: "SpaceX Super Intelligence"
+    retrievedAt: 2026-12-22
+  - title: "Grok API release notes"
+    url: "https://docs.grok.com/docs/release-notes"
+    publisher: "SpaceX Super Intelligence"
+    retrievedAt: 2026-12-22
+  - title: "Grok model retirement on May 15, 2026"
+    url: "https://docs.grok.com/developers/migration/may-15-retirement"
+    publisher: "SpaceX Super Intelligence"
+    retrievedAt: 2026-12-22
+  - title: "News"
+    url: "https://spacexsi.com/news"
+    publisher: "SpaceX Super Intelligence"
+    retrievedAt: 2026-12-22
+  - title: "Introducing Grok 4.7"
+    url: "https://spacexsi.com/news/grok-4-7"
+    publisher: "SpaceX Super Intelligence"
+    retrievedAt: 2026-12-22
+  - title: "Grok 4"
+    url: "https://spacexsi.com/news/grok-4"
+    publisher: "SpaceX Super Intelligence"
+    retrievedAt: 2026-12-22
+  - title: "Open Release of Grok-1"
+    url: "https://spacexsi.com/news/grok-os"
+    publisher: "SpaceX Super Intelligence"
+    retrievedAt: 2026-12-22
+draft: false
+---
+
+xAI is the company behind Grok, the chat assistant and the family of models that power it, which it also sells to developers through the Grok API. This overview covers the company's history, its current API models and prices and the retirements of 2026, using xAI's own news pages and API documentation as retrieved on December 22, 2026.
+
+## Who xAI is
+
+xAI announced Grok on November 3, 2023. On March 17, 2024 it published the weights of Grok-1, a 314-billion-parameter mixture-of-experts, under the Apache 2.0 licence. The Grok API opened as a public beta on November 4, 2024. On February 2, 2026 the company posted "xAI joins SpaceX", and its website, news pages and API documentation now carry the name SpaceX Super Intelligence (SpaceXSI). The old x.ai addresses redirect to spacexsi.com, and the API docs live at docs.grok.com. This site keeps the company under the xAI name because that is how most readers search for it.
+
+## Current Grok API models
+
+The models page lists seven text models. Prices are per million tokens for prompts under 200,000 tokens; a prompt of 200,000 tokens or more is billed at twice the rate for the whole request.
+
+| Model | Released | Context window | Input / output per 1M tokens |
+| --- | --- | --- | --- |
+| Grok 4.7 | Sep 21, 2026 | 500,000 | $2 / $6 |
+| Grok 4.6 | Aug 12, 2026 | 500,000 | $2 / $6 |
+| Grok 4.5 | Jul 16, 2026 | 500,000 | $2 / $6 |
+| Grok 4.3 | May 2026 | 1,000,000 | $1.25 / $2.50 |
+| Grok 4.20 | Mar 2026 | 1,000,000 | $1.25 / $2.50 |
+
+Grok 4.20 has reasoning, non-reasoning and multi-agent versions, which is why seven API names fit in five rows. All five accept text and images and return text. Batch requests get a 20% discount. Next to the text models, the API sells Grok Imagine image and video models, priced per image or per second, and Grok Voice models. For comparison with [OpenAI](/openai/) and others, see our [pricing table](/pricing/).
+
+## Earlier Grok models
+
+Grok-2 arrived in August 2024, Grok 3 as a beta on February 19, 2025 and Grok 4 on July 9, 2025 with a 256,000-token API context window. In 2025 xAI added Grok 4 Fast, Grok Code Fast 1 and Grok 4.1 Fast, the last with a 2M-token window at $0.20 / $0.50 per million tokens.
+
+## The May 2026 retirement
+
+Effective May 15, 2026, xAI retired eight API models: grok-4-1-fast-reasoning, grok-4-1-fast-non-reasoning, grok-4-fast-reasoning, grok-4-fast-non-reasoning, grok-4-0709, grok-code-fast-1, grok-3 and grok-imagine-image-pro. The old names still resolve. Requests to the retired text models are served by Grok 4.3 and, in the migration guide's words, "you will be billed at grok-4.3 pricing." The guide advises naming the replacement model explicitly so you control the reasoning effort. The [models index](/models/) lists each Grok model we track with its status. Our [Grok version history](/blog/grok-versions-history/) follows each release and retirement in order. We track eight Grok models: five current, one deprecated (Grok-1) and two retired. How xAI became part of SpaceX is set out in the [xAI and SpaceX merger timeline](/blog/xai-spacex-merger-timeline/), and the consumer plans in [Grok plans and SuperGrok price](/blog/grok-plans-supergrok-price/).

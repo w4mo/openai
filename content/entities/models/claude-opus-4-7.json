@@ -1,0 +1,24 @@
+{
+  "id": "claude-opus-4-7",
+  "slug": "claude-opus-4-7",
+  "name": "Claude Opus 4.7",
+  "companyId": "anthropic",
+  "status": "current",
+  "releaseDate": "2026-04-16",
+  "contextWindowTokens": 1000000,
+  "modalities": [
+    "text",
+    "image"
+  ],
+  "pricing": {
+    "inputPerMTok": 5,
+    "outputPerMTok": 25,
+    "currency": "USD",
+    "asOf": "2026-12-22",
+    "sourceUrl": "https://platform.claude.com/docs/en/about-claude/pricing"
+  },
+  "summary": {
+    "en": "Claude Opus 4.7 launched on April 16, 2026 at the same $5 / $25 per million input / output tokens as Claude Opus 4.6. It introduced a new tokenizer that produces roughly 30% more tokens for the same text, higher-resolution image input up to 2,576 pixels on the long edge, the xhigh effort level and API breaking changes such as rejecting non-default sampling parameters. It has a 1M token context window and is still active; Claude Opus 4.8 succeeded it.",
+    "tr": "Claude Opus 4.7, 16 Nisan 2026'da Claude Opus 4.6 ile aynı fiyatla, milyon girdi / çıktı token başına 5 $ / 25 $ olarak çıktı. Aynı metin için yaklaşık yüzde 30 daha fazla token üreten yeni bir tokenizer, uzun kenarda 2.576 piksele kadar yüksek çözünürlüklü görsel girdisi, xhigh effort seviyesi ve varsayılan dışı örnekleme parametrelerini reddetmek gibi API değişiklikleri getirdi. 1M token bağlam penceresi var ve hâlâ etkin; yerini Claude Opus 4.8 aldı."
+  }
+}

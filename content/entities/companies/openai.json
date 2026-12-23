@@ -1,0 +1,16 @@
+{
+  "id": "openai",
+  "slug": "openai",
+  "name": "OpenAI",
+  "tagline": {
+    "en": "AI research and deployment company behind the GPT models and ChatGPT.",
+    "tr": "GPT modellerinin ve ChatGPT'nin arkasındaki yapay zekâ araştırma ve dağıtım şirketi."
+  },
+  "description": {
+    "en": "OpenAI describes itself as an AI research and deployment company whose mission is to ensure that artificial general intelligence benefits all of humanity. It offers its GPT model family to developers through the OpenAI API, with prices published per million tokens. Model Ledger is independent and not affiliated with OpenAI.",
+    "tr": "OpenAI kendini, misyonu yapay genel zekânın tüm insanlığa fayda sağlamasını güvence altına almak olan bir yapay zekâ araştırma ve dağıtım şirketi olarak tanımlıyor. GPT model ailesini geliştiricilere OpenAI API üzerinden sunuyor ve fiyatları milyon token başına yayımlıyor. Model Ledger bağımsızdır ve OpenAI ile bağlantılı değildir."
+  },
+  "website": "https://openai.com",
+  "foundedYear": 2015,
+  "officialDomains": ["openai.com", "chatgpt.com"]
+}

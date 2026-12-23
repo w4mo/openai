@@ -1,0 +1,30 @@
+{
+  "id": "claude-opus-4-1",
+  "slug": "claude-opus-4-1",
+  "name": "Claude Opus 4.1",
+  "companyId": "anthropic",
+  "status": "retired",
+  "replacedBy": {
+    "modelId": "claude-opus-4-8",
+    "sourceUrl": "https://platform.claude.com/docs/en/about-claude/model-deprecations#deprecation-history"
+  },
+  "releaseDate": "2025-08-05",
+  "retirementDate": "2026-08-05",
+  "contextWindowTokens": 200000,
+  "modalities": [
+    "text",
+    "image"
+  ],
+  "priceHistory": [
+    {
+      "date": "2025-08-05",
+      "inputPerMTok": 15,
+      "outputPerMTok": 75,
+      "sourceUrl": "https://www.anthropic.com/news/claude-opus-4-1"
+    }
+  ],
+  "summary": {
+    "en": "Claude Opus 4.1 was an incremental update to Claude Opus 4, released on August 5, 2025 at the same $15 / $75 per million input / output tokens, and Anthropic reported 74.5% on SWE-bench Verified for it. It had a 200K token context window and 32K output tokens. Anthropic deprecated it on June 5, 2026 and retired it on the Claude API on August 5, 2026, pointing users to Claude Opus 4.8; it stays on some partner clouds.",
+    "tr": "Claude Opus 4.1, Claude Opus 4'ün kademeli bir güncellemesiydi; 5 Ağustos 2025'te aynı fiyatla, milyon girdi / çıktı token başına 15 $ / 75 $ olarak çıktı ve Anthropic SWE-bench Verified'da yüzde 74,5 sonuç bildirdi. 200K token bağlam penceresi ve 32K token çıktı sınırı vardı. Anthropic 5 Haziran 2026'da kullanımdan kaldırma duyurusu yaptı ve modeli 5 Ağustos 2026'da Claude API'de emekliye ayırdı; yerine Claude Opus 4.8 önerildi. Bazı iş ortağı bulutlarında hâlâ bulunuyor."
+  }
+}

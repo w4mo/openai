@@ -1,0 +1,21 @@
+{
+  "id": "gpt-6-3-astra",
+  "slug": "gpt-6-3-astra",
+  "name": "GPT-6.3 Astra",
+  "companyId": "openai",
+  "status": "current",
+  "releaseDate": "2026-12-11",
+  "contextWindowTokens": 1050000,
+  "modalities": ["text", "image", "audio"],
+  "pricing": {
+    "inputPerMTok": 8,
+    "outputPerMTok": 40,
+    "currency": "USD",
+    "asOf": "2026-12-22",
+    "sourceUrl": "https://developers.openai.com/api/docs/pricing"
+  },
+  "summary": {
+    "en": "OpenAI's flagship API model, described by OpenAI as its model for the hardest projects. Released on December 11, 2026, it accepts text, image and audio input, returns text and has a 1,050,000-token context window. It costs $8 per million input tokens and $40 per million output tokens; prices above 272,000 input tokens are higher.",
+    "tr": "OpenAI'ın en zor işler için tanımladığı amiral gemisi API modeli. 11 Aralık 2026'da çıktı; metin, görsel ve ses girdisi alır, metin üretir, bağlam penceresi 1.050.000 token. Fiyatı milyon girdi tokeni için 8 dolar, milyon çıktı tokeni için 40 dolar; 272.000 girdi tokenını aşan isteklerde fiyatlar daha yüksektir."
+  }
+}

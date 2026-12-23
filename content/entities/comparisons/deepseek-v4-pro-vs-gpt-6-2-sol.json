@@ -1,0 +1,12 @@
+{
+  "id": "deepseek-v4-pro-vs-gpt-6-2-sol",
+  "kind": "models",
+  "items": [
+    "gpt-6-2-sol",
+    "deepseek-v4-pro"
+  ],
+  "intro": {
+    "en": "DeepSeek-V4-Pro is DeepSeek's largest API model, a mixture-of-experts model with 1.6 trillion parameters (49 billion active) and published weights; GPT-6.2 Sol is OpenAI's general-purpose tier. DeepSeek prices by time of day: $1.32 input and $3.96 output per million tokens in peak hours and half that off-peak, against a flat $2 / $10 for Sol below 272,000 input tokens (both December 22, 2026). V4-Pro's price has moved several times. It launched in preview on April 24, 2026 at $1.74 / $3.48, dropped to $0.435 / $0.87 from April 25 and went to the current peak rate on August 16. Sol, released on November 17, 2026, still has its launch price. Context is about a million tokens on both, 1,000,000 for V4-Pro and 1,050,000 for Sol. V4-Pro reads text only, while Sol also takes images. Because V4-Pro's weights are public, it can also be run outside DeepSeek's API, which changes the cost picture in ways a list price cannot show. This comparison covers prices and specifications and does not judge quality or cite benchmarks.",
+    "tr": "DeepSeek-V4-Pro, DeepSeek'in en büyük API modeli: 1,6 trilyon parametreli (49 milyarı etkin), ağırlıkları yayımlanmış bir uzmanlar karışımı modeli. GPT-6.2 Sol ise OpenAI'ın genel amaçlı katmanı. DeepSeek saate göre fiyatlandırıyor: yoğun saatlerde milyon girdi tokenı başına 1,32 $, milyon çıktı tokenı başına 3,96 $, diğer saatlerde bunun yarısı. Sol'de ise 272.000 girdi tokenının altında sabit 2 $ / 10 $ (ikisi de 22 Aralık 2026). V4-Pro'nun fiyatı birkaç kez değişti: 24 Nisan 2026'da önizlemede 1,74 $ / 3,48 $ ile başladı, 25 Nisan'dan itibaren 0,435 $ / 0,87 $'a indi ve 16 Ağustos'ta bugünkü yoğun saat fiyatına geçti. 17 Kasım 2026'da çıkan Sol ise hâlâ çıkış fiyatında. İkisinin de bağlamı yaklaşık 1 milyon token: V4-Pro'da 1.000.000, Sol'de 1.050.000. V4-Pro yalnızca metin okuyor, Sol görsel de alıyor. V4-Pro'nun ağırlıkları açık olduğundan DeepSeek API'si dışında da çalıştırılabiliyor; bu da maliyeti liste fiyatının gösteremeyeceği biçimde etkiliyor. Bu karşılaştırma fiyat ve özellikleri kapsıyor, kaliteyi değerlendirmiyor ve benchmark aktarmıyor."
+  }
+}

@@ -1,0 +1,142 @@
+---
+title: "What is Claude Code? Billing, plans and release history"
+description: "Claude Code is Anthropic's agentic coding tool for the terminal, IDE, desktop and web: how it is billed on Claude plans or per token, and its release history."
+lang: en
+translationKey: claude-code
+type: explainer
+publishedAt: 2026-12-23
+updatedAt: 2026-12-23
+companies:
+  - anthropic
+models:
+  - claude-opus-5-6
+  - claude-sonnet-5-6
+  - claude-haiku-5-5
+  - claude-opus-5-5
+  - claude-3-7-sonnet
+topics:
+  - products
+summary:
+  - "Claude Code is Anthropic's agentic coding tool: it reads a codebase, edits files and runs commands from the terminal, IDE extensions, a desktop app and the browser."
+  - "It is included in every paid Claude plan, from Pro at $20 a month, and shares the plan's usage limits; through the Console or a cloud provider it is billed per token."
+  - "Anthropic's docs put the average enterprise cost at about $13 per developer per active day and $150 to $250 per developer per month."
+  - "Claude Code launched as a research preview on 24 February 2025, became generally available on 22 May 2025, and its cloud sessions left preview on 23 September 2026."
+sources:
+  - title: "Claude Code overview"
+    url: "https://code.claude.com/docs/en/overview"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-23
+  - title: "Manage costs effectively"
+    url: "https://code.claude.com/docs/en/costs"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-23
+  - title: "Authentication"
+    url: "https://code.claude.com/docs/en/authentication"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-23
+  - title: "Model configuration"
+    url: "https://code.claude.com/docs/en/model-config"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-23
+  - title: "Plans & pricing"
+    url: "https://claude.com/pricing"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-23
+  - title: "Pricing"
+    url: "https://platform.claude.com/docs/en/about-claude/pricing"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-23
+  - title: "Claude 3.7 Sonnet and Claude Code"
+    url: "https://www.anthropic.com/news/claude-3-7-sonnet"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-23
+  - title: "Introducing Claude 4"
+    url: "https://www.anthropic.com/news/claude-4"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-23
+  - title: "Claude Code and new admin controls for business plans"
+    url: "https://www.anthropic.com/news/claude-code-on-team-and-enterprise"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-23
+  - title: "Enabling Claude Code to work more autonomously"
+    url: "https://www.anthropic.com/news/enabling-claude-code-to-work-more-autonomously"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-23
+  - title: "Claude Code on the web"
+    url: "https://claude.com/blog/claude-code-on-the-web"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-23
+  - title: "Claude Code cloud sessions are now generally available"
+    url: "https://claude.com/changelog/claude-code-cloud-sessions-generally-available"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-23
+  - title: "The experimental advisor in Claude Code turns off in January"
+    url: "https://claude.com/changelog/claude-code-advisor-turns-off-by-default"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-23
+draft: false
+---
+
+Claude Code is Anthropic's agentic coding tool. Its documentation describes it as a tool that "reads your codebase, edits files, runs commands, and integrates with your development tools", and it runs in the terminal, in IDE extensions, in a desktop app and in the browser. It is included in every paid Claude plan, starting with Pro at $20 a month, and can also be billed per token through an Anthropic Console account or a cloud provider. Anthropic released it as a research preview on 24 February 2025 and made it generally available on 22 May 2025.
+
+This explainer covers what the tool does, the ways to pay for it, what it costs, and its release history, using Anthropic's documentation, pricing page and announcements read on 23 December 2026. For the company itself, see our [Anthropic overview](/anthropic/).
+
+## What Claude Code does
+
+Claude Code works on a project as an agent rather than suggesting single lines. Anthropic's docs list tasks such as writing and running tests, fixing lint errors, resolving merge conflicts, building features across several files, and creating commits, branches and pull requests. It reads a `CLAUDE.md` file of project instructions at the start of every session, connects to outside tools through the Model Context Protocol (MCP), and can run shell commands through hooks before or after its own actions. It can also start subagents that work on parts of a task in parallel.
+
+The docs list these surfaces, all connected to the same engine:
+
+- a command-line tool, installed with a one-line script on macOS, Linux and Windows, or through Homebrew and WinGet;
+- an extension for VS Code and Cursor, and a plugin for JetBrains IDEs;
+- the Claude desktop app, where a Code tab runs it;
+- cloud sessions in the browser at claude.ai/code and in the Claude mobile app.
+
+The Claude Agent SDK, called the Claude Code SDK until September 2025, gives developers the same tools to build their own agents.
+
+## How Claude Code is billed
+
+There are four ways in, and each bills differently. Anthropic's docs say most surfaces "require a Claude subscription or Anthropic Console account", while the terminal tool and the VS Code and JetBrains extensions also support third-party providers.
+
+| Way in | How usage is paid for | Default model on 23 December 2026 |
+| --- | --- | --- |
+| Pro, Max or Ultra plan | Flat monthly fee; Claude Code shares the plan's usage limits, with optional usage credits at API rates | Claude Opus 5.6 |
+| Team or Enterprise plan | Per seat: Team standard seat $20 and premium seat (5x the usage) $100 a month billed annually ($25 / $125 monthly), and the pricing page lists Claude Code for both; Enterprise adds usage billed at API rates | Opus 5.6 on Team, Opus 5.5 on Enterprise |
+| Claude Console (API) | Per token, charged to the API organisation | Claude Opus 5.6 |
+| Amazon Bedrock, Google Cloud's Agent Platform, Microsoft Foundry | Per token, charged to the cloud account | Opus 5.6 on Agent Platform and on Bedrock (an earlier Opus in some regions), Sonnet 5.6 on Foundry |
+
+On a subscription, the pricing page's FAQ says Claude Code "is included in all paid plans" and "shares the same usage limits as the rest of your plan", so terminal work and chats draw from one pool. The Free plan does not include it. The plan prices are $20 a month for Pro ($17 a month on annual billing), $100 for Max and $200 for Ultra; our [comparison of Claude plans](/blog/claude-pro-vs-max-plans-compared/) sets out what each includes. The same FAQ adds that for heavy coding sessions a user can "switch to pay-as-you-go API credits through a Console account".
+
+On the Console, usage is billed per token to the organisation, and Claude Code creates its own "Claude Code" workspace whose traffic counts toward the organisation's API rate limits. On the cloud providers, Claude Code is billed per token to the cloud account, and Anthropic's analytics dashboards do not cover that usage.
+
+## What it costs per token
+
+Through the API, Claude Code pays the same rates as any other request. On Anthropic's pricing page, [Claude Opus 5.6](/models/claude-opus-5-6/) costs $4 per million input tokens and $20 per million output tokens, [Claude Sonnet 5.6](/models/claude-sonnet-5-6/) costs $2 and $10, and [Claude Haiku 5.5](/models/claude-haiku-5-5/) costs $0.10 and $0.50 for prompts up to 100,000 tokens. The docs note that extended thinking is on by default and that thinking tokens are billed as output tokens.
+
+A worked example: a task that sends 200,000 input tokens and receives 20,000 output tokens on Opus 5.6 costs
+
+200,000 / 1,000,000 × $4 + 20,000 / 1,000,000 × $20 = $0.80 + $0.40 = $1.20
+
+before any prompt-caching discount. Claude Code caches repeated content automatically, and cache reads on Opus 5.6 cost $0.20 per million tokens, so the repeated part of a long conversation is billed at that lower rate.
+
+Anthropic gives its own averages: across enterprise deployments, it says, the average cost is around $13 per developer per active day and $150 to $250 per developer per month, and costs stay below $30 per active day for 90% of users. It recommends starting with a small pilot group to set a baseline. Our [AI model pricing table](/pricing/) lists the per-token rates of every current model, and our guide on [how to read AI API pricing](/blog/how-to-read-ai-api-pricing/) explains cached input.
+
+## Release history
+
+| Date | Milestone |
+| --- | --- |
+| 24 February 2025 | Released with [Claude 3.7 Sonnet](/models/claude-3-7-sonnet/) as "a limited research preview", a command-line tool for agentic coding |
+| 22 May 2025 | Generally available alongside Claude 4; beta extensions for VS Code and JetBrains, GitHub Actions background tasks, the Claude Code SDK, and Claude Code on GitHub in beta |
+| 20 August 2025 | Team and Enterprise customers can buy premium seats that include Claude Code |
+| 29 September 2025 | Native VS Code extension in beta, version 2.0 of the terminal interface, checkpoints with a /rewind command; the SDK renamed the Claude Agent SDK |
+| 20 October 2025 | Claude Code on the web launched as a research preview for Pro and Max users, with an early preview in the iOS app |
+| 23 September 2026 | Cloud sessions, formerly Claude Code on the web, generally available; one-time credits of $100 for Pro and $250 for Max subscribers |
+| 21 December 2026 | Anthropic announces that the experimental advisor feature turns off on 5 January 2027 when Claude Code runs through Anthropic's own API and apps |
+
+The cloud-session credits had to be claimed by 7 October 2026 and expired on 4 November 2026, according to the changelog entry. The table lists milestones that Anthropic dated on its own pages; smaller releases appear only as version numbers in the documentation and are left out.
+
+## Which models it runs
+
+Claude Code is not tied to one model. Its `opus`, `sonnet` and `haiku` aliases resolve on the Anthropic API to Opus 5.6, Sonnet 5.6 and Haiku 5.5, while Bedrock, Agent Platform and Foundry map `haiku` to Haiku 4.5. A `fable` alias selects Fable 5.2, and the docs state that no Fable model is the default on any plan or provider. The `/model` command switches between them during a session. How the tiers differ is explained in our guide to [Claude Opus, Sonnet, Haiku, Fable and Mythos](/blog/claude-opus-sonnet-haiku-fable-mythos-explained/), and the history of the models in our [list of Claude versions](/blog/claude-versions-model-history/).
+
+Model Ledger is independent and not affiliated with Anthropic. Accounts, plans and billing for Claude Code are handled on Anthropic's own sites.

@@ -1,0 +1,133 @@
+---
+title: "What is a context window? Input, output and the limit"
+description: "A context window is the token budget a model has for one request, prompt and answer together. How it differs from the output limit, with vendor examples."
+lang: en
+translationKey: what-is-a-context-window
+type: explainer
+publishedAt: 2026-12-22
+updatedAt: 2026-12-23
+companies:
+  - anthropic
+  - openai
+  - google
+  - deepseek
+  - xai
+models:
+  - gpt-6-3-astra
+  - gpt-4o
+  - gemini-4-carbon
+  - claude-opus-5-6
+  - claude-haiku-5-5
+  - claude-haiku-4-5
+  - deepseek-v4-pro
+  - grok-4-7
+topics:
+  - model-guides
+  - api-pricing
+  - concepts
+summary:
+  - "A context window is the maximum number of tokens a model can handle in one request, counting the prompt, any earlier conversation and the answer it writes."
+  - "The output limit is a separate, smaller cap on the answer alone: GPT-6.3 Astra has a 1,050,000-token window but writes at most 128,000 tokens."
+  - "In a chat, every earlier turn is sent again, so a conversation fills the window even when each message is short."
+  - "Long prompts can cost more per token: OpenAI and xAI switch to higher rates past a prompt-size threshold, while Anthropic charges the same rate across 1M on most models."
+sources:
+  - title: "Context windows"
+    url: "https://platform.claude.com/docs/en/build-with-claude/context-windows"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-22
+  - title: "GPT-6.3 Astra model page"
+    url: "https://developers.openai.com/api/docs/models/gpt-6.3-astra"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-22
+  - title: "OpenAI API pricing"
+    url: "https://developers.openai.com/api/docs/pricing"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-22
+  - title: "Introducing GPT-4.1 in the API"
+    url: "https://openai.com/index/gpt-4-1/"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-22
+  - title: "GPT-4o model page"
+    url: "https://developers.openai.com/api/docs/models/gpt-4o"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-22
+  - title: "Gemini 4 Carbon model page"
+    url: "https://aistudio.google.com/docs/models/gemini-4-carbon"
+    publisher: "Google"
+    retrievedAt: 2026-12-22
+  - title: "DeepSeek models and pricing"
+    url: "https://api-docs.deepseek.com/quick_start/pricing"
+    publisher: "DeepSeek"
+    retrievedAt: 2026-12-22
+  - title: "Grok 4.7 model page"
+    url: "https://docs.grok.com/developers/models/grok-4.7"
+    publisher: "SpaceX Super Intelligence"
+    retrievedAt: 2026-12-22
+  - title: "Claude Haiku 5.5 model page"
+    url: "https://platform.claude.com/docs/en/models/haiku-5-5/overview"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-22
+draft: false
+---
+
+A context window is the largest amount of text, measured in tokens, that a language model can take into account in a single request. It covers everything the model sees and writes in that request: the instructions, the conversation so far, any documents or images, and the answer it produces. Anthropic's documentation calls it the model's "working memory", separate from the much larger body of data the model was trained on.
+
+This explainer covers what counts toward the window, how it differs from the output limit, and what happens when a request does not fit. For the window of every current model we track, sorted by size, see our [context window comparison](/blog/llm-context-window-comparison/).
+
+## Tokens, not words
+
+Windows are measured in tokens, the units a model's tokenizer splits text into. A token is often a short word or part of a longer one, so the same text produces a different token count on different models. Images, PDF pages and audio are converted into tokens too. Anthropic notes, for example, that a single request to its current models can include up to 600 images or PDF pages, and that a request may hit a size limit before it reaches the token limit.
+
+Because the count depends on the tokenizer, comparing windows across labs is approximate. A 1-million-token window at one lab and a 1-million-token window at another do not hold exactly the same number of words.
+
+## What counts toward the window
+
+Anthropic's documentation lists what counts on its API: the system prompt, every message in the conversation including tool results, images and documents, the tool definitions, and the output the model generates, including its reasoning ("thinking") tokens. Other labs describe the same idea in their model specifications.
+
+In a chat, the model does not remember earlier turns on its own. Each new request sends the whole conversation again, so turn three carries the text of turns one and two. A long conversation therefore fills the window even if every single message is short. Chat apps handle this by dropping or summarising the oldest turns; Anthropic's documentation describes claude.ai managing the window on a "first in, first out" basis.
+
+Cached prompts still count. Prompt caching lowers the price of tokens that are sent again, but they still take up room in the window.
+
+## Context window vs output limit
+
+The output limit, often called max output tokens, caps how long the answer can be. It is a separate number from the context window and is usually much smaller. Because the answer also sits inside the window, the space for input is the window minus whatever is reserved for output.
+
+OpenAI's page for GPT-6.3 Astra spells this out: a 1,050,000-token context window, a maximum input of 922,000 tokens and a maximum output of 128,000 tokens. The two parts add up exactly: 922,000 + 128,000 = 1,050,000.
+
+| Model | Lab | Context window (tokens) | Max output (tokens) | How the vendor states it |
+| --- | --- | --- | --- | --- |
+| GPT-6.3 Astra | OpenAI | 1,050,000 | 128,000 | Separate maximum input of 922,000 |
+| Gemini 4 Carbon | Google | 1,048,576 | 65,536 by default | One "unified input and output token limit"; longer output with long decode |
+| Claude Opus 5.6 | Anthropic | 1,000,000 | 128,000 | Window holds the conversation plus the new output |
+| DeepSeek-V4-Pro | DeepSeek | 1,000,000 | 384,000 | Both figures listed on the pricing page |
+| Grok 4.7 | xAI | 500,000 | not listed on the page used | Higher rates from 200,000 prompt tokens |
+| Claude Haiku 4.5 | Anthropic | 200,000 | 64,000 | Older model with a smaller window |
+| GPT-4o | OpenAI | 128,000 | 16,384 | Deprecated; OpenAI's API shuts it down on 14 January 2027 |
+
+The output limit matters more than it seems. A model with a 1-million-token window can read a long contract in one request, but it cannot rewrite that whole contract in one answer if the result would exceed 128,000 tokens. DeepSeek's 384,000-token output limit is the largest among the models in this table.
+
+Reasoning models spend part of the output budget on thinking. Anthropic's documentation says thinking tokens are a subset of the `max_tokens` setting and are billed as output tokens, so a request that thinks at length leaves less room for the visible answer.
+
+## What happens when a request does not fit
+
+Anthropic documents its behaviour in detail. If the input alone is larger than the window, the API rejects the request with a "prompt is too long" error. On Claude 4.5 and newer models, a request whose input plus `max_tokens` exceeds the window is accepted, and generation stops when it reaches the limit, with the stop reason `model_context_window_exceeded`. Older models returned a validation error instead.
+
+The practical rule is the same at every lab: count tokens before you send a long request. Anthropic offers a token-counting endpoint for this, and its responses report what each request consumed in a `usage` field.
+
+## Long context and price
+
+A bigger window does not always mean a flat price. Several labs charge more once a prompt passes a threshold:
+
+- OpenAI: above 272,000 input tokens, the whole request moves to Long rates. For GPT-6.3 Astra that is $16 / $60 per million input / output tokens in long-context requests, against $8 / $40 at standard rates.
+- xAI: Grok 4.7 costs $2 / $6 per million tokens below 200,000 prompt tokens and $4 / $12 for long-context requests above that line.
+- Anthropic: long-context requests on its current models are billed at the standard rate, except on Claude Haiku 5.5, which costs $0.50 / $2.50 for prompts above 100,000 tokens.
+
+Our [pricing table](/pricing/) lists standard rates, and our guide on [how to read AI API pricing](/blog/how-to-read-ai-api-pricing/) works through long-context and cache adjustments with examples.
+
+## Bigger is not automatically better
+
+Anthropic's documentation warns that "more context isn't automatically better": as the token count grows, accuracy and recall can degrade, which it calls context rot. The labs' own answer is to manage the window rather than fill it, for example by summarising old turns (Anthropic calls this compaction) or clearing old tool results. How well a given model uses a long window is a quality question that this explainer does not measure.
+
+The window size of a model can also change over its life. OpenAI's GPT-4.1, released on 14 April 2025, raised the window of OpenAI's models to about 1 million tokens from the 128,000 of GPT-4o. The [OpenAI overview](/openai/) and each [model page](/models/) show the current figure.
+
+Which models offer a window of a million tokens or more is listed in [models with a 1M-token context window](/blog/1m-context-window-models/).

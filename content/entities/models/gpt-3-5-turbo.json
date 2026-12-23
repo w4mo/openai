@@ -1,0 +1,50 @@
+{
+  "id": "gpt-3-5-turbo",
+  "slug": "gpt-3-5-turbo",
+  "name": "GPT-3.5 Turbo",
+  "aliases": [
+    "gpt-3.5-turbo"
+  ],
+  "companyId": "openai",
+  "status": "retired",
+  "replacedBy": {
+    "modelId": "gpt-5-6-terra",
+    "sourceUrl": "https://developers.openai.com/api/docs/deprecations#past-deprecations"
+  },
+  "releaseDate": "2023-03-01",
+  "retirementDate": "2026-10-23",
+  "contextWindowTokens": 16385,
+  "modalities": [
+    "text"
+  ],
+  "priceHistory": [
+    {
+      "date": "2023-03-01",
+      "inputPerMTok": 2,
+      "outputPerMTok": 2,
+      "sourceUrl": "https://openai.com/index/introducing-chatgpt-and-whisper-apis/"
+    },
+    {
+      "date": "2023-06-13",
+      "inputPerMTok": 1.5,
+      "outputPerMTok": 2,
+      "sourceUrl": "https://openai.com/index/function-calling-and-other-api-updates/"
+    },
+    {
+      "date": "2023-11-06",
+      "inputPerMTok": 1,
+      "outputPerMTok": 2,
+      "sourceUrl": "https://openai.com/index/new-models-and-developer-products-announced-at-devday/"
+    },
+    {
+      "date": "2024-01-25",
+      "inputPerMTok": 0.5,
+      "outputPerMTok": 1.5,
+      "sourceUrl": "https://openai.com/index/new-embedding-models-and-api-updates/"
+    }
+  ],
+  "summary": {
+    "en": "The model behind the first ChatGPT API, launched on 1 March 2023 at $0.002 per 1K tokens. OpenAI cut its price three times in under a year, ending at $0.50 input and $1.50 output per million tokens with the 0125 snapshot. It was shut down on 23 October 2026; OpenAI points users to GPT-4o mini or the GPT-5.6 Terra tier instead.",
+    "tr": "İlk ChatGPT API'sinin arkasındaki model; 1 Mart 2023'te 1.000 token başına 0,002 dolarla çıktı. OpenAI bir yıldan kısa sürede fiyatını üç kez indirdi ve 0125 sürümüyle milyon token başına 0,50 dolar girdi, 1,50 dolar çıktıya geldi. 23 Ekim 2026'da kapatıldı; OpenAI yerine GPT-4o mini ya da GPT-5.6 Terra kullanılmasını öneriyor."
+  }
+}

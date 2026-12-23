@@ -1,0 +1,32 @@
+{
+  "id": "gpt-5-4-nano",
+  "slug": "gpt-5-4-nano",
+  "name": "GPT-5.4 nano",
+  "aliases": [
+    "gpt-5.4-nano"
+  ],
+  "companyId": "openai",
+  "status": "deprecated",
+  "replacedBy": {
+    "modelId": "gpt-6-luna",
+    "sourceUrl": "https://developers.openai.com/api/docs/deprecations#upcoming-deprecations"
+  },
+  "releaseDate": "2026-03-17",
+  "retirementDate": "2027-04-01",
+  "contextWindowTokens": 400000,
+  "modalities": [
+    "text",
+    "image"
+  ],
+  "pricing": {
+    "inputPerMTok": 0.2,
+    "outputPerMTok": 1.25,
+    "currency": "USD",
+    "asOf": "2026-12-22",
+    "sourceUrl": "https://developers.openai.com/api/docs/pricing"
+  },
+  "summary": {
+    "en": "API-only small model released on 17 March 2026 for classification, data extraction, ranking and simple coding sub-agents. It costs $0.20 per million input and $1.25 per million output tokens with a 400,000-token context. Less than seven months after launch OpenAI deprecated it; it will be shut down on 1 April 2027, with GPT-6 Luna as the replacement.",
+    "tr": "17 Mart 2026'da sınıflandırma, veri çıkarma, sıralama ve basit kodlama alt ajanları için yalnızca API'de çıkan küçük model. Fiyatı milyon token başına 0,20 dolar girdi ve 1,25 dolar çıktı, bağlamı 400.000 token. OpenAI onu çıkışından yedi ay geçmeden kullanımdan kaldırdı; 1 Nisan 2027'de kapanacak, yerine GPT-6 Luna öneriliyor."
+  }
+}

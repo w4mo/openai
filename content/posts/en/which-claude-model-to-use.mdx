@@ -1,0 +1,216 @@
+---
+title: "Which Claude model should I use? Fable, Opus, Sonnet, Haiku"
+seoTitle: "Which Claude model to use: measured comparison"
+description: "Claude Fable 5.2, Opus 5.6, Sonnet 5.6 and Haiku 5.5 compared on price, independent scores and cost per task, with the older Claude models still on sale."
+lang: en
+translationKey: which-claude-model-to-use
+type: comparison
+publishedAt: 2026-12-23
+updatedAt: 2026-12-23
+companies:
+  - anthropic
+  - openai
+models:
+  - claude-fable-5-2
+  - claude-mythos-5-2
+  - claude-opus-5-6
+  - claude-sonnet-5-6
+  - claude-haiku-5-5
+  - claude-opus-5-5
+  - claude-sonnet-5-5
+  - claude-fable-5-1
+  - claude-fable-5
+  - claude-opus-5
+  - claude-sonnet-5
+  - claude-opus-4-8
+  - claude-opus-4-7
+  - claude-opus-4-6
+  - claude-opus-4-5
+  - claude-sonnet-4-6
+  - claude-haiku-4-5
+  - gpt-6-3-astra
+topics:
+  - comparisons
+  - model-guides
+summary:
+  - "Artificial Analysis scores Claude Opus 5.6 at 65 on its Intelligence Index at max effort, above Fable 5.2 (62), Sonnet 5.6 (59) and Haiku 5.5 (34), as of 23 December 2026."
+  - "Opus 5.6 costs $4 / $20 per million tokens, half of Fable 5.2's $8 / $40; in Artificial Analysis's runs it also cost less per index task at every effort level."
+  - "Anthropic's and Artificial Analysis's Terminal-Bench 4.1 scores agree for Opus 5.6 but differ by five or more points for Sonnet 5.6 and Fable 5.2."
+  - "Several older Claude models cost more per token than the newer ones that outscore them, for example Fable 5.1 at $10 / $50."
+sources:
+  - title: "Pricing"
+    url: "https://platform.claude.com/docs/en/about-claude/pricing"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-23
+  - title: "Model deprecations"
+    url: "https://platform.claude.com/docs/en/about-claude/model-deprecations"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-23
+  - title: "Introducing Claude Opus 5.6 and Claude Sonnet 5.6"
+    url: "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-23
+  - title: "Introducing Claude Fable 5.2 and Claude Mythos 5.2"
+    url: "https://www.anthropic.com/claude-fable-and-mythos-5-2"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-23
+  - title: "LLM Leaderboard - Comparison of AI models from OpenAI, Anthropic, Google, Meta & others"
+    url: "https://artificialanalysis.ai/leaderboards/models"
+    publisher: "Artificial Analysis"
+    retrievedAt: 2026-12-23
+  - title: "Intelligence Benchmarking"
+    url: "https://artificialanalysis.ai/methodology/intelligence-benchmarking"
+    publisher: "Artificial Analysis"
+    retrievedAt: 2026-12-23
+  - title: "Claude Opus 5.6 Models - Intelligence, Performance & Price Comparison"
+    url: "https://artificialanalysis.ai/models/claude-opus-5-6"
+    publisher: "Artificial Analysis"
+    retrievedAt: 2026-12-23
+  - title: "Claude Fable 5.2 Models - Intelligence, Performance & Price Comparison"
+    url: "https://artificialanalysis.ai/models/claude-fable-5-2"
+    publisher: "Artificial Analysis"
+    retrievedAt: 2026-12-23
+  - title: "Claude Sonnet 5.6 Models - Intelligence, Performance & Price Comparison"
+    url: "https://artificialanalysis.ai/models/claude-sonnet-5-6"
+    publisher: "Artificial Analysis"
+    retrievedAt: 2026-12-23
+  - title: "Claude Haiku 5.5 Models - Intelligence, Performance & Price Comparison"
+    url: "https://artificialanalysis.ai/models/claude-haiku-5-5"
+    publisher: "Artificial Analysis"
+    retrievedAt: 2026-12-23
+  - title: "Claude Opus 5.5 Models - Intelligence, Performance & Price Comparison"
+    url: "https://artificialanalysis.ai/models/claude-opus-5-5"
+    publisher: "Artificial Analysis"
+    retrievedAt: 2026-12-23
+  - title: "Claude Sonnet 5.5 Models - Intelligence, Performance & Price Comparison"
+    url: "https://artificialanalysis.ai/models/claude-sonnet-5-5"
+    publisher: "Artificial Analysis"
+    retrievedAt: 2026-12-23
+  - title: "Introducing GPT‑6.3 Astra"
+    url: "https://openai.com/index/introducing-gpt-6-3-astra/"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+  - title: "Epoch Capabilities Index"
+    url: "https://epoch.ai/eci"
+    publisher: "Epoch AI"
+    retrievedAt: 2026-12-23
+  - title: "ECI scores (CSV)"
+    url: "https://epoch.ai/data/eci_scores.csv"
+    publisher: "Epoch AI"
+    retrievedAt: 2026-12-23
+  - title: "ECI documentation – Overview"
+    url: "https://epoch.ai/data/eci-documentation"
+    publisher: "Epoch AI"
+    retrievedAt: 2026-12-23
+---
+
+Which Claude model to use depends on how much reasoning a task needs and what you will pay for it, and the published measurements now point in an unusual direction: Claude Opus 5.6, at $4 / $20 per million tokens, scores higher than the $8 / $40 Claude Fable 5.2 on the main independent index. As of 23 December 2026, Artificial Analysis gives Opus 5.6 a score of 65 on its Intelligence Index at max effort, Fable 5.2 62, Sonnet 5.6 59 and Haiku 5.5 34. This article compares the current [Anthropic](/anthropic/) line-up on those numbers. For what each tier is meant for, start with our explainer on [Claude Opus, Sonnet, Haiku, Fable and Mythos](/blog/claude-opus-sonnet-haiku-fable-mythos-explained/).
+
+## What each Claude model costs
+
+Anthropic's pricing page lists four models in its main table, Fable 5.2, Opus 5.6, Sonnet 5.6 and Haiku 5.5, and a longer list of "additional models" that are still sold. Claude Mythos 5.2 has the same price as Fable 5.2. Anthropic describes the two as the same underlying model: Fable carries cybersecurity and biology safeguards and is open to all customers, while organisations apply for Mythos through Anthropic's verification programmes. Neither Artificial Analysis nor Epoch AI publishes a score for Mythos 5.2.
+
+<PriceBars models="claude-fable-5-1,claude-fable-5-2,claude-opus-5,claude-opus-5-6,claude-sonnet-4-6,claude-sonnet-5-6,claude-haiku-4-5,claude-haiku-5-5" caption="Standard input and output price per million tokens of current and older Claude models, as listed by Anthropic on 22 December 2026." />
+
+Older models are not cheaper. Claude Fable 5.1 costs $10 / $50. Claude Opus 5 costs $5 / $25. Claude Sonnet 4.6 costs $3 / $15. Claude Haiku 4.5 costs $1 / $5. Each is priced above its newer successor. Claude Opus 4.5 is deprecated and, according to Anthropic's deprecations page, will be retired on 22 January 2027, with Opus 5.6 or Opus 5.5 as the suggested replacements. Our page on [Claude deprecation and retirement dates](/blog/claude-model-deprecations-retirement-dates/) tracks the rest, and the [pricing table](/pricing/) has caching and batch rates.
+
+## Independent scores at every effort level
+
+Artificial Analysis runs each model at each effort setting Anthropic offers and reports a separate Intelligence Index score for each. Version 5.1 of the index combines nine evaluations in four equally weighted groups: knowledge work, coding, science and general knowledge. Artificial Analysis runs the Claude models with Anthropic's default safety fallback, which it marks "Default Fallback" in its labels.
+
+<RangeChart caption="Artificial Analysis Intelligence Index v5.1 score at each model's lowest and highest effort setting, as retrieved on 23 December 2026." unit="score" source="https://artificialanalysis.ai/models/claude-opus-5-6 https://artificialanalysis.ai/models/claude-fable-5-2 https://artificialanalysis.ai/models/claude-sonnet-5-6 https://artificialanalysis.ai/models/claude-opus-5-5 https://artificialanalysis.ai/models/claude-sonnet-5-5 https://artificialanalysis.ai/models/claude-haiku-5-5">
+
+| Model | Low effort | Max effort |
+| --- | ---: | ---: |
+| Claude Opus 5.6 | 59 | 65 |
+| Claude Fable 5.2 | 51 | 62 |
+| Claude Sonnet 5.6 | 46 | 59 |
+| Claude Opus 5.5 | 32 | 55 |
+| Claude Sonnet 5.5 | 23 | 52 |
+| Claude Haiku 5.5 | 17 | 34 |
+
+</RangeChart>
+
+The spread matters as much as the top. Opus 5.6 scores 59 at low effort, more than Fable 5.2 at medium (54) and as much as Sonnet 5.6 at max. Sonnet 5.6 drops to 46 at low effort, and Haiku 5.5 ranges from 17 to 34. Measured this way, the newest Sonnet at its lowest setting scores above Opus 5.5 at medium (45). Compare any two of these directly on [Opus 5.6 vs Sonnet 5.6](/compare/claude-opus-5-6-vs-claude-sonnet-5-6/) or [Opus 5.5 vs Opus 5.6](/compare/claude-opus-5-5-vs-claude-opus-5-6/).
+
+## What a task costs at each setting
+
+Artificial Analysis also reports what it paid per index task, from the token counts Anthropic's API returned and the current list prices. Higher effort means more reasoning tokens, so the cost rises faster than the score.
+
+<BarChart caption="Cost per Artificial Analysis Intelligence Index task in US dollars, Claude Opus 5.6 and Claude Fable 5.2 at each effort level, as retrieved on 23 December 2026." unit="usd" sort="none" source="https://artificialanalysis.ai/leaderboards/models">
+
+| Effort | Opus 5.6 | Fable 5.2 |
+| --- | ---: | ---: |
+| Low | $1.44 | $3.74 |
+| Medium | $1.62 | $4.61 |
+| High | $2.20 | $11.00 |
+| Xhigh | $3.48 | $18.26 |
+| Max | $11.56 | $32.63 |
+
+</BarChart>
+
+At max effort a Fable 5.2 task cost $32.63 against $11.56 for Opus 5.6. Anthropic makes a related claim in its launch post: Opus 5.6 at high effort matches the best score of OpenAI's [GPT-6.3 Astra](/models/gpt-6-3-astra/) (61) for about one-third of the cost, with costs that Anthropic says it estimated from Artificial Analysis's token counts. Artificial Analysis's own table shows Opus 5.6 at high effort scoring 61 for $2.20 per task and GPT-6.3 Astra at max scoring 61 for $8.06. The [Fable 5.2 vs Opus 5.6 comparison](/compare/claude-fable-5-2-vs-claude-opus-5-6/) sets out the two models side by side, and [OpenAI's line-up](/openai/) is covered in our sibling guide on [which GPT model to use](/blog/which-gpt-model-to-use/).
+
+## Anthropic's figures against the independent ones
+
+Anthropic's launch tables show scores "at each model's highest effort setting where reported". On Terminal-Bench 4.1, a set of 66 terminal tasks, Artificial Analysis runs the same test in its index, which makes a direct comparison possible.
+
+<BarChart caption="Terminal-Bench 4.1 score in percent: Anthropic's launch tables (highest effort) beside Artificial Analysis's run at max effort, December 2026." unit="percent" source="https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6 https://artificialanalysis.ai/models/claude-opus-5-6 https://artificialanalysis.ai/models/claude-sonnet-5-6 https://artificialanalysis.ai/models/claude-fable-5-2 https://artificialanalysis.ai/models/claude-opus-5-5 https://artificialanalysis.ai/models/claude-sonnet-5-5">
+
+| Model | Anthropic | Artificial Analysis |
+| --- | ---: | ---: |
+| Claude Opus 5.6 | 73.0% | 73.2% |
+| Claude Opus 5.5 | 69.2% | 59.1% |
+| Claude Sonnet 5.5 | 68.8% | 65.2% |
+| Claude Fable 5.2 | 68.0% | 61.6% |
+| Claude Sonnet 5.6 | 67.9% | 62.6% |
+
+</BarChart>
+
+For Opus 5.6 the two numbers agree. For Sonnet 5.6, Fable 5.2 and Opus 5.5 Anthropic's figure is five to ten points higher. Neither source explains the gap; harness, time limits and effort labels can all differ. Anthropic's table also puts Sonnet 5.5 slightly above Sonnet 5.6 on this test, while Sonnet 5.6 leads on FrontierCode 2.0 (52.1% against 42.2%, Anthropic's figures; Sonnet 5.6 at xhigh effort, while Sonnet 5.5 carries no effort label, so the table's general note applies: each model's highest effort setting where reported). Why launch-table numbers deserve caution is the subject of our article on [AI benchmark claims](/blog/ai-benchmark-claims-criticism/).
+
+## The older Claude models on one scale
+
+Artificial Analysis no longer scores most superseded models on its current index. Epoch AI's Capabilities Index (ECI) covers them: Epoch says it combines scores from over 50 benchmarks into one "general capability" scale, ranking models higher when they do better on harder benchmarks. Opus 5.6 and Sonnet 5.6, released on 21 December 2026, have no ECI score yet.
+
+<BarChart caption="Epoch Capabilities Index score of Claude models still sold through Anthropic's API, as retrieved from Epoch AI on 23 December 2026. Opus 5.6 and Sonnet 5.6 not yet scored." unit="score" source="https://epoch.ai/data/eci_scores.csv">
+
+| Model | ECI |
+| --- | ---: |
+| Claude Fable 5.2 | 172.1 |
+| Claude Opus 5.5 | 168.3 |
+| Claude Fable 5.1 | 166.2 |
+| Claude Sonnet 5.5 | 165.9 |
+| Claude Opus 5 | 164.2 |
+| Claude Fable 5 | 163.6 |
+| Claude Haiku 5.5 | 160.1 |
+| Claude Opus 4.8 | 159.6 |
+| Claude Opus 4.7 | 156.9 |
+| Claude Sonnet 5 | 156.7 |
+| Claude Opus 4.6 | 156.0 |
+| Claude Sonnet 4.6 | 151.9 |
+| Claude Opus 4.5 (deprecated) | 151.1 |
+| Claude Haiku 4.5 | 141.9 |
+
+</BarChart>
+
+On Epoch's scale Haiku 5.5, at $0.10 / $0.50, scores above Opus 4.8 and the older Opus 4.x models in the chart (all $5 / $25), though its lead over Opus 4.8 (160.1 against 159.6) is smaller than either model's confidence interval. Sonnet 5.5 scores above Opus 5. Epoch publishes a confidence interval for each score; neighbouring models often overlap, so small differences carry little weight.
+
+## Release cadence
+
+<ReleaseTimeline company="anthropic" from="2026" caption="Release dates of Anthropic's Claude models in 2026, from the entity records behind this site." />
+
+Anthropic released new Claude models at intervals of a few weeks to two months in 2026, which is why so many generations are on sale at once. The full record is in our list of [Claude versions](/blog/claude-versions-model-history/).
+
+## Which model leads on what
+
+- Highest independent index score: Opus 5.6 at max effort (65, Artificial Analysis, as retrieved on 23 December 2026).
+- Highest Epoch ECI among Claude models scored so far: Fable 5.2 (172.1), before Opus 5.6 was added.
+- Lowest cost per Artificial Analysis index task among the four current models: Haiku 5.5 at low effort ($0.18), with a score of 17.
+- Fastest output according to Artificial Analysis's measurements: Haiku 5.5 at 257 tokens per second at max effort, against 169 for Sonnet 5.6, 129 for Opus 5.6 and 109 for Fable 5.2.
+
+Anthropic's own guidance in its Fable 5.2 post, written before Opus 5.6 existed, was to start most coding and knowledge work with Opus 5.5 and move up to Fable or Mythos, or down to Sonnet or Haiku, as the work required. The [Haiku 5.5 vs Sonnet 5.6](/compare/claude-haiku-5-5-vs-claude-sonnet-5-6/) comparison helps at the cheaper end.
+
+What the numbers do not show: how a model handles your own prompts, documents and tools; how often Anthropic's safeguards redirect a request to an older model, which Anthropic says happens for some biology and cryptography queries on Opus 5.6 and Sonnet 5.6, and for pretraining-research queries on Opus 5.6 only; and the effect of prompt caching, which Anthropic prices differently by model. A short test on your own workload at two effort levels is a better guide than any single index.
+
+For the same question at Google, see [which Gemini model to use](/blog/which-gemini-model-to-use/); every GPT model is listed in [GPT models in order](/blog/gpt-models-list-in-order/), and Claude's coding results beside other labs' in [our coding model comparison](/blog/best-ai-model-for-coding/).

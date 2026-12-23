@@ -1,0 +1,22 @@
+{
+  "id": "mistral-small-4",
+  "slug": "mistral-small-4",
+  "name": "Mistral Small 4",
+  "aliases": ["mistral-small-2603"],
+  "companyId": "mistral",
+  "status": "current",
+  "releaseDate": "2026-03-16",
+  "contextWindowTokens": 256000,
+  "modalities": ["text", "image"],
+  "pricing": {
+    "inputPerMTok": 0.15,
+    "outputPerMTok": 0.6,
+    "currency": "USD",
+    "asOf": "2026-12-22",
+    "sourceUrl": "https://docs.mistral.ai/inference/pricing"
+  },
+  "summary": {
+    "en": "Mistral AI's small general model, released on March 16, 2026 under the Apache 2.0 licence with weights on Hugging Face. It combines instruct, reasoning and coding use in one model: a mixture-of-experts with 119 billion total and 6 billion active parameters that reads text and images and has a 256K-token context window. On the Mistral API it is mistral-small-2603, also reachable as mistral-small-latest, it is still listed as generally available at $0.15 per million input tokens and $0.60 per million output tokens.",
+    "tr": "Mistral AI'nin küçük genel amaçlı modeli; 16 Mart 2026'da Apache 2.0 lisansıyla, ağırlıkları Hugging Face'te olacak şekilde yayımlandı. Talimat izleme, akıl yürütme ve kodlamayı tek modelde birleştiriyor: toplam 119 milyar, etkin 6 milyar parametreli, metin ve görsel okuyan, 256 bin tokenlık bağlam penceresine sahip bir uzmanlar karışımı (MoE). Mistral API'deki adı mistral-small-2603, mistral-small-latest adıyla da çağrılabiliyor; milyon girdi tokeni için 0,15 dolar, milyon çıktı tokeni için 0,60 dolar fiyatla hâlâ genel kullanımda."
+  }
+}

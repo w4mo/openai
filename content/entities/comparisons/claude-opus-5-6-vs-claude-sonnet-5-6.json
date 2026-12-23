@@ -1,0 +1,16 @@
+{
+  "id": "claude-opus-5-6-vs-claude-sonnet-5-6",
+  "kind": "models",
+  "items": [
+    "claude-opus-5-6",
+    "claude-sonnet-5-6"
+  ],
+  "title": {
+    "en": "Claude Opus 5.6 vs Sonnet 5.6: price and spec differences",
+    "tr": "Claude Opus 5.6 ile Sonnet 5.6 farkları: fiyat ve özellikler"
+  },
+  "intro": {
+    "en": "Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6 on the same day, December 21, 2026, so the choice here is between two tiers of one generation rather than between old and new. Opus 5.6 is the model Anthropic suggests starting with for most workloads, aimed at long-running agentic coding and knowledge work. Sonnet 5.6 is described as the best mix of speed and intelligence for well-scoped coding, agent and enterprise tasks. Sonnet costs half as much: $2 / $10 per million input / output tokens against $4 / $20 for Opus (December 22, 2026), and the Batch API halves both again. Each keeps the price of its 5.5 predecessor. Most other specifications match: a 1M-token context window billed at the standard rate throughout, 128,000 output tokens, text and image input, medium default effort, and cache reads at 0.05 times the input price. Anthropic commits to keeping both available until at least December 21, 2027. Only Opus offers fast mode, at $8 / $40. How much better Opus answers are for a given workload, if at all, is outside what this page covers.",
+    "tr": "Anthropic, Claude Opus 5.6 ve Claude Sonnet 5.6'yı aynı gün, 21 Aralık 2026'da yayımladı; yani buradaki seçim eski ile yeni arasında değil, aynı neslin iki katmanı arasında. Opus 5.6, Anthropic'in çoğu iş için başlangıç noktası olarak önerdiği, uzun soluklu ajan tabanlı kodlama ve bilgi işi için tasarlanmış model. Sonnet 5.6 ise kapsamı belli kodlama, ajan ve kurumsal işler için hız ile zekânın en iyi dengesi olarak tanımlanıyor. Sonnet yarı fiyatına: milyon girdi / çıktı tokenı başına 2 $ / 10 $, Opus'ta 4 $ / 20 $ (22 Aralık 2026); Batch API ikisini de bir kez daha yarıya indiriyor. İki model de 5.5 sürümlerinin fiyatını koruyor. Diğer özelliklerin çoğu aynı: tamamı standart fiyatla faturalanan 1 milyon tokenlık bağlam penceresi, 128.000 token çıktı, metin ve görsel girdisi, varsayılan orta düzey çaba ve girdi fiyatının 0,05 katına önbellek okuma. Anthropic ikisini de en az 21 Aralık 2027'ye kadar sunmayı taahhüt ediyor. Hızlı mod yalnızca Opus'ta var, 8 $ / 40 $ fiyatla. Opus'un yanıtlarının belirli bir iş için ne kadar daha iyi olduğu, ya da olup olmadığı, bu sayfanın kapsamı dışında."
+  }
+}

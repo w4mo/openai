@@ -1,0 +1,12 @@
+{
+  "id": "claude-opus-5-5-vs-claude-opus-5-6",
+  "kind": "models",
+  "items": [
+    "claude-opus-5-6",
+    "claude-opus-5-5"
+  ],
+  "intro": {
+    "en": "Claude Opus 5.6 replaced Opus 5.5 as Anthropic's recommended Opus on December 21, 2026, three months after Opus 5.5 came out on September 22. The upgrade left the price alone: both cost $4 per million input tokens and $20 per million output tokens (December 22, 2026). Opus 5.5 had been the first Opus at that rate, down from the $5 / $25 of Claude Opus 5. The listed specifications match too, with a 1M-token context window, 128,000 output tokens and text and image input on both, so the table on this page shows no difference beyond the release date. What separates them is behaviour and policy, which Anthropic sets out in its migration notes for Opus 5.6. One point matters for some buyers: Opus 5.5 remains the named fallback for organizations that cannot meet Opus 5.6's data retention requirement, the same note Anthropic attaches to Claude Opus 4.5, which retires on January 22, 2027. Any reason to stay on 5.5 has to come from those terms or from your own tests; no benchmark or test result is reported here.",
+    "tr": "Claude Opus 5.6, 21 Aralık 2026'da Anthropic'in önerdiği Opus olarak Opus 5.5'in yerini aldı; Opus 5.5 üç ay önce, 22 Eylül'de çıkmıştı. Yükseltme fiyatı değiştirmedi: ikisi de milyon girdi tokenı başına 4 $, milyon çıktı tokenı başına 20 $ (22 Aralık 2026). Opus 5.5, Claude Opus 5'in 5 $ / 25 $'lık fiyatından inerek bu fiyatı alan ilk Opus olmuştu. Listelenen özellikler de aynı: ikisinde de 1 milyon tokenlık bağlam penceresi, 128.000 token çıktı, metin ve görsel girdi var; yani bu sayfadaki tablo çıkış tarihi dışında fark göstermiyor. İkisini ayıran şey davranış ve politika; Anthropic bunları Opus 5.6 için yayımladığı geçiş notlarında anlatıyor. Bazı alıcılar için önemli bir nokta var: Opus 5.5, Opus 5.6'nın veri saklama gereksinimini karşılayamayan kuruluşlar için gösterilen yedek model olmaya devam ediyor. Anthropic aynı notu 22 Ocak 2027'de kullanımdan kalkacak Claude Opus 4.5 için de düşüyor. 5.5'te kalmak için bir neden ancak bu koşullardan ya da kendi testlerinizden çıkabilir; burada benchmark ya da test sonucu verilmiyor."
+  }
+}

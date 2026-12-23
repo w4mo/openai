@@ -1,0 +1,21 @@
+{
+  "id": "claude-sonnet-5-6",
+  "slug": "claude-sonnet-5-6",
+  "name": "Claude Sonnet 5.6",
+  "companyId": "anthropic",
+  "status": "current",
+  "releaseDate": "2026-12-21",
+  "contextWindowTokens": 1000000,
+  "modalities": ["text", "image"],
+  "pricing": {
+    "inputPerMTok": 2,
+    "outputPerMTok": 10,
+    "currency": "USD",
+    "asOf": "2026-12-22",
+    "sourceUrl": "https://platform.claude.com/docs/en/models/overview"
+  },
+  "summary": {
+    "en": "Anthropic's model that it describes as the best combination of speed and intelligence, built for well-scoped coding, agent and enterprise workloads. It was released on December 21, 2026 alongside Opus 5.6, has a 1M-token context window, takes text and images and returns text, at $2 per million input tokens and $10 per million output tokens, half the Opus 5.6 rate.",
+    "tr": "Anthropic'in hız ve zekâ dengesini en iyi sunan model olarak tanımladığı, iyi tanımlanmış kodlama, ajan ve kurumsal iş yükleri için geliştirilen modeli. Opus 5.6 ile aynı gün, 21 Aralık 2026'da çıktı; 1 milyon tokenlık bağlam penceresi var, metin ve görsel alıp metin üretiyor. Fiyatı milyon girdi tokeni için 2 dolar, milyon çıktı tokeni için 10 dolar; Opus 5.6'nın yarısı."
+  }
+}

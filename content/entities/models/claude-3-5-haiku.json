@@ -1,0 +1,39 @@
+{
+  "id": "claude-3-5-haiku",
+  "slug": "claude-3-5-haiku",
+  "name": "Claude Haiku 3.5",
+  "aliases": [
+    "Claude 3.5 Haiku"
+  ],
+  "companyId": "anthropic",
+  "status": "retired",
+  "replacedBy": {
+    "modelId": "claude-haiku-4-5",
+    "sourceUrl": "https://platform.claude.com/docs/en/about-claude/model-deprecations#deprecation-history"
+  },
+  "releaseDate": "2024-11-04",
+  "retirementDate": "2026-02-19",
+  "contextWindowTokens": 200000,
+  "modalities": [
+    "text",
+    "image"
+  ],
+  "priceHistory": [
+    {
+      "date": "2024-11-04",
+      "inputPerMTok": 1,
+      "outputPerMTok": 5,
+      "sourceUrl": "https://www.anthropic.com/news/3-5-models-and-computer-use"
+    },
+    {
+      "date": "2024-12-03",
+      "inputPerMTok": 0.8,
+      "outputPerMTok": 4,
+      "sourceUrl": "https://www.anthropic.com/news/3-5-models-and-computer-use"
+    }
+  ],
+  "summary": {
+    "en": "Claude Haiku 3.5 (launched as Claude 3.5 Haiku) reached the Claude API on November 4, 2024 as a text-only model, with image input added later. It launched at $1 / $5 per million input / output tokens, four times the price of Claude 3 Haiku, and Anthropic cut it to $0.80 / $4 on December 3, 2024. It had a 200K token context window and 8,192 output tokens. It was retired on the Claude API on February 19, 2026. Anthropic's deprecation page names Claude Haiku 4.5 as the recommended replacement.",
+    "tr": "Claude Haiku 3.5 (çıkış adıyla Claude 3.5 Haiku), 4 Kasım 2024'te Claude API'ye yalnızca metin modeli olarak geldi; görsel girdi sonradan eklendi. Milyon girdi / çıktı token başına 1 $ / 5 $ fiyatla çıktı, bu Claude 3 Haiku'nun dört katıydı. Anthropic 3 Aralık 2024'te fiyatı 0,80 $ / 4 $'a indirdi. 200K token bağlam penceresi ve 8.192 token çıktı sınırı vardı. 19 Şubat 2026'da Claude API'de emekliye ayrıldı. Anthropic'in kullanımdan kaldırma sayfasında önerilen yeni model: Claude Haiku 4.5."
+  }
+}

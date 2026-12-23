@@ -1,0 +1,116 @@
+---
+title: "OpenAI GPT-Live-1.2: live video in voice sessions, ten new voices and two Turkish ones"
+seoTitle: "OpenAI GPT-Live-1.2: live video and new Turkish voices"
+description: "OpenAI's GPT-Live-1.2 accepts live video during voice calls at $0.07 per minute, adds ten voices including Turkish yaz and orkun, and a reply-timing setting."
+lang: en
+translationKey: openai-gpt-live-1-2-live-video-turkish-voices
+type: explainer
+publishedAt: 2026-12-22
+updatedAt: 2026-12-22
+companies:
+  - openai
+models:
+  - gpt-live-1-2
+topics:
+  - model-guides
+  - api-pricing
+summary:
+  - "OpenAI's changelog of December 18, 2026 says GPT-Live-1.2 accepts live video input during a voice conversation."
+  - "Ten new built-in voices were added, including yaz and orkun for Turkish."
+  - "An active GPT-Live-1.2 session costs $0.05 per minute for audio and $0.07 per minute while video is shared."
+  - "A new session.speech_eagerness setting takes low, medium (default) or high."
+sources:
+  - title: "OpenAI API changelog"
+    url: "https://developers.openai.com/api/docs/changelog"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-22
+  - title: "GPT-Live-1.2 model page"
+    url: "https://developers.openai.com/api/docs/models/gpt-live-1.2"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-22
+  - title: "OpenAI API pricing"
+    url: "https://developers.openai.com/api/docs/pricing"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-22
+  - title: "Live conversations guide"
+    url: "https://developers.openai.com/api/docs/guides/live-conversations.md"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-22
+draft: false
+---
+
+GPT-Live-1.2, OpenAI's full-duplex voice model, can now take live video from a caller's camera in the middle of a voice conversation. OpenAI's API changelog entry of December 18, 2026 also adds ten new built-in voices, two of them Turkish (`yaz` and `orkun`), and a setting that controls how quickly the model starts replying. Sharing video raises the session rate from $0.05 to $0.07 per minute.
+
+All figures below were read from OpenAI's own changelog, model page, pricing page and Live conversations guide on 2026-12-22.
+
+## What the December 18 changelog entry adds
+
+The changelog states: "GPT-Live-1.2 accepts live video input during a voice conversation." To use it, a developer sets `session.model` to `gpt-live-1.2` and includes video in the WebRTC offer, "so callers can share their camera without restarting the call."
+
+The model page describes GPT-Live-1.2 as a "Full-duplex voice model with live video input." It lists audio, text and video as input modalities and audio and text as output modalities. The only endpoint listed is the Live API route `v1/live/sessions`.
+
+The same entry covers three further changes:
+
+- **New voices.** "To use one of ten new built-in voices, set session.audio.output.voice when you create the session."
+- **Reply timing.** A new `session.speech_eagerness` field, set at session start.
+- **Caller audio for delegation.** With Responses delegation, setting `session.delegation.responses.include_input_audio` to `true` sends audio from the latest caller turn alongside the transcript.
+
+The model page does not state a context window, an output token limit, a knowledge cutoff or rate limits, so this article gives none.
+
+## The ten new voices
+
+The changelog names the ten voices by language. The voice is chosen when the session is created; the Live conversations guide says "Choose a voice when you create the session."
+
+| Language | New voices |
+| --- | --- |
+| Turkish | yaz, orkun |
+| Mandarin Chinese | tanyang, bailin |
+| Spanish (Spain) | senda, lino |
+| Egyptian Arabic | yomna, nader |
+| Korean | sandeul |
+| Indian English | aabha |
+
+For Turkish-language products, `yaz` and `orkun` are the voices the changelog assigns to Turkish. The guide's voice table lists Turkish among its languages, alongside Arabic, English, Portuguese, Spanish, German, French, Hindi, Japanese, Korean and Mandarin Chinese.
+
+## How speech_eagerness works
+
+The Live conversations guide says to "Set `session.speech_eagerness` at startup to control how readily GPT-Live starts a reply during a pause." It takes three values:
+
+- `low` gives callers more time to finish.
+- `medium` is the default when the field is omitted.
+- `high` encourages earlier replies.
+
+The changelog frames the setting the same way: "Set `session.speech_eagerness` at startup to give callers more time to finish." Because it is set at startup, an application chooses one behaviour per session.
+
+## What video costs
+
+OpenAI prices GPT-Live by session time, not per token. The pricing page states that "GPT-Live bills sessions per second" and that, for `gpt-live-1.2`, "the $0.07 per minute video rate includes $0.05 for audio and $0.02 for video." The extra $0.02 "applies only while the caller shares video." Backend model and tool usage is billed on top.
+
+| Model | Active audio | Active audio and video | Standby |
+| --- | ---: | ---: | ---: |
+| gpt-live-1.2 | $0.05 / minute | $0.07 / minute | $0.02 / minute |
+| gpt-live-1.1 | $0.05 / minute | not listed | $0.02 / minute |
+| gpt-live-1 | $0.05 / minute | not listed | $0.02 / minute |
+
+The audio rate and standby rate are the same across the three versions on the pricing page. Only `gpt-live-1.2` has a video rate.
+
+### A worked example
+
+Take a 10-minute support call on `gpt-live-1.2` in which the caller shares the camera for 4 minutes, with no standby time:
+
+6 minutes x $0.05 + 4 minutes x $0.07 = $0.30 + $0.28 = $0.58
+
+The same call with no video would be 10 x $0.05 = $0.50, so the 4 minutes of video add $0.08, which equals 4 x $0.02. Backend model and tool charges are not included in either figure, as the pricing page asks for them to be added separately.
+
+## How GPT-Live reached version 1.2
+
+The changelog records the GPT-Live line as follows:
+
+- 2026-09-10: "GPT-Live-1 is now generally available in the API." Voice sessions cost $0.05 per minute, billed per second.
+- 2026-10-16: Prompt-to-voice released for all API customers, and nine natural voices added for GPT-Live in German, French, Hindi, Japanese and Korean.
+- 2026-11-19: GPT-Live-1.1 "improves pronunciation, accent consistency, and transcription in multilingual voice conversations"; standby added for GPT-Live-1 and GPT-Live-1.1 WebRTC sessions.
+- 2026-12-18: GPT-Live-1.2 accepts live video input; ten new built-in voices, `session.speech_eagerness` and caller audio for Responses delegation.
+
+The nine voices of the October batch were for German, French, Hindi, Japanese and Korean; the December batch is the one that names Turkish voices.
+
+For where GPT-Live-1.2 sits among OpenAI's other models, see [OpenAI's current API models explained](/blog/openai-current-api-models-explained/). Per-token prices for the GPT-6 family are on the [pricing page](/pricing/), and all OpenAI coverage is on the [OpenAI page](/openai/).

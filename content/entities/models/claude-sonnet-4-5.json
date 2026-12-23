@@ -1,0 +1,30 @@
+{
+  "id": "claude-sonnet-4-5",
+  "slug": "claude-sonnet-4-5",
+  "name": "Claude Sonnet 4.5",
+  "companyId": "anthropic",
+  "status": "retired",
+  "replacedBy": {
+    "modelId": "claude-sonnet-5-6",
+    "sourceUrl": "https://platform.claude.com/docs/en/about-claude/model-deprecations#deprecation-history"
+  },
+  "releaseDate": "2025-09-29",
+  "retirementDate": "2026-11-30",
+  "contextWindowTokens": 200000,
+  "modalities": [
+    "text",
+    "image"
+  ],
+  "priceHistory": [
+    {
+      "date": "2025-09-29",
+      "inputPerMTok": 3,
+      "outputPerMTok": 15,
+      "sourceUrl": "https://www.anthropic.com/news/claude-sonnet-4-5"
+    }
+  ],
+  "summary": {
+    "en": "Claude Sonnet 4.5 was launched on September 29, 2025, when Anthropic called it its best model for complex agents and coding, at the unchanged Sonnet price of $3 / $15 per million input / output tokens. Anthropic reported 77.2% on SWE-bench Verified and 61.4% on OSWorld. It had a 200K token context window (1M in beta) and 64K output tokens. It was retired on the Claude API on November 30, 2026, replaced by Claude Sonnet 5.6.",
+    "tr": "Claude Sonnet 4.5, 29 Eylül 2025'te çıktı; Anthropic onu karmaşık ajanlar ve kodlama için en iyi modeli olarak tanıttı ve Sonnet fiyatını değiştirmeden milyon girdi / çıktı token başına 3 $ / 15 $ olarak sundu. Anthropic SWE-bench Verified'da yüzde 77,2, OSWorld'de yüzde 61,4 sonuç bildirdi. 200K token bağlam penceresi (beta olarak 1M) ve 64K token çıktı sınırı vardı. 30 Kasım 2026'da Claude API'de emekliye ayrıldı; yerine Claude Sonnet 5.6 önerildi."
+  }
+}

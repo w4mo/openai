@@ -1,0 +1,142 @@
+---
+title: "OpenAI embedding modelleri ve fiyatları: text-embedding-3"
+description: "OpenAI embedding modellerinin Aralık 2026 fiyatları, bir işin maliyetinin hesaplanması, boyutların depolamaya etkisi ve fiyatın 200 $'dan 0,02 $'a inişi."
+lang: tr
+translationKey: openai-embeddings-pricing
+type: guide
+publishedAt: 2026-12-23
+updatedAt: 2026-12-23
+companies:
+  - openai
+topics:
+  - api-pricing
+  - products
+  - concepts
+summary:
+  - "text-embedding-3-small milyon girdi tokenı başına 0,02 $, text-embedding-3-large 0,13 $; eski text-embedding-ada-002 ise 0,10 $."
+  - "Her biri 800 token olan 10.000 belgeyi (8 milyon token) vektöre çevirmek küçük modelle 0,16 $, büyük modelle 1,04 $ tutuyor."
+  - "İki v3 modeli de 8.192 girdi tokenı kabul ediyor ve varsayılan olarak 1.536 veya 3.072 sayı döndürüyor; dimensions parametresi bunu kısaltabiliyor."
+  - "OpenAI'ın en ucuz embedding fiyatı, ilk Davinci modellerindeki milyon token başına 200 $'dan Ocak 2024'ten beri 0,02 $'a indi."
+sources:
+  - title: "Pricing"
+    url: "https://developers.openai.com/api/docs/pricing"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+  - title: "Vector embeddings"
+    url: "https://developers.openai.com/api/docs/guides/embeddings"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+  - title: "text-embedding-3-small"
+    url: "https://developers.openai.com/api/docs/models/text-embedding-3-small"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+  - title: "text-embedding-3-large"
+    url: "https://developers.openai.com/api/docs/models/text-embedding-3-large"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+  - title: "text-embedding-ada-002"
+    url: "https://developers.openai.com/api/docs/models/text-embedding-ada-002"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+  - title: "New embedding models and API updates"
+    url: "https://openai.com/index/new-embedding-models-and-api-updates/"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+  - title: "New and improved embedding model"
+    url: "https://openai.com/index/new-and-improved-embedding-model/"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+  - title: "Function calling and other API updates"
+    url: "https://openai.com/index/function-calling-and-other-api-updates/"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+  - title: "Introducing text and code embeddings"
+    url: "https://openai.com/index/introducing-text-and-code-embeddings/"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+  - title: "Deprecations"
+    url: "https://developers.openai.com/api/docs/deprecations"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+  - title: "Batch API"
+    url: "https://developers.openai.com/api/docs/guides/batch"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+  - title: "Updates"
+    url: "https://developers.openai.com/api/docs/changelog"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+draft: false
+---
+
+OpenAI, API'si üzerinden üç embedding modeli satıyor ve üçü de yalnızca girdi tokenı üzerinden fiyatlanıyor. OpenAI'ın 23 Aralık 2026'da okunan fiyat sayfasına göre text-embedding-3-small milyon token başına 0,02 $, text-embedding-3-large 0,13 $, eski text-embedding-ada-002 ise 0,10 $. Çıktı ücreti yok, çünkü bir embedding modeli metin üretmiyor, bir sayı listesi döndürüyor.
+
+Bu rehber her modelin ne kadar tuttuğunu, gerçek bir işin faturasının nasıl hesaplanacağını, vektör boyutunun depolama için ne anlama geldiğini ve fiyatın bugüne nasıl geldiğini anlatıyor. OpenAI'ın metin modelleri ve fiyatları için [OpenAI genel bakış sayfamıza](/tr/openai/) ve [fiyat tablomuza](/tr/pricing/) bakabilirsiniz.
+
+## Kısaca embedding nedir
+
+Embedding, bir metni sabit uzunlukta bir sayı listesine çeviriyor. OpenAI'ın rehberine göre embedding'ler metinler arasındaki ilişkiyi ölçüyor; tipik kullanım alanları arama, kümeleme, öneri, anomali tespiti ve sınıflandırma. Anlamca benzer metinler birbirine yakın vektörler alıyor; böylece bir arama sistemi anahtar kelime eşleştirmek yerine sorgunun vektörünü kayıtlı belge vektörleriyle karşılaştırabiliyor. Model metni bir kez okuyor, sonucu siz saklıyorsunuz; yalnızca yeni ya da değişen metni tekrar vektöre çevirdiğinizde ödüyorsunuz.
+
+## Güncel fiyatlar ve özellikler
+
+| Model | Milyon girdi tokenı başına fiyat | Varsayılan boyut | Dolar başına sayfa (OpenAI tahmini) | MTEB ortalaması (OpenAI rakamı) |
+| --- | --- | --- | --- | --- |
+| text-embedding-3-small | 0,02 $ | 1.536 | 62.500 | %62,3 |
+| text-embedding-3-large | 0,13 $ | 3.072 | 9.615 | %64,6 |
+| text-embedding-ada-002 | 0,10 $ | 1.536 | 12.500 | %61,0 |
+
+Üç model de metin başına en fazla 8.192 girdi tokenı kabul ediyor. Fiyatlar fiyat sayfasından ve model sayfalarından; boyut, girdi sınırı, dolar başına sayfa ve kıyaslama puanları ise sayfa başına yaklaşık 800 token varsayan OpenAI embedding rehberinden. MTEB herkese açık bir İngilizce kıyaslama testi. OpenAI, v3 modelleri çıktığında çok dilli MIRACL testinde de ada-002 için %31,4, 3-small için %44,0, 3-large için %54,9 ölçtüğünü açıklamıştı. Bunlar OpenAI'ın kendi ölçümleri.
+
+Rehber, v3 modellerinin Eylül 2021'den sonraki olaylardan haberdar olmadığını da belirtiyor. OpenAI'a göre bu, embedding'lerde metin üretimindeki kadar önemli değil, ancak yeni ürün adları gibi uç durumları etkileyebiliyor.
+
+## Bir işin maliyeti nasıl hesaplanır
+
+Maliyet, vektöre çevrilen token sayısı çarpı fiyat. Örnek: ortalaması 800 token olan 10.000 belgelik bir bilgi tabanı 8 milyon token ediyor.
+
+| Model | Hesap | Bir kez vektöre çevirme maliyeti |
+| --- | --- | --- |
+| text-embedding-3-small | 8 × 0,02 $ | 0,16 $ |
+| text-embedding-ada-002 | 8 × 0,10 $ | 0,80 $ |
+| text-embedding-3-large | 8 × 0,13 $ | 1,04 $ |
+
+Her arama sorgusunun da vektöre çevrilmesi gerekiyor, ancak sorgular kısa: 20 tokenlık bir milyon sorgu 20 milyon token, yani küçük modelde 0,40 $. Tokenların nasıl sayıldığını [yapay zekâ API fiyatlarının nasıl okunduğunu anlatan rehberimizde](/tr/blog/yapay-zeka-api-fiyatlari-nasil-okunur/) bulabilirsiniz.
+
+Faturayı düşürmenin iki yolu daha var. OpenAI'ın Batch API rehberi, 24 saatlik tamamlanma penceresine sahip asenkron işler için maliyetin %50 düştüğünü söylüyor ve desteklenen uç noktalar arasında `/v1/embeddings` de var; sürüm notlarına göre embedding desteği 29 Nisan 2024'te eklendi. Fiyat sayfası embedding modelleri için ayrı bir batch fiyatı yazmıyor; dolayısıyla standart fiyatın yarısı (3-small için 0,01 $) yayımlanmış bir rakam değil, rehberden yaptığımız bir hesap. Metin modelleri için [sağlayıcılara göre batch indirimleri ve önbellek fiyatları](/tr/blog/batch-api-indirimi-onbellek-fiyatlari/) yazımıza bakabilirsiniz.
+
+## Boyutlar ve depolama
+
+Token fiyatı çoğu zaman maliyetin küçük kısmı. Vektörlerin saklanması ve aranması gerekiyor; kapladıkları yer boyut sayısına bağlı. Vektör veritabanlarında yaygın olan 32 bitlik kayan noktalı sayılarla (her biri 4 bayt) saklandığında 1.536 boyutlu bir vektör 6.144 bayt, 3.072 boyutlu bir vektör 12.288 bayt yer kaplıyor. 10.000 belgelik örnekte bu, indeks yükü hariç 3-small ile yaklaşık 61 MB, 3-large ile 123 MB.
+
+v3 modelleri vektörü kısaltan bir `dimensions` parametresi kabul ediyor. OpenAI'a göre MTEB testinde 256 boyuta kısaltılmış bir text-embedding-3-large vektörü, tam 1.536 boyutlu bir ada-002 vektöründen yine de yüksek puan alıyor. 256 boyutta aynı 10.000 belge yaklaşık 10 MB tutuyor. Rehber kısaltmanın bu parametreyle yapılmasını öneriyor; vektörleri sonradan kendiniz kısaltırsanız yeniden normalleştirmeniz gerekiyor.
+
+## Hız sınırları
+
+Her model sayfası, üç embedding modeli için de kullanım katmanına göre aynı sınırları listeliyor:
+
+| Katman | Dakika başına istek | Dakika başına token | Batch kuyruk sınırı |
+| --- | --- | --- | --- |
+| Free | 100 (günde 2.000) | 40.000 | Listelenmemiş |
+| Build | 5.000 | 1.000.000 | 20.000.000 |
+| Launch | 10.000 | 5.000.000 | 500.000.000 |
+| Grow | 10.000 | 10.000.000 | 4.000.000.000 |
+
+Build katmanının dakikada 1 milyon tokenlık sınırıyla yukarıdaki 8 milyon tokenlık örnek, standart uç nokta üzerinden en az sekiz dakika sürüyor.
+
+## Fiyat nasıl düştü
+
+| Tarih | Değişiklik | Milyon token başına fiyat |
+| --- | --- | --- |
+| 25 Ocak 2022 | GPT-3'ten türetilen ilk nesil modellerle embedding uç noktası açıldı | OpenAI'ın kullanımdan kaldırma sayfasındaki tarihî fiyatlara göre 4 $ (Ada) ile 200 $ (Davinci) arası |
+| 15 Aralık 2022 | text-embedding-ada-002 beş modelin yerini aldı; girdi sınırı 2.048'den 8.192 tokena çıktı | OpenAI'a göre Davinci modellerinden %99,8 ucuz |
+| 13 Haziran 2023 | ada-002 fiyatı %75 düşürüldü | 0,10 $ |
+| 6 Temmuz 2023 | İlk nesil embedding modelleri için kaldırma duyurusu, kapanış 4 Ocak 2024 | Geçerli değil |
+| 25 Ocak 2024 | text-embedding-3-small ve text-embedding-3-large, dimensions parametresiyle birlikte yayımlandı | 0,02 $ ve 0,13 $ |
+| 29 Nisan 2024 | Batch API embedding modellerini desteklemeye başladı | Batch rehberine göre %50 indirim |
+
+Haziran 2023'teki 1.000 token başına 0,0001 $'a indirim, ada-002'nin 1.000 token başına 0,0004 $, yani milyon token başına 0,40 $ ile çıktığına işaret ediyor; OpenAI'ın Aralık 2022 yazısı bir fiyat değil, %99,8 oranını veriyor. OpenAI Ocak 2024'te ada-002'yi kullanımdan kaldırmadığını söylemişti; bugün okunan kaldırma sayfası da üç güncel embedding modelinin hiçbiri için kapanış tarihi listelemiyor. Fiyatlar Ocak 2024'ten beri değişmedi; OpenAI'ın metin modeli fiyatları ise [OpenAI API fiyat geçmişi](/tr/blog/openai-api-fiyat-gecmisi/) yazımızda görüldüğü gibi pek çok kez değişti.
+
+## Hangi model seçilmeli
+
+OpenAI yeni arama ve erişim işleri için ada-002 yerine v3 modellerini öneriyor; 3-small, ada-002'nin beşte biri fiyatına OpenAI'ın iki kıyaslama testinde de daha yüksek puan alıyor. 3-large, 3-small'un 6,5 katı fiyatında; daha yüksek puanının bu farka değip değmediği sizin kendi erişim testlerinize bağlı, kısaltılmış vektörleri ise depolama maliyetini dengeleyebiliyor. 
+
+Model Ledger bağımsızdır ve OpenAI ile bağlantılı değildir. Buradaki fiyatlar 23 Aralık 2026'daki liste fiyatlarıdır ve değişebilir; geçerli olan OpenAI'ın fiyat sayfasıdır.

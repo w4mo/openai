@@ -1,0 +1,12 @@
+{
+  "id": "gpt-4o-vs-llama-4-maverick",
+  "kind": "models",
+  "items": [
+    "gpt-4o",
+    "llama-4-maverick"
+  ],
+  "intro": {
+    "en": "Llama 4 Maverick and GPT-4o represent two ways of shipping a model. Meta released Maverick on April 5, 2025 as downloadable weights under the Llama 4 licence: a natively multimodal mixture-of-experts with 17 billion active and 400 billion total parameters across 128 routed experts. OpenAI sells GPT-4o as a hosted model through its API, at $2.50 per million input tokens and $10 per million output tokens since August 2024, still the price on December 22, 2026. Maverick has no first-party per-token price because Meta never sold it that way; third-party hosts set their own, which is why the table shows a dash. GPT-4o has a 128,000-token context, while no single context figure is recorded for Maverick. Each accepts images alongside text. Each is near the end of its line. Maverick and Scout were the last Llama-branded releases, the planned Llama 4 Behemoth was not released, and Meta's models since April 2026 carry the Muse name. GPT-4o is deprecated and shuts down on January 14, 2027. Quality claims made around Maverick's launch are not evaluated here.",
+    "tr": "Llama 4 Maverick ve GPT-4o, bir modeli sunmanın iki farklı yolunu temsil ediyor. Meta, Maverick'i 5 Nisan 2025'te Llama 4 lisansıyla indirilebilir ağırlıklar olarak yayımladı: 128 yönlendirilmiş uzmana dağılmış, 17 milyar etkin ve 400 milyar toplam parametreli, doğuştan çok kipli bir uzmanlar karışımı. OpenAI ise GPT-4o'yu barındırılan bir model olarak API üzerinden satıyor; Ağustos 2024'ten beri fiyatı milyon girdi tokenı başına 2,50 $, milyon çıktı tokenı başına 10 $ ve 22 Aralık 2026'da da bu. Maverick'in şirketin kendisinden token başına bir fiyatı yok, çünkü Meta onu hiç bu şekilde satmadı; üçüncü taraf sağlayıcılar kendi fiyatlarını belirliyor, tabloda tire görünmesinin nedeni de bu. GPT-4o'nun bağlamı 128.000 token; Maverick için tek bir bağlam rakamı kayıtlı değil. Her biri metnin yanında görsel de kabul ediyor. İkisi de kendi serisinin sonuna yakın. Maverick ve Scout, Llama markalı son modellerdi; planlanan Llama 4 Behemoth yayımlanmadı ve Meta'nın Nisan 2026'dan beri çıkan modelleri Muse adını taşıyor. GPT-4o kullanımdan kaldırılmış durumda ve 14 Ocak 2027'de kapanıyor. Maverick'in çıkışındaki kalite iddiaları burada değerlendirilmiyor."
+  }
+}

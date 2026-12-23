@@ -1,0 +1,126 @@
+---
+title: "What is prompt caching? How it works at each AI lab"
+description: "Prompt caching reuses the work done on a repeated prompt prefix. When each lab caches automatically, how long caches live and the minimum size, compared."
+lang: en
+translationKey: what-is-prompt-caching
+type: explainer
+publishedAt: 2026-12-23
+updatedAt: 2026-12-23
+companies:
+  - openai
+  - anthropic
+  - google
+  - deepseek
+  - xai
+  - mistral
+  - alibaba
+models:
+  - gpt-6-3-astra
+  - claude-opus-5-6
+  - claude-opus-4-7
+  - claude-opus-4-6
+  - gemini-4-carbon
+topics:
+  - concepts
+  - api-pricing
+summary:
+  - "Prompt caching saves the model's intermediate state for the unchanged start of a prompt, so a later request with the same prefix is billed at a lower cached-input rate."
+  - "OpenAI, Google, DeepSeek and xAI cache automatically; Anthropic's Messages API needs a cache_control field, and Alibaba Cloud offers both an automatic and an opt-in mode."
+  - "Lifetimes range from a 5-minute default at Anthropic to 12- or 24-hour options at OpenAI, depending on the model; DeepSeek says unused caches are usually cleared within hours to days."
+  - "Minimum cacheable prefixes run from 64 tokens at Mistral AI to 4,096 tokens on current Gemini models."
+sources:
+  - title: "Prompt caching"
+    url: "https://developers.openai.com/api/docs/guides/prompt-caching"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+  - title: "OpenAI API pricing"
+    url: "https://developers.openai.com/api/docs/pricing"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+  - title: "Prompt caching"
+    url: "https://platform.claude.com/docs/en/build-with-claude/prompt-caching"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-23
+  - title: "Context caching"
+    url: "https://aistudio.google.com/docs/caching"
+    publisher: "Google"
+    retrievedAt: 2026-12-23
+  - title: "Context Caching"
+    url: "https://api-docs.deepseek.com/guides/kv_cache"
+    publisher: "DeepSeek"
+    retrievedAt: 2026-12-23
+  - title: "Prompt caching"
+    url: "https://docs.grok.com/developers/advanced-api-usage/prompt-caching"
+    publisher: "SpaceX Super Intelligence"
+    retrievedAt: 2026-12-23
+  - title: "Prompt caching: Best practices and FAQ"
+    url: "https://docs.grok.com/developers/advanced-api-usage/prompt-caching/best-practices"
+    publisher: "SpaceX Super Intelligence"
+    retrievedAt: 2026-12-23
+  - title: "Prompt caching"
+    url: "https://docs.mistral.ai/inference/conversations/advanced/prompt-caching"
+    publisher: "Mistral AI"
+    retrievedAt: 2026-12-23
+  - title: "Context Cache"
+    url: "https://www.alibabacloud.com/help/en/model-studio/context-cache"
+    publisher: "Alibaba Cloud"
+    retrievedAt: 2026-12-23
+draft: false
+---
+
+Prompt caching is a feature of AI model APIs that stores the work a model has already done on the beginning of a prompt, so that a later request starting with exactly the same text can skip that work. The repeated part, called the prefix, is then billed at a lower cached-input rate and processed faster. At OpenAI, Google, DeepSeek and xAI caching happens automatically; at Anthropic the developer switches it on with one field in the request. What differs most between labs is how long a cache lives and how long a prompt must be before it can be cached.
+
+This explainer covers the mechanism, using each lab's own documentation read on 23 December 2026. The discount rates themselves are compared in our guide to [batch and prompt caching prices](/blog/batch-api-discount-prompt-caching-pricing/).
+
+## What is actually cached
+
+When a model reads a prompt it computes intermediate values for every token, which OpenAI's guide calls key-value (KV) states. These let the model refer back to earlier tokens while it writes. Prompt caching keeps those states for the prefix. OpenAI's documentation is explicit that the cache "stores key-value (KV) tensors, not the tokens themselves".
+
+Two consequences follow from that design:
+
+- Only an identical prefix can be reused. Anthropic says cache hits require "100 percent identical prompt segments", and xAI tells developers never to edit, remove or reorder earlier messages, only to append. One changed character early in the prompt invalidates everything after it.
+- The answer does not change. Anthropic and xAI both state that caching has no effect on the output; it only shortens and cheapens the reading of the prompt.
+
+Order therefore matters. The labs advise putting what rarely changes first (tool definitions, system instructions, reference documents) and what changes on every call (the user's question, timestamps) last. Anthropic describes its cache as a hierarchy of tools, then system, then messages, where a change at one level invalidates that level and every level after it. Changing the tool definitions invalidates the whole cache.
+
+Caches are private to the customer. OpenAI says they are not shared across organizations; Anthropic says different organizations never share caches and that on its own API caches are also separate per workspace; Google says durable cache data stays isolated to your project.
+
+## Automatic or opt-in, by lab
+
+| Lab | Automatic? | How developers steer it | Minimum cacheable prefix | How long a cache lives | Charge to write |
+| --- | --- | --- | --- | --- | --- |
+| OpenAI | Yes, "enabled by default for supported OpenAI models" | Implicit or explicit breakpoints on GPT-5.6 and later; `prompt_cache_key` helps routing on earlier models | 1,024 tokens on GPT-5.6 and later; varies on earlier models | 30 minutes minimum by default, or 12 hours, on GPT-5.6 and later; earlier models 5 to 10 minutes idle (up to 1 hour) or up to 24 hours | 1.25 times input for 30 minutes, 2.5 times for 12 hours, on GPT-5.6 and later; none on earlier models |
+| Anthropic | No on the Messages API: opt in with `cache_control`; always on in Managed Agents | A top-level `cache_control` ("automatic caching") or up to 4 breakpoints on blocks | 512 to 4,096 tokens depending on model | 5 minutes, refreshed free on each use; 1 hour optional | 1.25 times input for 5 minutes, 2 times for 1 hour |
+| Google (Gemini API) | Yes, implicit caching on Gemini 2.5 and newer | Explicit caches with a chosen TTL on Gemini 3 and 2.5 only; Gemini 4 is implicit only | 4,096 tokens on the current models listed | Best effort, up to 24 hours in memory; Gemini 4 may keep prefixes on SSD up to 12 hours | None today; 1.25 times input on Gemini 4 from 12 January 2027 |
+| DeepSeek | Yes, "enabled by default for all users" | No settings described | Not stated | Usually cleared "within a few hours to a few days" once unused | None described |
+| xAI | Yes | `prompt_cache_key` or the `x-grok-conv-id` header to route to the same server | Not stated | No fixed time; entries can be evicted at any time | None described |
+| Mistral AI | Not stated | `prompt_cache_key` on requests that share a prefix | 64 tokens (cache blocks of 64 tokens) | Not stated | None described |
+| Alibaba Cloud | Implicit mode is automatic and cannot be turned off; explicit mode is opt-in | `cache_control` markers, up to 4, for explicit mode | 1,024 tokens in both modes | Explicit: 5 minutes, reset on each hit; implicit: not fixed | Explicit cache creation typically 125% of input |
+
+"Not stated" means the page we read does not give the figure; it does not mean there is no limit.
+
+## Lifetimes, and why they vary
+
+A cache is held in memory that the vendor needs for other work, so most entries expire quickly unless reused.
+
+Anthropic's default cache lives 5 minutes and is refreshed at no cost each time it is read, so a prompt used more often than every five minutes stays warm. Its documentation adds a detail that catches people out: the clock starts at the beginning of the request, so a response that streams for four minutes leaves about one minute for the follow-up. A 1-hour option exists for prompts reused at longer intervals, at a higher write price.
+
+OpenAI has two systems. On GPT-5.6 and later models, developers choose a minimum lifetime of 30 minutes (the default) or 12 hours in the Responses API, and OpenAI notes it may keep entries longer than the minimum. On earlier models the choice is between in-memory retention, typically 5 to 10 minutes of inactivity, and extended retention of up to 24 hours. Organizations without Zero Data Retention default to the 24-hour setting on models that support both.
+
+Google and xAI promise no fixed lifetime for automatic caching. Google calls implicit caching "opportunistic" with "no guaranteed retention window or cost savings", and says from 12 January 2027 Gemini 4 models will keep written prefixes eligible for the discount for a default minimum of 5 minutes. DeepSeek stores its cache on disk rather than in memory and says it works on a "best-effort" basis.
+
+## Minimum prompt length
+
+Short prompts are not cached at all. Anthropic's table sets the minimum per model: 512 tokens for [Claude Opus 5.6](/models/claude-opus-5-6/), Sonnet 5.6 and Haiku 5.5, 1,024 for Claude Opus 4.8, 2,048 for [Claude Opus 4.7](/models/claude-opus-4-7/) and 4,096 for [Claude Opus 4.6](/models/claude-opus-4-6/) and Haiku 4.5. A prompt under the minimum is processed without caching "and returns no error", so the only sign is zero cache tokens in the usage fields.
+
+Google lists 4,096 tokens for its current models, including [Gemini 4 Carbon](/models/gemini-4-carbon/). OpenAI sets 1,024 tokens for GPT-5.6 and later, and Mistral AI works in 64-token blocks, so its cached token count is always a multiple of 64. How many words a token is, and why the same text counts differently at each lab, is covered in [what a token is](/blog/what-is-a-token-in-ai/).
+
+## Writing to the cache can cost more
+
+At several labs the first request that fills the cache pays more than normal input for those tokens, and later requests pay much less. On [GPT-6.3 Astra](/models/gpt-6-3-astra/), OpenAI's pricing page lists standard input at $8 per million tokens, a 30-minute cache write at $10, a 12-hour cache write at $20 and a cache read at $0.40. OpenAI's guide works out that, at a 0.1 read rate with 30-minute writes, one write followed by nine full reads costs 2.15 times the ordinary input cost of the prefix, against 10 times without caching.
+
+Anthropic and Alibaba Cloud's explicit mode also charge a premium to write. Google's Gemini 4 models write for free today; the 1.25 times write rate starts on 12 January 2027, and Google says developers can turn off cache writes on any request. OpenAI's guide notes that a prompt slightly below the minimum can be cheaper overall if it is extended to the minimum and then read from cache.
+
+The read rates on each vendor's current models, and how caching combines with batch discounts, are in our [caching price comparison](/blog/batch-api-discount-prompt-caching-pricing/). OpenAI's models and their cached rates are summarised in the [OpenAI overview](/openai/), and our [pricing table](/pricing/) gives the standard rates that caching discounts start from.
+
+What caching does to the cost of a real workload, model by model, is worked out in [the effective cost of LLM APIs](/blog/llm-effective-cost-caching-batch/).

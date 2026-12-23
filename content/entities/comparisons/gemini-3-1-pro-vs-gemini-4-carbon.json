@@ -1,0 +1,12 @@
+{
+  "id": "gemini-3-1-pro-vs-gemini-4-carbon",
+  "kind": "models",
+  "items": [
+    "gemini-4-carbon",
+    "gemini-3-1-pro"
+  ],
+  "intro": {
+    "en": "Gemini 3.1 Pro and Gemini 4 Carbon are both on Google's current price list, almost nine months apart in release. Google released 3.1 Pro in preview on February 19, 2026 as the update to Gemini 3 Pro, which it replaced on March 9; it targets software engineering and agent workflows and is still a preview model. Carbon followed on November 10, 2026 as the top model of the Gemini 4 generation. Carbon costs $4 per million input tokens and $20 per million output tokens with no prompt-size tiers. Gemini 3.1 Pro costs $2 / $12 for prompts up to 200,000 tokens and $4 / $18 above that (December 22, 2026), so on long prompts its input price equals Carbon's. There is no gap in inputs or context: audio and video are accepted on both, within 1,048,576 tokens. Carbon's own price doubled on December 1, when its $2 / $10 introductory rate ended. Gemini 3.1 Pro has no free tier and no announced shutdown date. Whether Carbon's results justify its higher output price is a question for testing, not for this page.",
+    "tr": "Gemini 3.1 Pro ve Gemini 4 Carbon, Google'ın güncel fiyat listesinde birlikte yer alıyor ve çıkış tarihleri arasında dokuz aya yakın fark var. Google, 3.1 Pro'yu 19 Şubat 2026'da Gemini 3 Pro'nun güncellemesi olarak önizlemede yayımladı; model 9 Mart'ta Gemini 3 Pro'nun yerini aldı. Yazılım mühendisliği ve ajan iş akışlarını hedefliyor ve hâlâ önizleme aşamasında. Carbon ise 10 Kasım 2026'da Gemini 4 neslinin en üst modeli olarak geldi. Carbon, istem boyutuna göre kademe olmadan milyon girdi tokenı başına 4 $, milyon çıktı tokenı başına 20 $. Gemini 3.1 Pro 200.000 tokena kadar istemlerde 2 $ / 12 $, üstünde 4 $ / 18 $ (22 Aralık 2026); yani uzun istemlerde girdi fiyatı Carbon'unkiyle aynı. Girdi türlerinde ve bağlamda fark yok: ikisi de 1.048.576 token içinde ses ve video da kabul ediyor. Carbon'un kendi fiyatı da 1 Aralık'ta, 2 $ / 10 $'lık tanıtım fiyatı bitince iki katına çıktı. Gemini 3.1 Pro'nun ücretsiz katmanı ve duyurulmuş bir kapanış tarihi yok. Carbon'un sonuçlarının daha yüksek çıktı fiyatına değip değmediği bu sayfanın değil, testlerin cevaplayacağı bir soru."
+  }
+}

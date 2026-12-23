@@ -1,0 +1,140 @@
+---
+title: "RAG nedir? Retrieval-augmented generation nasıl çalışır"
+description: "RAG, belgelerinizden ilgili parçaları bulup isteme ekler. Nasıl çalıştığı ve OpenAI, Google, xAI ile Anthropic'in geri getirme araçları için ne ödediğiniz."
+lang: tr
+translationKey: what-is-rag-retrieval-augmented-generation
+type: explainer
+publishedAt: 2026-12-23
+updatedAt: 2026-12-23
+companies:
+  - openai
+  - google
+  - xai
+  - anthropic
+  - mistral
+models:
+  - gpt-6-3-astra
+  - gemini-helium
+topics:
+  - concepts
+  - api-pricing
+summary:
+  - "Retrieval-augmented generation (RAG), istek anında belgelerinizde arama yapar ve en ilgili parçaları isteme koyar; model böylece bu metinden yanıt verir ve kaynak gösterebilir."
+  - "OpenAI, Google ve xAI barındırılan geri getirme araçları satıyor: OpenAI ve xAI 1.000 arama başına 2,50 dolar artı depolama alıyor, Google ise yalnızca dosyalar dizinlenirken embedding ücreti alıyor."
+  - "Anthropic kendi embedding modelini sunmuyor; aramayı geliştirici yapıyor ve sonuçları Claude'a veriyor, Claude da bunlara atıf yapıyor."
+  - "Anthropic'e göre 200.000 tokendan küçük bir bilgi tabanı RAG olmadan doğrudan isteme konabilir."
+sources:
+  - title: "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks"
+    url: "https://arxiv.org/abs/2005.11401"
+    publisher: "arXiv"
+    retrievedAt: 2026-12-23
+  - title: "File search"
+    url: "https://developers.openai.com/api/docs/guides/tools-file-search"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+  - title: "Retrieval"
+    url: "https://developers.openai.com/api/docs/guides/retrieval"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+  - title: "API pricing"
+    url: "https://developers.openai.com/api/docs/pricing"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+  - title: "File search"
+    url: "https://aistudio.google.com/docs/file-search"
+    publisher: "Google"
+    retrievedAt: 2026-12-23
+  - title: "Gemini Developer API pricing"
+    url: "https://aistudio.google.com/docs/pricing"
+    publisher: "Google"
+    retrievedAt: 2026-12-23
+  - title: "Collections search tool"
+    url: "https://docs.grok.com/developers/tools/collections-search"
+    publisher: "SpaceX Super Intelligence"
+    retrievedAt: 2026-12-23
+  - title: "Pricing"
+    url: "https://docs.grok.com/developers/pricing"
+    publisher: "SpaceX Super Intelligence"
+    retrievedAt: 2026-12-23
+  - title: "Search results"
+    url: "https://platform.claude.com/docs/en/build-with-claude/search-results"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-23
+  - title: "Embeddings"
+    url: "https://platform.claude.com/docs/en/build-with-claude/embeddings"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-23
+  - title: "Introducing Contextual Retrieval"
+    url: "https://www.anthropic.com/news/contextual-retrieval"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-23
+  - title: "Beta Libraries"
+    url: "https://docs.mistral.ai/api/endpoint/beta/libraries"
+    publisher: "Mistral AI"
+    retrievedAt: 2026-12-23
+  - title: "Citations & References"
+    url: "https://docs.mistral.ai/inference/conversations/citations"
+    publisher: "Mistral AI"
+    retrievedAt: 2026-12-23
+  - title: "Deprecations"
+    url: "https://developers.openai.com/api/docs/deprecations"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+draft: false
+---
+
+Retrieval-augmented generation (RAG), yani geri getirme destekli üretim, sorulara kendi belgelerinizden yanıt vermenin bir yoludur: model yanıt vermeden önce bir arama adımı soruyla en ilgili parçaları bulur ve isteme ekler. Model de yalnızca eğitimde öğrendiklerine dayanmak yerine bu metinden yanıt verir ve kaynağı gösterebilir. Ad, Patrick Lewis ve on bir ortak yazarın arXiv'e ilk kez 22 Mayıs 2020'de gönderdiği bir araştırma makalesinin başlığında geçiyor.
+
+Bu yazı RAG'in nasıl çalıştığını, OpenAI, Google, xAI, Anthropic ve Mistral AI'ın bugün belgelediği barındırılan geri getirme araçlarını ve 23 Aralık 2026 itibarıyla maliyetlerini anlatıyor.
+
+## RAG nasıl çalışır
+
+Bir RAG sistemi iki aşamadan oluşur. İlki, belgeler eklendiğinde bir kez yapılır:
+
+1. Parçalama (chunking): her belge kısa parçalara bölünür. OpenAI'ın dosya araması dosyaları varsayılan olarak 800 tokenlık parçalara ayırıyor ve komşu parçalar arasında 400 token örtüşme bırakıyor.
+2. Embedding: her parça, bir embedding modeliyle anlamını temsil eden bir sayı listesine dönüştürülür.
+3. Dizinleme: embedding'ler aranabilir bir dizinde, genellikle vektör deposu (vector store) denen yapıda saklanır.
+
+İkinci aşama her soruda çalışır. Soru aynı şekilde embedding'e çevrilir, dizin anlamca en yakın parçaları döndürür ve bu parçalar soruyla birlikte isteme eklenir. Birçok sistem anahtar kelime eşleşmesine de bakıyor: OpenAI'ın dosya araması anlamsal aramayla anahtar kelime aramasını birleştiriyor ve geliştiricinin ikisinin ağırlığını ayarlamasına izin veriyor.
+
+Getirilen parçalar sıradan girdi tokenlarıdır. [Bağlam penceresinde](/tr/blog/baglam-penceresi-nedir/) yer kaplar ve modelin girdi oranından faturalanırlar; sağlayıcıların kaç sonuç döneceğini sınırlamanıza izin vermesinin nedeni bu. OpenAI'ın `max_num_results` ayarı 1 ile 50 arasında bir değer alıyor; rehberine göre düşük bir sınır token kullanımını ve gecikmeyi azaltabilir, ama ilgili sonuçları da dışarıda bırakabilir.
+
+## Sağlayıcılara göre barındırılan geri getirme araçları
+
+Yukarıdaki adımları kendiniz kurmak bir embedding modeli, bir vektör veritabanı ve bunları birleştiren kod gerektirir. Birçok laboratuvar artık bütün hattı, modelin kendi başına çağırdığı bir araç olarak satıyor. Tablo, her sağlayıcının belgelerinin ve fiyat sayfasının 23 Aralık 2026'da gösterdiklerini karşılaştırıyor.
+
+| Sağlayıcı | Araç | Arama ücreti | Depolama ücreti | Sağlayıcı sayfasındaki sınırlar |
+| --- | --- | --- | --- | --- |
+| OpenAI | Vektör depolarıyla dosya araması (Responses API) | 1.000 araç çağrısı başına 2,50 $ | GB başına günlük 0,10 $, ilk 1 GB ücretsiz | Dosya başına 512 MB ve 5.000.000 token |
+| Google | File Search aracı (Gemini API) | Embedding'ler dizinlemede bir kez ücretlendiriliyor, Gemini Embedding ile milyon token başına 0,15 $, Gemini Embedding 2 ile metin için 0,20 $; sorgu anındaki embedding'ler ücretsiz | Ücretsiz | Dosya başına 100 MB; ücretsiz katmanda 1 GB'tan Tier 3'te 1 TB'a kadar depo |
+| xAI | Koleksiyon araması (`collections_search`) | 1.000 çağrı başına 2,50 $ | Koleksiyonlar için GiB başına günlük 0,10 $ | Kullandığımız sayfalarda belirtilmiyor |
+| Anthropic | Arama sonucu içerik blokları (aramayı siz yapıyorsunuz) | Token dışında yok | Kendi dizininiz | Anthropic embedding modeli sunmuyor, Voyage AI'a yönlendiriyor |
+| Mistral AI | Libraries API (beta) | Kullandığımız sayfalarda ayrı fiyat bulunamadı | Ayrı fiyat bulunamadı | Beta |
+
+Tablodaki her sağlayıcıda getirilen metin, seçilen modelin oranından girdi tokenı olarak faturalanıyor. Google'ın sayfası bunu açıkça söylüyor: getirilen belge tokenları normal bağlam tokenları olarak ücretlendiriliyor. Her modelin token başına oranları [fiyat tablomuzda](/tr/pricing/) yer alıyor.
+
+### OpenAI
+
+[OpenAI](/tr/openai/), dosya aramasını kendisinin yönettiği barındırılan bir araç olarak tanımlıyor: dosyaları bir vektör deposuna yüklüyor, isteğe `file_search` aracını ekliyorsunuz ve model ne zaman arama yapacağına kendisi karar veriyor. Yanıtlar, kaynak dosyayı gösteren `file_citation` notları taşıyor. OpenAI'ın kendi örnekleri [GPT-6.3 Astra](/tr/models/gpt-6-3-astra/) kullanıyor. Vektör deposundaki dosyalar otomatik olarak parçalanıp embedding'e çevriliyor; geliştiriciler parça boyutunu ve örtüşmeyi değiştirebiliyor, dosya meta verisine göre filtreleyebiliyor ve depoyu bir süre kullanılmadığında sona erecek şekilde ayarlayarak depolama faturasını durdurabiliyor.
+
+### Google
+
+[Google](/tr/google/)'ın File Search aracı verilerinizi içe aktarıyor, parçalıyor ve dizinliyor; belgeleri bunu Gemini API'de RAG yapmanın yolu olarak tanımlıyor. Fiyatlandırması OpenAI'ınkinden farklı işliyor: depolama ve sorgu anındaki embedding'ler ücretsiz, geri getirmeye özgü tek ücret bir dosya ilk kez dizinlenirken embedding oluşturmak için alınıyor. Google, embedding'ler eklendiğinde bir deponun girdi verisinin yaklaşık üç katı yer kapladığını belirtiyor ve gecikme için her depoyu 20 GB'ın altında tutmayı öneriyor. Kod örnekleri depoları [Gemini Helium](/tr/models/gemini-helium/) ile sorguluyor.
+
+### xAI
+
+Web siteleri ve geliştirici sayfaları artık SpaceX Super Intelligence (SpaceXSI) adını taşıyan [xAI](/tr/xai/), koleksiyon aramasını Grok'un yüklenen belge koleksiyonlarında arama yapmasını sağlayan ve RAG uygulamaları için sunulan bir araç olarak belgeliyor. OpenAI'ınki gibi çağrı başına, aynı 1.000 çağrı başına 2,50 dolardan faturalanıyor; koleksiyon depolaması GiB başına günlük 0,10 dolar. Koleksiyon dışındaki düz dosya depolaması GiB başına günlük 0,025 dolar.
+
+### Anthropic ve Mistral AI
+
+[Anthropic](/tr/anthropic/) geri getirmeyi geliştiriciye bırakıyor. Embedding sayfası Anthropic'in kendi embedding modelini sunmadığını belirtiyor ve bunun yerine Voyage AI'ı anlatıyor. Claude API'nin eklediği şey arama sonucu içerik bloğu: kendi arama aracınız sonuçları bu biçimde döndürüyor ve Claude, verdiğiniz kaynak ve başlıkla, web araması sonuçlarına atıf yaptığı şekilde bunlara atıf yapıyor. Mistral AI'ın belgeleri, ajan yeteneklerini geliştirmek için belgeleri dizinleyen beta bir Libraries API'si ve araç çağrılarıyla verilen belgelerden kaynak döndüren bir atıf özelliği listeliyor.
+
+## RAG mi, uzun bir istem mi
+
+RAG, bir isteme sığmayacak kadar büyük koleksiyonlara uygun. Güncel modellerin birçoğu istek başına bir milyon token kabul ediyor ve Anthropic daha küçük bir koleksiyonun hiç geri getirme gerektirmediğini söylüyor. Contextual Retrieval'ı tanıttığı Eylül 2024 tarihli yazısında Anthropic, bilgi tabanı 200.000 tokendan, yani yaklaşık 500 sayfalık malzemeden küçükse tamamının RAG'e gerek kalmadan isteme konabileceğini yazdı. Uzun bir istemi her istekte tekrar göndermeyi ucuzlatan şey istem önbelleği; ayrıntılar [prompt caching nedir](/tr/blog/prompt-caching-nedir/) yazımızda.
+
+Aynı yazı, Anthropic'in Contextual Retrieval adını verdiği tekniğe ilişkin kendi ölçümlerini aktarıyordu: her parçaya, embedding'e çevrilip dizinlenmeden önce genellikle 50 ila 100 tokenlık kısa bir açıklayıcı bağlam ekleniyor. Anthropic bunun başarısız getirmeleri yüzde 49, sonuçlar yeniden sıralamayla (reranking) birleştirildiğinde yüzde 67 azalttığını söyledi. Bu rakamlar bağımsız bir karşılaştırmadan değil, Anthropic'in kendi seçtiği veri kümeleri üzerindeki testlerinden geliyor.
+
+## RAG mi, fine-tuning mi
+
+İkisi farklı sorunları çözüyor. RAG bilgiyi istek anında sağlıyor; bir yanıtı güncellemek bir belgeyi güncellemek demek. [Fine-tuning](/tr/blog/fine-tuning-nedir/) ise biçim ya da üslup gibi davranışları modelin kendisine eğitiyor ve satın alınması zorlaştı: OpenAI'ın kullanımdan kaldırma sayfasına göre self-servis fine-tuning API'si 15 Aralık 2026'da kapandı, yukarıdaki tablodaki her sağlayıcı ise geri getirmeyi hâlâ satıyor ya da belgeliyor.

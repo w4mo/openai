@@ -1,0 +1,22 @@
+{
+  "id": "gemini-3-1-pro",
+  "slug": "gemini-3-1-pro",
+  "name": "Gemini 3.1 Pro",
+  "aliases": ["gemini-3.1-pro-preview"],
+  "companyId": "google",
+  "status": "current",
+  "releaseDate": "2026-02-19",
+  "contextWindowTokens": 1048576,
+  "modalities": ["text", "image", "audio", "video"],
+  "pricing": {
+    "inputPerMTok": 2,
+    "outputPerMTok": 12,
+    "currency": "USD",
+    "asOf": "2026-12-22",
+    "sourceUrl": "https://aistudio.google.com/docs/pricing"
+  },
+  "summary": {
+    "en": "Google's update to Gemini 3 Pro, released in preview on February 19, 2026 and the replacement for Gemini 3 Pro Preview from March 9, 2026. It targets software engineering and agent workflows, has a 1,048,576-token input limit and costs $2 / $12 per million tokens for prompts up to 200K tokens ($4 / $18 above). It is still a preview model with no free tier and no announced shutdown date.",
+    "tr": "Google'ın Gemini 3 Pro güncellemesi; 19 Şubat 2026'da önizleme olarak çıktı ve 9 Mart 2026'dan itibaren Gemini 3 Pro Preview'un yerini aldı. Yazılım mühendisliği ve ajan iş akışlarını hedefliyor, girdi sınırı 1.048.576 token; 200K tokena kadar istemlerde milyon token başına 2 $ / 12 $, üzerinde 4 $ / 18 $. Hâlâ önizleme modeli; ücretsiz katmanı ve duyurulmuş bir kapanış tarihi yok."
+  }
+}

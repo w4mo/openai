@@ -1,0 +1,22 @@
+{
+  "id": "grok-4-20",
+  "slug": "grok-4-20",
+  "name": "Grok 4.20",
+  "aliases": ["grok-4.20"],
+  "companyId": "xai",
+  "status": "current",
+  "releaseDate": "2026-03-10",
+  "contextWindowTokens": 1000000,
+  "modalities": ["text", "image"],
+  "pricing": {
+    "inputPerMTok": 1.25,
+    "outputPerMTok": 2.5,
+    "currency": "USD",
+    "asOf": "2026-12-22",
+    "sourceUrl": "https://docs.grok.com/developers/pricing"
+  },
+  "summary": {
+    "en": "A Grok model family that went live on the API on March 10, 2026, according to xAI's release notes, in reasoning, non-reasoning and multi-agent versions (grok-4.20-0309-reasoning, grok-4.20-0309-non-reasoning and grok-4.20-multi-agent-0309). All three take text and images, have a 1M-token context window and today cost $1.25 input and $2.50 output per million tokens below 200K prompt tokens, the same as Grok 4.3, which came out in May 2026. Newer Grok 4.5 to 4.7 models cost more and have a 500,000-token window.",
+    "tr": "xAI'ın sürüm notlarına göre 10 Mart 2026'da API'de kullanıma açılan bir Grok model ailesi: akıl yürüten, akıl yürütmeyen ve çoklu ajan sürümleri var (grok-4.20-0309-reasoning, grok-4.20-0309-non-reasoning ve grok-4.20-multi-agent-0309). Üçü de metin ve görsel alıyor, 1 milyon tokenlık bağlam penceresine sahip ve bugün 200 bin tokenın altındaki istemlerde milyon token başına 1,25 dolar girdi, 2,50 dolar çıktı fiyatıyla sunuluyor. Bu fiyat, Mayıs 2026'da çıkan Grok 4.3 ile aynı; daha yeni Grok 4.5-4.7 modelleri daha pahalı ve 500 bin tokenlık pencereye sahip."
+  }
+}

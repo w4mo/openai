@@ -1,0 +1,30 @@
+{
+  "id": "gemini-1-5-flash",
+  "slug": "gemini-1-5-flash",
+  "name": "Gemini 1.5 Flash",
+  "aliases": ["gemini-1.5-flash"],
+  "companyId": "google",
+  "status": "retired",
+  "releaseDate": "2024-05-23",
+  "retirementDate": "2025-09-29",
+  "contextWindowTokens": 1048576,
+  "modalities": ["text", "image", "audio", "video"],
+  "priceHistory": [
+    {
+      "date": "2024-05-23",
+      "inputPerMTok": 0.35,
+      "outputPerMTok": 1.05,
+      "sourceUrl": "https://ai.google.dev/pricing"
+    },
+    {
+      "date": "2024-08-12",
+      "inputPerMTok": 0.075,
+      "outputPerMTok": 0.3,
+      "sourceUrl": "https://developers.googleblog.com/en/gemini-15-flash-updates-google-ai-studio-gemini-api/"
+    }
+  ],
+  "summary": {
+    "en": "Google's first low-cost Flash model, shown at Google I/O on May 14, 2024 and generally available from May 23. It accepted text, images, audio and video with a 1,048,576-token input limit. On August 12, 2024 Google cut its price for prompts up to 128K tokens from $0.35 / $1.05 to $0.075 / $0.30 per million tokens. It was shut down on September 29, 2025; the 2.0 and 2.5 Flash models took its place.",
+    "tr": "Google'ın ilk düşük maliyetli Flash modeli; 14 Mayıs 2024'teki Google I/O'da tanıtıldı ve 23 Mayıs'ta genel kullanıma açıldı. Metin, görsel, ses ve video alıyordu, girdi sınırı 1.048.576 tokendı. Google 12 Ağustos 2024'te 128K tokena kadar istemlerin fiyatını milyon token başına 0,35 $ / 1,05 $'dan 0,075 $ / 0,30 $'a düşürdü. Model 29 Eylül 2025'te kapatıldı; yerini 2.0 ve 2.5 Flash modelleri aldı."
+  }
+}

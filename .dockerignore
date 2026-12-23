@@ -1,0 +1,29 @@
+# Build context = repo root (web/Dockerfile). Keep it to web/, content/ and deploy/.
+**/node_modules
+**/.next
+**/out
+**/build
+**/test-results
+**/playwright-report
+**/blob-report
+**/.cache
+**/ms-playwright
+**/*.tsbuildinfo
+**/.env*
+**/.DS_Store
+**/npm-debug.log*
+.git
+.github
+.claude
+.vscode
+.idea
+agent
+design-mockups
+docs
+reports
+scripts
+# web/tests stays: `next build` type-checks web/**/*.ts and playwright.edge.config.ts
+# imports from tests/. Tests never reach the final image (only out/ does).
+web/Dockerfile
+docker-compose*.yml
+.dockerignore

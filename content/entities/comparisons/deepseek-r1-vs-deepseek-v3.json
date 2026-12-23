@@ -1,0 +1,16 @@
+{
+  "id": "deepseek-r1-vs-deepseek-v3",
+  "kind": "models",
+  "items": [
+    "deepseek-v3",
+    "deepseek-r1"
+  ],
+  "title": {
+    "en": "DeepSeek-V3 vs DeepSeek-R1: differences, prices and limits",
+    "tr": "DeepSeek-V3 ile R1 farkı: fiyat ve sınırlar"
+  },
+  "intro": {
+    "en": "DeepSeek-V3 and DeepSeek-R1 came out within four weeks of each other and are often confused. The older of the two, V3 (December 26, 2024), was the general chat model that answered under the deepseek-chat name. R1, released on January 20, 2025 as deepseek-reasoner, was DeepSeek's first reasoning model on the API, and DeepSeek's R1 paper describes it as trained on top of the V3 base model. Both had a 64,000-token API context and read text only. Prices differed: V3 listed $0.27 per million input tokens and $1.10 per million output tokens, R1 $0.55 / $2.19, and R1's chain of thought, up to 32,000 tokens, was billed as output, so its answers cost more than the per-token gap alone suggests. Both were released with open weights. The two API names converged in August 2025, when the hybrid DeepSeek-V3.1 took over deepseek-chat and, as its thinking mode, deepseek-reasoner. Neither model is served by DeepSeek's API today. Their results on reasoning tests are not compared here.",
+    "tr": "DeepSeek-V3 ve DeepSeek-R1 birbirinden dört hafta arayla çıktı ve sık sık karıştırılıyor. İkisinden eski olan V3 (26 Aralık 2024), deepseek-chat adıyla yanıt veren genel sohbet modeliydi. 20 Ocak 2025'te deepseek-reasoner adıyla çıkan R1 ise DeepSeek'in API'deki ilk akıl yürütme modeliydi; DeepSeek'in R1 makalesi onu V3 temel modelinin üzerine eğitilmiş olarak tanımlıyor. İkisinin de API bağlamı 64.000 tokendı ve ikisi de yalnızca metin okuyordu. Fiyatlar farklıydı: V3 milyon girdi tokenı başına 0,27 $, milyon çıktı tokenı başına 1,10 $; R1 ise 0,55 $ / 2,19 $. R1'in 32.000 tokena kadar düşünce zinciri çıktı olarak faturalandığından yanıtları, token fiyatı farkının gösterdiğinden daha pahalıya geliyordu. İkisi de açık ağırlıklarla yayımlandı. İki API adı Ağustos 2025'te birleşti: hibrit DeepSeek-V3.1 hem deepseek-chat'i hem de düşünme modu olarak deepseek-reasoner'ı devraldı. Bugün ikisi de DeepSeek API'sinde sunulmuyor. Akıl yürütme testlerindeki sonuçları burada karşılaştırılmıyor."
+  }
+}

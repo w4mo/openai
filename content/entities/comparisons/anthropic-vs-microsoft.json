@@ -1,0 +1,16 @@
+{
+  "id": "anthropic-vs-microsoft",
+  "kind": "companies",
+  "items": [
+    "anthropic",
+    "microsoft"
+  ],
+  "title": {
+    "en": "Anthropic vs Microsoft: Claude, Phi and MAI models",
+    "tr": "Anthropic ile Microsoft: Claude, Phi ve MAI modelleri"
+  },
+  "intro": {
+    "en": "On one side of this page is Anthropic's Claude line; on the other, the models Microsoft builds itself, a smaller catalogue split in two: the Phi family from Microsoft Research and the MAI models from its Microsoft AI division; the OpenAI models it resells on Azure are listed under OpenAI, not here. The closest pair on price is MAI-Thinking-1, a text-only reasoning model announced on June 2, 2026 and still labelled preview in Microsoft Foundry, where its retirement is listed for March 2, 2027, at $2 / $8 per million input / output tokens, against Claude Sonnet 5.6 at $2 / $10. MAI-Thinking-1 works within a 256,000-token budget that includes up to 64,000 output tokens; Sonnet 5.6 has a 1,000,000-token window. The Phi models are small and cheap. Phi-4 costs $0.125 / $0.50 with a 16,384-token context, and Phi-4-mini $0.075 / $0.30 with 131,072, near Claude Haiku 5.5's $0.10 / $0.50 for prompts up to 100,000 tokens (all December 22, 2026). Phi-4-multimodal, the one Microsoft model here with image and audio input, has no single per-token price. How the models perform is outside the page's scope.",
+    "tr": "Bu sayfanın bir yanında Anthropic'in Claude serisi, öbür yanında Microsoft'un kendi geliştirdiği modeller var. Microsoft'un listesi daha küçük ve ikiye ayrılıyor: Microsoft Research'ün Phi ailesi ve Microsoft AI biriminin MAI modelleri. Azure'da satılan OpenAI modelleri burada değil, OpenAI altında listeleniyor. Fiyatça en yakın ikili, 2 Haziran 2026'da duyurulan ve Microsoft Foundry'de hâlâ önizleme etiketi taşıyan ve Foundry'de kapanış tarihi 2 Mart 2027 olarak listelenen, yalnızca metinle çalışan akıl yürütme modeli MAI-Thinking-1 ile Claude Sonnet 5.6: milyon girdi / çıktı tokenı başına 2 $ / 8 $'a karşı 2 $ / 10 $. MAI-Thinking-1, 64.000 tokena kadar çıktıyı da içeren 256.000 tokenlık bir bütçeyle çalışıyor; Sonnet 5.6'nın penceresi 1.000.000 token. Phi modelleri küçük ve ucuz. Phi-4 16.384 token bağlamla 0,125 $ / 0,50 $, Phi-4-mini 131.072 tokenla 0,075 $ / 0,30 $; bu, 100.000 tokena kadar istemlerde 0,10 $ / 0,50 $'lık Claude Haiku 5.5'e yakın (tümü 22 Aralık 2026). Burada görsel ve ses girdisi alan tek Microsoft modeli olan Phi-4-multimodal'ın tek bir token fiyatı yok. Modellerin performansı sayfanın kapsamı dışında."
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "id": "deepseek-v4-pro-vs-qwen4-max",
+  "kind": "models",
+  "items": [
+    "deepseek-v4-pro",
+    "qwen4-max"
+  ],
+  "intro": {
+    "en": "DeepSeek-V4-Pro and Qwen4-Max are the largest API models of two Chinese labs, and they are also sold side by side, since Alibaba's Model Studio resells DeepSeek models next to its own Qwen line. On their makers' list prices, V4-Pro costs $1.32 input and $3.96 output per million tokens at peak hours and half that off-peak, while Qwen4-Max costs $1.50 / $4.50 at Alibaba's international (Singapore) rate (December 22, 2026). Off-peak, V4-Pro is less than half of Qwen4-Max's price on both sides. V4-Pro is the older model, released in preview on April 24, 2026; Qwen4-Max followed on November 16. With both at a 1M-token window, the spec that separates them is input: V4-Pro handles text alone, Qwen4-Max adds images and video. V4-Pro, a 1.6-trillion-parameter mixture-of-experts with 49 billion active, is also downloadable, since DeepSeek has published its weights. Third-party benchmark comparisons of the pair exist and are neither repeated nor weighed here.",
+    "tr": "DeepSeek-V4-Pro ve Qwen4-Max, iki Çinli laboratuvarın en büyük API modelleri ve yan yana da satılıyorlar, çünkü Alibaba'nın Model Studio platformu kendi Qwen serisinin yanında DeepSeek modellerini de sunuyor. Şirketlerin liste fiyatlarına göre V4-Pro yoğun saatlerde milyon girdi tokenı başına 1,32 $, milyon çıktı tokenı başına 3,96 $, diğer saatlerde bunun yarısı; Qwen4-Max ise Alibaba'nın uluslararası (Singapur) fiyatıyla 1,50 $ / 4,50 $ (22 Aralık 2026). Yoğun olmayan saatlerde V4-Pro iki yönde de Qwen4-Max'in yarı fiyatının altında. V4-Pro daha eski model, 24 Nisan 2026'da önizlemede çıktı; Qwen4-Max ise 16 Kasım'da geldi. İkisinde de pencere 1 milyon token olduğundan onları ayıran özellik girdi: V4-Pro yalnızca metinle çalışıyor, Qwen4-Max buna görsel ve video ekliyor. 1,6 trilyon parametreli, 49 milyarı etkin bir uzmanlar karışımı olan V4-Pro ayrıca indirilebiliyor, çünkü DeepSeek ağırlıklarını yayımladı. İkili hakkında üçüncü taraf benchmark karşılaştırmaları var; burada ne tekrarlanıyor ne de tartılıyor."
+  }
+}

@@ -1,0 +1,117 @@
+---
+title: "Çin yapay zekâ API karşılaştırması: DeepSeek, Qwen ve Kimi"
+description: "DeepSeek, Qwen ve Kimi API'leri Aralık 2026'da karşılaştırıldı: dokuz modelin fiyatı, bağlam penceresi, faturalama kuralları ve Çin dışından satın alma yolları."
+lang: tr
+translationKey: chinese-llm-api-comparison
+type: comparison
+publishedAt: 2026-12-23
+updatedAt: 2026-12-23
+companies:
+  - deepseek
+  - alibaba
+  - moonshot
+models:
+  - deepseek-v4-1-flash
+  - deepseek-v4-pro
+  - qwen3-8-flash
+  - qwen3-7-plus
+  - qwen4-max
+  - qwen3-8-max
+  - kimi-k3-2-flash
+  - kimi-k3-1-pro
+  - kimi-k3
+topics:
+  - comparisons
+  - api-pricing
+summary:
+  - "23 Aralık 2026 itibarıyla DeepSeek, Alibaba (Qwen) ve Moonshot AI'den (Kimi) sekiz güncel API modelini ve duyurulan Kimi K3.2 Flash'ı izliyoruz."
+  - "En ucuzu milyon token başına 0,15 $ / 0,47 $ ile Qwen3.8-Flash; en pahalısı 3 $ / 15 $ ile Kimi K3."
+  - "Dokuz modelin hepsinin bağlam penceresi yaklaşık bir milyon token; yalnızca metin kabul eden tek model DeepSeek-V4-Pro."
+  - "Çin dışında DeepSeek ve Moonshot hem kendi API'leri hem de Alibaba Cloud Model Studio üzerinden satıyor; Model Studio aynı zamanda Alibaba'nın Qwen için kendi kanalı."
+sources:
+  - title: "Models & Pricing"
+    url: "https://api-docs.deepseek.com/quick_start/pricing"
+    publisher: "DeepSeek"
+    retrievedAt: 2026-12-23
+  - title: "Alibaba Cloud Model Studio model prices"
+    url: "https://www.alibabacloud.com/help/en/model-studio/model-pricing"
+    publisher: "Alibaba Cloud"
+    retrievedAt: 2026-12-23
+  - title: "Region and service deployment scope"
+    url: "https://www.alibabacloud.com/help/en/model-studio/regions/"
+    publisher: "Alibaba Cloud"
+    retrievedAt: 2026-12-23
+  - title: "Model Inference Pricing - Kimi API Platform"
+    url: "https://platform.kimi.ai/docs/pricing/chat"
+    publisher: "Moonshot AI"
+    retrievedAt: 2026-12-23
+  - title: "Kimi K3.2 Flash - Kimi API Platform"
+    url: "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart"
+    publisher: "Moonshot AI"
+    retrievedAt: 2026-12-23
+  - title: "Kimi Open Platform: New Feature Release Log"
+    url: "https://platform.kimi.ai/blog/posts/changelog"
+    publisher: "Moonshot AI"
+    retrievedAt: 2026-12-23
+draft: false
+---
+
+DeepSeek, Alibaba'nın Qwen'i ve Moonshot AI'nin Kimi'si, Çin dışındaki geliştiricilerin kullandığı başlıca Çin yapay zekâ API'lerini satıyor. 23 Aralık 2026'da bu modellerin en ucuzu Qwen3.8-Flash, milyon girdi / çıktı tokenı başına 0,15 $ / 0,47 $; en pahalısı Kimi K3 ise 3 $ / 15 $. Güncel modellerin hepsinin bağlam penceresi yaklaşık bir milyon token; dolayısıyla farklar fiyatta, kabul edilen girdi türlerinde, faturalama kurallarında ve modelin nereden satın alınabildiğinde. Bu karşılaştırma dokuz modeli yan yana koyuyor ve bu kuralları açıklıyor.
+
+Model tabloları, 23 Aralık 2026 itibarıyla model verilerimizden bir betikle hesaplandı ve o gün okunan sağlayıcı fiyat sayfalarıyla örtüşüyor. Fiyatlar milyon token başına ABD doları cinsinden liste fiyatları: DeepSeek'in yoğun saat fiyatı, Alibaba Cloud Model Studio'nun International (Singapur) fiyatı ve Moonshot'ın Kimi API Platformu fiyatı. Kıyaslama (benchmark) iddiaları yazıya alınmadı; fiyat, çıktının kalitesi hakkında bir şey söylemiyor. Tırnak içindeki ifadeler İngilizce özgün metinlerin Türkçesidir.
+
+## Dokuz model yan yana
+
+Referans iş yükü, [DeepSeek ve OpenAI karşılaştırmamızda](/tr/blog/deepseek-openai-api-fiyat-karsilastirmasi/) kullanılan iş yükü: 3 milyon girdi ve 800.000 çıktı tokenı, önbellek ya da indirim olmadan liste fiyatıyla.
+
+| Model | Laboratuvar | 23 Aralık 2026'daki durumu | Yayın tarihi | Bağlam penceresi (token) | Girdi türleri | Milyon başına girdi / çıktı | Referans iş yükü |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| [Qwen3.8-Flash](/tr/models/qwen3-8-flash/) | Alibaba Cloud | Güncel | 26 Ağustos 2026 | 1.000.000 | Metin, görsel, video | 0,15 $ / 0,47 $ | 0,83 $ |
+| [DeepSeek-V4.1-Flash](/tr/models/deepseek-v4-1-flash/) | DeepSeek | Güncel | 10 Eylül 2026 | 1.000.000 | Metin, görsel | 0,30 $ / 1,20 $ | 1,86 $ |
+| [Kimi K3.2 Flash](/tr/models/kimi-k3-2-flash/) | Moonshot AI | Duyuruldu, herkese açık API'de değil | 22 Aralık 2026 | 1.048.576 | Metin, görsel, video | 0,30 $ / 1,20 $ | 1,86 $ |
+| [Qwen3.7-Plus](/tr/models/qwen3-7-plus/) | Alibaba Cloud | Güncel | 1 Haziran 2026 | 1.000.000 | Metin, görsel, video | 0,40 $ / 1,60 $ | 2,48 $ |
+| [DeepSeek-V4-Pro](/tr/models/deepseek-v4-pro/) | DeepSeek | Güncel | 24 Nisan 2026 | 1.000.000 | Metin | 1,32 $ / 3,96 $ | 7,13 $ |
+| [Qwen4-Max](/tr/models/qwen4-max/) | Alibaba Cloud | Güncel | 16 Kasım 2026 | 1.000.000 | Metin, görsel, video | 1,50 $ / 4,50 $ | 8,10 $ |
+| [Qwen3.8-Max](/tr/models/qwen3-8-max/) | Alibaba Cloud | Güncel | 2 Ağustos 2026 | 1.000.000 | Metin, görsel, video | 2 $ / 6 $ | 10,80 $ |
+| [Kimi K3.1 Pro](/tr/models/kimi-k3-1-pro/) | Moonshot AI | Güncel | 24 Ekim 2026 | 1.048.576 | Metin, görsel, video | 2 $ / 10 $ | 14,00 $ |
+| [Kimi K3](/tr/models/kimi-k3/) | Moonshot AI | Güncel | 16 Temmuz 2026 | 1.048.576 | Metin, görsel, video | 3 $ / 15 $ | 21,00 $ |
+
+Qwen3.7-Plus, 256K tokena kadar olan istemlerdeki fiyatıyla gösteriliyor; Alibaba bu fiyatı, üzerine yüzde 20'lik süreli indirim uygulanan özgün fiyat olarak gösteriyor. Liste fiyatı olan iki eski Kimi modeli, Kimi K2.6 ve Kimi K2.7 Code, tabloya alınmadı; Moonshot K2 serisini yeni kullanıcılara kapattı ve Aralık 2026 sonuna kadar kaldırmayı planlıyor.
+
+Bu iş yükünde en pahalı model, en ucuzundan yaklaşık 25 kat daha pahalı. Her laboratuvarın içindeki fark da büyük: Alibaba'nın dört modeli 0,83 $ ile 10,80 $ arasında, Moonshot'ın kullanılabilen iki modeli ise 14,00 $'dan başlıyor ve tablodaki tüm DeepSeek ve Qwen modellerinin üzerinde kalıyor.
+
+## Üç laboratuvar tek bakışta
+
+| Laboratuvar | Liste fiyatı olan güncel model sayısı | En ucuz güncel model | Milyon başına fiyatı (girdi / çıktı) | O modelde referans iş yükü | Bağlam penceresi |
+| --- | --- | --- | --- | --- | --- |
+| DeepSeek | 2 | DeepSeek-V4.1-Flash | 0,30 $ / 1,20 $ | 1,86 $ | 1.000.000 |
+| Alibaba Cloud (Qwen) | 4 | Qwen3.8-Flash | 0,15 $ / 0,47 $ | 0,83 $ | 1.000.000 |
+| Moonshot AI (Kimi) | 2 | Kimi K3.1 Pro | 2 $ / 10 $ | 14,00 $ | 1.048.576 |
+
+Sayılara, Moonshot'ın 0,30 $ / 1,20 $ olarak listelediği ama hızlı başlangıç sayfasında hâlâ "henüz Kimi API Platformu'nda bulunmadığı" yazan Kimi K3.2 Flash dahil değil. Model kullanıma açıldığında Moonshot'ın da DeepSeek'in Flash modeliyle aynı fiyatta bir modeli olacak.
+
+## Sonucu değiştiren faturalama kuralları
+
+Liste fiyatları yalnızca başlangıç noktası; her laboratuvar kendi kurallarını ekliyor:
+
+- **DeepSeek** yukarıdaki fiyatları yalnızca yoğun saatlerde uyguluyor: Çin resmî tatilleri dışındaki hafta içi günlerde UTC 01:00-04:00 ve 06:00-10:00 arası. Diğer tüm saatler sakin saat ve yarı fiyatına; yani sakin saatlerde çalıştırılabilen işler yarı maliyetine geliyor. Önbellekten okunan girdi çok daha ucuza faturalanıyor. Ayrıntılar [DeepSeek API fiyatları](/tr/blog/deepseek-api-fiyatlari/) rehberimizde.
+- **Alibaba** fiyatı modele olduğu kadar dağıtım kapsamına göre de belirliyor. Burada verilen International kapsamı; Global kapsamı aynı modeller için daha ucuz; karşılaştırdığımız kayıtlarda fark yaklaşık yüzde 4 ile 30 arasında (Qwen3.8-Flash için yaklaşık yüzde 25), Qwen3.7-Plus ise 256K ile 1M token arasındaki istemlerde token başına üç kat daha pahalı. Destekleyen modellerde toplu (batch) çağrılar gerçek zamanlı fiyatın yarısına.
+- **Moonshot**, Kimi K3.1 Pro ve Kimi K3 için toplu istekleri standart fiyatın %60'ıyla faturalıyor.
+
+Fiyatlar token başına ve modeller metni tokenlara aynı biçimde bölmüyor; bu yüzden aynı istem her modelde farklı sayıda token tutabiliyor.
+
+## Çin dışındaki geliştiriciler nereden satın alabilir
+
+| Laboratuvar | Kendi API'si | Alibaba Cloud Model Studio'da da var mı | Orada ne farklı |
+| --- | --- | --- | --- |
+| DeepSeek | api.deepseek.com, OpenAI ve Anthropic biçimlerinde; tek bir dolar fiyat listesi | Evet: Singapur'da International, Tokyo dahil birkaç bölgede Global ve bir Hong Kong (China) kapsamı | International kapsamı, tarihli model kimliklerinde DeepSeek'in kendi yoğun ve sakin saat fiyatlarıyla aynı; Global yaklaşık yüzde 4 ile 6 arasında daha ucuz |
+| Alibaba Cloud (Qwen) | Model Studio, Alibaba'nın kendi API'si | Altı bölge: Pekin, Singapur, Virginia, Frankfurt, Tokyo, Hong Kong | Yeni kullanıcılara uygun model başına 1M tokenlık ücretsiz kota, yalnızca Singapur'da |
+| Moonshot AI (Kimi) | platform.kimi.ai; uluslararası sürümü 20 Mayıs 2025'te açıldı | Evet: Singapur'da International, birkaç bölgede Global, Virginia'da United States kapsamı | International ve United States kapsamları Moonshot'ın kendi fiyatlarıyla aynı; Global yaklaşık yüzde 6 ile 8 arasında daha ucuz |
+
+Model Studio'dan alırken iki ayrıntı önemli. Fiyatı model kimliği belirliyor: tarihsiz `deepseek-v4-pro` kimliği, DeepSeek'in kendi yoğun ve sakin saat fiyatlarını izleyen tarihli `deepseek-v4-pro-0813` kimliğinden farklı, sabit bir fiyatta duruyor. Dağıtım kapsamı ise modelin nerede çalıştığını belirliyor: Frankfurt'ta European Union, Virginia'da United States kapsamı var; bu, veri konumu kuralları olan alıcılar için önemli. Alibaba'nın Model Studio'yu nasıl paketlediği [Qwen Chat ve Model Studio](/tr/blog/qwen-chat-tongyi-qianwen-model-studio/) yazımızda, Moonshot'ın şirket geçmişi ise [Moonshot AI nedir](/tr/blog/moonshot-ai-nedir-kimi/) yazımızda.
+
+## Bu karşılaştırmanın sınırları
+
+Tablo 23 Aralık 2026'daki liste fiyatlarını, üç laboratuvarın kendi kanallarını ve Model Studio'yu kapsıyor. Bu modellerin bazılarını kendi fiyatlarıyla sunan başka bulutlar ve satıcılar listelenmedi. Bağlam pencereleri sağlayıcıların verdiği rakamlar; bir modelin uzun bir istemi ne kadar iyi kullandığı ayrı bir soru. Her laboratuvarın tüm modelleri [DeepSeek](/tr/deepseek/), [Alibaba Cloud](/tr/alibaba/) ve [Moonshot AI](/tr/moonshot/) sayfalarında; izlenen tüm laboratuvarların her modeli ise [fiyat tablomuzda](/tr/pricing/) ve [en ucuz yapay zekâ API sıralamamızda](/tr/blog/en-ucuz-yapay-zeka-api-aralik-2026/).
+
+Çin ve ABD modellerinin aynı testlerdeki puanları [Çin ve ABD yapay zekâ modelleri karşılaştırması](/tr/blog/cin-ve-abd-yapay-zeka-modelleri-karsilastirma/) yazısında.

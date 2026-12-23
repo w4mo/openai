@@ -1,0 +1,30 @@
+{
+  "id": "o1",
+  "slug": "o1",
+  "name": "o1",
+  "companyId": "openai",
+  "status": "retired",
+  "replacedBy": {
+    "modelId": "gpt-5-6-sol",
+    "sourceUrl": "https://developers.openai.com/api/docs/deprecations#past-deprecations"
+  },
+  "releaseDate": "2024-12-17",
+  "retirementDate": "2026-10-23",
+  "contextWindowTokens": 200000,
+  "modalities": [
+    "text",
+    "image"
+  ],
+  "priceHistory": [
+    {
+      "date": "2024-12-17",
+      "inputPerMTok": 15,
+      "outputPerMTok": 60,
+      "sourceUrl": "https://developers.openai.com/api/docs/models/o1"
+    }
+  ],
+  "summary": {
+    "en": "Full version of OpenAI's first reasoning model, brought to the API on 17 December 2024 with image input, function calling, Structured Outputs and a reasoning_effort setting. It had a 200,000-token context and 100,000-token output limit at $15 input and $60 output per million tokens. o3 succeeded it, and the API shut o1 down on 23 October 2026. OpenAI's deprecations page lists GPT-5.6 Sol as the replacement.",
+    "tr": "OpenAI'ın ilk akıl yürüten modelinin tam sürümü; 17 Aralık 2024'te görsel girdi, fonksiyon çağırma, Structured Outputs ve reasoning_effort ayarıyla API'ye geldi. Bağlamı 200.000, çıktı sınırı 100.000 tokendı; fiyatı milyon token başına 15 dolar girdi, 60 dolar çıktıydı. Halefi o3 oldu; API'de 23 Ekim 2026'da kapatıldı. OpenAI'ın kullanımdan kaldırma sayfasında gösterilen yeni model: GPT-5.6 Sol."
+  }
+}

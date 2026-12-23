@@ -1,0 +1,12 @@
+{
+  "id": "claude-opus-5-6-vs-gpt-6-3-astra",
+  "kind": "models",
+  "items": [
+    "gpt-6-3-astra",
+    "claude-opus-5-6"
+  ],
+  "intro": {
+    "en": "GPT-6.3 Astra is OpenAI's flagship API model, released on December 11, 2026. Claude Opus 5.6 arrived ten days later, on December 21, as the model Anthropic suggests starting with for most workloads. On list price Opus 5.6 costs half as much: $4 per million input tokens and $20 per million output tokens, against $8 and $40 for Astra (both checked December 22, 2026). The gap widens on long prompts. Once an Astra request passes 272,000 input tokens, OpenAI bills all of it at $16 / $60, whereas Anthropic charges Opus 5.6's standard rate across its full 1M-token window. The context windows themselves are close, 1,050,000 tokens for Astra and 1,000,000 for Opus, and each returns up to 128,000 output tokens. Astra accepts audio input as well as text and images; Opus 5.6 takes text and images. A lower token price does not guarantee a lower bill, because a model that writes more tokens can cost more for the same job. This page does not measure that, and it makes no quality or benchmark claims.",
+    "tr": "GPT-6.3 Astra, OpenAI'ın 11 Aralık 2026'da yayımlanan amiral gemisi API modeli. Claude Opus 5.6 ise on gün sonra, 21 Aralık'ta geldi; Anthropic onu çoğu iş için başlangıç modeli olarak öneriyor. Liste fiyatında Opus 5.6 yarı fiyatına: milyon girdi tokenı başına 4 $, milyon çıktı tokenı başına 20 $; Astra'da bu rakamlar 8 $ ve 40 $ (ikisi de 22 Aralık 2026'da kontrol edildi). Uzun istemlerde fark büyüyor. Bir Astra isteği 272.000 girdi tokenını aştığında OpenAI isteğin tamamını 16 $ / 60 $ üzerinden faturalıyor; Anthropic ise Opus 5.6'nın 1 milyon tokenlık penceresinin tamamında standart fiyatı uyguluyor. Bağlam pencereleri birbirine yakın (Astra 1.050.000, Opus 1.000.000 token) ve ikisi de 128.000 tokena kadar çıktı veriyor. Astra metin ve görselin yanında ses girdisi de kabul ediyor; Opus 5.6 metin ve görsel alıyor. Düşük token fiyatı her zaman düşük fatura anlamına gelmez; daha çok token yazan bir model aynı iş için daha pahalıya gelebilir. Bu sayfa bunu ölçmüyor, kalite ya da benchmark iddiası da taşımıyor."
+  }
+}

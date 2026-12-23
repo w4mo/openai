@@ -1,0 +1,32 @@
+{
+  "id": "gpt-4-1",
+  "slug": "gpt-4-1",
+  "name": "GPT-4.1",
+  "aliases": [
+    "gpt-4.1"
+  ],
+  "companyId": "openai",
+  "status": "deprecated",
+  "replacedBy": {
+    "modelId": "gpt-6-luna",
+    "sourceUrl": "https://developers.openai.com/api/docs/deprecations#upcoming-deprecations"
+  },
+  "releaseDate": "2025-04-14",
+  "retirementDate": "2027-01-14",
+  "contextWindowTokens": 1047576,
+  "modalities": [
+    "text",
+    "image"
+  ],
+  "pricing": {
+    "inputPerMTok": 2,
+    "outputPerMTok": 8,
+    "currency": "USD",
+    "asOf": "2026-12-22",
+    "sourceUrl": "https://developers.openai.com/api/docs/pricing"
+  },
+  "summary": {
+    "en": "API-only model released on 14 April 2025 that raised OpenAI's context window from 128,000 to about 1 million tokens. OpenAI reported 54.6% on SWE-bench Verified versus 33.2% for GPT-4o. It costs $2 per million input and $8 per million output tokens, unchanged since launch. GPT-4.1 is deprecated and will be shut down on 14 January 2027, with GPT-6 Luna as the suggested replacement.",
+    "tr": "14 Nisan 2025'te yalnızca API için çıkan ve OpenAI'ın bağlam penceresini 128.000'den yaklaşık 1 milyon tokena çıkaran model. OpenAI, SWE-bench Verified'da GPT-4o'nun yüzde 33,2'sine karşı yüzde 54,6 sonuç bildirdi. Fiyatı çıkıştan beri milyon token başına 2 dolar girdi, 8 dolar çıktı. Kullanımdan kaldırılıyor; 14 Ocak 2027'de kapanacak, önerilen geçiş modeli GPT-6 Luna."
+  }
+}

@@ -1,0 +1,181 @@
+---
+title: "Small AI models compared: Luna, Haiku, Flash, mini and more"
+description: "The small-model tier of every lab we track: GPT-6 Luna, Claude Haiku 5.5, Gemini Flash, Muse Ember, Mistral 5 Nano and others, with prices, context and inputs."
+lang: en
+translationKey: small-ai-models-mini-flash-haiku-luna
+type: comparison
+publishedAt: 2026-12-23
+updatedAt: 2026-12-23
+companies:
+  - openai
+  - anthropic
+  - google
+  - meta
+  - mistral
+  - microsoft
+  - deepseek
+  - alibaba
+  - moonshot
+  - xai
+models:
+  - gpt-6-luna
+  - gpt-5-6-luna
+  - gpt-5-4-mini
+  - claude-haiku-5-5
+  - claude-haiku-4-5
+  - gemini-3-8-flash
+  - gemini-3-5-flash-lite
+  - gemini-3-6-flash
+  - gemini-3-1-flash-lite
+  - gemini-3-flash
+  - gemini-2-5-flash-lite
+  - muse-ember-1-1
+  - mistral-5-flash
+  - mistral-5-nano
+  - mistral-small-4
+  - phi-4-mini
+  - deepseek-v4-1-flash
+  - qwen3-8-flash
+  - kimi-k3-2-flash
+  - gpt-6-3-astra
+  - claude-fable-5-2
+  - gemini-4-carbon
+  - grok-4-20
+  - grok-4-3
+topics:
+  - comparisons
+  - api-pricing
+  - model-guides
+summary:
+  - "Nine of the ten labs we track sell a small tier under its own name; we count 18 such models with a published price as of 23 December 2026."
+  - "Meta's Muse Ember 1.1 has the lowest input price, $0.07, and Microsoft's Phi-4-mini and Mistral 5 Nano the lowest output price, $0.30."
+  - "GPT-6 Luna and Claude Haiku 5.5 cost the same at standard short-prompt rates, $0.10 / $0.50, one eightieth of their labs' flagship prices."
+  - "Google's newest Flash costs $0.75 / $3.75 and rises on 1 January 2027; its cheapest small model is the older Gemini 2.5 Flash-Lite."
+sources:
+  - title: "Pricing"
+    url: "https://developers.openai.com/api/docs/pricing"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+  - title: "GPT-5.6 Luna Model"
+    url: "https://developers.openai.com/api/docs/models/gpt-5.6-luna"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+  - title: "GPT-5.4 mini Model"
+    url: "https://developers.openai.com/api/docs/models/gpt-5.4-mini"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+  - title: "Pricing"
+    url: "https://platform.claude.com/docs/en/about-claude/pricing"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-23
+  - title: "Gemini Developer API pricing"
+    url: "https://aistudio.google.com/docs/pricing"
+    publisher: "Google"
+    retrievedAt: 2026-12-23
+  - title: "Gemini deprecations"
+    url: "https://aistudio.google.com/docs/deprecations"
+    publisher: "Google"
+    retrievedAt: 2026-12-23
+  - title: "Pricing and rate limits"
+    url: "https://dev.meta.ai/docs/pricing-rate-limits"
+    publisher: "Meta"
+    retrievedAt: 2026-12-23
+  - title: "Pricing"
+    url: "https://docs.mistral.ai/inference/pricing"
+    publisher: "Mistral AI"
+    retrievedAt: 2026-12-23
+  - title: "Mistral 5. Nano and Flash"
+    url: "https://mistral.ai/news/mistral-5/"
+    publisher: "Mistral AI"
+    retrievedAt: 2026-12-23
+  - title: "Azure Retail Prices API: Phi models"
+    url: "https://prices.azure.com/api/retail/prices?$filter=productName%20eq%20%27Azure%20Phi%20Models%27"
+    publisher: "Microsoft"
+    retrievedAt: 2026-12-23
+  - title: "Model retirement schedule"
+    url: "https://learn.microsoft.com/en-us/azure/foundry/concepts/model-lifecycle-retirement"
+    publisher: "Microsoft"
+    retrievedAt: 2026-12-23
+  - title: "Models & Pricing"
+    url: "https://api-docs.deepseek.com/quick_start/pricing"
+    publisher: "DeepSeek"
+    retrievedAt: 2026-12-23
+  - title: "Alibaba Cloud Model Studio model prices"
+    url: "https://www.alibabacloud.com/help/en/model-studio/model-pricing"
+    publisher: "Alibaba Cloud"
+    retrievedAt: 2026-12-23
+  - title: "Model Inference Pricing"
+    url: "https://platform.kimi.ai/docs/pricing/chat"
+    publisher: "Moonshot AI"
+    retrievedAt: 2026-12-23
+  - title: "API Pricing"
+    url: "https://docs.grok.com/docs/pricing"
+    publisher: "SpaceX Super Intelligence"
+    retrievedAt: 2026-12-23
+draft: false
+---
+
+Every lab we track except xAI sells a small, low-priced tier of AI models under its own name: OpenAI's Luna and mini, Anthropic's Haiku, Google's Flash and Flash-Lite, Meta's Muse Ember, Mistral AI's Nano, Flash and Small, Microsoft's Phi-4-mini, and the Flash models of DeepSeek, Alibaba Cloud and Moonshot AI. As of 23 December 2026, Meta's Muse Ember 1.1 has the lowest input price, $0.07 per million tokens, and GPT-6 Luna and Claude Haiku 5.5 are tied at $0.10 / $0.50 at standard short-prompt rates. The table below lists all 18 current or announced small-tier models with a published price, with their context windows and the inputs they accept.
+
+The tier is defined here by name, the way each lab labels it: a model counts if its name carries mini, nano, Luna, Haiku, Flash, Flash-Lite, Small or Ember. The list was computed by script from our model data. It is not a ranking of quality; our [cheapest LLM API ranking](/blog/cheapest-llm-api-december-2026/) orders all 66 priced current models by the cost of one workload.
+
+## Every small-tier model, by lab
+
+Prices are standard input / output rates in US dollars per million tokens. Inputs are the kinds of content each model accepts. Within each lab, newest first.
+
+| Model | Lab | Released | Input / output per 1M | Context window (tokens) | Inputs | Note |
+| --- | --- | --- | --- | ---: | --- | --- |
+| [GPT-6 Luna](/models/gpt-6-luna/) | OpenAI | 22 September 2026 | $0.10 / $0.50 | 1,050,000 | text, image | above 272K-token prompts: $0.20 / $0.75 |
+| [GPT-5.6 Luna](/models/gpt-5-6-luna/) | OpenAI | 9 July 2026 | $0.20 / $1.20 | 1,050,000 | text, image |  |
+| [GPT-5.4 mini](/models/gpt-5-4-mini/) | OpenAI | 17 March 2026 | $0.75 / $4.50 | 400,000 | text, image |  |
+| [Claude Haiku 5.5](/models/claude-haiku-5-5/) | Anthropic | 7 October 2026 | $0.10 / $0.50 | 1,000,000 | text, image | higher price above 100K-token prompts |
+| [Claude Haiku 4.5](/models/claude-haiku-4-5/) | Anthropic | 15 October 2025 | $1 / $5 | 200,000 | text, image |  |
+| [Gemini 3.8 Flash](/models/gemini-3-8-flash/) | Google DeepMind | 2 September 2026 | $0.75 / $3.75 | 1,048,576 | text, image, audio, video | price rises on 1 January 2027 |
+| [Gemini 3.5 Flash-Lite](/models/gemini-3-5-flash-lite/) | Google DeepMind | 21 July 2026 | $0.30 / $2.50 | 1,048,576 | text, image, audio, video |  |
+| [Gemini 3.6 Flash](/models/gemini-3-6-flash/) | Google DeepMind | 21 July 2026 | $0.75 / $3.75 | 1,048,576 | text, image, audio, video | price rises on 1 January 2027 |
+| [Gemini 3 Flash](/models/gemini-3-flash/) | Google DeepMind | 17 December 2025 | $0.50 / $3 | 1,048,576 | text, image, audio, video | preview |
+| [Gemini 2.5 Flash-Lite](/models/gemini-2-5-flash-lite/) | Google DeepMind | 22 July 2025 | $0.10 / $0.40 | 1,048,576 | text, image, audio, video |  |
+| [Muse Ember 1.1](/models/muse-ember-1-1/) | Meta | 8 December 2026 | $0.07 / $0.35 | 1,048,576 | text, image, audio, video |  |
+| [Mistral 5 Flash](/models/mistral-5-flash/) | Mistral AI | 17 December 2026 | $0.21 / $0.60 | 1,000,000 | text, image | public preview |
+| [Mistral 5 Nano](/models/mistral-5-nano/) | Mistral AI | 17 December 2026 | $0.105 / $0.30 | 1,000,000 | text, image | public preview |
+| [Mistral Small 4](/models/mistral-small-4/) | Mistral AI | 16 March 2026 | $0.15 / $0.60 | 256,000 | text, image |  |
+| [Phi-4-mini](/models/phi-4-mini/) | Microsoft | 26 February 2025 | $0.075 / $0.30 | 131,072 | text | Foundry pay-per-token retirement 17 January 2027 |
+| [DeepSeek-V4.1-Flash](/models/deepseek-v4-1-flash/) | DeepSeek | 10 September 2026 | $0.30 / $1.20 | 1,000,000 | text, image | peak-hour rate; half price off-peak |
+| [Qwen3.8-Flash](/models/qwen3-8-flash/) | Alibaba Cloud | 26 August 2026 | $0.15 / $0.47 | 1,000,000 | text, image, video | International deployment rate |
+| [Kimi K3.2 Flash](/models/kimi-k3-2-flash/) | Moonshot AI | 22 December 2026 | $0.30 / $1.20 | 1,048,576 | text, image, video | announced; not yet on the API |
+
+## What the table shows
+
+The newest small models are much cheaper than the ones they follow. Claude Haiku 5.5, at $0.10 / $0.50, costs a tenth of Claude Haiku 4.5's $1 / $5, and GPT-6 Luna half of GPT-5.6 Luna's $0.20 / $1.20. Anthropic's pricing page notes that Claude Haiku 5.5 charges more for prompts over 100,000 tokens, and OpenAI's pricing page does the same for GPT-6 Luna above 272,000 input tokens; our explainer on [long-context pricing](/blog/long-context-pricing-surcharges/) gives the rates. The two models are compared side by side on our [Claude Haiku 5.5 vs GPT-6 Luna](/compare/claude-haiku-5-5-vs-gpt-6-luna/) page.
+
+Google is the exception. Its newest Flash, Gemini 3.8 Flash, costs $0.75 / $3.75, and Google's pricing page says the rates of Gemini 3.6 Flash and Gemini 3.8 Flash rise to $1.50 / $7.50 starting 1 January 2027. Google's cheapest current model is its oldest one in the list, Gemini 2.5 Flash-Lite, at $0.10 / $0.40. See [Gemini 3.8 Flash vs GPT-6 Luna](/compare/gemini-3-8-flash-vs-gpt-6-luna/) for that pairing.
+
+Context windows have converged near one million tokens. Only Phi-4-mini (131,072 tokens), Claude Haiku 4.5 (200,000), Mistral Small 4 (256,000) and GPT-5.4 mini (400,000) are smaller. Inputs differ more: every Google and Meta model in the list accepts audio and video, Alibaba Cloud's and Moonshot AI's accept video, and Phi-4-mini accepts text only.
+
+Two entries come with conditions. Moonshot AI's pricing page lists Kimi K3.2 Flash at $0.30 / $1.20 but says the model is not yet available on the Kimi API Platform and directs customers to its sales team. Microsoft's retirement schedule lists Phi-4-mini, in the pay-per-token catalogue that Fireworks serves in Foundry, for retirement on 17 January 2027; our list of [AI models retiring in 2027](/blog/ai-models-retiring-2027/) explains what that covers. Gemini 3.1 Flash-Lite ($0.25 / $1.50) is left out of the table: Google has deprecated it, lists 7 May 2027 as its shutdown date and names Gemini 3.5 Flash-Lite as the replacement.
+
+## How far below the flagship
+
+Each lab's newest small model compared with the flagship we priced in our [three-workload cost comparison](/blog/llm-cost-comparison-flagships/), by how many times more the flagship charges per output token.
+
+| Lab | Newest small model | Flagship | Flagship's output price, times the small model's |
+| --- | --- | --- | ---: |
+| OpenAI | GPT-6 Luna | GPT-6.3 Astra | 80 |
+| Anthropic | Claude Haiku 5.5 | Claude Fable 5.2 | 80 |
+| Meta | Muse Ember 1.1 | Muse Wonder | 57.1 |
+| Microsoft | Phi-4-mini | MAI-Thinking-1 | 26.7 |
+| Alibaba Cloud | Qwen3.8-Flash | Qwen4-Max | 9.6 |
+| Moonshot AI | Kimi K3.2 Flash | Kimi K3.1 Pro | 8.3 |
+| Mistral AI | Mistral 5 Nano | Mistral Large 4 | 7 |
+| Google DeepMind | Gemini 3.8 Flash | Gemini 4 Carbon | 5.3 |
+| DeepSeek | DeepSeek-V4.1-Flash | DeepSeek-V4-Pro | 3.3 |
+
+The ratios use standard short-prompt rates; OpenAI's long-prompt rates for GPT-6.3 Astra and GPT-6 Luna ($60 and $0.75 per million output tokens) give 80 as well. OpenAI and Anthropic spread their ranges furthest. At DeepSeek, Google and Mistral the small model is a few times cheaper than the top one, not dozens of times. Google's ratio falls to 2.7 on 1 January 2027, when Gemini 3.8 Flash's output price rises to $7.50.
+
+## The lab without a small tier
+
+xAI sells no model under a small-tier name. Its lowest-priced current models are [Grok 4.20](/models/grok-4-20/) and [Grok 4.3](/models/grok-4-3/), at $1.25 / $2.50 for prompts under 200,000 tokens according to xAI's pricing page, which is more per input token than any model in the table above.
+
+For OpenAI's naming of Luna, Terra, Sol and Astra, see our guide to [AI model names](/blog/ai-model-names-explained/) and the [OpenAI overview](/openai/); the [pricing table](/pricing/) has every model's current price.
+
+How these small models score on the same tests is compared in [small AI models benchmarked](/blog/small-ai-models-benchmarks/).

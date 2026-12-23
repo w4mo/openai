@@ -1,0 +1,33 @@
+{
+  "id": "claude-3-sonnet",
+  "slug": "claude-3-sonnet",
+  "name": "Claude Sonnet 3",
+  "aliases": [
+    "Claude 3 Sonnet"
+  ],
+  "companyId": "anthropic",
+  "status": "retired",
+  "replacedBy": {
+    "modelId": "claude-sonnet-5-5",
+    "sourceUrl": "https://platform.claude.com/docs/en/about-claude/model-deprecations#deprecation-history"
+  },
+  "releaseDate": "2024-03-04",
+  "retirementDate": "2025-07-21",
+  "contextWindowTokens": 200000,
+  "modalities": [
+    "text",
+    "image"
+  ],
+  "priceHistory": [
+    {
+      "date": "2024-03-04",
+      "inputPerMTok": 3,
+      "outputPerMTok": 15,
+      "sourceUrl": "https://www.anthropic.com/news/claude-3-family"
+    }
+  ],
+  "summary": {
+    "en": "Claude Sonnet 3 was the middle model of the Claude 3 family released on March 4, 2024 (as Claude 3 Sonnet), and at launch it powered the free tier of claude.ai. It cost $3 per million input tokens and $15 per million output tokens, set the Sonnet price that held through Claude Sonnet 4.6, and had a 200K token context window. It was deprecated on January 21, 2025 and retired on July 21, 2025. Anthropic's deprecation page names Claude Sonnet 5.5 as the recommended replacement.",
+    "tr": "Claude Sonnet 3, 4 Mart 2024'te Claude 3 Sonnet adıyla çıkan Claude 3 ailesinin orta modeliydi ve çıkışta claude.ai'nin ücretsiz katmanında kullanılıyordu. Fiyatı milyon girdi token için 3 $, milyon çıktı token için 15 $ idi; bu Sonnet fiyatı Claude Sonnet 4.6'ya kadar korundu. Bağlam penceresi 200K token idi. 21 Ocak 2025'te kullanımdan kaldırma süreci başladı ve 21 Temmuz 2025'te emekliye ayrıldı. Anthropic'in kullanımdan kaldırma sayfasında önerilen yeni model: Claude Sonnet 5.5."
+  }
+}

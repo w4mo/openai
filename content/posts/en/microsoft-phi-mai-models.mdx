@@ -1,0 +1,155 @@
+---
+title: "Microsoft Phi and MAI models: Microsoft's own AI explained"
+description: "Microsoft's own AI models explained: the small open Phi family since 2023, the MAI models since 2025, their Foundry prices and how they sit beside OpenAI's."
+lang: en
+translationKey: microsoft-phi-mai-models
+type: explainer
+publishedAt: 2026-12-22
+updatedAt: 2026-12-22
+companies:
+  - microsoft
+  - openai
+models:
+  - phi-4
+  - phi-4-mini
+  - phi-4-multimodal
+  - phi-4-reasoning
+  - mai-thinking-1
+  - gpt-6-3-astra
+  - gpt-6-luna
+  - gpt-6-1-sol
+  - o3-mini
+topics:
+  - model-guides
+  - open-models
+summary:
+  - "Microsoft builds two model families of its own: Phi, small open-weight models from Microsoft Research since 2023, and MAI, from Microsoft AI, whose first in-house models were shown in August 2025."
+  - "In Foundry, MAI-Thinking-1 costs $2 / $8 per million tokens and Phi-4 costs $0.125 / $0.50, against $8 / $40 for OpenAI's GPT-6.3 Astra."
+  - "Microsoft keeps selling OpenAI's models; since April 2026 its licence to them runs through 2032 but is no longer exclusive."
+  - "Microsoft's comparisons of MAI models with OpenAI's are its own claims, made in its launch posts."
+sources:
+  - title: "Phi-2: The surprising power of small language models"
+    url: "https://www.microsoft.com/en-us/research/blog/phi-2-the-surprising-power-of-small-language-models/"
+    publisher: "Microsoft"
+    retrievedAt: 2026-12-22
+  - title: "Introducing Phi-3: Redefining what's possible with SLMs"
+    url: "https://azure.microsoft.com/en-us/blog/introducing-phi-3-redefining-whats-possible-with-slms/"
+    publisher: "Microsoft"
+    retrievedAt: 2026-12-22
+  - title: "Introducing Phi-4"
+    url: "https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/introducing-phi-4-microsoft%E2%80%99s-newest-small-language-model-specializing-in-comple/4357090"
+    publisher: "Microsoft"
+    retrievedAt: 2026-12-22
+  - title: "Empowering innovation: The next generation of the Phi family"
+    url: "https://azure.microsoft.com/en-us/blog/empowering-innovation-the-next-generation-of-the-phi-family/"
+    publisher: "Microsoft"
+    retrievedAt: 2026-12-22
+  - title: "One year of Phi: Small language models making big leaps in AI"
+    url: "https://azure.microsoft.com/en-us/blog/one-year-of-phi-small-language-models-making-big-leaps-in-ai/"
+    publisher: "Microsoft"
+    retrievedAt: 2026-12-22
+  - title: "Phi-4-reasoning-vision and the lessons of training a multimodal reasoning model"
+    url: "https://www.microsoft.com/en-us/research/blog/phi-4-reasoning-vision-and-the-lessons-of-training-a-multimodal-reasoning-model/"
+    publisher: "Microsoft"
+    retrievedAt: 2026-12-22
+  - title: "Two in-house models in support of our mission"
+    url: "https://microsoft.ai/news/two-new-in-house-models/"
+    publisher: "Microsoft AI"
+    retrievedAt: 2026-12-22
+  - title: "Today we're announcing 3 new world class MAI models, available in Foundry"
+    url: "https://microsoft.ai/news/today-were-announcing-3-new-world-class-mai-models-available-in-foundry/"
+    publisher: "Microsoft AI"
+    retrievedAt: 2026-12-22
+  - title: "Building a hillclimbing machine: launching seven new MAI models"
+    url: "https://microsoft.ai/news/building-a-hillclimbing-machine-launching-seven-new-mai-models/"
+    publisher: "Microsoft AI"
+    retrievedAt: 2026-12-22
+  - title: "Microsoft AI at Ignite 2026"
+    url: "https://microsoft.ai/news/microsoft-ignite-2026/"
+    publisher: "Microsoft AI"
+    retrievedAt: 2026-12-22
+  - title: "Foundry Models sold by Azure"
+    url: "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure"
+    publisher: "Microsoft"
+    retrievedAt: 2026-12-22
+  - title: "Foundry Models from partners and community"
+    url: "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-from-partners"
+    publisher: "Microsoft"
+    retrievedAt: 2026-12-22
+  - title: "Microsoft models pricing in Foundry"
+    url: "https://azure.microsoft.com/en-us/pricing/details/ai-foundry-models/microsoft/"
+    publisher: "Microsoft"
+    retrievedAt: 2026-12-22
+  - title: "Azure Retail Prices API: Phi models"
+    url: "https://prices.azure.com/api/retail/prices?$filter=productName%20eq%20%27Azure%20Phi%20Models%27"
+    publisher: "Microsoft"
+    retrievedAt: 2026-12-22
+  - title: "Azure Retail Prices API: MAI models"
+    url: "https://prices.azure.com/api/retail/prices?$filter=productName%20eq%20%27MAI%20Models%27"
+    publisher: "Microsoft"
+    retrievedAt: 2026-12-22
+  - title: "Azure Retail Prices API: GPT-6 models"
+    url: "https://prices.azure.com/api/retail/prices?$filter=productName%20eq%20%27Azure%20OpenAI%20GPT6%27"
+    publisher: "Microsoft"
+    retrievedAt: 2026-12-22
+  - title: "The next phase of the Microsoft-OpenAI partnership"
+    url: "https://blogs.microsoft.com/blog/2026/04/27/the-next-phase-of-the-microsoft-openai-partnership/"
+    publisher: "Microsoft"
+    retrievedAt: 2026-12-22
+  - title: "OpenAI API pricing"
+    url: "https://developers.openai.com/api/docs/pricing"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-22
+draft: false
+---
+
+Microsoft is best known in AI as OpenAI's largest backer and as a reseller of OpenAI's models on Azure, but it also trains models of its own. There are two families. Phi is a line of small language models from Microsoft Research, released with open weights since 2023. MAI is a newer line from Microsoft AI, a separate division, which showed its first in-house models in August 2025 and by December 2026 covered text, code, images, voice and transcription. This explainer sets out what each family contains, what the models cost in Microsoft Foundry and how they sit beside the OpenAI models Microsoft sells, using Microsoft's and OpenAI's own pages read on 22 December 2026.
+
+## The Phi family: small models with open weights
+
+Phi started as a research project on how far small models trained on carefully chosen data could go. Microsoft Research describes Phi-1 as a 1.3-billion-parameter model for Python coding and Phi-1.5 as a model of the same size for common-sense reasoning and language; its posts do not give their release dates. Every later generation is dated:
+
+| Model | Announced | Parameters | What Microsoft says it is for |
+| --- | --- | --- | --- |
+| Phi-2 | 12 December 2023 | 2.7B | Research model showing what small models can do |
+| Phi-3-mini | 23 April 2024 | 3.8B | First Phi-3 model, in 4K and 128K context versions |
+| Phi-4 | 12 December 2024 | 14B | Complex reasoning, especially maths |
+| Phi-4-mini | 26 February 2025 | 3.8B | Text tasks with up to 128,000 tokens of context |
+| Phi-4-multimodal | 26 February 2025 | 5.6B | Speech, vision and text in one model |
+| Phi-4-reasoning | 30 April 2025 | 14B | Step-by-step reasoning, trained on o3-mini demonstrations |
+| Phi-4-mini-reasoning | 30 April 2025 | 3.8B | Maths reasoning, trained on DeepSeek-R1 synthetic data |
+| Phi-4-reasoning-vision-15B | 4 March 2026 | 15B | Multimodal reasoning with open weights |
+
+Phi-3-small (7B) and Phi-3-medium (14B) were announced with Phi-3-mini as "coming". Microsoft publishes Phi weights on Hugging Face as well as in Foundry, so the models can also be run outside Azure. [Phi-4-reasoning](/models/phi-4-reasoning/) shows how close the two companies' work can be: Microsoft says it was built by fine-tuning [Phi-4](/models/phi-4/) on "reasoning demonstrations from OpenAI o3-mini". No Phi-5 has been announced on Microsoft's pages.
+
+## MAI: Microsoft AI's own models
+
+The MAI models come from Microsoft AI, whose models also power features in Copilot. Their history so far:
+
+- **28 August 2025:** Microsoft AI shows its first two in-house models. MAI-Voice-1 generates a minute of audio in under a second on a single GPU; MAI-1-preview is a mixture-of-experts text model trained on about 15,000 NVIDIA H100 GPUs and tested publicly on LMArena.
+- **2 April 2026:** three MAI models go on sale in Microsoft Foundry: MAI-Transcribe-1 from $0.36 per audio hour, MAI-Voice-1 from $22 per million characters and the MAI-Image-2 image model.
+- **2 June 2026:** at Build, Microsoft AI launches seven models, among them [MAI-Thinking-1](/models/mai-thinking-1/), which Microsoft calls its flagship reasoning model, and MAI-Code-1-Flash. Microsoft calls MAI-Thinking-1 "a medium-sized model" trained without distillation from third-party models, and for the first time lets developers tune MAI weights.
+- **17 November 2026:** at Ignite it adds seven more, including MAI-Code-2 and MAI-Code-2-Flash for GitHub Copilot, the MAI-Image-2.7 models, MAI Realtime 1 for speech and Microsoft-Decision-1.1, a model that scores and routes requests. It also announces MAI Licensed Weights, which let customers adapt a MAI model with their own data and run it in their own Azure environment.
+
+Microsoft's Foundry catalogue on 22 December 2026 listed MAI-Thinking-1 and several MAI-Image models as previews and Microsoft-Decision-1.1 as generally available. MAI-Thinking-1 accepts text only, has a 256,000-token context window and can return up to 64,000 tokens.
+
+## Microsoft's models beside the OpenAI models it sells
+
+Foundry sells both families next to OpenAI's GPT-6 models, billed through the same Azure subscription. Prices are per million input / output tokens on Global Standard deployments, from Azure's retail price list.
+
+| Model | Made by | Input / output per 1M tokens | Context window |
+| --- | --- | --- | --- |
+| GPT-6.3 Astra | OpenAI | $8 / $40 | 1.05M tokens |
+| MAI-Thinking-1 | Microsoft AI | $2 / $8 | 256K tokens |
+| Phi-4-reasoning | Microsoft Research | $0.125 / $0.50 | 32,768 tokens |
+| Phi-4 | Microsoft Research | $0.125 / $0.50 | 16,384 tokens |
+| GPT-6 Luna | OpenAI | $0.10 / $0.50 | 1.05M tokens |
+| Phi-4-mini | Microsoft Research | $0.075 / $0.30 | 131,072 tokens |
+
+Azure charges the same as OpenAI's own list price for [GPT-6.3 Astra](/models/gpt-6-3-astra/) and [GPT-6 Luna](/models/gpt-6-luna/) on these deployments. The table shows the gap the MAI and Phi models fill: MAI-Thinking-1 costs a quarter of Astra for input and a fifth for output, while [Phi-4-mini](/models/phi-4-mini/) is priced below Luna. Context windows are much smaller, though. Microsoft's own pages disagree on Phi-4: the Foundry model documentation gives 16,384 input tokens, while the Azure pricing page lists it under 128K context; the table uses the documentation figure.
+
+## How the two sides fit together
+
+In its first MAI announcement, Microsoft AI wrote: "We will continue to use the very best models from our team, our partners, and the latest innovations from the open-source community to power our products." The current terms with [OpenAI](/openai/) allow both. Under the terms announced on 27 April 2026, Microsoft keeps a licence to OpenAI's models and products through 2032, but that licence is now non-exclusive, and OpenAI may sell its products on any cloud while Microsoft remains its primary cloud partner.
+
+In practice Microsoft now competes with the models it resells. Its Ignite 2026 post says MAI-Code-2 reaches 98% of GPT-6.1 Sol's coding performance at about 40% of the price, and that Microsoft-Decision-1.1 is 79 times cheaper than GPT-6.1 Sol (Microsoft's figure for its decision model). These are Microsoft's own measurements and were not checked for this article. For buyers the choice is practical: Phi for small models that can run anywhere, MAI for Microsoft's own hosted models, and OpenAI's models in Foundry or directly from OpenAI. The history of the deal is set out on the [Microsoft company page](/microsoft/), and the [pricing table](/pricing/) lists all tracked models.

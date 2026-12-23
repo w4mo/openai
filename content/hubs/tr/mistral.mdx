@@ -1,0 +1,78 @@
+---
+lang: tr
+company: mistral
+updatedAt: 2026-12-23
+description: "Mistral AI kısaca: Mistral 7B'den Mistral Large 4 ve Mistral 5'e açık ağırlıklı modelleri, milyon token başına API fiyatları ve son kullanımdan kaldırmalar."
+summary:
+  - "Mistral AI, modellerinin çoğunu açık ağırlıklı olarak yayımlayan ve bunlara Mistral API üzerinden ücretli erişim de satan bir Fransız şirketi."
+  - "Güncel amiral gemisi Mistral Large 4, milyon girdi / çıktı tokeni başına 0,70 / 2,10 dolar; Mistral 5 Flash ve Nano daha ucuz önizlemeler."
+  - "Mistral Large 3 ve Mistral Medium 3.5, 31 Ekim 2026'da kullanımdan kaldırıldı; API uç noktalarının 30 Nisan 2027'de kapanması planlanıyor."
+  - "Model Ledger bağımsızdır ve Mistral AI ile bağlantılı değildir."
+sources:
+  - title: "Mistral AI models overview"
+    url: "https://docs.mistral.ai/getting-started/models/models_overview/"
+    publisher: "Mistral AI"
+    retrievedAt: 2026-12-22
+  - title: "Mistral API pricing"
+    url: "https://docs.mistral.ai/inference/pricing"
+    publisher: "Mistral AI"
+    retrievedAt: 2026-12-22
+  - title: "Mistral 5. Nano and Flash"
+    url: "https://mistral.ai/news/mistral-5/"
+    publisher: "Mistral AI"
+    retrievedAt: 2026-12-22
+  - title: "Mistral Large 4"
+    url: "https://mistral.ai/news/mistral-large-4/"
+    publisher: "Mistral AI"
+    retrievedAt: 2026-12-22
+  - title: "Mistral Small 4"
+    url: "https://mistral.ai/news/mistral-small-4"
+    publisher: "Mistral AI"
+    retrievedAt: 2026-12-22
+  - title: "Introducing Mistral 3"
+    url: "https://mistral.ai/news/mistral-3"
+    publisher: "Mistral AI"
+    retrievedAt: 2026-12-22
+  - title: "Announcing Mistral 7B"
+    url: "https://mistral.ai/news/announcing-mistral-7b"
+    publisher: "Mistral AI"
+    retrievedAt: 2026-12-22
+  - title: "September 2024 release: price update"
+    url: "https://mistral.ai/news/september-24-release"
+    publisher: "Mistral AI"
+    retrievedAt: 2026-12-22
+draft: false
+---
+
+Mistral AI, dil modellerinin çoğunu açık ağırlıklı olarak yayımlayan ve aynı modellere kendi API'si üzerinden barındırılan erişim satan bir Fransız yapay zekâ şirketi. Bu sayfa şirketin model ailelerini, güncel API fiyatlarını ve son kullanımdan kaldırmaları, Mistral AI'nin 22 Aralık 2026'da okunan kendi belgelerine ve duyurularına dayanarak özetliyor.
+
+## Mistral AI kimdir?
+
+Mistral AI'nin ilk modeli, 27 Eylül 2023'te Apache 2.0 lisansıyla yayımlanan 7,3 milyar parametreli Mistral 7B oldu; duyuruda modelin kısıtlama olmadan kullanılabileceği vurgulanıyordu. Aralık 2023'te ilk uzmanlar karışımı (MoE) modeli Mixtral 8x7B geldi. O günden bu yana şirket iki yolu birlikte yürütüyor: Hugging Face'te indirilebilir ağırlıklar ve bunun üzerine kurulu, Le Chat asistanını da içeren ücretli bir API. GPT modellerini yalnızca API üzerinden sunan [OpenAI](/tr/openai/)'ın aksine, Mistral AI'nin güncel amiral gemisi kendi donanımınızda da çalıştırılabiliyor.
+
+## Model aileleri
+
+Mistral AI'nin model sayfası kendi modellerini genel amaçlı modeller, akıl yürütme (Magistral), küçük modeller (Ministral 3), ses (Voxtral), OCR, gömme (embedding) ve moderasyon başlıkları altında topluyor. Takip ettiğimiz genel amaçlı seri şöyle:
+
+- **Mistral Large 4**: 6 Ekim 2026'da herkese açık önizlemeye çıktı, açık ağırlıkları aynı ay içinde geldi. Toplamda yaklaşık 1 trilyon, etkin 52 milyar parametre; metin ve görsel girdisi, 1 milyon tokenlık bağlam.
+- **Mistral 5 Flash** ve **Mistral 5 Nano**: 17 Aralık 2026'dan beri önizlemede; ön eğitimleri NVIDIA ile birlikte yapıldı, ikisinin de bağlamı 1 milyon token, çıktısı 256 bin tokene kadar.
+- **Mistral Small 4**: 16 Mart 2026'da Apache 2.0 lisansıyla, 256 bin tokenlık bağlamla yayımlandı.
+
+Eski kuşaklar API'de emekliye ayrıldı: Mistral Large 2 30 Mart 2025'te, ilk Mistral Large 16 Haziran 2025'te, open-mixtral-8x7b uç noktası ise 30 Mart 2025'te kapandı. Hepsinin tarihlerini [modeller sayfasında](/tr/models/) bulabilirsiniz. [Mistral AI modelleri tarihçemiz](/tr/blog/mistral-ai-modelleri-tarihcesi/) Mistral 7B'den Mistral 5'e her sürümü anlatıyor. Dokuz Mistral AI modelini takip ediyoruz: beşi güncel, biri (Mistral Large 3) kullanımdan kaldırıldı, üçü kapatıldı. Şirketin yatırımcıları [Mistral AI'ın yatırımcıları](/tr/blog/mistral-ai-kimin-yatirimcilar/) yazısında, tüketici asistanı ise [Le Chat nedir](/tr/blog/le-chat-mistral-nedir-fiyatlari/) yazısında anlatılıyor.
+
+## API fiyatlandırması nasıl işler?
+
+Mistral AI, API fiyatlarını milyon token başına ABD doları olarak yayımlıyor; aynı sayfada avro seçeneği de var. Yukarıdaki modellerin güncel fiyatları:
+
+| Model | Milyon token başına girdi / çıktı | Ağırlıkların lisansı |
+| --- | --- | --- |
+| Mistral Large 4 | 0,70 $ / 2,10 $ | Mistral Ecosystem Open-Weight |
+| Mistral 5 Flash | 0,21 $ / 0,60 $ | Mistral Ecosystem Open-Weight |
+| Mistral Small 4 | 0,15 $ / 0,60 $ | Apache 2.0 |
+| Mistral 5 Nano | 0,105 $ / 0,30 $ | Mistral Ecosystem Open-Weight |
+
+Mistral AI, Mistral Ecosystem Open-Weight lisansını değiştirilmiş bir MIT lisansı olarak tanımlıyor; modeli hizmet olarak barındıranların ayrı bir ticari anlaşma yapması gerekiyor. Fiyatlar genelde aşağı yönlü değişti: 17 Eylül 2024'te Mistral Large 2'nin fiyatı 3 / 9 dolardan 2 / 6 dolara indi, Mistral Large 3 ise Aralık 2025'te 0,50 / 1,50 dolarla çıktı. Bu fiyatları OpenAI'ınkilerle yan yana [fiyat tablomuzda](/tr/pricing/) görebilirsiniz.
+
+## Son kullanımdan kaldırmalar
+
+Mistral AI belgelerindeki tabloya göre Mistral Large 3, Mistral Medium 3.5 ve bazı Voxtral ses modelleri 31 Ekim 2026'da kullanımdan kaldırıldı; emeklilik tarihleri 30 Nisan 2027. Codestral 25.08 ise 30 Kasım 2026'da kullanımdan kaldırıldı ve 31 Aralık 2026'da emekliye ayrılıyor. Mistral AI'nin API'si GLM 5.3 ve DeepSeek V4.1 Flash gibi başka şirketlerin açık ağırlıklı modellerini de barındırıyor; bunlar bu sayfada ele alınmıyor.

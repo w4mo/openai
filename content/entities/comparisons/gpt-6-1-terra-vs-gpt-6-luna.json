@@ -1,0 +1,12 @@
+{
+  "id": "gpt-6-1-terra-vs-gpt-6-luna",
+  "kind": "models",
+  "items": [
+    "gpt-6-1-terra",
+    "gpt-6-luna"
+  ],
+  "intro": {
+    "en": "Terra and Luna are the two cheaper tiers of OpenAI's current line-up, and the step between them is tenfold. GPT-6 Luna, out since September 22, 2026, is the model OpenAI calls its most efficient, meant for focused, high-volume tasks, at $0.10 input and $0.50 output per million tokens. GPT-6.1 Terra arrived five weeks later, on October 26, at $1 / $5 and aimed at visual reasoning, computer use and natural writing (prices December 22, 2026). Otherwise the listed specifications are identical: a 1,050,000-token window, text and image input, text output. OpenAI's deprecation notices split older models between the two. Users of GPT-4o, GPT-4o mini, GPT-4.1 and GPT-4.1 mini, which all shut down on January 14, 2027, are pointed to Luna, while GPT-5 mini, closed on December 11, 2026, has Terra as its named replacement. Since the visible specs match, the choice turns on how each model handles a particular task, and that is not measured here.",
+    "tr": "Terra ve Luna, OpenAI'ın güncel yelpazesindeki iki ucuz katman ve aralarındaki basamak on kat. 22 Eylül 2026'dan beri sunulan GPT-6 Luna, OpenAI'ın en verimli modeli olarak tanımladığı, odaklı ve yüksek hacimli işler için tasarlanmış model; fiyatı milyon girdi tokenı başına 0,10 $, milyon çıktı tokenı başına 0,50 $. GPT-6.1 Terra beş hafta sonra, 26 Ekim'de, görsel akıl yürütme, bilgisayar kullanımı ve doğal yazım için 1 $ / 5 $ fiyatla geldi (fiyatlar 22 Aralık 2026). Bunun dışında listelenen özellikler aynı: 1.050.000 tokenlık pencere, metin ve görsel girdi, metin çıktı. OpenAI'ın kullanımdan kaldırma duyuruları eski modelleri bu ikisi arasında paylaştırıyor. Hepsi 14 Ocak 2027'de kapanacak GPT-4o, GPT-4o mini, GPT-4.1 ve GPT-4.1 mini kullanıcıları Luna'ya yönlendiriliyor; 11 Aralık 2026'da kapatılan GPT-5 mini'nin yerine ise Terra gösteriliyor. Görünen özellikler aynı olduğundan seçim, her modelin belirli bir işi nasıl yaptığına bağlı; bu da burada ölçülmüyor."
+  }
+}

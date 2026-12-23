@@ -1,0 +1,27 @@
+{
+  "id": "mai-thinking-1",
+  "slug": "mai-thinking-1",
+  "name": "MAI-Thinking-1",
+  "aliases": [
+    "MAI Thinking-1"
+  ],
+  "companyId": "microsoft",
+  "status": "current",
+  "releaseDate": "2026-06-02",
+  "retirementDate": "2027-03-02",
+  "contextWindowTokens": 256000,
+  "modalities": [
+    "text"
+  ],
+  "pricing": {
+    "inputPerMTok": 2,
+    "outputPerMTok": 8,
+    "currency": "USD",
+    "asOf": "2026-12-22",
+    "sourceUrl": "https://azure.microsoft.com/en-us/pricing/details/ai-foundry-models/microsoft/"
+  },
+  "summary": {
+    "en": "A model Microsoft AI calls its flagship reasoning model, announced at Build on June 2, 2026 and still labelled preview in Microsoft Foundry in December 2026; Foundry's retirement schedule lists the preview for retirement on March 2, 2027, with no replacement named. It takes text, returns text with up to 64,000 output tokens inside a 256K-token budget, supports function calling and runs on Global Standard deployments only. Global deployments cost $2 per million input tokens and $8 per million output tokens.",
+    "tr": "Microsoft AI'nin amiral gemisi akıl yürütme modeli olarak tanımladığı model; 2 Haziran 2026'da Build'de duyuruldu ve Aralık 2026'da Microsoft Foundry'de hâlâ önizleme (preview) etiketi taşıyor; Foundry'nin takvimi önizlemenin 2 Mart 2027'de kaldırılacağını gösteriyor, yerine bir model belirtilmemiş. Metin alıp metin üretiyor; 256 bin tokenlık bütçe içinde en fazla 64.000 çıktı tokenı veriyor, fonksiyon çağırmayı destekliyor ve yalnızca Global Standard dağıtımıyla çalışıyor. Global dağıtımlarda fiyatı milyon girdi tokeni için 2 dolar, milyon çıktı tokeni için 8 dolar."
+  }
+}

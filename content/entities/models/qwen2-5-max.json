@@ -1,0 +1,24 @@
+{
+  "id": "qwen2-5-max",
+  "slug": "qwen2-5-max",
+  "name": "Qwen2.5-Max",
+  "aliases": ["Qwen 2.5 Max", "qwen-max-2025-01-25"],
+  "companyId": "alibaba",
+  "status": "retired",
+  "releaseDate": "2025-01-28",
+  "retirementDate": "2026-05-13",
+  "contextWindowTokens": 32768,
+  "modalities": ["text"],
+  "priceHistory": [
+    {
+      "date": "2025-04-09",
+      "inputPerMTok": 1.6,
+      "outputPerMTok": 6.4,
+      "sourceUrl": "https://www.alibabacloud.com/help/en/model-studio/models"
+    }
+  ],
+  "summary": {
+    "en": "Qwen2.5-Max is a large mixture-of-experts model that the Qwen team announced on January 28, 2025, pretrained on over 20 trillion tokens and offered on Alibaba Cloud Model Studio as qwen-max-2025-01-25. It had a 32K context window and handled text only. In the international region it cost $1.60 per million input tokens and $6.40 per million output tokens. Qwen3-Max succeeded it as the Max-tier model in September 2025, and the Qwen2.5-Max snapshot was retired in the Singapore and Beijing regions on May 13, 2026.",
+    "tr": "Qwen2.5-Max, Qwen ekibinin 28 Ocak 2025'te duyurduğu, 20 trilyonu aşkın token üzerinde ön eğitimden geçmiş büyük bir uzman karışımı modelidir; Alibaba Cloud Model Studio'da qwen-max-2025-01-25 adıyla sunuldu. 32K bağlam penceresi vardı ve yalnızca metin işliyordu. Uluslararası bölgede milyon girdi tokeni 1,60 dolar, milyon çıktı tokeni 6,40 dolardı. Eylül 2025'te Max katmanında yerini Qwen3-Max aldı; Qwen2.5-Max sürümü 13 Mayıs 2026'da Singapur ve Pekin bölgelerinde kullanımdan kaldırıldı."
+  }
+}

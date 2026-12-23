@@ -1,0 +1,22 @@
+{
+  "id": "gemini-4-neon",
+  "slug": "gemini-4-neon",
+  "name": "Gemini 4 Neon",
+  "aliases": ["Gemini Neon", "gemini-4-neon"],
+  "companyId": "google",
+  "status": "current",
+  "releaseDate": "2026-11-18",
+  "contextWindowTokens": 1048576,
+  "modalities": ["text", "image", "audio", "video"],
+  "pricing": {
+    "inputPerMTok": 3,
+    "outputPerMTok": 15,
+    "currency": "USD",
+    "asOf": "2026-12-22",
+    "sourceUrl": "https://aistudio.google.com/docs/pricing"
+  },
+  "summary": {
+    "en": "The middle tier of Gemini 4, released on November 18, 2026 between Carbon and Hydrogen for software engineering, knowledge work and science. It has a 1,048,576-token context window and costs $3 / $15 per million input / output tokens. It is paid-only, with no free tier. Google says it costs about 32% less per task than Carbon at its default thinking level.",
+    "tr": "Gemini 4'ün orta katmanı; yazılım mühendisliği, bilgi işi ve bilim için Carbon ile Hydrogen arasında konumlanarak 18 Kasım 2026'da yayımlandı. Bağlam penceresi 1.048.576 token, fiyatı milyon girdi / çıktı tokenı başına 3 $ / 15 $. Yalnızca ücretli katmanda; ücretsiz katmanı yok. Google'a göre varsayılan düşünme seviyesinde görev başına Carbon'dan yaklaşık %32 daha ucuz."
+  }
+}

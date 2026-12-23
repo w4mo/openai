@@ -1,0 +1,36 @@
+{
+  "id": "o3",
+  "slug": "o3",
+  "name": "o3",
+  "companyId": "openai",
+  "status": "retired",
+  "replacedBy": {
+    "modelId": "gpt-6-2-sol",
+    "sourceUrl": "https://developers.openai.com/api/docs/deprecations#past-deprecations"
+  },
+  "releaseDate": "2025-04-16",
+  "retirementDate": "2026-12-11",
+  "contextWindowTokens": 200000,
+  "modalities": [
+    "text",
+    "image"
+  ],
+  "priceHistory": [
+    {
+      "date": "2025-04-16",
+      "inputPerMTok": 10,
+      "outputPerMTok": 40,
+      "sourceUrl": "https://community.openai.com/t/o3-is-80-cheaper-and-introducing-o3-pro/1284925"
+    },
+    {
+      "date": "2025-06-10",
+      "inputPerMTok": 2,
+      "outputPerMTok": 8,
+      "sourceUrl": "https://community.openai.com/t/o3-is-80-cheaper-and-introducing-o3-pro/1284925"
+    }
+  ],
+  "summary": {
+    "en": "OpenAI's reasoning model released on 16 April 2025, able to use tools and reason over images. It launched at $10 per million input and $40 per million output tokens; on 10 June 2025 OpenAI cut that by 80% to $2 and $8, saying the model itself was unchanged. GPT-5 succeeded it in August 2025, and the API shut o3 down on 11 December 2026. OpenAI's deprecations page lists GPT-6.2 Sol as the replacement.",
+    "tr": "OpenAI'ın 16 Nisan 2025'te çıkan, araç kullanabilen ve görseller üzerinde akıl yürütebilen modeli. Milyon token başına 10 dolar girdi ve 40 dolar çıktıyla başladı; OpenAI 10 Haziran 2025'te modelin aynı kaldığını belirterek fiyatı yüzde 80 indirip 2 ve 8 dolara çekti. Ağustos 2025'te GPT-5 halefi oldu; API'de 11 Aralık 2026'da kapatıldı. OpenAI'ın kullanımdan kaldırma sayfasında gösterilen yeni model: GPT-6.2 Sol."
+  }
+}

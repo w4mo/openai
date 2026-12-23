@@ -1,0 +1,12 @@
+{
+  "id": "claude-haiku-5-5-vs-claude-sonnet-5-6",
+  "kind": "models",
+  "items": [
+    "claude-sonnet-5-6",
+    "claude-haiku-5-5"
+  ],
+  "intro": {
+    "en": "How far apart Anthropic's two lower tiers are on price depends on prompt length. For prompts up to 100,000 tokens Claude Haiku 5.5 costs $0.10 per million input tokens and $0.50 per million output tokens, a twentieth of Claude Sonnet 5.6's $2 / $10. Above 100,000 tokens Haiku moves to $0.50 / $2.50 and the gap shrinks to four times, because Sonnet bills its whole 1M-token window at one rate (prices December 22, 2026). Haiku 5.5, released on October 7, 2026, is aimed at high-volume, latency-sensitive jobs such as classification, extraction, routing and subagent work. Sonnet 5.6 came out on December 21, 2026, alongside Opus 5.6, for well-scoped coding, agent and enterprise work. Beyond price, little separates them on paper: the same 1M-token window, the same 128,000-token output ceiling, the same text and image input. Claude Haiku 4.5, at $1 / $5 with a 200,000-token window, is still on sale but no longer the current Haiku. A twentyfold ratio invites trying Haiku first; how often it is good enough is the part a price table cannot answer.",
+    "tr": "Anthropic'in iki alt katmanı arasındaki fiyat farkı istem uzunluğuna bağlı. 100.000 tokena kadar istemlerde Claude Haiku 5.5 milyon girdi tokenı başına 0,10 $, milyon çıktı tokenı başına 0,50 $; bu, Claude Sonnet 5.6'nın 2 $ / 10 $'lık fiyatının yirmide biri. 100.000 tokenın üstünde Haiku 0,50 $ / 2,50 $'a geçiyor ve fark dört kata iniyor, çünkü Sonnet 1 milyon tokenlık penceresinin tamamını tek fiyattan faturalıyor (fiyatlar 22 Aralık 2026). 7 Ekim 2026'da çıkan Haiku 5.5; sınıflandırma, bilgi çıkarma, yönlendirme ve alt ajan işleri gibi yüksek hacimli, gecikmeye duyarlı işler için tasarlandı. Sonnet 5.6 ise 21 Aralık 2026'da Opus 5.6 ile birlikte, kapsamı belli kodlama, ajan ve kurumsal işler için çıktı. Fiyat dışında kâğıt üzerinde onları ayıran pek bir şey yok: aynı 1 milyon tokenlık pencere, aynı 128.000 tokenlık çıktı tavanı, aynı metin ve görsel girdi. 1 $ / 5 $ fiyatlı ve 200.000 token pencereli Claude Haiku 4.5 hâlâ satışta, ama artık güncel Haiku değil. Yirmi katlık oran önce Haiku'yu denemeye davet ediyor; Haiku'nun ne sıklıkla yeterli olduğu ise bir fiyat tablosunun cevaplayamayacağı kısım."
+  }
+}

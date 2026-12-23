@@ -1,0 +1,16 @@
+{
+  "id": "claude-haiku-5-5-vs-gpt-6-luna",
+  "kind": "models",
+  "items": [
+    "gpt-6-luna",
+    "claude-haiku-5-5"
+  ],
+  "title": {
+    "en": "GPT-6 Luna vs Claude Haiku 5.5: same price, different limits",
+    "tr": "GPT-6 Luna ile Claude Haiku 5.5: hangisi daha ucuz?"
+  },
+  "intro": {
+    "en": "GPT-6 Luna, released on September 22, 2026, is OpenAI's most efficient model for focused, high-volume tasks; Claude Haiku 5.5, released on October 7, 2026, is Anthropic's fastest and cheapest current model. For short prompts they cost exactly the same: $0.10 per million input tokens and $0.50 per million output tokens (December 22, 2026). The difference lies in where the price steps up. Haiku 5.5 charges $0.50 / $2.50 for prompts above 100,000 tokens, while Luna keeps its base rate up to 272,000 input tokens and then bills the whole request at $0.20 / $0.75. For a 150,000-token prompt, Luna's input therefore costs a fifth of Haiku's. Both have roughly a million tokens of context (1,050,000 for Luna, 1,000,000 for Haiku), return up to 128,000 tokens and read text and images. Luna is also the model OpenAI names as the replacement for GPT-4o and GPT-4o mini, which shut down on January 14, 2027. The specifications are listed here; which model answers better is not tested.",
+    "tr": "22 Eylül 2026'da çıkan GPT-6 Luna, OpenAI'ın odaklı ve yüksek hacimli işler için en verimli modeli; 7 Ekim 2026'da çıkan Claude Haiku 5.5 ise Anthropic'in güncel modelleri arasında en hızlı ve en ucuzu. Kısa istemlerde fiyatları birebir aynı: milyon girdi tokenı başına 0,10 $, milyon çıktı tokenı başına 0,50 $ (22 Aralık 2026). Fark, fiyatın nerede yükseldiğinde. Haiku 5.5, 100.000 tokenı aşan istemlerde 0,50 $ / 2,50 $ alıyor; Luna ise 272.000 girdi tokenına kadar temel fiyatta kalıyor, sonrasında isteğin tamamını 0,20 $ / 0,75 $'dan faturalıyor. Yani 150.000 tokenlık bir istemde Luna'nın girdi maliyeti Haiku'nun beşte biri. İkisinin de bağlamı yaklaşık 1 milyon token (Luna 1.050.000, Haiku 1.000.000); ikisi de 128.000 tokena kadar çıktı veriyor, metin ve görsel okuyor. Luna ayrıca OpenAI'ın 14 Ocak 2027'de kapanacak GPT-4o ve GPT-4o mini için gösterdiği yedek model. Burada özellikler listeleniyor; hangi modelin daha iyi yanıt verdiği test edilmiyor."
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "id": "gemini-1-5-pro",
+  "slug": "gemini-1-5-pro",
+  "name": "Gemini 1.5 Pro",
+  "aliases": ["gemini-1.5-pro"],
+  "companyId": "google",
+  "status": "retired",
+  "releaseDate": "2024-05-23",
+  "retirementDate": "2025-09-29",
+  "contextWindowTokens": 2097152,
+  "modalities": ["text", "image", "audio", "video"],
+  "priceHistory": [
+    {
+      "date": "2024-05-23",
+      "inputPerMTok": 3.5,
+      "outputPerMTok": 10.5,
+      "sourceUrl": "https://ai.google.dev/pricing"
+    },
+    {
+      "date": "2024-10-01",
+      "inputPerMTok": 1.25,
+      "outputPerMTok": 5,
+      "sourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+    }
+  ],
+  "summary": {
+    "en": "The model that brought long context to Gemini. Announced on February 15, 2024, in public preview from April 9 and generally available from May 23, 2024. Its input limit grew to 2,097,152 tokens, open to all developers from June 27, 2024. For prompts up to 128K tokens the price fell from $3.50 / $10.50 to $1.25 / $5.00 per million tokens on October 1, 2024. Google shut it down on September 29, 2025.",
+    "tr": "Gemini'ye uzun bağlamı getiren model. 15 Şubat 2024'te duyuruldu, 9 Nisan'dan itibaren herkese açık önizlemedeydi ve 23 Mayıs 2024'te genel kullanıma açıldı. Girdi sınırı 2.097.152 tokena çıktı; bu pencere 27 Haziran 2024'te tüm geliştiricilere açıldı. 128K tokena kadar istemlerde fiyat 1 Ekim 2024'te milyon token başına 3,50 $ / 10,50 $'dan 1,25 $ / 5,00 $'a indi. Google modeli 29 Eylül 2025'te kapattı."
+  }
+}

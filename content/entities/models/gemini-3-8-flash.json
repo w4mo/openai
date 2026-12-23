@@ -1,0 +1,22 @@
+{
+  "id": "gemini-3-8-flash",
+  "slug": "gemini-3-8-flash",
+  "name": "Gemini 3.8 Flash",
+  "aliases": ["gemini-3.8-flash"],
+  "companyId": "google",
+  "status": "current",
+  "releaseDate": "2026-09-02",
+  "contextWindowTokens": 1048576,
+  "modalities": ["text", "image", "audio", "video"],
+  "pricing": {
+    "inputPerMTok": 0.75,
+    "outputPerMTok": 3.75,
+    "currency": "USD",
+    "asOf": "2026-12-22",
+    "sourceUrl": "https://aistudio.google.com/docs/pricing"
+  },
+  "summary": {
+    "en": "Google's newest Flash model, generally available since September 2, 2026 for long-running software engineering, agents and enterprise workflows. It takes text, image, video, audio and PDF input up to 1,048,576 tokens and returns up to 65,536 tokens. It costs $0.75 / $3.75 per million input / output tokens through December 31, 2026 and $1.50 / $7.50 from January 1, 2027. Since December 1, 2026 it also answers requests sent to Gemini 2.5 Pro.",
+    "tr": "Google'ın en yeni Flash modeli; uzun süreli yazılım mühendisliği, ajanlar ve kurumsal iş akışları için 2 Eylül 2026'dan beri genel kullanımda. 1.048.576 tokena kadar metin, görsel, video, ses ve PDF girdisi alıyor, en fazla 65.536 token üretiyor. Fiyatı 31 Aralık 2026'ya kadar milyon girdi / çıktı tokenı başına 0,75 $ / 3,75 $, 1 Ocak 2027'den itibaren 1,50 $ / 7,50 $. 1 Aralık 2026'dan bu yana Gemini 2.5 Pro'ya gönderilen istekleri de karşılıyor."
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "id": "claude-fable-5-2-vs-claude-opus-5-6",
+  "kind": "models",
+  "items": [
+    "claude-opus-5-6",
+    "claude-fable-5-2"
+  ],
+  "intro": {
+    "en": "Fable sits above Opus in Anthropic's line-up, yet the newer model in this pair is the Opus. Claude Fable 5.2 was released on November 9, 2026 for demanding reasoning and long-horizon agentic work such as hours-long agent sessions. Six weeks later, on December 21, 2026, came Claude Opus 5.6, which Anthropic now names as the place to start for most workloads. Every Fable token costs double: the list shows $8 input and $40 output per million tokens for Fable 5.2 and $4 / $20 for Opus 5.6 (December 22, 2026). The specification sheets are otherwise interchangeable: a 1M-token window with no long-prompt surcharge, answers of up to 128,000 tokens, text and image input. Fable 5.2 replaced Fable 5.1 and cut its $10 / $50 price. A third model shares Fable's specifications and price, Claude Mythos 5.2, but Anthropic offers it only to organizations verified through programs such as its Cyber Verification Program. Benchmark sites have already lined the two up; their scores are not repeated or judged here, and the page sticks to price and specification.",
+    "tr": "Anthropic'in yelpazesinde Fable, Opus'un üstünde duruyor; ama bu ikilide daha yeni olan model Opus. Claude Fable 5.2, saatler süren ajan oturumları gibi zorlu akıl yürütme ve uzun soluklu ajan işleri için 9 Kasım 2026'da çıktı. Altı hafta sonra, 21 Aralık 2026'da, Anthropic'in artık çoğu iş için başlangıç noktası olarak gösterdiği Claude Opus 5.6 geldi. Fable'ın her tokenı iki kat pahalı: listede Fable 5.2 için milyon girdi tokenı başına 8 $, milyon çıktı tokenı başına 40 $, Opus 5.6 için 4 $ / 20 $ görünüyor (22 Aralık 2026). Bunun dışında özellik sayfaları birbirinin yerine geçebilir: uzun istem ek ücreti olmayan 1 milyon tokenlık pencere, 128.000 tokena kadar yanıt, metin ve görsel girdi. Fable 5.2, Fable 5.1'in yerini aldı ve onun 10 $ / 50 $'lık fiyatını düşürdü. Fable ile aynı özellik ve fiyata sahip üçüncü bir model daha var, Claude Mythos 5.2; ancak Anthropic onu yalnızca Cyber Verification Program gibi doğrulama programlarından geçen kuruluşlara sunuyor. Benchmark siteleri ikisini çoktan yan yana koydu; o skorlar burada tekrarlanmıyor ya da değerlendirilmiyor, sayfa fiyat ve özelliklerle sınırlı."
+  }
+}

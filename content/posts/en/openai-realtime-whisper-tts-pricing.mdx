@@ -1,0 +1,150 @@
+---
+title: "OpenAI voice API pricing: Whisper, TTS, Realtime and Live"
+description: "What OpenAI's speech models cost in December 2026: GPT-Live per minute, Realtime per token, transcription per minute, and when Whisper and TTS shut down."
+lang: en
+translationKey: openai-voice-models
+type: explainer
+publishedAt: 2026-12-23
+updatedAt: 2026-12-23
+companies:
+  - openai
+models:
+  - gpt-6-3-astra
+  - gpt-5-5
+topics:
+  - api-pricing
+  - products
+  - history
+summary:
+  - "GPT-Live-1.2, OpenAI's newest voice model, costs $0.05 a minute for active audio, $0.07 with video and $0.02 on standby, billed per second."
+  - "The Realtime models are billed per token: gpt-realtime-2.1 at $32 / $64 per million audio input / output tokens, the mini at $10 / $20."
+  - "Transcription now runs from $0.0045 a minute (gpt-transcribe) to $0.017 (gpt-live-transcribe); whisper-1 still costs $0.006 but shuts down on 26 February 2027."
+  - "tts-1, tts-1-hd and gpt-4o-mini-tts shut down on 6 January 2027, with gpt-realtime-2.1-mini named as the replacement."
+sources:
+  - title: "Pricing"
+    url: "https://developers.openai.com/api/docs/pricing"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+  - title: "Deprecations"
+    url: "https://developers.openai.com/api/docs/deprecations"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+  - title: "Updates"
+    url: "https://developers.openai.com/api/docs/changelog"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+  - title: "Introducing Whisper"
+    url: "https://openai.com/index/whisper/"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+  - title: "Introducing ChatGPT and Whisper APIs (archived 2 March 2023)"
+    url: "https://web.archive.org/web/20230302224815/https://openai.com/blog/introducing-chatgpt-and-whisper-apis"
+    publisher: "OpenAI via Internet Archive"
+    retrievedAt: 2026-12-23
+  - title: "New models and developer products announced at DevDay"
+    url: "https://openai.com/index/new-models-and-developer-products-announced-at-devday/"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+  - title: "Introducing the Realtime API"
+    url: "https://openai.com/index/introducing-the-realtime-api/"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+  - title: "OpenAI o1 and new tools for developers"
+    url: "https://openai.com/index/o1-and-new-tools-for-developers/"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+  - title: "Introducing next-generation audio models in the API"
+    url: "https://openai.com/index/introducing-our-next-generation-audio-models/"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+  - title: "Introducing gpt-realtime and Realtime API updates for production voice agents"
+    url: "https://openai.com/index/introducing-gpt-realtime/"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+  - title: "DevDay 2025"
+    url: "https://openai.com/devday/2025/"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+  - title: "Introducing GPT-Live"
+    url: "https://openai.com/index/introducing-gpt-live/"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+draft: false
+---
+
+OpenAI's voice models are priced in two ways. GPT-Live, the newest, is billed by the minute: $0.05 for each minute of active audio on gpt-live-1.2, according to OpenAI's API pricing page read on 23 December 2026. The Realtime models are billed by the token, at $32 per million audio input tokens and $64 per million audio output tokens for gpt-realtime-2.1. Transcription is billed by the minute and starts at $0.0045. Whisper and the older text-to-speech models are still listed but have shutdown dates in early 2027.
+
+This explainer sets out the current price of each speech model, how the line-up got here since Whisper in 2022, and what replaces the models that are closing. For OpenAI's text models, see the [OpenAI overview](/openai/) and our [explainer of OpenAI's current API models](/blog/openai-current-api-models-explained/).
+
+## The four kinds of voice model
+
+OpenAI's audio line-up splits by job:
+
+- **GPT-Live** holds a full spoken conversation. OpenAI describes it as "full-duplex", able to listen and speak at the same time, and it hands harder questions to a text model in the background. At its ChatGPT launch that model was [GPT-5.5](/models/gpt-5-5/).
+- **GPT-Realtime** is the speech-to-speech model family behind the Realtime API, used to build voice agents that reason, call tools and answer in audio.
+- **Transcription models** turn recorded or streamed speech into text: gpt-transcribe, gpt-live-transcribe and the older whisper-1 and gpt-4o-transcribe family.
+- **Text-to-speech models** (tts-1, tts-1-hd, gpt-4o-mini-tts) read text aloud through the `/v1/audio/speech` endpoint. All three are deprecated.
+
+A fifth route is audio understanding in a text model. [GPT-6.3 Astra](/models/gpt-6-3-astra/) accepts audio input at its normal $8 per million input tokens; the pricing page says OpenAI bills 20 input tokens per second, or 1,200 a minute, which works out to about $0.0096 per minute of audio before any output.
+
+## Current prices
+
+All figures are from OpenAI's pricing page on 23 December 2026, in US dollars. Token prices are per million tokens.
+
+| Model | Job | How it is billed | Price | Status |
+| --- | --- | --- | --- | --- |
+| gpt-live-1.2 | Voice conversation | Per minute, billed per second | $0.05 active audio; $0.07 with video; $0.02 standby | Current |
+| gpt-realtime-2.1 | Speech-to-speech | Per token | Audio $32 / $64; text $4 / $24; cached input $0.40 | Current |
+| gpt-realtime-2.1-mini | Speech-to-speech | Per token | Audio $10 / $20; text $0.60 / $2.40; cached input $0.30 audio, $0.06 text | Current |
+| gpt-realtime-translate | Live translation | Per minute | $0.034 | Current |
+| gpt-live-transcribe | Streaming transcription | Per minute | $0.017 | Current |
+| gpt-transcribe | File transcription | Per minute | $0.0045 | Current |
+| gpt-audio-1.5 | Audio in Chat Completions | Per token | Audio $32 / $64; text $2.50 / $10 | Current |
+| whisper-1 | File transcription | Per minute | $0.006 | Shuts down 26 February 2027 |
+| gpt-4o-mini-transcribe | File transcription | Per minute | $0.003 | Shuts down 26 February 2027 |
+| tts-1 | Text-to-speech | Per million characters | $15 | Shuts down 6 January 2027 |
+| tts-1-hd | Text-to-speech | Per million characters | $30 | Shuts down 6 January 2027 |
+| gpt-4o-mini-tts | Text-to-speech | Per token | Text input $0.60; audio output $12 | Shuts down 6 January 2027 |
+
+The GPT-Live figures cover the voice session only. OpenAI's page says the $0.07 video rate "includes $0.05 for audio and $0.02 for video", and that backend model and tool charges are added separately. An hour of active GPT-Live audio therefore costs $3.00 for the voice layer, plus whatever the delegated text model uses.
+
+For transcription, the per-minute prices make comparison simple. One hour of recorded audio costs $0.27 on gpt-transcribe, $0.36 on whisper-1 and $1.02 on gpt-live-transcribe, which is built for low-latency streaming rather than files.
+
+## How the line-up developed
+
+| Date | Event | Price at the time (rows marked * show today's pricing page, as the launch note gives no price) |
+| --- | --- | --- |
+| 21 September 2022 | Whisper released as an open-source speech recognition model | Free to download |
+| 1 March 2023 | Whisper large-v2 offered through the API as whisper-1 | $0.006 a minute |
+| 6 November 2023 | Text-to-speech API launched at DevDay with tts-1 and tts-1-hd, six preset voices | From $0.015 per 1,000 characters |
+| 1 October 2024 | Realtime API public beta on gpt-4o-realtime-preview | Audio $100 / $200 per million tokens, about $0.06 / $0.24 a minute |
+| 17 December 2024 | Realtime audio price cut by 60%; GPT-4o mini added to the Realtime API | Audio $40 / $80; mini $10 / $20 |
+| 20 March 2025 | gpt-4o-transcribe, gpt-4o-mini-transcribe and gpt-4o-mini-tts released | Current list prices in the table above |
+| 28 August 2025 | Realtime API generally available with gpt-realtime | Audio $32 / $64, 20% below gpt-4o-realtime-preview |
+| 6 October 2025 | gpt-realtime-mini released at DevDay | Described as 70% less expensive than the large model |
+| 7 May 2026 | GPT-Realtime-2, GPT-Realtime-Translate and GPT-Realtime-Whisper released | Audio $32 / $64 for GPT-Realtime-2* |
+| 12 May 2026 | Realtime API beta interface removed | No price change |
+| 6 July 2026 | GPT-Realtime-2.1 and GPT-Realtime-2.1 mini released | Audio $32 / $64 and $10 / $20* |
+| 8 July 2026 | GPT-Live-1 and GPT-Live-1 mini launched in ChatGPT Voice | ChatGPT only at launch |
+| 28 July 2026 | gpt-transcribe and gpt-live-transcribe released | $0.0045 and $0.017 a minute* |
+| 10 September 2026 | GPT-Live-1 generally available in the API | $0.05 a minute, billed per second |
+| 18 December 2026 | GPT-Live-1.2 adds live video input | $0.07 a minute with video |
+
+The Realtime audio input rate fell from $100 to $32 per million tokens between October 2024 and August 2025. Today's pricing page lists GPT-Realtime-2 and 2.1 at the same $32 / $64 audio rate; the lower prices added since then come from the mini models and the per-minute products.
+
+## What closes, and what OpenAI names as the replacement
+
+OpenAI's deprecations page lists four groups of speech models with shutdown dates:
+
+- **Text-to-speech, 6 January 2027.** tts-1, tts-1-hd and gpt-4o-mini-tts, with gpt-realtime-2.1-mini as the recommended replacement (notice given 1 October 2026). The page warns that this replacement "can't run on /v1/audio/speech" and that the generated speech "may not match your text word for word", so developers who need an exact reading of a script have no like-for-like successor.
+- **Older Realtime and audio models, 20 January 2027.** gpt-realtime, gpt-4o-realtime, gpt-realtime-mini and the gpt-audio and gpt-4o audio models, replaced by gpt-realtime-2.1, gpt-realtime-2.1-mini or gpt-audio-1.5.
+- **Transcription, 26 February 2027.** whisper-1, gpt-4o-transcribe, gpt-4o-mini-transcribe and gpt-4o-transcribe-diarize, replaced by gpt-live-transcribe or gpt-transcribe.
+- **1 June 2027.** gpt-realtime-2 (replacement gpt-realtime-2.1) and gpt-live-1 (replacement gpt-live-1.1).
+
+Our list of [OpenAI deprecations and shutdown dates](/blog/openai-model-deprecations-shutdown-dates/) covers the text models on the same page.
+
+## Which price applies to you
+
+The billing unit is the main difference. A transcription job has a fixed cost per minute of audio. A Realtime session's cost depends on how many audio and text tokens both sides produce, so long answers cost more than short ones. GPT-Live sits in between: a flat voice rate per minute plus the token cost of the model it delegates to. Text model prices are in our [pricing table](/pricing/).
+
+Model Ledger is independent and not affiliated with OpenAI. Prices here are OpenAI's published list prices on 23 December 2026 and can change; the pricing page is the authority.

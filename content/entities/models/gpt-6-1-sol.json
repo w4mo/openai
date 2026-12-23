@@ -1,0 +1,27 @@
+{
+  "id": "gpt-6-1-sol",
+  "slug": "gpt-6-1-sol",
+  "name": "GPT-6.1 Sol",
+  "aliases": [
+    "gpt-6.1-sol"
+  ],
+  "companyId": "openai",
+  "status": "current",
+  "releaseDate": "2026-09-29",
+  "contextWindowTokens": 1050000,
+  "modalities": [
+    "text",
+    "image"
+  ],
+  "pricing": {
+    "inputPerMTok": 2,
+    "outputPerMTok": 10,
+    "currency": "USD",
+    "asOf": "2026-12-22",
+    "sourceUrl": "https://developers.openai.com/api/docs/models/gpt-6.1-sol"
+  },
+  "summary": {
+    "en": "Sol-tier update released on 29 September 2026 for complex coding and professional work. OpenAI says it comes close to GPT-6 Astra on agentic coding and computer use at one fifth of Astra's token prices: $2 per million input and $10 per million output tokens, with cached input at $0.10. GPT-6.2 Sol followed in November 2026 at the same rates.",
+    "tr": "29 Eylül 2026'da karmaşık kodlama ve profesyonel işler için çıkan Sol katmanı güncellemesi. OpenAI'a göre ajan tabanlı kodlama ve bilgisayar kullanımında GPT-6 Astra'ya yaklaşıyor, fiyatı ise Astra'nın beşte biri: milyon token başına 2 dolar girdi, 10 dolar çıktı, önbellekli girdi 0,10 dolar. Kasım 2026'da aynı fiyatla GPT-6.2 Sol geldi."
+  }
+}

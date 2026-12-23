@@ -1,0 +1,66 @@
+---
+lang: en
+company: deepseek
+updatedAt: 2026-12-23
+description: "DeepSeek in brief: its open-weight V and R models, the two current API models, how peak and off-peak pricing works, and how the line-up changed since 2024."
+summary:
+  - "DeepSeek publishes its models with open weights and serves them through its chat app and the DeepSeek API."
+  - "The API has two models: DeepSeek-V4.1-Flash (deepseek-flash) and DeepSeek-V4-Pro, both with a 1M-token context window."
+  - "Prices are set for peak hours; off-peak rates are half. Peak hours are 01:00 to 04:00 and 06:00 to 10:00 UTC, Monday to Friday, except Chinese public holidays."
+  - "DeepSeek-V3 and the reasoning model DeepSeek-R1, both from the turn of 2025, are no longer served by the API."
+sources:
+  - title: "DeepSeek"
+    url: "https://www.deepseek.com/en"
+    publisher: "DeepSeek"
+    retrievedAt: 2026-12-22
+  - title: "Models & Pricing"
+    url: "https://api-docs.deepseek.com/quick_start/pricing"
+    publisher: "DeepSeek"
+    retrievedAt: 2026-12-22
+  - title: "Change Log"
+    url: "https://api-docs.deepseek.com/updates"
+    publisher: "DeepSeek"
+    retrievedAt: 2026-12-22
+  - title: "DeepSeek-V4.1-Flash Release"
+    url: "https://api-docs.deepseek.com/news/news260910"
+    publisher: "DeepSeek"
+    retrievedAt: 2026-12-22
+  - title: "DeepSeek V4 Preview Release"
+    url: "https://api-docs.deepseek.com/news/news260424"
+    publisher: "DeepSeek"
+    retrievedAt: 2026-12-22
+  - title: "DeepSeek-R1 Release"
+    url: "https://api-docs.deepseek.com/news/news250120"
+    publisher: "DeepSeek"
+    retrievedAt: 2026-12-22
+draft: false
+---
+
+DeepSeek is an AI lab that releases its language models with open weights and also runs them as a paid API. This overview covers its current API models, how the API is billed and how the line-up got here, based on DeepSeek's own documentation retrieved on December 22, 2026.
+
+## What DeepSeek offers
+
+DeepSeek runs a chat service on the web and in mobile apps, a desktop agent app called DeepSeek Harness, and the DeepSeek API. The API accepts requests in the OpenAI Chat Completions format, the Anthropic format and, since summer 2026, the OpenAI Responses format, so tools written for [OpenAI's models](/openai/) can usually be pointed at it by changing the base URL and the model name. Model weights are published on Hugging Face alongside each release.
+
+## Current API models
+
+The pricing page lists two models:
+
+- **[DeepSeek-V4.1-Flash](/models/deepseek-v4-1-flash/)** (`deepseek-flash`): a 552B-parameter mixture-of-experts model released on September 10, 2026, with native image understanding. The current snapshot, DeepSeek-V4.1-Flash-1214, arrived on December 14, 2026 and added parallel tool calls and computer use.
+- **[DeepSeek-V4-Pro](/models/deepseek-v4-pro/)** (`deepseek-v4-pro`): a 1.6T-parameter model with 49B active parameters, text only. It launched in preview in April 2026 and reached general availability as DeepSeek-V4-Pro-0813 in August.
+
+Both support thinking and non-thinking modes, a 1M-token context window and up to 384K output tokens. When V4.1-Flash launched, DeepSeek said it would route V4-Pro requests to V4.1-Flash from September 14, then reversed that after user feedback and kept V4-Pro running.
+
+## How API pricing works
+
+DeepSeek bills per token and has used two kinds of time-based discount. In 2025, until September 5, it offered a nightly discount window from 16:30 to 00:30 UTC. Since August 16, 2026 it uses peak and off-peak pricing: off-peak rates are half the peak rates, and weekends and Chinese public holidays count as off-peak.
+
+At peak hours, DeepSeek-V4.1-Flash costs $0.30 per million input tokens and $1.20 per million output tokens, and DeepSeek-V4-Pro costs $1.32 per million input tokens and $3.96 per million output tokens. Cached input is billed at a much lower rate. V4-Pro's price has moved more than once: it launched behind a 75% promotion, the promotional rate became permanent at the end of May 2026, and the August switch to peak pricing raised it again. The [pricing table](/pricing/) shows the current rates next to other labs' models.
+
+## How the line-up got here
+
+For most of its API history DeepSeek served two fixed names, `deepseek-chat` and `deepseek-reasoner`, and swapped the model behind them. [DeepSeek-V3](/models/deepseek-v3/) took over `deepseek-chat` on December 26, 2024, and [DeepSeek-R1](/models/deepseek-r1/) launched as `deepseek-reasoner` on January 20, 2025. [DeepSeek-V3.1](/models/deepseek-v3-1/) merged the two into one hybrid model in August 2025, followed by [DeepSeek-V3.2](/models/deepseek-v3-2/) in December 2025. With V4 in April 2026 the old names were retired on July 24, 2026, and the API moved to model-specific names. [DeepSeek-V4-Flash](/models/deepseek-v4-flash/) was retired on September 10, 2026 in favour of V4.1-Flash. Our [DeepSeek model history](/blog/deepseek-model-history/) shows which model sat behind each name, and the [DeepSeek API pricing](/blog/deepseek-api-pricing/) guide lists every price change. We track eight DeepSeek models: two current and six retired. Who controls the company is covered in [who owns DeepSeek](/blog/who-owns-deepseek/), what the same work costs on DeepSeek and on OpenAI in [DeepSeek vs OpenAI API pricing](/blog/deepseek-vs-openai-api-pricing/), and DeepSeek beside Qwen and Kimi in [Chinese LLM APIs compared](/blog/chinese-llm-api-comparison/).
+
+## What this overview leaves out
+
+DeepSeek's English pages do not give a founding date or a company address, so neither is stated here. Benchmark figures in DeepSeek's release notes are the company's own measurements. Model Ledger is independent and not affiliated with DeepSeek.

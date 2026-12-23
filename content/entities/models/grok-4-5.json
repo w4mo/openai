@@ -1,0 +1,22 @@
+{
+  "id": "grok-4-5",
+  "slug": "grok-4-5",
+  "name": "Grok 4.5",
+  "aliases": ["grok-4.5"],
+  "companyId": "xai",
+  "status": "current",
+  "releaseDate": "2026-07-16",
+  "contextWindowTokens": 500000,
+  "modalities": ["text", "image"],
+  "pricing": {
+    "inputPerMTok": 2,
+    "outputPerMTok": 6,
+    "currency": "USD",
+    "asOf": "2026-12-22",
+    "sourceUrl": "https://docs.grok.com/developers/pricing"
+  },
+  "summary": {
+    "en": "The Grok model introduced on July 16, 2026 as the default model of Grok Build, xAI's coding agent, and offered on the API as grok-4.5 at $2 input and $6 output per million tokens. It reads text and images and has a 500,000-token context window. xAI's launch post put its SWE Bench Pro score at 64.7% and stressed token efficiency. It was followed by Grok 4.6 in August and Grok 4.7 in September 2026, and remains on the API with slightly cheaper cached input than both.",
+    "tr": "16 Temmuz 2026'da xAI'ın kodlama ajanı Grok Build'in varsayılan modeli olarak tanıtılan ve API'de grok-4.5 adıyla milyon token başına 2 dolar girdi, 6 dolar çıktı fiyatıyla sunulan Grok modeli. Metin ve görsel okuyor, 500 bin tokenlık bağlam penceresi var. xAI'ın tanıtım yazısı SWE Bench Pro puanını yüzde 64,7 olarak verdi ve token verimliliğini öne çıkardı. Ardından Ağustos'ta Grok 4.6, Eylül 2026'da Grok 4.7 geldi; API'de kalmaya devam ediyor ve önbelleğe alınmış girdisi ikisinden biraz daha ucuz."
+  }
+}

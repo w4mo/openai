@@ -1,0 +1,148 @@
+---
+title: "Claude on Bedrock vs the Anthropic API: Vertex AI and Foundry too"
+seoTitle: "Claude on Bedrock vs Anthropic API, Vertex, Foundry"
+description: "Where you can buy Claude in December 2026: the Claude API, Amazon Bedrock, Google Cloud and Microsoft Foundry compared on models, missing features and prices."
+lang: en
+translationKey: claude-platforms
+type: comparison
+publishedAt: 2026-12-23
+updatedAt: 2026-12-23
+companies:
+  - anthropic
+models:
+  - claude-opus-5-6
+  - claude-sonnet-5-6
+  - claude-fable-5-2
+  - claude-haiku-5-5
+  - claude-sonnet-4-5
+  - claude-opus-4
+topics:
+  - comparisons
+  - api-pricing
+summary:
+  - "Claude is sold through Anthropic's own API and through AWS, Google Cloud and Microsoft Foundry; on each cloud there is an Anthropic-operated option and, on AWS and Google Cloud, a cloud-operated one."
+  - "The cloud-operated versions (Amazon Bedrock, Google-managed Claude on Agent Platform) lack features such as the Files API, code execution, Agent Skills and the Message Batches API."
+  - "Global list prices match: Claude Opus 5.6 costs $4 / $20 per million tokens on the Claude API, Bedrock's global endpoint and Google Cloud's global endpoint; regional endpoints add 10%."
+  - "Model line-ups differ: Bedrock's newer bedrock-mantle endpoint does not serve Opus 5.6 or Sonnet 5.6, while some models retired on the Claude API still run on Bedrock or Google Cloud."
+sources:
+  - title: "Introducing Gemini Enterprise Agent Platform, powering the next wave of agents"
+    url: "https://cloud.google.com/blog/products/ai-machine-learning/introducing-gemini-enterprise-agent-platform"
+    publisher: "Google Cloud"
+    retrievedAt: 2026-12-23
+  - title: "Pricing"
+    url: "https://platform.claude.com/docs/en/about-claude/pricing"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-23
+  - title: "Claude Platform on AWS"
+    url: "https://platform.claude.com/docs/en/build-with-claude/claude-platform-on-aws"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-23
+  - title: "Claude in Amazon Bedrock (bedrock-mantle)"
+    url: "https://platform.claude.com/docs/en/build-with-claude/claude-in-amazon-bedrock"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-23
+  - title: "Claude on Amazon Bedrock (bedrock-runtime)"
+    url: "https://platform.claude.com/docs/en/build-with-claude/claude-on-amazon-bedrock-legacy"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-23
+  - title: "Claude Models on Google Cloud"
+    url: "https://platform.claude.com/docs/en/build-with-claude/claude-models-on-google-cloud/overview"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-23
+  - title: "Claude Models on Google Cloud (Google managed)"
+    url: "https://platform.claude.com/docs/en/build-with-claude/claude-models-on-google-cloud/google-managed"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-23
+  - title: "Claude Models on Google Cloud (Anthropic managed)"
+    url: "https://platform.claude.com/docs/en/build-with-claude/claude-models-on-google-cloud/anthropic-managed"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-23
+  - title: "Claude in Microsoft Foundry"
+    url: "https://platform.claude.com/docs/en/build-with-claude/claude-in-microsoft-foundry"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-23
+  - title: "Claude Platform release notes"
+    url: "https://platform.claude.com/docs/en/release-notes/overview"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-23
+  - title: "Partner Models Pricing"
+    url: "https://cloud.google.com/model-garden/partner-models/pricing"
+    publisher: "Google Cloud"
+    retrievedAt: 2026-12-23
+  - title: "AWS Price List: Amazon Bedrock Foundation Models (us-east-1)"
+    url: "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrockFoundationModels/current/region_index.json"
+    publisher: "Amazon Web Services"
+    retrievedAt: 2026-12-23
+draft: false
+---
+
+You can buy Claude from Anthropic directly or through the three big clouds, and the differences are larger than the price list suggests. On the Claude API, Anthropic runs everything. On Amazon Bedrock and on Google Cloud's Agent Platform (which Google launched in April 2026 as the evolution of Vertex AI), the cloud provider operates the model and some Claude API features are missing. Each cloud now also has a middle option: Claude Platform on AWS, Claude Models on Google Cloud (Anthropic managed) and Claude in Microsoft Foundry, where Anthropic runs the service and the cloud handles sign-in and the bill. List prices on global endpoints are the same everywhere; regional endpoints cost 10% more.
+
+This comparison uses only documented differences from Anthropic's platform documentation and pricing page, Google Cloud's partner-model price list and AWS's price list, all read on 23 December 2026. For Anthropic's models and company history, see the [Anthropic overview](/anthropic/).
+
+## Seven ways to call Claude
+
+We count seven routes in Anthropic's documentation. The main split is who operates the inference stack.
+
+| Route | Who operates it | API you call | Billed through | Rate limits set by |
+| --- | --- | --- | --- | --- |
+| Claude API | Anthropic | Claude API | Anthropic | Anthropic |
+| Claude Platform on AWS | Anthropic | Claude API | AWS Marketplace | Anthropic |
+| Amazon Bedrock (bedrock-mantle) | AWS | Messages API at a Bedrock endpoint | AWS | AWS |
+| Amazon Bedrock (bedrock-runtime) | AWS | Bedrock InvokeModel and Converse | AWS | AWS |
+| Claude on Google Cloud, Anthropic managed | Anthropic | Claude API | Google Cloud Marketplace | Anthropic |
+| Claude on Google Cloud, Google managed | Google | Agent Platform prediction endpoints | Google Cloud | Google Cloud |
+| Claude in Microsoft Foundry | Anthropic, on Azure or on Anthropic infrastructure | Claude API format | Azure Marketplace | Azure (increases requested through Azure) |
+
+According to Anthropic's release notes, Claude in Microsoft Foundry launched on 18 November 2025, Claude Platform on AWS on 11 May 2026 and Claude Models on Google Cloud (Anthropic managed) on 22 October 2026. On the three Anthropic-operated cloud routes, usage is metered in Claude Consumption Units: one unit is $0.01, charged at the standard per-model rates and invoiced monthly in arrears through the cloud's marketplace.
+
+## Which models each route offers
+
+Model availability is the first documented difference. The table covers a sample of current and retired models, from the model lists on each platform page.
+
+| Model | Claude API | Claude Platform on AWS | Bedrock (mantle) | Bedrock (runtime) | Google Cloud (Google managed) | Microsoft Foundry |
+| --- | --- | --- | --- | --- | --- | --- |
+| Claude Fable 5.2 | Yes | Yes | No | Yes | Yes | Hosted on Anthropic only |
+| Claude Opus 5.6 | Yes | Yes | No | Yes | Yes | Hosted on Anthropic only |
+| Claude Sonnet 5.6 | Yes | Yes | No | Yes | Yes | Yes, both hosting options |
+| Claude Haiku 5.5 | Yes | Yes | Yes | Yes | Yes | Yes, both hosting options |
+| Claude Sonnet 4.5 | Retired | No | No | Yes (deprecated) | No | No |
+| Claude Opus 4 | Retired | No | No | No | Yes (deprecated) | No |
+
+The Anthropic-managed Google Cloud route lists the same current models as the Claude API. Two patterns stand out. First, AWS serves the newest models only on its older bedrock-runtime endpoint: Anthropic's bedrock-mantle page says Bedrock serves Fable 5.2 "on that endpoint only", and its model list stops before [Claude Opus 5.6](/models/claude-opus-5-6/) and [Claude Sonnet 5.6](/models/claude-sonnet-5-6/). Second, the clouds keep some models running after Anthropic retires them: Anthropic's pricing page marks Sonnet 4.5 as "retired, except on Amazon Bedrock (bedrock-runtime)" and Opus 4 and Sonnet 4 as retired except on Google-managed Claude. On partner-operated platforms, Anthropic says, the partner sets lifecycle dates. Our list of [Claude deprecations and retirement dates](/blog/claude-model-deprecations-retirement-dates/) covers the Claude API schedule.
+
+## Features missing on the cloud-operated routes
+
+The AWS-operated and Google-operated routes share most of the same gaps. Anthropic's pages list these as not supported on Bedrock (both endpoints) and on Google-managed Claude:
+
+- the Files API and URL sources for images and documents
+- server-side tools: code execution, web fetch and the advisor tool (web search is also missing on Bedrock but supported on Google-managed Claude)
+- Agent Skills, the MCP connector and programmatic tool calling
+- the Message Batches, Models, Admin, Compliance and Usage and Cost API endpoints
+- server-side fallback
+
+Claude Managed Agents is unavailable on bedrock-runtime and on Google-managed Claude; bedrock-mantle offers it with its own client. Bedrock limits request payloads to 20 MB, Google's Agent Platform to 30 MB.
+
+The Anthropic-operated cloud routes have far fewer gaps. Claude Platform on AWS claims feature parity with the Claude API apart from a short list that includes fast mode, OAuth sign-in, parts of the Admin API and OpenAI-compatible endpoints. On the Anthropic-managed Google Cloud route, API keys are not supported; you authenticate with Google Cloud credentials. Microsoft Foundry does not support the Message Batches API, the advisor tool, Managed Agents or the Admin and Compliance APIs, and deployments hosted on Azure also lose code execution, newer web search and web fetch versions, Agent Skills and the Files API.
+
+## Prices: the same list rate, plus a regional premium
+
+On global endpoints, the per-token price is the Claude API price. For Claude Opus 5.6, that is $4 per million input tokens and $20 per million output tokens on the Claude API, on Bedrock's global endpoint (AWS price list, us-east-1) and on Google Cloud's global endpoint. Claude Sonnet 5.6 is $2 / $10 on all three. The Anthropic-operated routes on AWS, Google Cloud and Azure bill at the same standard rates.
+
+The premium for keeping data in one place differs by route:
+
+| Route | Option | Opus 5.6 input / output per 1M tokens |
+| --- | --- | --- |
+| Claude API | Global (default) | $4 / $20 |
+| Claude API, Claude Platform on AWS, Anthropic-managed Google Cloud | US-only inference, 1.1x | $4.40 / $22 |
+| Amazon Bedrock | Regional endpoint, us-east-1 | $4.40 / $22 |
+| Google Cloud, Google managed | US multi-region endpoint | $4.40 / $22 |
+| Microsoft Foundry | US Data Zone Standard deployment, 1.1x | $4.40 / $22 |
+
+Anthropic's pricing page says regional and multi-region endpoints on Bedrock and Google Cloud "include a 10 percent premium over global endpoints" for Claude 4.5 models and later. On the Claude API, the US-only option applies to Claude 4.6 and later models. Our [AI model pricing table](/pricing/) lists the standard rates for every Claude model, and the [Claude API pricing history](/blog/claude-api-pricing-history/) shows how they changed.
+
+## Choosing between them
+
+The documented trade-off is control against features. Anthropic's own AWS page says organisations that need FedRAMP High, or need AWS to be the only data processor, should use Bedrock; Anthropic's Bedrock page adds that "Anthropic personnel have no access to the inference infrastructure" there. Teams that want new features on launch day get them on the Claude API and, typically on the same day, on Claude Platform on AWS. The Google Cloud and Azure routes sit between the two, depending on which hosting option you pick.
+
+The same buy-direct-or-through-a-cloud question exists for OpenAI's models, covered in our comparison of [Azure OpenAI and the OpenAI API](/blog/azure-openai-vs-openai-api/). For Gemini on Google Cloud, see [Google AI Studio vs Vertex AI](/blog/google-ai-studio-vs-vertex-ai/), and for Claude Code on these platforms, our [Claude Code explainer](/blog/what-is-claude-code/). Model Ledger is independent and not affiliated with Anthropic, Amazon, Google or Microsoft.

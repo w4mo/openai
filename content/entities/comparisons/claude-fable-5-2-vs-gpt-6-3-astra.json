@@ -1,0 +1,12 @@
+{
+  "id": "claude-fable-5-2-vs-gpt-6-3-astra",
+  "kind": "models",
+  "items": [
+    "gpt-6-3-astra",
+    "claude-fable-5-2"
+  ],
+  "intro": {
+    "en": "These are the top tiers of OpenAI's and Anthropic's December 2026 line-ups, and their list prices are identical: $8 per million input tokens and $40 per million output tokens (checked December 22, 2026). Claude Fable 5.2 came out on November 9, 2026, replacing Fable 5.1 and cutting its $10 / $50 price; GPT-6.3 Astra followed on December 11 at the same price as GPT-6.2 Astra. The two price lists part ways on long prompts and caching. OpenAI bills an Astra request above 272,000 input tokens at $16 / $60, whereas Anthropic keeps Fable 5.2 at its standard rate across the full 1M-token window. Cached input costs $0.40 per million on Astra, while Anthropic charges 0.025 times the base input price on Fable 5.2, which is $0.20. Fable 5.2 has adaptive thinking always on; both models return up to 128,000 tokens. Astra's window is slightly larger at 1,050,000 tokens, and it accepts audio on top of text and images. With equal per-token prices, the bill comes down to how many tokens each model spends on a task, which this page does not measure, and it makes no claims about quality.",
+    "tr": "Bunlar OpenAI ve Anthropic'in Aralık 2026 yelpazelerinin en üst katmanları ve liste fiyatları birebir aynı: milyon girdi tokenı başına 8 $, milyon çıktı tokenı başına 40 $ (22 Aralık 2026'da kontrol edildi). Claude Fable 5.2, 9 Kasım 2026'da Fable 5.1'in yerine ve onun 10 $ / 50 $'lık fiyatının altında çıktı; GPT-6.3 Astra ise 11 Aralık'ta GPT-6.2 Astra ile aynı fiyatla geldi. Fiyat listeleri uzun istemlerde ve önbellekte ayrışıyor. OpenAI 272.000 girdi tokenını aşan bir Astra isteğini 16 $ / 60 $'dan faturalıyor; Anthropic ise Fable 5.2'de 1 milyon tokenlık pencerenin tamamında standart fiyatı koruyor. Önbellekten okunan girdi Astra'da milyon token başına 0,40 $; Anthropic Fable 5.2'de temel girdi fiyatının 0,025 katını, yani 0,20 $'ı alıyor. Fable 5.2'de uyarlanabilir düşünme her zaman açık; iki model de 128.000 tokena kadar çıktı veriyor. Astra'nın penceresi 1.050.000 tokenla biraz daha geniş ve metin ile görselin yanında ses de alıyor. Token fiyatları eşit olduğunda fatura, her modelin bir iş için harcadığı token sayısına bağlı kalır; bu sayfa bunu ölçmüyor ve kalite hakkında iddiada bulunmuyor."
+  }
+}

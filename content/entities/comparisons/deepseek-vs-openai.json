@@ -1,0 +1,12 @@
+{
+  "id": "deepseek-vs-openai",
+  "kind": "companies",
+  "items": [
+    "openai",
+    "deepseek"
+  ],
+  "intro": {
+    "en": "DeepSeek publishes its large language models as open weights and serves them through its own API, which accepts OpenAI-style and Anthropic-style requests. That API now has two models: DeepSeek-V4.1-Flash at $0.30 / $1.20 per million input / output tokens and DeepSeek-V4-Pro at $1.32 / $3.96. Those are peak-hour rates; off-peak hours cost half, and both models have 1M-token context windows. OpenAI's tiers run from GPT-6 Luna at $0.10 / $0.50 through GPT-6.2 Sol at $2 / $10 to GPT-6.3 Astra at $8 / $40, with no time-of-day pricing (all December 22, 2026). V4-Pro reads text only, while V4.1-Flash and the GPT-6 models also read images. DeepSeek's prices have moved often: V4-Pro launched in preview in April 2026 at $1.74 / $3.48, fell to $0.435 / $0.87 on April 25 and rose to the current peak rate on August 16. Earlier DeepSeek models, among them DeepSeek-V3 and DeepSeek-R1, appear with their last API prices. Output quality is not compared on this page.",
+    "tr": "DeepSeek büyük dil modellerini açık ağırlıklı olarak yayımlıyor ve OpenAI ile Anthropic biçimindeki istekleri kabul eden kendi API'si üzerinden sunuyor. Bu API'de şu anda iki model var: milyon girdi / çıktı tokenı başına 0,30 $ / 1,20 $'lık DeepSeek-V4.1-Flash ve 1,32 $ / 3,96 $'lık DeepSeek-V4-Pro. Bunlar yoğun saat fiyatları; yoğun olmayan saatlerde fiyat yarıya iniyor ve iki modelin bağlam penceresi de 1 milyon token. OpenAI'ın katmanları 0,10 $ / 0,50 $'lık GPT-6 Luna'dan 2 $ / 10 $'lık GPT-6.2 Sol'e ve 8 $ / 40 $'lık GPT-6.3 Astra'ya uzanıyor; saate göre fiyat farkı yok (tümü 22 Aralık 2026). V4-Pro yalnızca metin okurken V4.1-Flash ve GPT-6 modelleri görsel de okuyor. DeepSeek'in fiyatları sık değişti: V4-Pro Nisan 2026'da önizlemede 1,74 $ / 3,48 $ ile başladı, 25 Nisan'da 0,435 $ / 0,87 $'a indi ve 16 Ağustos'ta bugünkü yoğun saat fiyatına çıktı. DeepSeek-V3 ve DeepSeek-R1 gibi eski modeller son API fiyatlarıyla listede. Bu sayfada çıktı kalitesi karşılaştırılmıyor."
+  }
+}

@@ -1,0 +1,124 @@
+---
+title: "DeepSeek ve OpenAI API fiyat karşılaştırması: aynı iş ne tutar?"
+seoTitle: "DeepSeek ve OpenAI API fiyat karşılaştırması"
+description: "Aralık 2026 DeepSeek ve OpenAI API fiyatları üç tanımlı iş yükünde hesaplandı: DeepSeek yoğun ve sakin saat fiyatları ve yalnızca fiyata bakmanın sınırları."
+lang: tr
+translationKey: deepseek-vs-openai-api-pricing
+type: comparison
+publishedAt: 2026-12-22
+updatedAt: 2026-12-22
+companies:
+  - deepseek
+  - openai
+models:
+  - deepseek-v4-1-flash
+  - deepseek-v4-pro
+  - gpt-6-3-astra
+  - gpt-6-2-sol
+  - gpt-6-1-terra
+  - gpt-6-luna
+topics:
+  - comparisons
+  - api-pricing
+summary:
+  - "Milyon girdi / çıktı tokeni başına DeepSeek yoğun saatte 0,30 $ / 1,20 $ (Flash) ve 1,32 $ / 3,96 $ (V4-Pro) alıyor; OpenAI'ın dört katmanı 0,10 $ / 0,50 $ ile 8 $ / 40 $ arasında."
+  - "3 milyon girdi ve 0,8 milyon çıktı tokenlik bir sohbet iş yükünün maliyeti GPT-6 Luna'da 0,70 $, GPT-6.3 Astra'da 56 $."
+  - "DeepSeek'in sakin saatleri fiyatını yarıya indiriyor; OpenAI'ın Batch API'si de bekleyebilecek işlerde OpenAI fiyatlarını yarıya indiriyor."
+  - "Fiyat çıktı kalitesi hakkında bir şey söylemez; tokenleştiriciler de farklı olduğundan aynı metin iki tarafta aynı sayıda token tutmaz."
+sources:
+  - title: "Models & Pricing"
+    url: "https://api-docs.deepseek.com/quick_start/pricing"
+    publisher: "DeepSeek"
+    retrievedAt: 2026-12-22
+  - title: "Change Log"
+    url: "https://api-docs.deepseek.com/updates"
+    publisher: "DeepSeek"
+    retrievedAt: 2026-12-22
+  - title: "OpenAI API pricing"
+    url: "https://developers.openai.com/api/docs/pricing"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-22
+  - title: "Models & Pricing, archived 2 March 2025"
+    url: "https://web.archive.org/web/20250302032242/https://api-docs.deepseek.com/quick_start/pricing"
+    publisher: "Internet Archive"
+    retrievedAt: 2026-12-22
+  - title: "Models & Pricing, archived 1 May 2026"
+    url: "https://web.archive.org/web/20260501050639/https://api-docs.deepseek.com/quick_start/pricing"
+    publisher: "Internet Archive"
+    retrievedAt: 2026-12-22
+  - title: "Models & Pricing, archived 14 June 2026"
+    url: "https://web.archive.org/web/20260614190551/https://api-docs.deepseek.com/quick_start/pricing/"
+    publisher: "Internet Archive"
+    retrievedAt: 2026-12-22
+  - title: "OpenAI API models"
+    url: "https://developers.openai.com/api/docs/models"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-22
+draft: false
+---
+
+Standart fiyatlarla DeepSeek'in iki API modeli, OpenAI'ın en ucuz katmanı ile orta katmanları arasında kalıyor. DeepSeek-V4.1-Flash yoğun saatte milyon girdi tokeni için 0,30 dolar, milyon çıktı tokeni için 1,20 dolar; bu, GPT-6 Luna'dan (0,10 $ / 0,50 $) pahalı, GPT-6.1 Terra'dan (1 $ / 5 $) ucuz. DeepSeek-V4-Pro ise 1,32 $ / 3,96 $ ile girdide Terra'dan pahalı, çıktıda ucuz. Bu yazı, tanımlı üç iş yükünü altı modelin hepsinde fiyatlıyor; iki sağlayıcının 22 Aralık 2026'da okunan fiyat sayfaları kullanıldı.
+
+## İki model yelpazesi ve fiyatları
+
+Tüm fiyatlar milyon token başına ABD doları ve olağan (önbelleksiz) girdi için. DeepSeek'te standart fiyat yoğun saat fiyatı; sakin saat fiyatı bunun yarısı. OpenAI fiyatları, 272.000 girdi tokenine kadar isteklerdeki standart fiyatları.
+
+| Sağlayıcı | Model | Milyon token başına girdi / çıktı (standart) | Bağlam penceresi | En fazla çıktı | Görsel girdi |
+| --- | --- | --- | --- | --- | --- |
+| OpenAI | GPT-6 Luna | 0,10 $ / 0,50 $ | 1,05M | 128K | Var |
+| DeepSeek | DeepSeek-V4.1-Flash | 0,30 $ / 1,20 $ | 1M | 384K | Var |
+| OpenAI | GPT-6.1 Terra | 1 $ / 5 $ | 1,05M | 128K | Var |
+| DeepSeek | DeepSeek-V4-Pro | 1,32 $ / 3,96 $ | 1M | 384K | Yok |
+| OpenAI | GPT-6.2 Sol | 2 $ / 10 $ | 1,05M | 128K | Var |
+| OpenAI | GPT-6.3 Astra | 8 $ / 40 $ | 1,05M | 128K | Var |
+
+Satırlar girdi fiyatına göre sıralı. Sıralama her modelin ne tuttuğunu söylüyor, yanıtlarının ne kadar iyi olduğunu değil. [OpenAI](/tr/openai/) dört genel amaçlı katman satıyor; [DeepSeek](/tr/deepseek/) ise iki model satıyor ve ikisinde de düşünmeli ve düşünmesiz mod var.
+
+## Üç iş yükünün tanımı
+
+Her iş yükü, token sayıları sabit bir aylık istek kümesi; tüm girdi önbelleksiz ve her istek OpenAI'ın 272.000 tokenlik uzun bağlam eşiğinin çok altında.
+
+- **A. Destek sohbeti:** 3.000 girdi ve 800 çıktı tokenlik 1.000 istek; toplam 3 milyon girdi ve 0,8 milyon çıktı tokeni.
+- **B. Belge özetleri:** her biri 50.000 girdi tokenlik ve 2.000 çıktı tokeniyle özetlenen 100 belge; toplam 5 milyon girdi ve 0,2 milyon çıktı tokeni.
+- **C. Kodlama ajanı:** 40.000 girdi ve 4.000 çıktı tokenlik 200 ajan adımı; toplam 8 milyon girdi ve 0,8 milyon çıktı tokeni.
+
+## Her iş yükü ne tutar?
+
+| Model | Milyon token başına girdi / çıktı | A. Destek sohbeti | B. Özetler | C. Kodlama ajanı |
+| --- | --- | ---: | ---: | ---: |
+| GPT-6 Luna | 0,10 $ / 0,50 $ | 0,70 $ | 0,60 $ | 1,20 $ |
+| DeepSeek-V4.1-Flash, sakin saat | 0,15 $ / 0,60 $ sakin saat indirimi | 0,93 $ | 0,87 $ | 1,68 $ |
+| DeepSeek-V4.1-Flash, yoğun saat | 0,30 $ / 1,20 $ | 1,86 $ | 1,74 $ | 3,36 $ |
+| DeepSeek-V4-Pro, sakin saat | 0,66 $ / 1,98 $ sakin saat indirimi | 3,56 $ | 3,70 $ | 6,86 $ |
+| GPT-6.1 Terra | 1 $ / 5 $ | 7,00 $ | 6,00 $ | 12,00 $ |
+| DeepSeek-V4-Pro, yoğun saat | 1,32 $ / 3,96 $ | 7,13 $ | 7,39 $ | 13,73 $ |
+| GPT-6.2 Sol | 2 $ / 10 $ | 14,00 $ | 12,00 $ | 24,00 $ |
+| GPT-6.3 Astra | 8 $ / 40 $ | 56,00 $ | 48,00 $ | 96,00 $ |
+
+Yoğun saatte DeepSeek-V4-Pro için A iş yükünün hesabı: 3 × 1,32 $ + 0,8 × 3,96 $ = 7,13 $ (sente yuvarlanmış). GPT-6.1 Terra'da 3 × 1 $ + 0,8 × 5 $ = 7,00 $. Maliyetler sente yuvarlandı.
+
+Üç nokta öne çıkıyor. Birincisi, GPT-6 Luna her iş yükünde en ucuz seçenek; maliyeti Flash'ın yoğun saat maliyetinin yüzde 34 ila 38'i. İkincisi, yoğun saatte V4-Pro üç iş yükünde de GPT-6.1 Terra'dan pahalı: destek sohbetinde yüzde 2, girdisi ağır özetlerde yüzde 23 daha fazla tutuyor; yanıtlar uzadıkça düşük çıktı fiyatı farkı kapatıyor. Üçüncüsü, aralık geniş: C iş yükü Luna'da 1,20 dolar, GPT-6.3 Astra'da 96 dolar; 80 katlık bir fark.
+
+## Sonucu değiştiren kurallar
+
+Tablo liste fiyatlarını kullanıyor. Her sağlayıcının faturayı değiştiren kuralları var.
+
+**DeepSeek'te günün saati.** DeepSeek'in yoğun saatin yarısı olan sakin saat fiyatı, hafta içi UTC 01.00-04.00 ve 06.00-10.00 dışında, tüm hafta sonu ve Çin resmi tatillerinde geçerli. İşini bu saatlere kaydırabilen bir ekip, yukarıdaki sakin saat satırlarını öder. Sakin saat fiyatlarıyla V4-Pro, üç iş yükünde GPT-6.1 Terra'nın tuttuğunun yüzde 51 ila 62'sine geliyor.
+
+**OpenAI'da toplu ve arka plan işleme.** OpenAI, Batch API fiyatlarını dört katmanın hepsinde standart fiyatın yarısı olarak, Flex işlemeyi de GPT-6.1 Terra ile GPT-6 Luna'da aynı yarı fiyatla listeliyor. Dört katmanın hepsinde arka plan istekleri iki saatlik tamamlanma penceresinde yüzde 30, sekiz saatlik pencerede yüzde 40 daha ucuz. Bekleyebilecek işlerde OpenAI'ın indirimleri ile DeepSeek'in sakin saatleri benzer bir iş görüyor. DeepSeek'in fiyat sayfasında toplu işlem fiyatı yok.
+
+**Önbellekli girdi.** İki sağlayıcı da tekrar eden istem başlangıçlarını daha düşük fiyattan faturalıyor. DeepSeek yoğun saatte önbellek isabeti için milyon token başına Flash'ta 0,006 $, V4-Pro'da 0,044 $ alıyor. OpenAI önbellekli girdiyi milyon token başına Luna'da 0,01 $, Terra'da 0,05 $, Sol'da 0,10 $, Astra'da 0,40 $ olarak listeliyor. C iş yükü gibi uzun ve sabit bir bağlamı tekrar gönderen ajanlar, iki tarafta da çok daha düşük faturalar görebilir.
+
+**Uzun istemler.** OpenAI, 272.000 girdi tokenini aşan bir isteğin tamamını girdi fiyatının iki katı ve çıktı fiyatının bir buçuk katıyla faturalıyor. DeepSeek'in fiyat sayfası ise her model için 1 milyon tokenlık bağlamın tamamında tek fiyat gösteriyor. Çok uzun istemli iş yükleri DeepSeek lehine kayıyor.
+
+## Yalnızca fiyata bakmanın sınırları
+
+Bu karşılaştırma tokenleri fiyatlıyor. Bir modelin işi bitirip bitirmediğini ölçmüyor; iki sağlayıcının fiyat sayfası da burada alıntılayabileceğimiz birincil bir kıyaslama sonucu sunmuyor. Bu yüzden kaliteye göre bir sıralama ima edilmiyor.
+
+Token sayıları sağlayıcıdan sağlayıcıya aynı kalmaz. Her sağlayıcı kendi tokenleştiricisini kullanıyor; aynı belge DeepSeek'te ve OpenAI'da farklı sayıda token tutabilir. Yukarıdaki iş yükleri yalnızca fiyatı karşılaştırmak için aynı sayıları varsayıyor.
+
+Akıl yürütme çıktıyı artırır. İki yelpazede de düşünme modları var ve modelin yanıttan önce yazdığı akıl yürütme de üretilmiş metin; örneğin DeepSeek'in 2025 fiyat sayfası bunu çıktı olarak faturalıyordu. Aynı işte daha uzun akıl yürüten bir model, tablodaki sabit sayıların gösterdiğinden daha büyük bir çıktı faturası çıkarır.
+
+Fiyatlar değişir. DeepSeek, V4-Pro'nun standart fiyatını Nisan 2026'daki çıkışından sonra iki kez değiştirdi; bu yüzden bu tür her karşılaştırma üzerindeki tarih için geçerli. Fiyat geçmişini ve hesabı [DeepSeek API fiyatları](/tr/blog/deepseek-api-fiyatlari/) ve [yapay zekâ API fiyatları nasıl okunur](/tr/blog/yapay-zeka-api-fiyatlari-nasil-okunur/) yazılarımız anlatıyor; izlediğimiz her modelin bugünkü fiyatı [yapay zekâ API fiyat tablomuzda](/tr/pricing/). Model ayrıntıları için [DeepSeek-V4-Pro](/tr/models/deepseek-v4-pro/) ve [GPT-6.2 Sol](/tr/models/gpt-6-2-sol/) sayfalarına bakın.
+
+Model Ledger bağımsızdır; DeepSeek ya da OpenAI ile bağlantılı değildir.

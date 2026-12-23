@@ -1,0 +1,49 @@
+{
+  "name": "model-ledger-agent",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "agent": "tsx src/cli.ts",
+    "start": "tsx src/cli.ts scheduler",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:postgres": "vitest run test/store.postgres.test.ts test/sources.postgres.test.ts test/adversarial/budget.postgres.test.ts",
+    "test:live": "vitest run --config vitest.live.config.ts",
+    "test:container": "node scripts/test-container.mjs",
+    "test:all": "node scripts/run-all.mjs",
+    "eval": "tsx eval/run.ts",
+    "eval:live": "tsx eval/run.ts --live",
+    "lint": "eslint",
+    "typecheck": "tsc --noEmit",
+    "db:up": "docker compose -f docker-compose.dev.yml up -d --wait",
+    "db:down": "docker compose -f docker-compose.dev.yml down"
+  },
+  "dependencies": {
+    "@anthropic-ai/claude-agent-sdk": "0.3.354",
+    "croner": "^10.0.1",
+    "mdast-util-from-markdown": "2.1.0",
+    "mdast-util-gfm": "3.1.0",
+    "mdast-util-mdx": "3.0.0",
+    "micromark-extension-gfm": "3.0.0",
+    "micromark-extension-mdxjs": "3.0.0",
+    "pg": "^8.23.1",
+    "picomatch": "^4.0.3",
+    "tsx": "^4.23.16",
+    "typescript": "^5.9.3",
+    "yaml": "2.9.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@types/node": "^22.20.8",
+    "@types/pg": "^8.23.1",
+    "@types/picomatch": "^4.0.3",
+    "eslint": "^10.17.0",
+    "typescript-eslint": "^8.77.0",
+    "vitest": "^5.1.2"
+  }
+}

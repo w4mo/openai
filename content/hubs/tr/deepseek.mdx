@@ -1,0 +1,66 @@
+---
+lang: tr
+company: deepseek
+updatedAt: 2026-12-23
+description: "DeepSeek kısaca: açık ağırlıklı V ve R modelleri, API'deki iki güncel model, yoğun ve sakin saat fiyatlandırması ve 2024'ten beri model yelpazesinin değişimi."
+summary:
+  - "DeepSeek modellerini açık ağırlıklarla yayımlıyor; bunları sohbet uygulamasında ve DeepSeek API'sinde sunuyor."
+  - "API'de iki model var: DeepSeek-V4.1-Flash (deepseek-flash) ve DeepSeek-V4-Pro; ikisinin de bağlam penceresi 1 milyon token."
+  - "Liste fiyatları yoğun saatler için geçerli, sakin saatlerde yarı fiyat uygulanıyor. Yoğun saatler hafta içi UTC 01.00-04.00 ve 06.00-10.00 arası."
+  - "2024 sonu ile 2025 başında çıkan DeepSeek-V3 ve akıl yürütme modeli DeepSeek-R1 artık API'de sunulmuyor."
+sources:
+  - title: "DeepSeek"
+    url: "https://www.deepseek.com/en"
+    publisher: "DeepSeek"
+    retrievedAt: 2026-12-22
+  - title: "Models & Pricing"
+    url: "https://api-docs.deepseek.com/quick_start/pricing"
+    publisher: "DeepSeek"
+    retrievedAt: 2026-12-22
+  - title: "Change Log"
+    url: "https://api-docs.deepseek.com/updates"
+    publisher: "DeepSeek"
+    retrievedAt: 2026-12-22
+  - title: "DeepSeek-V4.1-Flash Release"
+    url: "https://api-docs.deepseek.com/news/news260910"
+    publisher: "DeepSeek"
+    retrievedAt: 2026-12-22
+  - title: "DeepSeek V4 Preview Release"
+    url: "https://api-docs.deepseek.com/news/news260424"
+    publisher: "DeepSeek"
+    retrievedAt: 2026-12-22
+  - title: "DeepSeek-R1 Release"
+    url: "https://api-docs.deepseek.com/news/news250120"
+    publisher: "DeepSeek"
+    retrievedAt: 2026-12-22
+draft: false
+---
+
+DeepSeek, dil modellerini açık ağırlıklarla yayımlayan ve aynı modelleri ücretli bir API olarak da sunan bir yapay zekâ laboratuvarı. Bu sayfa güncel API modellerini, faturalandırmanın nasıl işlediğini ve model yelpazesinin bugüne nasıl geldiğini DeepSeek'in 22 Aralık 2026'da okunan kendi belgelerine dayanarak özetliyor.
+
+## DeepSeek neler sunuyor?
+
+DeepSeek'in web ve mobil sohbet uygulaması, DeepSeek Harness adlı bir masaüstü ajan uygulaması ve DeepSeek API'si var. API, OpenAI Chat Completions biçimindeki istekleri, Anthropic biçimini ve 2026 yazından beri OpenAI Responses biçimini de kabul ediyor. Bu yüzden [OpenAI modelleri](/tr/openai/) için yazılmış araçlar çoğu zaman yalnızca temel adres ve model adı değiştirilerek DeepSeek'e bağlanabiliyor. Her sürümle birlikte model ağırlıkları Hugging Face'te yayımlanıyor.
+
+## Güncel API modelleri
+
+Fiyat sayfasında iki model listeleniyor:
+
+- **[DeepSeek-V4.1-Flash](/tr/models/deepseek-v4-1-flash/)** (`deepseek-flash`): 10 Eylül 2026'da çıkan, 552 milyar parametreli ve yerleşik görsel anlama özelliğine sahip bir uzman karışımı modeli. Güncel sürüm DeepSeek-V4.1-Flash-1214, 14 Aralık 2026'da geldi ve paralel araç çağrıları ile bilgisayar kullanımı desteği ekledi.
+- **[DeepSeek-V4-Pro](/tr/models/deepseek-v4-pro/)** (`deepseek-v4-pro`): 1,6 trilyon parametreli, 49 milyarı etkin, yalnızca metin işleyen model. Nisan 2026'da önizleme olarak çıktı, Ağustos'ta DeepSeek-V4-Pro-0813 adıyla genel kullanıma açıldı.
+
+İki model de düşünmeli ve düşünmesiz modları, 1 milyon tokenlık bağlam penceresini ve 384K tokene kadar çıktıyı destekliyor. DeepSeek, V4.1-Flash çıktığında V4-Pro isteklerini 14 Eylül'den itibaren V4.1-Flash'a yönlendireceğini duyurmuş, ardından kullanıcı talebi üzerine bu kararı geri alarak V4-Pro'yu sunmaya devam etmişti.
+
+## API fiyatlandırması nasıl işler?
+
+DeepSeek token başına ücret alıyor ve zamana bağlı iki farklı indirim düzeni kullandı. 2025'te, 5 Eylül'e kadar, her gece UTC 16.30 ile 00.30 arasında indirimli bir zaman dilimi vardı. 16 Ağustos 2026'dan beri ise yoğun ve sakin saat fiyatlandırması uygulanıyor: sakin saatlerde fiyat yoğun saatin yarısı; hafta sonları ve Çin'deki resmi tatiller tamamen sakin saat sayılıyor.
+
+Yoğun saatlerde DeepSeek-V4.1-Flash için milyon girdi tokeni 0,30 dolar, milyon çıktı tokeni 1,20 dolar; DeepSeek-V4-Pro için milyon girdi tokeni 1,32 dolar, milyon çıktı tokeni 3,96 dolar. Önbellekten okunan girdi çok daha düşük bir fiyatla faturalanıyor. V4-Pro'nun fiyatı birkaç kez değişti: yüzde 75 indirimli bir kampanyayla çıktı, kampanya fiyatı Mayıs 2026 sonunda kalıcı hale geldi, Ağustos'taki yoğun saat düzenine geçişle fiyat yeniden yükseldi. Güncel fiyatları diğer laboratuvarların modelleriyle yan yana görmek için [fiyat tablomuza](/tr/pricing/) bakabilirsiniz. Fiyat değişikliklerinin tamamı [DeepSeek API fiyatları](/tr/blog/deepseek-api-fiyatlari/) rehberimizde, her adın arkasındaki model ise [DeepSeek modelleri tarihçemizde](/tr/blog/deepseek-modelleri-tarihcesi/). Sekiz DeepSeek modelini takip ediyoruz: ikisi güncel, altısı kapatıldı. Şirketi kimin kontrol ettiği [DeepSeek kimin](/tr/blog/deepseek-kimin-nedir/) yazısında, aynı işin DeepSeek ve OpenAI'daki maliyeti [DeepSeek ile OpenAI API fiyat karşılaştırmasında](/tr/blog/deepseek-openai-api-fiyat-karsilastirmasi/), DeepSeek'in Qwen ve Kimi ile karşılaştırması ise [Çin yapay zekâ API'leri karşılaştırmasında](/tr/blog/cin-yapay-zeka-api-karsilastirmasi/) anlatılıyor.
+
+## Model yelpazesi bugüne nasıl geldi?
+
+DeepSeek, API geçmişinin büyük bölümünde `deepseek-chat` ve `deepseek-reasoner` adlı iki sabit isim kullandı ve bu isimlerin arkasındaki modeli değiştirdi. [DeepSeek-V3](/tr/models/deepseek-v3/) 26 Aralık 2024'te `deepseek-chat` adını devraldı, [DeepSeek-R1](/tr/models/deepseek-r1/) ise 20 Ocak 2025'te `deepseek-reasoner` olarak çıktı. Ağustos 2025'te [DeepSeek-V3.1](/tr/models/deepseek-v3-1/) ikisini tek bir hibrit modelde birleştirdi, Aralık 2025'te [DeepSeek-V3.2](/tr/models/deepseek-v3-2/) geldi. Nisan 2026'daki V4 ile eski isimlerin 24 Temmuz 2026'da kapatılacağı duyuruldu; API artık modele özgü isimler kullanıyor. [DeepSeek-V4-Flash](/tr/models/deepseek-v4-flash/) 10 Eylül 2026'da V4.1-Flash lehine emekliye ayrıldı.
+
+## Bu sayfada neler yok?
+
+DeepSeek'in İngilizce sayfaları kuruluş tarihi ya da şirket adresi vermiyor; bu yüzden bunlar burada yer almıyor. DeepSeek'in sürüm notlarındaki kıyaslama sonuçları şirketin kendi ölçümleri. Model Ledger bağımsızdır ve DeepSeek ile bağlantılı değildir.

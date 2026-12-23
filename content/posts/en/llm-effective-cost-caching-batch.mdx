@@ -1,0 +1,257 @@
+---
+title: "LLM effective cost: caching and batch on 10 flagship models"
+seoTitle: "LLM effective cost: caching and batch on 10 flagships"
+description: "What ten flagship AI models cost once cached input, batch and off-peak rates apply, for three defined workloads, with the arithmetic shown. December 2026."
+lang: en
+translationKey: llm-effective-cost-caching-batch
+type: comparison
+publishedAt: 2026-12-23
+updatedAt: 2026-12-23
+companies:
+  - openai
+  - anthropic
+  - google
+  - meta
+  - moonshot
+  - microsoft
+  - xai
+  - alibaba
+  - deepseek
+  - mistral
+models:
+  - gpt-6-3-astra
+  - claude-fable-5-2
+  - gemini-4-carbon
+  - muse-wonder
+  - kimi-k3-1-pro
+  - mai-thinking-1
+  - grok-4-7
+  - qwen4-max
+  - deepseek-v4-pro
+  - mistral-large-4
+topics:
+  - api-pricing
+  - comparisons
+summary:
+  - "For a chat app that reuses a 20,000-token prompt, cache reads cut the bill by 68 to 87 percent on the nine flagships with a published cache rate."
+  - "On a one-off batch job the saving depends only on the vendor's batch or off-peak rule: 50 percent at five labs, 40 percent at Moonshot AI, 20 percent at xAI, none at three."
+  - "Alibaba Cloud's public pages do not give the cache-hit price of Qwen4-Max, so priced at list rates it costs more in the cached workloads than Gemini 4 Carbon with caching."
+  - "Cache writes matter in agent loops: on GPT-6.3 Astra they are $1,000 of a $2,860 bill in our third workload."
+sources:
+  - title: "OpenAI API pricing"
+    url: "https://developers.openai.com/api/docs/pricing"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+  - title: "Prompt caching"
+    url: "https://developers.openai.com/api/docs/guides/prompt-caching"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+  - title: "Claude API pricing"
+    url: "https://platform.claude.com/docs/en/about-claude/pricing"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-23
+  - title: "Gemini API pricing"
+    url: "https://aistudio.google.com/docs/pricing"
+    publisher: "Google"
+    retrievedAt: 2026-12-23
+  - title: "Meta Model API pricing"
+    url: "https://dev.meta.ai/docs/pricing-rate-limits"
+    publisher: "Meta"
+    retrievedAt: 2026-12-23
+  - title: "Kimi model inference pricing"
+    url: "https://platform.kimi.ai/docs/pricing/chat"
+    publisher: "Moonshot AI"
+    retrievedAt: 2026-12-23
+  - title: "Azure retail prices for MAI-Thinking-1"
+    url: "https://prices.azure.com/api/retail/prices?$filter=contains(meterName,%27MAI-Thinking%27)"
+    publisher: "Microsoft"
+    retrievedAt: 2026-12-23
+  - title: "How to use MAI-Thinking-1 in Microsoft Foundry"
+    url: "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/how-to/use-foundry-models-mai-thinking"
+    publisher: "Microsoft"
+    retrievedAt: 2026-12-23
+  - title: "Model retirement schedule - Microsoft Foundry"
+    url: "https://learn.microsoft.com/en-us/azure/foundry/concepts/model-lifecycle-retirement"
+    publisher: "Microsoft"
+    retrievedAt: 2026-12-23
+  - title: "Grok API pricing"
+    url: "https://docs.grok.com/developers/pricing"
+    publisher: "SpaceX Super Intelligence"
+    retrievedAt: 2026-12-23
+  - title: "Alibaba Cloud Model Studio model invocation price"
+    url: "https://www.alibabacloud.com/help/en/model-studio/model-pricing"
+    publisher: "Alibaba Cloud"
+    retrievedAt: 2026-12-23
+  - title: "Context cache"
+    url: "https://www.alibabacloud.com/help/en/model-studio/context-cache"
+    publisher: "Alibaba Cloud"
+    retrievedAt: 2026-12-23
+  - title: "DeepSeek models and pricing"
+    url: "https://api-docs.deepseek.com/quick_start/pricing"
+    publisher: "DeepSeek"
+    retrievedAt: 2026-12-23
+  - title: "Mistral AI API pricing"
+    url: "https://docs.mistral.ai/inference/pricing"
+    publisher: "Mistral AI"
+    retrievedAt: 2026-12-23
+  - title: "Mistral AI FAQ"
+    url: "https://docs.mistral.ai/resources/faq"
+    publisher: "Mistral AI"
+    retrievedAt: 2026-12-23
+draft: false
+---
+
+The effective cost of an LLM API is the list price minus whatever discounts your workload can use, and for most of the ten flagship models compared here the gap is large. A chat app that sends the same 20,000-token prompt prefix with every request pays 68 to 87 percent less than the list price on the nine flagships whose vendor publishes a cache-read rate. A batch job that can wait saves between nothing and half, depending on the lab. Every rate below comes from the vendor's pricing page as of 23 December 2026, and every total is computed from those rates.
+
+The discounts themselves are explained in our guide to [batch API discounts and prompt caching prices](/blog/batch-api-discount-prompt-caching-pricing/), and how a cache works is covered in [what is prompt caching](/blog/what-is-prompt-caching/). This article puts numbers on them for three defined workloads. The ten models are the same flagships as in our [LLM cost comparison at list prices](/blog/llm-cost-comparison-flagships/), one per lab, which explains how they were chosen.
+
+## The list prices we start from
+
+<PriceBars models="gpt-6-3-astra,claude-fable-5-2,gemini-4-carbon,muse-wonder,kimi-k3-1-pro,mai-thinking-1,grok-4-7,qwen4-max,deepseek-v4-pro,mistral-large-4" caption="Standard input (grey) and output (black) price of each lab's flagship model, US dollars per million tokens, 23 December 2026." />
+
+List prices span more than tenfold. [GPT-6.3 Astra](/models/gpt-6-3-astra/) and Claude Fable 5.2 both cost $8 / $40. Mistral Large 4 costs $0.70 / $2.10. DeepSeek's figures are its peak-hour rates. The [pricing table](/pricing/) has the same standard rates for every model we track.
+
+## The discount rates each vendor publishes
+
+All prices are US dollars per million tokens. "Cache write" is what the vendor charges when a prompt prefix is first stored; where no write rate is listed, the first request pays the standard input price.
+
+| Model | Input | Output | Cached input (read) | Cache write | Batch or off-peak discount |
+| --- | ---: | ---: | ---: | --- | --- |
+| GPT-6.3 Astra | $8 | $40 | $0.40 | $10 (30-minute lifetime) | Batch 50% |
+| Claude Fable 5.2 | $8 | $40 | $0.20 | $10 (5-minute lifetime) | Batch 50% |
+| Gemini 4 Carbon | $4 | $20 | $0.20 | no write charge until 12 January 2027 | Batch 50% |
+| Muse Wonder | $4 | $20 | $0.20 | none listed | none listed |
+| Kimi K3.1 Pro | $2 | $10 | $0.20 | $2 (5-minute lifetime) | Batch 40% |
+| MAI-Thinking-1 | $2 | $8 | $0.20 | none listed | none (Global Standard deployment only) |
+| Grok 4.7 | $2 | $6 | $0.50 | none listed | Batch 20% |
+| Qwen4-Max | $1.50 | $4.50 | console only | console only | Batch price not listed for the international (Singapore) row |
+| DeepSeek-V4-Pro | $1.32 | $3.96 | $0.044 | none listed | Off-peak 50% |
+| Mistral Large 4 | $0.70 | $2.10 | $0.07 | none listed | Batch 50% |
+
+Some details behind the table. OpenAI lists a 12-hour cache write at $20 for GPT-6.3 Astra and says write rates replace the input rate rather than adding to it. Anthropic prices cache reads on the Fable 5.2 and Mythos 5.2 models at 0.025 times the base input price, the lowest multiplier on its page, and says caching and batch discounts stack. Google's page says that from 12 January 2027 cache writes on all Gemini 4 models will cost 1.25 times the base input rate. Alibaba Cloud's context cache page says the cache prices of qwen4-max do not follow its general ratios (10 percent of the input price for explicit cache hits) and are shown only in its console, and its price page marks batch at half price for qwen4-max only in the China (Beijing) row; the international (Singapore) row lists no batch price. DeepSeek's off-peak hours are all hours outside 01:00 to 04:00 and 06:00 to 10:00 UTC on weekdays, excluding Chinese public holidays. Microsoft's documentation says MAI-Thinking-1 is available for global standard deployment, which is not a batch deployment type. It lists MAI-Thinking-1 as a preview model, and Foundry's retirement schedule gives 2 March 2027 as its retirement date, with no replacement named.
+
+The cached-input price as a share of the standard input price differs tenfold between labs. The chart shows one model for each rate level; Gemini 4 Carbon and Muse Wonder are at 5 percent like GPT-6.3 Astra, and MAI-Thinking-1 is at 10 percent. MAI-Thinking-1 is still a preview, and Microsoft's Foundry retirement schedule lists it for retirement on 2 March 2027 with no replacement named.
+
+<BarChart caption="Price of a cached input token as a percentage of the standard input price, six flagship models covering each rate level, 23 December 2026. Qwen4-Max's cache-hit price is shown only in Alibaba Cloud's console." unit="percent" sort="asc" source="https://platform.claude.com/docs/en/about-claude/pricing https://api-docs.deepseek.com/quick_start/pricing https://developers.openai.com/api/docs/pricing https://platform.kimi.ai/docs/pricing/chat https://docs.mistral.ai/inference/pricing https://docs.grok.com/developers/pricing">
+
+| Model | Cached input as % of input |
+| --- | ---: |
+| Claude Fable 5.2 | 2.5% |
+| DeepSeek-V4-Pro | 3.3% |
+| GPT-6.3 Astra | 5% |
+| Kimi K3.1 Pro | 10% |
+| Mistral Large 4 | 10% |
+| Grok 4.7 | 25% |
+
+</BarChart>
+
+## Three workloads
+
+- A. Chat app with a cached prompt: 10,000 requests. Each sends a 20,000-token prefix that is the same every time (instructions and reference documents), 1,000 tokens that change, and receives 400 output tokens. We assume traffic is steady enough that the prefix stays cached, so it is written once and read 9,999 times.
+- B. Overnight batch job: 5,000 documents of 40,000 input tokens each, 2,000 output tokens each, no repeated content. It can wait for a batch window or, at DeepSeek, for off-peak hours.
+- C. Agent loop: 1,000 tasks of 25 turns. Each turn resends the conversation so far, on average 36,000 tokens already cached plus 4,000 new tokens that are written to the cache, and generates 1,500 tokens. In total that is 900 million cached tokens, 100 million new input tokens and 37.5 million output tokens, in real time.
+
+No request exceeds 40,000 input tokens, so none of the long-context surcharges described in our [long-context pricing explainer](/blog/long-context-pricing-surcharges/) apply.
+
+The formula, shown once for workload A on GPT-6.3 Astra, is cache write + cache reads + changing input + output: 20,000 × $10 + 9,999 × 20,000 × $0.40 + 10,000 × 1,000 × $8 + 10,000 × 400 × $40, divided by one million, which is $0.20 + $79.99 + $80 + $160 = $320.19. At list price the same work is 10,000 × (21,000 × $8 + 400 × $40) / 1,000,000 = $1,840. Workloads B and C follow the same pattern with their own token counts. Each table below lists all ten models; each chart shows six of them, chosen to cover the different discount rules.
+
+## Workload A: a chat app with a cached prompt
+
+| Model | List price | With cache reads | Saving |
+| --- | ---: | ---: | ---: |
+| GPT-6.3 Astra | $1,840.00 | $320.19 | 82.6% |
+| Claude Fable 5.2 | $1,840.00 | $280.20 | 84.8% |
+| Gemini 4 Carbon | $920.00 | $160.08 | 82.6% |
+| Muse Wonder | $920.00 | $160.08 | 82.6% |
+| Kimi K3.1 Pro | $460.00 | $100.04 | 78.3% |
+| MAI-Thinking-1 | $452.00 | $92.04 | 79.6% |
+| Grok 4.7 | $444.00 | $144.03 | 67.6% |
+| Qwen4-Max | $333.00 | $333.00 | not computed |
+| DeepSeek-V4-Pro | $293.04 | $37.87 | 87.1% |
+| Mistral Large 4 | $155.40 | $29.41 | 81.1% |
+
+<RangeChart caption="Workload A for six of the ten flagships: cost with cache reads (left end) and at list price (right end), US dollars, 23 December 2026. Qwen4-Max is at list price, its cache rate is shown only in the console." unit="usd" source="https://developers.openai.com/api/docs/pricing https://platform.kimi.ai/docs/pricing/chat https://prices.azure.com/api/retail/prices?$filter=contains(meterName,%27MAI-Thinking%27) https://docs.grok.com/developers/pricing https://www.alibabacloud.com/help/en/model-studio/model-pricing https://docs.mistral.ai/inference/pricing">
+
+| Model | With cache reads | List price |
+| --- | ---: | ---: |
+| GPT-6.3 Astra | $320.19 | $1,840.00 |
+| Qwen4-Max | $333.00 | $333.00 |
+| Kimi K3.1 Pro | $100.04 | $460.00 |
+| MAI-Thinking-1 | $92.04 | $452.00 |
+| Grok 4.7 | $144.03 | $444.00 |
+| Mistral Large 4 | $29.41 | $155.40 |
+
+</RangeChart>
+
+Caching reorders the field. Grok 4.7 has a lower list total than MAI-Thinking-1 or Kimi K3.1 Pro, but its cache reads cost 25 percent of its input price, so with caching it ends up above both. Qwen4-Max is priced at list rates because Alibaba Cloud shows its cache-hit rate only in the console; its real bill will be lower by an amount we cannot calculate, but on published numbers it has the highest bill of the ten once the other nine are priced with caching, above GPT-6.3 Astra's $320.19. DeepSeek's total is at peak rates; off-peak it halves to $18.93. If the cache expired and had to be rewritten, each rewrite would add one more write, $0.20 for the 20,000-token prefix on GPT-6.3 Astra or Claude Fable 5.2.
+
+## Workload B: an overnight batch job
+
+| Model | List price | Batch or off-peak | Saving |
+| --- | ---: | ---: | ---: |
+| GPT-6.3 Astra | $2,000.00 | $1,000.00 | 50% |
+| Claude Fable 5.2 | $2,000.00 | $1,000.00 | 50% |
+| Gemini 4 Carbon | $1,000.00 | $500.00 | 50% |
+| Muse Wonder | $1,000.00 | $1,000.00 | none listed |
+| Kimi K3.1 Pro | $500.00 | $300.00 | 40% |
+| MAI-Thinking-1 | $480.00 | $480.00 | none listed |
+| Grok 4.7 | $460.00 | $368.00 | 20% |
+| Qwen4-Max | $345.00 | $345.00 | none listed |
+| DeepSeek-V4-Pro | $303.60 | $151.80 | 50% (off-peak) |
+| Mistral Large 4 | $161.00 | $80.50 | 50% |
+
+<BarChart caption="Workload B for six flagships with different discount rules: cost at list price (grey) and with the batch or off-peak rate (black), US dollars, 23 December 2026." unit="usd" source="https://developers.openai.com/api/docs/pricing https://aistudio.google.com/docs/pricing https://dev.meta.ai/docs/pricing-rate-limits https://platform.kimi.ai/docs/pricing/chat https://docs.grok.com/developers/pricing https://api-docs.deepseek.com/quick_start/pricing">
+
+| Model | List price | Batch or off-peak |
+| --- | ---: | ---: |
+| GPT-6.3 Astra | $2,000.00 | $1,000.00 |
+| Gemini 4 Carbon | $1,000.00 | $500.00 |
+| Muse Wonder | $1,000.00 | $1,000.00 |
+| Kimi K3.1 Pro | $500.00 | $300.00 |
+| Grok 4.7 | $460.00 | $368.00 |
+| DeepSeek-V4-Pro | $303.60 | $151.80 |
+
+</BarChart>
+
+Batch is the simplest discount to compute because it applies to every token. Gemini 4 Carbon and Muse Wonder have the same list price, yet the batch job costs half as much on Carbon. OpenAI also offers background requests with an eight-hour completion window at 40 percent below Standard on GPT-6.3 Astra, which would make this job $1,200; the Batch API is the lower of the two. Mistral AI's FAQ states a 50 percent batch discount and says the batch API is available for all models, rather than listing batch prices per model.
+
+## Workload C: an agent loop
+
+| Model | List price | With cache reads and writes | Saving |
+| --- | ---: | ---: | ---: |
+| GPT-6.3 Astra | $9,500.00 | $2,860.00 | 69.9% |
+| Claude Fable 5.2 | $9,500.00 | $2,680.00 | 71.8% |
+| Gemini 4 Carbon | $4,750.00 | $1,330.00 | 72.0% |
+| Muse Wonder | $4,750.00 | $1,330.00 | 72.0% |
+| Kimi K3.1 Pro | $2,375.00 | $755.00 | 68.2% |
+| MAI-Thinking-1 | $2,300.00 | $680.00 | 70.4% |
+| Grok 4.7 | $2,225.00 | $875.00 | 60.7% |
+| Qwen4-Max | $1,668.75 | $1,668.75 | not computed |
+| DeepSeek-V4-Pro | $1,468.50 | $320.10 | 78.2% |
+| Mistral Large 4 | $778.75 | $211.75 | 72.8% |
+
+<RangeChart caption="Workload C, 1,000 agent tasks of 25 turns, six flagships: cost with cache reads and writes (left end) and at list price (right end), US dollars, 23 December 2026." unit="usd" source="https://developers.openai.com/api/docs/pricing https://platform.claude.com/docs/en/about-claude/pricing https://aistudio.google.com/docs/pricing https://docs.grok.com/developers/pricing https://api-docs.deepseek.com/quick_start/pricing https://docs.mistral.ai/inference/pricing">
+
+| Model | With cache reads and writes | List price |
+| --- | ---: | ---: |
+| GPT-6.3 Astra | $2,860.00 | $9,500.00 |
+| Claude Fable 5.2 | $2,680.00 | $9,500.00 |
+| Gemini 4 Carbon | $1,330.00 | $4,750.00 |
+| Grok 4.7 | $875.00 | $2,225.00 |
+| DeepSeek-V4-Pro | $320.10 | $1,468.50 |
+| Mistral Large 4 | $211.75 | $778.75 |
+
+</RangeChart>
+
+In an agent loop the new tokens of each turn become part of the next turn's prefix, so labs that charge for cache writes bill them at the write rate. On GPT-6.3 Astra that is 100 million tokens at $10, or $1,000 of the $2,860 total; the cache reads are $360 and the output $1,500. Claude Fable 5.2 has the same write rate but half the read price, which is the whole difference between the two. When Google's write charge starts on 12 January 2027, the same workload on Gemini 4 Carbon will cost $1,430 instead of $1,330. For a direct look at the two highest-priced models, see the [Claude Fable 5.2 vs GPT-6.3 Astra comparison](/compare/claude-fable-5-2-vs-gpt-6-3-astra/).
+
+## What these numbers leave out
+
+- Hit rates. Our workloads assume every repeated token is served from the cache. Real hit rates depend on prompt layout, cache lifetime and traffic, and Google's page notes that Gemini 4 Carbon supports implicit caching only.
+- Token counts. Models tokenize the same text differently and reasoning models generate thinking tokens billed as output, so the same job does not produce the same token counts everywhere.
+- Premiums. Regional processing, US-only inference and fast modes raise the rates above; the [OpenAI overview](/openai/) and the [Anthropic overview](/anthropic/) describe each company's billing rules.
+- Quality. Nothing here measures how well a model does the work. The cost of a task also depends on how many attempts it takes.
+
+Prices change often. All rates are as of 23 December 2026; our [cheapest LLM API ranking](/blog/cheapest-llm-api-december-2026/) orders every current model by standard price.
+
+How list prices have moved is recorded in [AI API price cuts and rises](/blog/ai-api-price-cuts-and-rises/) and weighed in [will AI get cheaper](/blog/will-ai-get-cheaper-llm-price-forecast/); price against benchmark scores is compared in [LLM price-performance](/blog/llm-price-performance-best-value/).

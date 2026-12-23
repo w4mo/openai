@@ -1,0 +1,36 @@
+{
+  "id": "gemini-3-6-flash",
+  "slug": "gemini-3-6-flash",
+  "name": "Gemini 3.6 Flash",
+  "aliases": ["gemini-3.6-flash"],
+  "companyId": "google",
+  "status": "current",
+  "releaseDate": "2026-07-21",
+  "contextWindowTokens": 1048576,
+  "modalities": ["text", "image", "audio", "video"],
+  "pricing": {
+    "inputPerMTok": 0.75,
+    "outputPerMTok": 3.75,
+    "currency": "USD",
+    "asOf": "2026-12-22",
+    "sourceUrl": "https://aistudio.google.com/docs/pricing"
+  },
+  "priceHistory": [
+    {
+      "date": "2026-07-21",
+      "inputPerMTok": 1.5,
+      "outputPerMTok": 7.5,
+      "sourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+    },
+    {
+      "date": "2026-08-13",
+      "inputPerMTok": 0.75,
+      "outputPerMTok": 3.75,
+      "sourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+    }
+  ],
+  "summary": {
+    "en": "A Flash model for coding and fast agent loops, generally available since July 21, 2026 at $1.50 / $7.50 per million input / output tokens. By mid-August 2026 Google's pricing page listed an introductory $0.75 / $3.75 through December 31, 2026, returning to $1.50 / $7.50 from January 1, 2027. Input limit 1,048,576 tokens. Google calls it a previous-generation model next to Gemini 3.8 Flash.",
+    "tr": "Kodlama ve hızlı ajan döngüleri için bir Flash modeli; 21 Temmuz 2026'dan beri milyon girdi / çıktı tokenı başına 1,50 $ / 7,50 $ fiyatla genel kullanımda. Ağustos 2026 ortasından itibaren Google'ın fiyat sayfası 31 Aralık 2026'ya kadar geçerli 0,75 $ / 3,75 $ tanıtım fiyatı gösteriyor; 1 Ocak 2027'de fiyat yeniden 1,50 $ / 7,50 $ olacak. Girdi sınırı 1.048.576 token. Google onu Gemini 3.8 Flash'ın yanında önceki nesil olarak tanımlıyor."
+  }
+}

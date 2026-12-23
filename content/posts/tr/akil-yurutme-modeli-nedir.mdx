@@ -1,0 +1,151 @@
+---
+title: "Akıl yürütme modeli nedir? Düşünme tokenları ve effort"
+description: "Akıl yürütme modeli, yanıttan önce gizli düşünme tokenları üretir. OpenAI, Anthropic, Google, DeepSeek ve xAI bu düşünmeyi nasıl adlandırıyor ve faturalıyor?"
+lang: tr
+translationKey: what-is-a-reasoning-model
+type: explainer
+publishedAt: 2026-12-23
+updatedAt: 2026-12-23
+companies:
+  - openai
+  - anthropic
+  - google
+  - deepseek
+  - xai
+models:
+  - gpt-6-3-astra
+  - claude-opus-5-6
+  - claude-fable-5-2
+  - gemini-4-carbon
+  - gemini-helium
+  - deepseek-v4-pro
+  - grok-4-7
+  - grok-4-3
+topics:
+  - concepts
+  - model-guides
+  - api-pricing
+summary:
+  - "Akıl yürütme modeli, yanıttan önce iç düşünme tokenları üretir; OpenAI bunlara reasoning token, Anthropic ve Google ise thinking diyor."
+  - "Bu yazıdaki beş laboratuvarın hepsi, modelin ne kadar düşüneceğini none veya minimal'dan max'e uzanan seviyelerle ayarlatıyor."
+  - "OpenAI, Anthropic ve Google düşünmeyi çıktı fiyatından faturalıyor; API'leri ham düşünmenin yalnızca özetini veriyor ya da hiçbir şey vermiyor."
+  - "OpenAI rehberindeki örnek kullanım kaydında 1.186 çıktı tokenının 1.024'ü akıl yürütmeydi; GPT-6.3 Astra fiyatlarıyla maliyetin yaklaşık %85'i."
+sources:
+  - title: "Reasoning models"
+    url: "https://developers.openai.com/api/docs/guides/reasoning"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+  - title: "GPT-6.3 Astra model page"
+    url: "https://developers.openai.com/api/docs/models/gpt-6.3-astra"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+  - title: "Thinking"
+    url: "https://platform.claude.com/docs/en/build-with-claude/thinking"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-23
+  - title: "Adaptive thinking"
+    url: "https://platform.claude.com/docs/en/build-with-claude/adaptive-thinking"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-23
+  - title: "Effort"
+    url: "https://platform.claude.com/docs/en/build-with-claude/effort"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-23
+  - title: "Extended thinking"
+    url: "https://platform.claude.com/docs/en/build-with-claude/extended-thinking"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-23
+  - title: "Gemini thinking"
+    url: "https://aistudio.google.com/docs/thinking"
+    publisher: "Google"
+    retrievedAt: 2026-12-23
+  - title: "Gemini 4 Carbon model page"
+    url: "https://aistudio.google.com/docs/models/gemini-4-carbon"
+    publisher: "Google"
+    retrievedAt: 2026-12-23
+  - title: "Thinking Mode"
+    url: "https://api-docs.deepseek.com/guides/thinking_mode"
+    publisher: "DeepSeek"
+    retrievedAt: 2026-12-23
+  - title: "Models & Pricing"
+    url: "https://api-docs.deepseek.com/quick_start/pricing"
+    publisher: "DeepSeek"
+    retrievedAt: 2026-12-23
+  - title: "Reasoning"
+    url: "https://docs.grok.com/docs/guides/reasoning"
+    publisher: "SpaceX Super Intelligence"
+    retrievedAt: 2026-12-23
+  - title: "Grok 4.7 model page"
+    url: "https://docs.grok.com/developers/models/grok-4.7"
+    publisher: "SpaceX Super Intelligence"
+    retrievedAt: 2026-12-23
+draft: false
+---
+
+Akıl yürütme modeli (reasoning model), kullanıcının gördüğü yanıtı yazmadan önce akıl yürütme ya da düşünme tokenı (thinking token) denen bir iç çalışma metni üreten dil modelidir. OpenAI'ın rehberine göre bu modeller yanıt üretmeden önce iç akıl yürütme tokenları kullanıyor; bu da plan yapmalarına, araç kullanmalarına ve çok adımlı problemleri çözmelerine yardım ediyor. Gizli kalan bu tokenlar faturalanıyor, bağlam penceresinde yer kaplıyor ve burada ele alınan beş laboratuvarın her biri geliştiricinin modelin ne kadar düşüneceğini ayarlamasına izin veriyor.
+
+Bu yazı düşünme tokenlarının ne olduğunu, her laboratuvarın sunduğu ayarları ve faturanın nasıl işlediğini anlatıyor. OpenAI'ın ilk akıl yürütme hattının tarihini tekrar etmiyor; o konu [o1, o3 ve o4-mini yazımızda](/tr/blog/openai-o-serisi-akil-yurutme-modelleri/). Aşağıdaki bütün bilgiler sağlayıcıların 23 Aralık 2026'da açılan belgelerinden alındı.
+
+## Düşünme tokenları nedir
+
+Model metni token token yazar. Düşünme aşaması yoksa yazdığı ilk tokenlar zaten yanıttır. Anthropic'in belgeleri düşünmeyi önce çalışmak için ayrılan bir alan olarak tarif ediyor: Claude yanıt vermeden önce problemi yeniden ifade ediyor, yaklaşımları deniyor, sonuçları kontrol ediyor ve tutmayan yolları bırakıyor, sonra yanıtı bu çalışmadan yazıyor. Anthropic düşünmenin yeni bilgi eklemediğini de belirtiyor; model yine istemden, araç sonuçlarından ve eğitiminden yararlanıyor.
+
+Laboratuvarlar aynı şey için farklı sözcükler kullanıyor. OpenAI reasoning token ve `reasoning.effort` ayarı diyor. Anthropic ve Google thinking diyor; Google'ın belgelerinde "thought" adımları ve düşünce özetleri (thought summaries) geçiyor. DeepSeek buna thinking mode diyor ve içeriği `reasoning_content` adlı alanda döndürüyor. xAI'ın belgeleri de OpenAI gibi reasoning terimini kullanıyor.
+
+Düşünme tokenları isteğin sınırlarına da sayılıyor. OpenAI, akıl yürütme tokenlarının görünmese de modelin bağlam penceresinde yer kapladığını söylüyor. Anthropic ise düşünmenin `max_tokens` sınırına dahil olduğunu, bu yüzden uzun bir düşünmenin yanıt başlamadan bütün çıktı bütçesini tüketebileceğini yazıyor. Bu bütçenin nasıl işlediği [bağlam penceresi nedir](/tr/blog/baglam-penceresi-nedir/) yazımızda anlatılıyor.
+
+## Her laboratuvar düşünmeyi nasıl adlandırıyor, ayarlatıyor ve faturalıyor
+
+Tablo her laboratuvardan bir güncel amiral gemisi modeli ve belgelerinde anlatılan ayarları listeliyor. "Varsayılan", istek bir seviye belirtmediğinde API'nin kullandığı seviye.
+
+| Laboratuvar | Model | Belgelerdeki adı | Ayar ve seviyeler | Varsayılan | API'nin döndürdüğü | Düşünmenin faturalanması |
+| --- | --- | --- | --- | --- | --- | --- |
+| OpenAI | [GPT-6.3 Astra](/tr/models/gpt-6-3-astra/) | Reasoning token | `reasoning.effort`: low, medium, high, xhigh, max | medium | Ham akıl yürütme yok; isteğe bağlı özet | Çıktı tokenı olarak |
+| Anthropic | [Claude Opus 5.6](/tr/models/claude-opus-5-6/) | Adaptive thinking | `effort`: low, medium, high, xhigh, max | medium | Özet ya da boş blok, artı şifreli imza | Düşünmenin tamamı çıktı tokenı olarak |
+| Google | [Gemini 4 Carbon](/tr/models/gemini-4-carbon/) | Thinking | `thinking_level`: low, medium, high | medium | Açılırsa düşünce özetleri | Düşünme tokenları dahil çıktı fiyatı |
+| DeepSeek | [DeepSeek-V4-Pro](/tr/models/deepseek-v4-pro/) | Thinking mode | `reasoning_effort`: low, high, max; kapatılabilir | Açık, high | `reasoning_content` içinde düşünce zinciri | Model için tek çıktı fiyatı |
+| xAI | [Grok 4.7](/tr/models/grok-4-7/) | Reasoning | `reasoning_effort`: low, medium, high, xhigh | high | Şifreli akıl yürütme; kullanımda `reasoning_tokens` | Toplam tüketimin parçası olarak |
+
+Tabloya sığmayan birkaç ayrıntı:
+
+- OpenAI modelleri genelinde yedi olası effort değeri listeliyor: `none` ve `minimal`'dan `max`'e kadar; desteklenen değerlerin modele ve API'ye göre değiştiğini söylüyor. GPT-6.3 Astra'nın sayfası low ile max arasını sunuyor; rehber, Chat Completions'ın bu model için `max` değerini reddedebileceğini ve birkaç GPT-6 modelinin `none` değerini kabul etmediğini belirtiyor.
+- Anthropic'in effort sayfasına göre Claude Opus 5.6, Claude Opus 5.5, Claude Sonnet 5.6 ve Claude Haiku 5.5'in varsayılanı medium; effort destekleyen diğer bütün modellerin varsayılanı high. [Claude Fable 5.2](/tr/models/claude-fable-5-2/) varsayılanı high olan modellerden biri.
+- Google'ın düşünme sayfası model başına farklı aralıklar veriyor. [Gemini Helium](/tr/models/gemini-helium/) minimal'dan xhigh'a beş seviye alıyor ve varsayılanı high; Gemini 4 Carbon üç seviye alıyor ve varsayılanı medium.
+- DeepSeek kullanmadığı adları kendi seviyelerine eşliyor: minimal isteği low, medium high, xhigh high, ultra ise max oluyor.
+- xAI'a göre `none` değerini yalnızca [Grok 4.3](/tr/models/grok-4-3/) kabul ediyor; Grok 4.5 ve sonrasında akıl yürütme kapatılamıyor ve `none` içeren istek 400 hatası döndürüyor.
+
+## Görmediğiniz düşünme için ödeme yaparsınız
+
+Faturalama kuralı ayarlardan daha önemli. OpenAI, Anthropic ve Google belgelerinde düşünmenin çıktı olarak ücretlendirildiğini söylüyor; buna karşın API'leri ham düşünmeyi geri vermiyor. Anthropic, düşünmenin tamamının görseniz de görmeseniz de çıktı tokenı olarak ödendiğini ve özet göstermenin göstermemekle aynı maliyette olduğunu yazıyor. Google'ın sayfası da API yalnızca özeti döndürse bile fiyatın modelin ürettiği düşünce tokenlarının tamamına göre hesaplandığını belirtiyor.
+
+Görünürlükte istisna DeepSeek: belgelerine göre düşünce zinciri `reasoning_content` alanında geri geliyor. Fiyat sayfası model başına tek bir çıktı fiyatı listeliyor ve düşünmenin varsayılan mod olduğunu söylüyor. xAI ise akıl yürütmeyi şifreli döndürüyor; sonraki bir turda geri gönderilebiliyor ama okunamıyor.
+
+GPT-6.3 Astra'da bir çıktı tokenı bir girdi tokenının beş katı fiyatlı; bu yüzden uzun düşünen bir model, görünen yanıtının düşündürdüğünden birkaç kat pahalıya gelebilir. OpenAI'ın akıl yürütme rehberi örnek bir kullanım kaydı veriyor: 75 girdi tokenı ve 1.186 çıktı tokenı, bunların 1.024'ü akıl yürütme tokenı. GPT-6.3 Astra'nın milyon token başına 8 $ girdi ve 40 $ çıktı standart fiyatlarıyla sonuç şöyle:
+
+| İsteğin bölümü | Token | 1M başına 8 $ / 40 $ ile maliyet |
+| --- | --- | --- |
+| Girdi | 75 | 0,0006 $ |
+| Akıl yürütme (çıktı olarak faturalanır) | 1.024 | 0,04096 $ |
+| Görünen yanıt (çıktı) | 162 | 0,00648 $ |
+| Toplam | 1.261 | 0,04804 $ |
+
+Bu örnekte akıl yürütme maliyetin yaklaşık %85'i. Görünen yanıt tek başına bir sentten az tutardı. Bütün modellerin fiyatları [fiyat tablomuzda](/tr/pricing/), hesabın nasıl yapıldığı ise [yapay zekâ API fiyatları nasıl okunur](/tr/blog/yapay-zeka-api-fiyatlari-nasil-okunur/) yazımızda.
+
+## Düşünmenin maliyeti nasıl görülür
+
+Her laboratuvar düşünmeyi yanıtın kullanım (usage) verisinde ayrı gösteriyor; ölçmenin tek güvenilir yolu bu:
+
+- OpenAI: `output_tokens_details.reasoning_tokens`.
+- Anthropic: adaptive thinking sayfasında gösterildiği gibi `output_tokens_details.thinking_tokens`.
+- Google: `total_output_tokens` yanında `total_thought_tokens`.
+- xAI: kullanım metriklerinde `reasoning_tokens`.
+
+Anthropic'in adaptive thinking sayfası ölçek hakkında fikir veriyor: varsayılan effort ile yapılan bir testte bir başkent sorusu 0 ile 6 arasında düşünme tokenı kullandı, iki seçenekli bir fiyat problemi ise 90 ile 163 arasında. Miktar ayar kadar isteğin kendisine de bağlı.
+
+## Sabit bütçeden effort seviyesine
+
+İlk ayarlar düşünme tokenı sayısını belirliyordu; bugünküler bir seviye belirliyor ve kararı modele bırakıyor. Sabit bir `budget_tokens` değeri alan Anthropic'in extended thinking özelliği artık eski (legacy) olarak işaretli: belgeler Claude 4.7 ve sonraki modellerin bunu 400 hatasıyla reddettiğini söylüyor ve yerine adaptive thinking'i öneriyor. OpenAI'ın rehberi de modellerin effort seviyeleri içinde uyarlanarak akıl yürüttüğünü, basit işlerde daha az token kullandığını yazıyor. Anthropic effort'u katı bir token bütçesi değil, davranışsal bir sinyal olarak tanımlıyor; harcamanın kesin üst sınırı yine çıktı token sınırı.
+
+Geliştirici için pratik adımlar her laboratuvarda aynı. Varsayılan seviyeden başlayın, kullanım verisindeki düşünme sayısını okuyun ve yanıtların yeterince iyi kaldığı rutin isteklerde seviyeyi düşürün. OpenAI'ın güncel modelleri ve katmanlarının farkı için [OpenAI sayfamıza](/tr/openai/), Anthropic ve Google'ın modelleri için [Anthropic](/tr/anthropic/) ve [Google](/tr/google/) sayfalarına bakabilirsiniz.
+
+Güncel akıl yürütme modellerinin efor ayarlarının puanı, hızı ve maliyeti nasıl değiştirdiği [akıl yürütme efor seviyeleri karşılaştırması](/tr/blog/akil-yurutme-efor-seviyeleri-karsilastirma/) yazısında karşılaştırılıyor.

@@ -1,0 +1,32 @@
+{
+  "id": "gpt-4-1-mini",
+  "slug": "gpt-4-1-mini",
+  "name": "GPT-4.1 mini",
+  "aliases": [
+    "gpt-4.1-mini"
+  ],
+  "companyId": "openai",
+  "status": "deprecated",
+  "replacedBy": {
+    "modelId": "gpt-6-luna",
+    "sourceUrl": "https://developers.openai.com/api/docs/deprecations#upcoming-deprecations"
+  },
+  "releaseDate": "2025-04-14",
+  "retirementDate": "2027-01-14",
+  "contextWindowTokens": 1047576,
+  "modalities": [
+    "text",
+    "image"
+  ],
+  "pricing": {
+    "inputPerMTok": 0.4,
+    "outputPerMTok": 1.6,
+    "currency": "USD",
+    "asOf": "2026-12-22",
+    "sourceUrl": "https://developers.openai.com/api/docs/pricing"
+  },
+  "summary": {
+    "en": "Mid-size member of the GPT-4.1 family, released on 14 April 2025 with the same roughly 1-million-token context as GPT-4.1 at a fifth of the price: $0.40 per million input and $1.60 per million output tokens. It accepts text and images and outputs up to 32,768 tokens. The model is deprecated and shuts down on 14 January 2027; OpenAI recommends GPT-6 Luna.",
+    "tr": "GPT-4.1 ailesinin orta boy üyesi; 14 Nisan 2025'te GPT-4.1 ile aynı, yaklaşık 1 milyon tokenlık bağlamla ve beşte bir fiyatla çıktı: milyon token başına 0,40 dolar girdi, 1,60 dolar çıktı. Metin ve görsel alır, en fazla 32.768 token üretir. Kullanımdan kaldırılıyor ve 14 Ocak 2027'de kapanacak; OpenAI yerine GPT-6 Luna'yı öneriyor."
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "id": "acme",
+  "slug": "acme",
+  "name": "Acme AI",
+  "tagline": { "en": "Fixture company with one complete and one empty model.", "tr": "Bir tam ve bir boş modeli olan test şirketi." },
+  "description": {
+    "en": "Fixture data. Acme AI has one model with every field and one announced model with no price, no release date and no context window.",
+    "tr": "Test verisi. Acme AI'ın tüm alanları dolu bir modeli ve fiyatı, çıkış tarihi ve bağlam penceresi olmayan duyurulmuş bir modeli var."
+  },
+  "website": "https://www.acme-ai.dev"
+}

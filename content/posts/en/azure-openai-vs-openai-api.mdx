@@ -1,0 +1,132 @@
+---
+title: "Azure OpenAI vs the OpenAI API: what differs"
+description: "Buying GPT models from Microsoft or from OpenAI: the same list prices, but different retirement rules, data-zone options, input types and billing."
+lang: en
+translationKey: azure-openai-vs-openai-api
+type: comparison
+publishedAt: 2026-12-22
+updatedAt: 2026-12-22
+companies:
+  - openai
+  - microsoft
+models:
+  - gpt-6-3-astra
+  - gpt-6-2-sol
+  - gpt-6-1-terra
+  - gpt-6-luna
+  - gpt-4o
+  - gpt-5-1
+topics:
+  - comparisons
+  - api-pricing
+summary:
+  - "Azure OpenAI, now part of Microsoft Foundry, sells the same GPT models as OpenAI's API; GPT-6.3 Astra costs $8 / $40 per million tokens on both at standard global rates."
+  - "Keeping processing inside the US, EU or Asia Pacific costs 10% more on Azure; OpenAI also adds 10% for regional processing on models released since 5 March 2026."
+  - "The retirement rules differ: OpenAI promises at least 6 months' notice for generally available models, Microsoft at least 60 days' notice and a minimum life of 6 or 12 months."
+  - "Foundry accepted only text and images for GPT-6.3 Astra at launch, while OpenAI's own API also takes audio."
+sources:
+  - title: "Foundry Models sold by Azure"
+    url: "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure"
+    publisher: "Microsoft"
+    retrievedAt: 2026-12-22
+  - title: "Foundry Models lifecycle and support policy"
+    url: "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirements"
+    publisher: "Microsoft"
+    retrievedAt: 2026-12-22
+  - title: "Understanding deployment types in Microsoft Foundry Models"
+    url: "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/deployment-types"
+    publisher: "Microsoft"
+    retrievedAt: 2026-12-22
+  - title: "Azure OpenAI Service pricing"
+    url: "https://azure.microsoft.com/en-us/pricing/details/cognitive-services/openai-service/"
+    publisher: "Microsoft"
+    retrievedAt: 2026-12-22
+  - title: "Azure Retail Prices API, GPT-6 meters"
+    url: "https://prices.azure.com/api/retail/prices?$filter=productName%20eq%20'Azure%20OpenAI%20GPT6'%20and%20armRegionName%20eq%20'eastus2'"
+    publisher: "Microsoft"
+    retrievedAt: 2026-12-22
+  - title: "Microsoft Cloud at Ignite 2021"
+    url: "https://blogs.microsoft.com/blog/2021/11/02/microsoft-cloud-at-ignite-2021-metaverse-ai-and-hyperconnectivity-in-a-hybrid-world/"
+    publisher: "Microsoft"
+    retrievedAt: 2026-12-22
+  - title: "OpenAI API pricing"
+    url: "https://developers.openai.com/api/docs/pricing"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-22
+  - title: "OpenAI API deprecations"
+    url: "https://developers.openai.com/api/docs/deprecations"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-22
+  - title: "GPT-6.3 Astra model page"
+    url: "https://developers.openai.com/api/docs/models/gpt-6.3-astra"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-22
+  - title: "The next phase of the Microsoft OpenAI partnership"
+    url: "https://blogs.microsoft.com/blog/2026/04/27/the-next-phase-of-the-microsoft-openai-partnership/"
+    publisher: "Microsoft"
+    retrievedAt: 2026-12-22
+draft: false
+---
+
+Azure OpenAI is Microsoft's way of selling OpenAI's models: the same GPT models that OpenAI offers through its own API, hosted in Microsoft's data centres and billed through an Azure subscription. Today it is part of Microsoft Foundry, Microsoft's platform for AI models. At standard global rates the list prices match OpenAI's, but the two routes differ in where requests are processed, how long a model stays available, which inputs a model accepts at launch, and who sends the bill.
+
+Everything below comes from Microsoft's Learn documentation and Azure price list and from OpenAI's API documentation, all read on 22 December 2026. It compares documented terms only, not speed or reliability, which neither vendor's pages measure.
+
+## The two routes at a glance
+
+| | OpenAI API | Azure OpenAI in Microsoft Foundry |
+| --- | --- | --- |
+| Who bills you | OpenAI, through an API organization | Microsoft, through an Azure subscription |
+| GPT-6 models offered | GPT-6.3 Astra, 6.2 Sol, 6.1 Terra, 6 Luna and older | Same names, listed as `gpt-6.3-astra` and so on |
+| Inputs for GPT-6.3 Astra | Text, image, audio | Text and image at launch |
+| Data location options | Regional processing (data residency) at +10% | Global, Data Zone (US, EU, Asia Pacific) or single Azure geography |
+| Reserved capacity | Not priced on the pages used (the docs list a Reserved Tier) | Provisioned throughput units (PTUs) |
+| Batch | Half the standard rate | 50% off Global Standard, 24-hour target |
+| Notice before a GA model retires | At least 6 months | At least 60 days |
+| After retirement | No longer accepts requests through the standard API | Requests return `410 Gone` |
+
+Microsoft's Learn page for the models it sells lists the whole GPT-6 generation, from `gpt-6-astra` to `gpt-6.3-astra`, each with the same 1,050,000-token context window, 922,000-token input maximum and 128,000-token output maximum that OpenAI publishes. Microsoft also states that models sold by Azure are "billed through your Azure subscription, covered by Azure service-level agreements, and supported by Microsoft".
+
+## Prices
+
+Microsoft's public pricing page showed placeholders instead of GPT-6 prices when we read it and did not yet list GPT-6.3 Astra, so the rates below come from Microsoft's Azure Retail Prices API for the East US 2 region, which returns the same meters. OpenAI's rates are from its API pricing page.
+
+| Model | OpenAI API, standard | Azure Global Standard | Azure Data Zone (data residency) |
+| --- | --- | --- | --- |
+| GPT-6.3 Astra | $8 / $40 | $8 / $40 | $8.80 / $44 |
+| GPT-6.2 Sol | $2 / $10 | $2 / $10 | $2.20 / $11 |
+| GPT-6 Luna | $0.10 / $0.50 | $0.10 / $0.50 | $0.11 / $0.55 |
+
+Prices are US dollars per million input / output tokens for prompts up to 272,000 tokens. Both vendors switch to higher long-context rates above that size; for GPT-6.3 Astra the long-context rate is $16 / $60 on both routes.
+
+Two points stand out. At the default global tier, buying from Microsoft costs the same per token as buying from OpenAI. And both vendors charge a 10% premium for keeping processing in a region: OpenAI's pricing page adds 10% for regional processing on models released on or after 5 March 2026, and Azure's Data Zone meters are 10% above Global ones. GPT-6.1 Terra follows the same pattern: its regional Data Zone meters read $1.10 / $5.50.
+
+Azure also sells reserved capacity through provisioned throughput units instead of charging by the token. Our [pricing table](/pricing/) lists OpenAI's direct rates for every tracked model.
+
+## Where requests are processed
+
+Microsoft's deployment-types page describes three processing scopes. Global deployments "may be processed in any Azure region". Data Zone deployments process data only inside the US, the EU or Asia Pacific; the EU zone follows the Azure EU Data Boundary. Standard and Regional Provisioned deployments keep prompts and responses inside one Azure geography.
+
+The order matters for new models. Microsoft says Global Standard "launches first when a new model releases, has the lowest price, and offers the broadest region coverage", Data Zone follows, and single-geography deployments come last with "no guaranteed availability date". Someone who needs a model inside one country may wait longer on Azure than a global customer does.
+
+## Retirement rules
+
+This is where the two routes differ most.
+
+OpenAI's deprecations page says that, unless safety or compliance concerns require a faster timeline, generally available models get at least 6 months' notice before retirement, and that affected customers are notified by email and in the documentation.
+
+Microsoft's lifecycle page sets its own schedule. Every GA model gets a retirement date at launch, at least 6 months out for "rapidly evolving model families" or 12 months for flagship models, and at least 60 days' notice before it retires. Microsoft can extend a model by up to 6 more months in a deprecated stage, during which only existing customers can deploy it. Preview models can be retired with 15 days' notice. Retirement dates "aren't extendable" on request, and retired models answer every request with `410 Gone`.
+
+The same model can therefore have two different end dates and replacements. For [GPT-4o](/models/gpt-4o/), the dates happen to line up: OpenAI shuts it down on 14 January 2027 and recommends moving to [GPT-6 Luna](/models/gpt-6-luna/), while Microsoft retires its May 2024 version of GPT-4o on the same day and upgrades Global Standard and Data Zone Standard deployments automatically to [GPT-5.1](/models/gpt-5-1/). Provisioned deployments on Azure are not upgraded automatically. Our guide to [model deprecation policies](/blog/ai-model-deprecation-policies/) compares these rules with those of other labs.
+
+## Features at launch
+
+Microsoft's model table notes that "at launch, Microsoft Foundry accepts only text and images for `gpt-6.3-astra` but not audio or video", even though the model itself supports audio input. OpenAI's model page lists text, image and audio input for [GPT-6.3 Astra](/models/gpt-6-3-astra/). Microsoft also says Astra "may apply enhanced safety controls" on Azure when its safety systems identify elevated risk. Features can therefore lag on one route even when the model name is the same.
+
+Quota works differently too. Microsoft says some Azure quota tiers must request quota for the GPT-6 family before deploying it.
+
+## Why both routes exist
+
+Microsoft has resold OpenAI's models since it announced Azure OpenAI Service at its Ignite conference on 2 November 2021, initially by invitation only. The partnership terms changed on 27 April 2026: OpenAI can now serve its products on any cloud provider, Microsoft stays its primary cloud partner, and Microsoft's licence to OpenAI's models runs through 2032 but is no longer exclusive. The [Microsoft overview](/microsoft/) traces that history, and the [OpenAI overview](/openai/) covers the direct route.
+
+For a team choosing between the two, the documented trade-off is billing and data location on one side, against OpenAI's longer retirement notice and earlier access to every input type on the other. Model Ledger is independent of both companies and has no access to either platform's accounts.

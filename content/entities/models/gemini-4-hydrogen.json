@@ -1,0 +1,22 @@
+{
+  "id": "gemini-4-hydrogen",
+  "slug": "gemini-4-hydrogen",
+  "name": "Gemini 4 Hydrogen",
+  "aliases": ["Gemini Hydrogen", "gemini-4-hydrogen"],
+  "companyId": "google",
+  "status": "current",
+  "releaseDate": "2026-11-12",
+  "contextWindowTokens": 1048576,
+  "modalities": ["text", "image", "audio", "video"],
+  "pricing": {
+    "inputPerMTok": 1.5,
+    "outputPerMTok": 7.5,
+    "currency": "USD",
+    "asOf": "2026-12-22",
+    "sourceUrl": "https://aistudio.google.com/docs/pricing"
+  },
+  "summary": {
+    "en": "The fast, efficient tier of Gemini 4 for everyday coding and agent workflows, released on November 12, 2026 on the free and paid tiers. It has a 1,048,576-token context window shared with output and costs $1.50 / $7.50 per million input / output tokens. Gemini Helium succeeded it on December 18, 2026, but Hydrogen is still listed with no shutdown date. Google's own pages call it Gemini Hydrogen; the name used here keeps the 4 from its model code, gemini-4-hydrogen, as for Carbon and Neon.",
+    "tr": "Gemini 4'ün günlük kodlama ve ajan iş akışları için hızlı ve verimli katmanı; 12 Kasım 2026'da ücretsiz ve ücretli katmanlarda yayımlandı. Çıktıyla paylaşılan 1.048.576 tokenlık bağlam penceresi var; milyon girdi / çıktı tokenı başına 1,50 $ / 7,50 $. 18 Aralık 2026'da yerini Gemini Helium aldı, ancak Hydrogen kapanış tarihi olmadan listelenmeye devam ediyor. Google kendi sayfalarında modele Gemini Hydrogen diyor; buradaki ad, Carbon ve Neon'da olduğu gibi model kodundaki 4'ü (gemini-4-hydrogen) koruyor."
+  }
+}

@@ -1,0 +1,177 @@
+---
+title: "OpenAI deprecations: model shutdown dates and replacements"
+description: "Every OpenAI API shutdown date with its named replacement: GPT-4o and GPT-4.1 end on 14 January 2027, GPT-5.1 on 1 April 2027. Plus what already closed in 2026."
+lang: en
+translationKey: openai-deprecations
+type: guide
+publishedAt: 2026-12-22
+updatedAt: 2026-12-22
+companies:
+  - openai
+models:
+  - gpt-4o
+  - gpt-4o-mini
+  - gpt-4-1
+  - gpt-4-1-mini
+  - gpt-5-1
+  - gpt-5-4-nano
+  - gpt-6-luna
+  - gpt-6-2-sol
+  - gpt-6-1-terra
+  - gpt-5
+  - gpt-5-mini
+  - gpt-5-nano
+  - o3
+  - o1
+  - o3-mini
+  - o4-mini
+  - o1-preview
+  - gpt-3-5-turbo
+  - gpt-4
+  - gpt-4-turbo
+  - gpt-4-1-nano
+  - gpt-4-5
+  - gpt-5-6-sol
+  - gpt-5-6-terra
+  - gpt-5-6-luna
+topics:
+  - model-guides
+  - api-pricing
+  - history
+summary:
+  - "GPT-4o, GPT-4o mini, GPT-4.1 and GPT-4.1 mini stop working in OpenAI's API on 14 January 2027; OpenAI names GPT-6 Luna as the replacement for all four."
+  - "GPT-5.1, GPT-5.4 nano and gpt-5.3-codex follow on 1 April 2027, replaced by GPT-6.2 Sol or GPT-6 Luna."
+  - "In 2026 OpenAI already shut down GPT-3.5 Turbo, GPT-4, GPT-4 Turbo, o1, o3-mini, o4-mini, GPT-5 and o3, among others."
+  - "OpenAI's notice periods for the main text models ranged from three to six months; one cyber preview had 20 days."
+sources:
+  - title: "OpenAI API deprecations"
+    url: "https://developers.openai.com/api/docs/deprecations"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-22
+  - title: "OpenAI API pricing"
+    url: "https://developers.openai.com/api/docs/pricing"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-22
+  - title: "OpenAI API changelog"
+    url: "https://developers.openai.com/api/docs/changelog"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-22
+  - title: "ChatGPT release notes"
+    url: "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+    publisher: "OpenAI Help Center"
+    retrievedAt: 2026-12-22
+  - title: "Introducing GPT-4.1 in the API"
+    url: "https://openai.com/index/gpt-4-1/"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-22
+  - title: "Azure OpenAI model retirements"
+    url: "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirements"
+    publisher: "Microsoft Learn"
+    retrievedAt: 2026-12-22
+  - title: "GPT-4o model page"
+    url: "https://developers.openai.com/api/docs/models/gpt-4o"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-22
+  - title: "GPT-4.1 model page"
+    url: "https://developers.openai.com/api/docs/models/gpt-4.1"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-22
+  - title: "GPT-5.1 model page"
+    url: "https://developers.openai.com/api/docs/models/gpt-5.1"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-22
+  - title: "GPT-5.4 nano model page"
+    url: "https://developers.openai.com/api/docs/models/gpt-5.4-nano"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-22
+  - title: "GPT-6 Luna model page"
+    url: "https://developers.openai.com/api/docs/models/gpt-6-luna"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-22
+  - title: "GPT-6.2 Sol model page"
+    url: "https://developers.openai.com/api/docs/models/gpt-6.2-sol"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-22
+draft: false
+---
+
+GPT-4o shuts down in OpenAI's API on 14 January 2027, together with GPT-4o mini, GPT-4.1 and GPT-4.1 mini, and OpenAI names GPT-6 Luna as the replacement for all four. This guide lists every shutdown date OpenAI has announced for 2027, the models it already turned off in 2026, the replacement it recommends for each, and how much notice it gave. Everything comes from OpenAI's deprecations and pricing pages and its model pages, plus the ChatGPT release notes and Microsoft's Azure retirement page, as read on 22 December 2026.
+
+A deprecated model still works until its shutdown date. After that date, API requests that name it fail, so code has to switch to another model ID before then.
+
+## Upcoming shutdowns in 2027
+
+These are all model shutdowns on OpenAI's deprecations page with a date after today, in date order.
+
+| Shutdown date | Model IDs affected | OpenAI's recommended replacement | Notice published |
+| --- | --- | --- | --- |
+| 6 January 2027 | `tts-1`, `tts-1-hd`, `gpt-4o-mini-tts` and its snapshots | `gpt-realtime-2.1-mini` | 1 October 2026 |
+| 14 January 2027 | `gpt-4o`, `gpt-4o-2024-08-06`, `gpt-4o-2024-11-20` | `gpt-6-luna` | 14 October 2026 |
+| 14 January 2027 | `gpt-4o-mini`, `gpt-4o-mini-2024-07-18` | `gpt-6-luna` | 14 October 2026 |
+| 14 January 2027 | `gpt-4.1`, `gpt-4.1-2025-04-14` | `gpt-6-luna` | 14 October 2026 |
+| 14 January 2027 | `gpt-4.1-mini`, `gpt-4.1-mini-2025-04-14` | `gpt-6-luna` | 14 October 2026 |
+| 20 January 2027 | `gpt-realtime`, `gpt-4o-realtime`, `gpt-realtime-mini`, `gpt-4o-mini-realtime` | `gpt-realtime-2.1` or `gpt-realtime-2.1-mini` | 20 July 2026 |
+| 20 January 2027 | `gpt-audio`, `gpt-4o-audio`, `gpt-audio-mini`, `gpt-4o-mini-audio` | `gpt-audio-1.5` | 20 July 2026 |
+| 20 January 2027 | `gpt-4o-mini-transcribe-2025-03-20` | `gpt-4o-mini-transcribe-2025-12-15` | 20 July 2026 |
+| 1 February 2027 | `gpt-5.5-cyber-preview` | "The most capable cyber model available to you" | 5 November 2026 |
+| 10 February 2027 | `gpt-image-2`, `gpt-image-2-2026-04-21` | `gpt-image-2.6-sunburst` or `gpt-image-2.6-flare` | 10 November 2026 |
+| 26 February 2027 | `whisper-1`, `gpt-4o-transcribe`, `gpt-4o-mini-transcribe`, `gpt-4o-transcribe-diarize` | `gpt-live-transcribe` or `gpt-transcribe` | 26 August 2026 |
+| 1 April 2027 | `gpt-5.1`, `gpt-5.1-2025-11-13` | `gpt-6.2-sol` | 1 October 2026 |
+| 1 April 2027 | `gpt-5.3-codex` | `gpt-6.2-sol` | 1 October 2026 |
+| 1 April 2027 | `gpt-5.4-nano`, `gpt-5.4-nano-2026-03-17` | `gpt-6-luna` | 1 October 2026 |
+| 1 June 2027 | `gpt-realtime-2` | `gpt-realtime-2.1` | 1 December 2026 |
+| 1 June 2027 | `gpt-live-1` | `gpt-live-1.1` | 1 December 2026 |
+
+Two feature changes are on the same page. From 11 January 2027, GPT-5.2, GPT-5.4 and GPT-5.4 mini no longer accept the Fast or Priority service tier with EU data residency; Standard processing or the GPT-6.2 family remain. On 26 February 2027 the `/v1/audio/translations` endpoint closes in favour of `/v1/realtime/translations`.
+
+## What the replacements cost
+
+For the text models closing in 2027, the replacement is usually cheaper per token, and every replacement in the table has a 1,050,000-token context window. Prices are OpenAI's standard short-context rates per million input / output tokens; context windows are from each model's page.
+
+| Closing model | Its price today | Context window | Named replacement | Replacement's price |
+| --- | --- | --- | --- | --- |
+| GPT-4o | $2.50 / $10 | 128,000 | GPT-6 Luna | $0.10 / $0.50 |
+| GPT-4o mini | $0.15 / $0.60 | 128,000 | GPT-6 Luna | $0.10 / $0.50 |
+| GPT-4.1 | $2 / $8 | 1,047,576 | GPT-6 Luna | $0.10 / $0.50 |
+| GPT-4.1 mini | $0.40 / $1.60 | 1,047,576 | GPT-6 Luna | $0.10 / $0.50 |
+| GPT-5.1 | $1.25 / $10 | 400,000 | GPT-6.2 Sol | $2 / $10 |
+| GPT-5.4 nano | $0.20 / $1.25 | 400,000 | GPT-6 Luna | $0.10 / $0.50 |
+
+One case runs the other way: [GPT-5.1](/models/gpt-5-1/) users moving to [GPT-6.2 Sol](/models/gpt-6-2-sol/) pay more for input ($2 instead of $1.25) and the same for output. For GPT-4o, the input price ratio is 2.50 / 0.10 = 25, so the same input tokens cost one twenty-fifth as much on [GPT-6 Luna](/models/gpt-6-luna/). A lower price does not mean the replacement behaves the same way: OpenAI positions Luna for "focused, high-volume tasks", and prompts tuned for GPT-4o should be tested before the switch. The [pricing table](/pricing/) has current rates for all of these.
+
+## Shutdowns already completed in 2026
+
+OpenAI cleared most of its older line-up during 2026. The main language-model shutdowns, with the replacement OpenAI listed at the time:
+
+- 26 March 2026: `gpt-4-0314` and `gpt-4-0125-preview`, replaced by `gpt-5` or `gpt-4.1`.
+- 23 July 2026: the GPT-5.x Codex variants, `gpt-5-chat-latest`, `gpt-5.1-chat-latest`, `computer-use-preview` and the o3 and o4-mini deep research models, replaced by `gpt-5.6-sol` or `gpt-5.6-terra`.
+- 10 August 2026: `gpt-5.2-chat-latest` and `gpt-5.3-chat-latest`, replaced by `gpt-5.6-sol`.
+- 28 September 2026: `gpt-3.5-turbo-instruct`, `babbage-002`, `davinci-002` and `gpt-3.5-turbo-1106`, replaced by `gpt-5.6-terra`.
+- 23 October 2026: `gpt-3.5-turbo`, `gpt-4`, `gpt-4-turbo`, `gpt-4-1106-preview`, `gpt-4o-2024-05-13`, `o1`, `o1-pro` and `o3-mini` (replaced by `gpt-5.6-sol`), `o4-mini` (replaced by `gpt-5.6-terra`) and `gpt-4.1-nano` (replaced by `gpt-5.6-luna`).
+- 11 December 2026: `gpt-5` and `o3` (replaced by `gpt-6.2-sol`), `gpt-5-mini` (replaced by `gpt-6.1-terra`), `gpt-5-nano` (replaced by `gpt-6-luna`), and `gpt-5-pro` and `o3-pro` (replaced by `gpt-6.2-sol` in pro reasoning mode).
+
+Some of those replacements, such as GPT-5.6 Sol, have themselves been overtaken since. Other services closed in 2026 as well: the Assistants API on 26 August (replaced by the Responses and Conversations APIs), the Sora 2 video models and Videos API on 24 September with no direct replacement, Agent Builder and the Evals API on 30 November, and the self-serve fine-tuning API on 15 December. According to the deprecations page, fine-tuned models that already exist keep serving requests until their base model shuts down, so a fine-tune of GPT-4o stops on 14 January 2027.
+
+Earlier shutdowns include the legacy Completions models such as `text-davinci-003` on 4 January 2024, GPT-4.5 Preview on 14 July 2025 (announced three months earlier in the [GPT-4.1 launch post](https://openai.com/index/gpt-4-1/)) and o1-preview on 28 July 2025. Our article on [OpenAI's o-series](/blog/openai-o-series-reasoning-models/) covers what happened to each reasoning model.
+
+## How much notice OpenAI gives
+
+The gap between the notice date and the shutdown date varies. These are the intervals for the main text models, calculated from the dates on the deprecations page.
+
+| Model | Notice | Shutdown | Notice period |
+| --- | --- | --- | --- |
+| o1-preview | 28 April 2025 | 28 July 2025 | 3 months |
+| GPT-3.5 Turbo | 22 April 2026 | 23 October 2026 | 6 months |
+| GPT-5 | 11 June 2026 | 11 December 2026 | 6 months |
+| GPT-5.1 | 1 October 2026 | 1 April 2027 | 6 months |
+| GPT-4o | 14 October 2026 | 14 January 2027 | 3 months |
+
+The GPT-4o family, launched in 2024, got the shorter period. The deprecations page promises at least six months' notice for generally available models, at least three months for specialised variants such as Codex models, and says preview models may be retired with much shorter notice, such as two weeks; the three months given for GPT-4o is shorter than the six-month minimum the page states. The cyber preview `gpt-5.4-cyber` had 20 days, from 11 September to 1 October 2026.
+
+## ChatGPT and Azure follow other schedules
+
+Leaving ChatGPT and leaving the API are separate events. OpenAI retired GPT-4o, GPT-4.1, GPT-4.1 mini and o4-mini from ChatGPT on 13 February 2026, and GPT-5 Instant and Thinking with them, while its release notes said "There are no API changes at this time." The API dates above came months later. Microsoft sets its own retirement dates for the same models in Azure: its retirement page lists the original May 2024 version of `gpt-4o` for 14 January 2027 with an automatic upgrade to `gpt-5.1`; see our [Microsoft overview](/microsoft/) for how Azure sells OpenAI models.
+
+For the full release history behind these dates, see [every GPT model in order](/blog/gpt-models-list-in-order/), and for the company context, the [OpenAI overview](/openai/).
+
+How OpenAI's rules compare with other labs' is in [AI model deprecation policies compared](/blog/ai-model-deprecation-policies/), every 2027 shutdown across labs in [AI models retiring in 2027](/blog/ai-models-retiring-2027/), and the debate over how much notice labs give in [the criticism of retirement notice periods](/blog/ai-model-retirement-notice-criticism/).

@@ -1,0 +1,17 @@
+{
+  "id": "microsoft",
+  "slug": "microsoft",
+  "name": "Microsoft",
+  "tagline": {
+    "en": "OpenAI's partner and primary cloud provider since 2019, and the maker of the Phi and MAI models.",
+    "tr": "2019'dan bu yana OpenAI'ın ortağı ve birincil bulut sağlayıcısı; Phi ve MAI modellerinin geliştiricisi."
+  },
+  "description": {
+    "en": "Microsoft has partnered with OpenAI since 2019 and sells OpenAI's models on Azure through Microsoft Foundry, formerly Azure OpenAI Service and Azure AI Foundry. It also publishes its own models: the small Phi family from Microsoft Research, and the MAI models from its Microsoft AI division, among them the reasoning model MAI-Thinking-1. Model Ledger is independent and not affiliated with Microsoft or OpenAI.",
+    "tr": "Microsoft 2019'dan bu yana OpenAI'ın ortağı ve OpenAI modellerini Azure'da, eski adları Azure OpenAI Service ve Azure AI Foundry olan Microsoft Foundry üzerinden satıyor. Kendi modellerini de yayımlıyor: Microsoft Research'ün küçük Phi ailesi ve Microsoft AI biriminin, akıl yürütme modeli MAI-Thinking-1'i de içeren MAI modelleri. Model Ledger bağımsızdır; Microsoft ya da OpenAI ile bağlantılı değildir."
+  },
+  "website": "https://www.microsoft.com",
+  "foundedYear": 1975,
+  "headquarters": "Redmond, Washington, United States",
+  "officialDomains": ["microsoft.com", "microsoft.ai", "azure.com"]
+}

@@ -1,0 +1,257 @@
+---
+title: "Gerçek API maliyeti: 10 amiral gemisi modelde önbellek ve batch"
+seoTitle: "Gerçek API maliyeti: önbellek ve batch ile 10 model"
+description: "On amiral gemisi yapay zekâ modeli önbellekli girdi, batch ve yoğun olmayan saat oranlarıyla ne tutuyor: üç tanımlı iş yükü, hesabıyla birlikte. Aralık 2026."
+lang: tr
+translationKey: llm-effective-cost-caching-batch
+type: comparison
+publishedAt: 2026-12-23
+updatedAt: 2026-12-23
+companies:
+  - openai
+  - anthropic
+  - google
+  - meta
+  - moonshot
+  - microsoft
+  - xai
+  - alibaba
+  - deepseek
+  - mistral
+models:
+  - gpt-6-3-astra
+  - claude-fable-5-2
+  - gemini-4-carbon
+  - muse-wonder
+  - kimi-k3-1-pro
+  - mai-thinking-1
+  - grok-4-7
+  - qwen4-max
+  - deepseek-v4-pro
+  - mistral-large-4
+topics:
+  - api-pricing
+  - comparisons
+summary:
+  - "20.000 tokenlık bir istemi her seferinde yeniden kullanan bir sohbet uygulamasında önbellek okumaları, önbellek oranı yayımlanan dokuz amiral gemisi modelde faturayı yüzde 68 ila 87 düşürüyor."
+  - "Tek seferlik bir batch işinde tasarruf sağlayıcının kuralına bağlı: beş laboratuvarda yüzde 50, Moonshot AI'da yüzde 40, xAI'da yüzde 20, üç laboratuvarda hiç yok."
+  - "Alibaba Cloud'un herkese açık sayfaları Qwen4-Max'in önbellek isabet fiyatını vermiyor; liste fiyatıyla hesaplandığında önbellekli iş yüklerinde önbellekli Gemini 4 Carbon'dan daha pahalıya geliyor."
+  - "Ajan döngülerinde önbellek yazımı önemli: üçüncü iş yükümüzde GPT-6.3 Astra'nın 2.860 dolarlık faturasının 1.000 doları önbellek yazımından geliyor."
+sources:
+  - title: "OpenAI API pricing"
+    url: "https://developers.openai.com/api/docs/pricing"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+  - title: "Prompt caching"
+    url: "https://developers.openai.com/api/docs/guides/prompt-caching"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+  - title: "Claude API pricing"
+    url: "https://platform.claude.com/docs/en/about-claude/pricing"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-23
+  - title: "Gemini API pricing"
+    url: "https://aistudio.google.com/docs/pricing"
+    publisher: "Google"
+    retrievedAt: 2026-12-23
+  - title: "Meta Model API pricing"
+    url: "https://dev.meta.ai/docs/pricing-rate-limits"
+    publisher: "Meta"
+    retrievedAt: 2026-12-23
+  - title: "Kimi model inference pricing"
+    url: "https://platform.kimi.ai/docs/pricing/chat"
+    publisher: "Moonshot AI"
+    retrievedAt: 2026-12-23
+  - title: "Azure retail prices for MAI-Thinking-1"
+    url: "https://prices.azure.com/api/retail/prices?$filter=contains(meterName,%27MAI-Thinking%27)"
+    publisher: "Microsoft"
+    retrievedAt: 2026-12-23
+  - title: "How to use MAI-Thinking-1 in Microsoft Foundry"
+    url: "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/how-to/use-foundry-models-mai-thinking"
+    publisher: "Microsoft"
+    retrievedAt: 2026-12-23
+  - title: "Model retirement schedule - Microsoft Foundry"
+    url: "https://learn.microsoft.com/en-us/azure/foundry/concepts/model-lifecycle-retirement"
+    publisher: "Microsoft"
+    retrievedAt: 2026-12-23
+  - title: "Grok API pricing"
+    url: "https://docs.grok.com/developers/pricing"
+    publisher: "SpaceX Super Intelligence"
+    retrievedAt: 2026-12-23
+  - title: "Alibaba Cloud Model Studio model invocation price"
+    url: "https://www.alibabacloud.com/help/en/model-studio/model-pricing"
+    publisher: "Alibaba Cloud"
+    retrievedAt: 2026-12-23
+  - title: "Context cache"
+    url: "https://www.alibabacloud.com/help/en/model-studio/context-cache"
+    publisher: "Alibaba Cloud"
+    retrievedAt: 2026-12-23
+  - title: "DeepSeek models and pricing"
+    url: "https://api-docs.deepseek.com/quick_start/pricing"
+    publisher: "DeepSeek"
+    retrievedAt: 2026-12-23
+  - title: "Mistral AI API pricing"
+    url: "https://docs.mistral.ai/inference/pricing"
+    publisher: "Mistral AI"
+    retrievedAt: 2026-12-23
+  - title: "Mistral AI FAQ"
+    url: "https://docs.mistral.ai/resources/faq"
+    publisher: "Mistral AI"
+    retrievedAt: 2026-12-23
+draft: false
+---
+
+Bir yapay zekâ API'sinin gerçek maliyeti, liste fiyatından iş yükünüzün yararlanabildiği indirimlerin düşülmesiyle kalan tutar; burada karşılaştırılan on amiral gemisi modelin çoğunda bu fark büyük. Her istekte aynı 20.000 tokenlık istem başlangıcını gönderen bir sohbet uygulaması, sağlayıcısı önbellek okuma oranı yayımlayan dokuz modelde liste fiyatından yüzde 68 ila 87 daha az ödüyor. Bekleyebilen bir batch işi ise laboratuvara göre hiç tasarruf etmiyor ya da yarı yarıya tasarruf ediyor. Aşağıdaki her oran 23 Aralık 2026 itibarıyla sağlayıcının fiyat sayfasından alındı; her toplam bu oranlardan hesaplandı.
+
+İndirimlerin kendisi [Batch API indirimi ve önbellek fiyatları rehberimizde](/tr/blog/batch-api-indirimi-onbellek-fiyatlari/), önbelleğin nasıl çalıştığı ise [prompt caching nedir](/tr/blog/prompt-caching-nedir/) yazımızda anlatılıyor. Bu yazı, üç tanımlı iş yükü için bu indirimleri rakamlara döküyor. On model, [liste fiyatlarıyla yaptığımız maliyet karşılaştırmasındaki](/tr/blog/yapay-zeka-api-maliyet-hesaplama/) amiral gemileriyle aynı; her laboratuvardan bir model ve nasıl seçildikleri orada açıklanıyor.
+
+## Başlangıç noktası: liste fiyatları
+
+<PriceBars models="gpt-6-3-astra,claude-fable-5-2,gemini-4-carbon,muse-wonder,kimi-k3-1-pro,mai-thinking-1,grok-4-7,qwen4-max,deepseek-v4-pro,mistral-large-4" caption="Her laboratuvarın amiral gemisi modelinin milyon token başına standart girdi (gri) ve çıktı (siyah) fiyatı, ABD doları, 23 Aralık 2026." />
+
+Liste fiyatları arasında on kattan fazla fark var. [GPT-6.3 Astra](/tr/models/gpt-6-3-astra/) ve Claude Fable 5.2'nin fiyatı 8 $ / 40 $. Mistral Large 4'ün fiyatı 0,70 $ / 2,10 $. DeepSeek rakamları yoğun saat oranları. Takip ettiğimiz tüm modellerin standart oranları [fiyat tablomuzda](/tr/pricing/).
+
+## Sağlayıcıların yayımladığı indirimli oranlar
+
+Tüm fiyatlar milyon token başına ABD doları. "Önbellek yazımı", bir istem başlangıcı ilk kez saklandığında sağlayıcının aldığı ücret; yazım oranı listelenmemişse ilk istek standart girdi fiyatını ödüyor.
+
+| Model | Girdi | Çıktı | Önbellekli girdi (okuma) | Önbellek yazımı | Batch ya da yoğun olmayan saat indirimi |
+| --- | ---: | ---: | ---: | --- | --- |
+| GPT-6.3 Astra | 8 $ | 40 $ | 0,40 $ | 10 $ (30 dakikalık ömür) | Batch %50 |
+| Claude Fable 5.2 | 8 $ | 40 $ | 0,20 $ | 10 $ (5 dakikalık ömür) | Batch %50 |
+| Gemini 4 Carbon | 4 $ | 20 $ | 0,20 $ | 12 Ocak 2027'ye kadar yazım ücreti yok | Batch %50 |
+| Muse Wonder | 4 $ | 20 $ | 0,20 $ | listelenmemiş | listelenmemiş |
+| Kimi K3.1 Pro | 2 $ | 10 $ | 0,20 $ | 2 $ (5 dakikalık ömür) | Batch %40 |
+| MAI-Thinking-1 | 2 $ | 8 $ | 0,20 $ | listelenmemiş | yok (yalnızca Global Standard dağıtım) |
+| Grok 4.7 | 2 $ | 6 $ | 0,50 $ | listelenmemiş | Batch %20 |
+| Qwen4-Max | 1,50 $ | 4,50 $ | yalnızca konsolda | yalnızca konsolda | Uluslararası (Singapur) satırında batch fiyatı listelenmemiş |
+| DeepSeek-V4-Pro | 1,32 $ | 3,96 $ | 0,044 $ | listelenmemiş | Yoğun olmayan saatte %50 |
+| Mistral Large 4 | 0,70 $ | 2,10 $ | 0,07 $ | listelenmemiş | Batch %50 |
+
+Tablonun arkasındaki bazı ayrıntılar. OpenAI, GPT-6.3 Astra için 12 saatlik önbellek yazımını 20 $ olarak listeliyor ve yazım oranlarının girdi oranına eklenmediğini, onun yerine geçtiğini belirtiyor. Anthropic, Fable 5.2 ve Mythos 5.2 modellerinde önbellek okumasını temel girdi fiyatının 0,025 katı olarak fiyatlıyor; bu, sayfasındaki en düşük çarpan. Anthropic ayrıca önbellek ve batch indirimlerinin birleştiğini söylüyor. Google'ın sayfası, 12 Ocak 2027'den itibaren tüm Gemini 4 modellerinde önbellek yazımının temel girdi oranının 1,25 katına mal olacağını belirtiyor. Alibaba Cloud'un bağlam önbelleği sayfası, qwen4-max'in önbellek fiyatlarının genel oranlara (açık önbellek isabetlerinde girdi fiyatının yüzde 10'u) uymadığını ve yalnızca konsolda gösterildiğini söylüyor; fiyat sayfası da qwen4-max için yarı fiyatına batch'i yalnızca Çin (Pekin) satırında işaretliyor, uluslararası (Singapur) satırında batch fiyatı listelenmemiş. DeepSeek'in yoğun olmayan saatleri, hafta içi 01.00-04.00 ve 06.00-10.00 UTC dışındaki tüm saatler; Çin'deki resmî tatiller de yoğun olmayan saat sayılıyor. Microsoft'un belgeleri MAI-Thinking-1'in global standard dağıtımla sunulduğunu söylüyor; bu bir batch dağıtım türü değil. Aynı belgeler MAI-Thinking-1'i önizleme modeli olarak listeliyor; Foundry'nin kullanımdan kaldırma takvimi ise kaldırma tarihi olarak 2 Mart 2027'yi veriyor ve yerine bir model belirtmiyor.
+
+Önbellekli girdi fiyatının standart girdi fiyatına oranı laboratuvarlar arasında on kat değişiyor. Grafik her oran düzeyinden bir model gösteriyor; Gemini 4 Carbon ve Muse Wonder, GPT-6.3 Astra gibi yüzde 5'te, MAI-Thinking-1 ise yüzde 10'da. MAI-Thinking-1 hâlâ önizleme sürümünde; Microsoft'un Foundry takvimi kapanış tarihini 2 Mart 2027 olarak gösteriyor ve yerine bir model belirtmiyor.
+
+<BarChart caption="Önbellekli bir girdi tokenının fiyatı, standart girdi fiyatının yüzdesi olarak; her oran düzeyinden altı amiral gemisi model, 23 Aralık 2026. Qwen4-Max'in önbellek fiyatı yalnızca konsolda." unit="percent" sort="asc" source="https://platform.claude.com/docs/en/about-claude/pricing https://api-docs.deepseek.com/quick_start/pricing https://developers.openai.com/api/docs/pricing https://platform.kimi.ai/docs/pricing/chat https://docs.mistral.ai/inference/pricing https://docs.grok.com/developers/pricing">
+
+| Model | Önbellekli girdi, girdi fiyatının yüzdesi |
+| --- | ---: |
+| Claude Fable 5.2 | %2,5 |
+| DeepSeek-V4-Pro | %3,3 |
+| GPT-6.3 Astra | %5 |
+| Kimi K3.1 Pro | %10 |
+| Mistral Large 4 | %10 |
+| Grok 4.7 | %25 |
+
+</BarChart>
+
+## Üç iş yükü
+
+- A. Önbellekli istemli sohbet uygulaması: 10.000 istek. Her biri her seferinde aynı olan 20.000 tokenlık bir başlangıç (talimatlar ve başvuru belgeleri), değişen 1.000 token gönderiyor ve 400 çıktı tokenı alıyor. Trafiğin başlangıcı önbellekte tutacak kadar düzenli olduğunu varsayıyoruz; başlangıç bir kez yazılıyor ve 9.999 kez okunuyor.
+- B. Gece çalışan batch işi: her biri 40.000 girdi tokenlık 5.000 belge, belge başına 2.000 çıktı tokenı, tekrar eden içerik yok. İş bir batch penceresini ya da DeepSeek'te yoğun olmayan saatleri bekleyebiliyor.
+- C. Ajan döngüsü: 25 turluk 1.000 görev. Her tur o ana kadarki konuşmayı yeniden gönderiyor; ortalama 36.000 token zaten önbellekte, 4.000 yeni token önbelleğe yazılıyor ve tur başına 1.500 token üretiliyor. Toplamda 900 milyon önbellekli token, 100 milyon yeni girdi tokenı ve 37,5 milyon çıktı tokenı, gerçek zamanlı.
+
+Hiçbir istek 40.000 girdi tokenını geçmiyor; dolayısıyla [uzun bağlam fiyatlandırması yazımızda](/tr/blog/uzun-baglam-fiyatlandirmasi/) anlatılan ek ücretlerin hiçbiri uygulanmıyor.
+
+Formülü bir kez, A iş yükü ve GPT-6.3 Astra için gösteriyoruz: önbellek yazımı + önbellek okumaları + değişen girdi + çıktı. 20.000 × 10 $ + 9.999 × 20.000 × 0,40 $ + 10.000 × 1.000 × 8 $ + 10.000 × 400 × 40 $, bir milyona bölünür; sonuç 0,20 $ + 79,99 $ + 80 $ + 160 $ = 320,19 $. Liste fiyatıyla aynı iş 10.000 × (21.000 × 8 $ + 400 × 40 $) / 1.000.000 = 1.840 $ tutuyor. B ve C iş yükleri aynı kalıbı kendi token sayılarıyla izliyor. Aşağıdaki her tablo on modelin hepsini listeliyor; her grafik ise farklı indirim kurallarını kapsayacak şekilde seçilmiş altısını gösteriyor.
+
+## A iş yükü: önbellekli istemli sohbet uygulaması
+
+| Model | Liste fiyatı | Önbellek okumalarıyla | Tasarruf |
+| --- | ---: | ---: | ---: |
+| GPT-6.3 Astra | 1.840,00 $ | 320,19 $ | %82,6 |
+| Claude Fable 5.2 | 1.840,00 $ | 280,20 $ | %84,8 |
+| Gemini 4 Carbon | 920,00 $ | 160,08 $ | %82,6 |
+| Muse Wonder | 920,00 $ | 160,08 $ | %82,6 |
+| Kimi K3.1 Pro | 460,00 $ | 100,04 $ | %78,3 |
+| MAI-Thinking-1 | 452,00 $ | 92,04 $ | %79,6 |
+| Grok 4.7 | 444,00 $ | 144,03 $ | %67,6 |
+| Qwen4-Max | 333,00 $ | 333,00 $ | hesaplanmadı |
+| DeepSeek-V4-Pro | 293,04 $ | 37,87 $ | %87,1 |
+| Mistral Large 4 | 155,40 $ | 29,41 $ | %81,1 |
+
+<RangeChart caption="A iş yükü, on amiral gemisinden altısı: önbellek okumalarıyla (sol uç) ve liste fiyatıyla (sağ uç) maliyet, ABD doları, 23 Aralık 2026. Qwen4-Max liste fiyatında, önbellek oranı yalnızca konsolda gösteriliyor." unit="usd" source="https://developers.openai.com/api/docs/pricing https://platform.kimi.ai/docs/pricing/chat https://prices.azure.com/api/retail/prices?$filter=contains(meterName,%27MAI-Thinking%27) https://docs.grok.com/developers/pricing https://www.alibabacloud.com/help/en/model-studio/model-pricing https://docs.mistral.ai/inference/pricing">
+
+| Model | Önbellek okumalarıyla | Liste fiyatı |
+| --- | ---: | ---: |
+| GPT-6.3 Astra | 320,19 $ | 1.840,00 $ |
+| Qwen4-Max | 333,00 $ | 333,00 $ |
+| Kimi K3.1 Pro | 100,04 $ | 460,00 $ |
+| MAI-Thinking-1 | 92,04 $ | 452,00 $ |
+| Grok 4.7 | 144,03 $ | 444,00 $ |
+| Mistral Large 4 | 29,41 $ | 155,40 $ |
+
+</RangeChart>
+
+Önbellek sıralamayı değiştiriyor. Grok 4.7'nin liste toplamı MAI-Thinking-1 ve Kimi K3.1 Pro'nunkinden düşük, ama önbellek okumaları girdi fiyatının yüzde 25'ine mal olduğu için önbellekle ikisinin de üstüne çıkıyor. Qwen4-Max liste oranlarıyla hesaplandı, çünkü Alibaba Cloud önbellek isabet oranını yalnızca konsolda gösteriyor; gerçek faturası hesaplayamadığımız bir miktar kadar daha düşük olacak, ama yayımlanmış rakamlarla, diğer dokuz model önbellekli fiyatlarla hesaplandığında on model içinde en yüksek fatura onun; GPT-6.3 Astra'nın 320,19 dolarının da üstünde. DeepSeek toplamı yoğun saat oranlarıyla; yoğun olmayan saatlerde yarıya, 18,93 dolara iniyor. Önbelleğin süresi dolup yeniden yazılması gerekirse her yeniden yazım bir yazım daha ekliyor; 20.000 tokenlık başlangıç için GPT-6.3 Astra'da ya da Claude Fable 5.2'de bu 0,20 dolar.
+
+## B iş yükü: gece çalışan batch işi
+
+| Model | Liste fiyatı | Batch ya da yoğun olmayan saat | Tasarruf |
+| --- | ---: | ---: | ---: |
+| GPT-6.3 Astra | 2.000,00 $ | 1.000,00 $ | %50 |
+| Claude Fable 5.2 | 2.000,00 $ | 1.000,00 $ | %50 |
+| Gemini 4 Carbon | 1.000,00 $ | 500,00 $ | %50 |
+| Muse Wonder | 1.000,00 $ | 1.000,00 $ | listelenmemiş |
+| Kimi K3.1 Pro | 500,00 $ | 300,00 $ | %40 |
+| MAI-Thinking-1 | 480,00 $ | 480,00 $ | listelenmemiş |
+| Grok 4.7 | 460,00 $ | 368,00 $ | %20 |
+| Qwen4-Max | 345,00 $ | 345,00 $ | listelenmemiş |
+| DeepSeek-V4-Pro | 303,60 $ | 151,80 $ | %50 (yoğun olmayan saat) |
+| Mistral Large 4 | 161,00 $ | 80,50 $ | %50 |
+
+<BarChart caption="B iş yükü, farklı indirim kurallarına sahip altı amiral gemisi: liste fiyatıyla (gri) ve batch ya da yoğun olmayan saat oranıyla (siyah) maliyet, ABD doları, 23 Aralık 2026." unit="usd" source="https://developers.openai.com/api/docs/pricing https://aistudio.google.com/docs/pricing https://dev.meta.ai/docs/pricing-rate-limits https://platform.kimi.ai/docs/pricing/chat https://docs.grok.com/developers/pricing https://api-docs.deepseek.com/quick_start/pricing">
+
+| Model | Liste fiyatı | Batch ya da yoğun olmayan saat |
+| --- | ---: | ---: |
+| GPT-6.3 Astra | 2.000,00 $ | 1.000,00 $ |
+| Gemini 4 Carbon | 1.000,00 $ | 500,00 $ |
+| Muse Wonder | 1.000,00 $ | 1.000,00 $ |
+| Kimi K3.1 Pro | 500,00 $ | 300,00 $ |
+| Grok 4.7 | 460,00 $ | 368,00 $ |
+| DeepSeek-V4-Pro | 303,60 $ | 151,80 $ |
+
+</BarChart>
+
+Batch hesaplaması en basit indirim, çünkü her tokena uygulanıyor. Gemini 4 Carbon ile Muse Wonder'ın liste fiyatı aynı, ama batch işi Carbon'da yarı fiyatına geliyor. OpenAI, GPT-6.3 Astra'da sekiz saatlik tamamlama penceresine sahip arka plan isteklerini de Standard'dan %40 daha düşük oranla sunuyor; bu iş onunla 1.200 dolar tutardı, yani Batch API ikisinin daha ucuzu. Mistral AI'ın SSS sayfası, batch fiyatlarını model model listelemek yerine yüzde 50 batch indirimi uygulandığını ve batch API'nin tüm modellerde kullanılabildiğini belirtiyor.
+
+## C iş yükü: ajan döngüsü
+
+| Model | Liste fiyatı | Önbellek okuma ve yazımlarıyla | Tasarruf |
+| --- | ---: | ---: | ---: |
+| GPT-6.3 Astra | 9.500,00 $ | 2.860,00 $ | %69,9 |
+| Claude Fable 5.2 | 9.500,00 $ | 2.680,00 $ | %71,8 |
+| Gemini 4 Carbon | 4.750,00 $ | 1.330,00 $ | %72 |
+| Muse Wonder | 4.750,00 $ | 1.330,00 $ | %72 |
+| Kimi K3.1 Pro | 2.375,00 $ | 755,00 $ | %68,2 |
+| MAI-Thinking-1 | 2.300,00 $ | 680,00 $ | %70,4 |
+| Grok 4.7 | 2.225,00 $ | 875,00 $ | %60,7 |
+| Qwen4-Max | 1.668,75 $ | 1.668,75 $ | hesaplanmadı |
+| DeepSeek-V4-Pro | 1.468,50 $ | 320,10 $ | %78,2 |
+| Mistral Large 4 | 778,75 $ | 211,75 $ | %72,8 |
+
+<RangeChart caption="C iş yükü, 25 turluk 1.000 ajan görevi, altı amiral gemisi: önbellek okuma ve yazımlarıyla (sol uç) ve liste fiyatıyla (sağ uç) maliyet, ABD doları, 23 Aralık 2026." unit="usd" source="https://developers.openai.com/api/docs/pricing https://platform.claude.com/docs/en/about-claude/pricing https://aistudio.google.com/docs/pricing https://docs.grok.com/developers/pricing https://api-docs.deepseek.com/quick_start/pricing https://docs.mistral.ai/inference/pricing">
+
+| Model | Önbellek okuma ve yazımlarıyla | Liste fiyatı |
+| --- | ---: | ---: |
+| GPT-6.3 Astra | 2.860,00 $ | 9.500,00 $ |
+| Claude Fable 5.2 | 2.680,00 $ | 9.500,00 $ |
+| Gemini 4 Carbon | 1.330,00 $ | 4.750,00 $ |
+| Grok 4.7 | 875,00 $ | 2.225,00 $ |
+| DeepSeek-V4-Pro | 320,10 $ | 1.468,50 $ |
+| Mistral Large 4 | 211,75 $ | 778,75 $ |
+
+</RangeChart>
+
+Bir ajan döngüsünde her turun yeni tokenları bir sonraki turun başlangıcının parçası oluyor; bu yüzden önbellek yazımı için ücret alan laboratuvarlar bunları yazım oranından faturalıyor. GPT-6.3 Astra'da bu, 10 dolardan 100 milyon token, yani 2.860 dolarlık toplamın 1.000 doları; önbellek okumaları 360 dolar, çıktı 1.500 dolar. Claude Fable 5.2'nin yazım oranı aynı ama okuma fiyatı yarısı; iki model arasındaki farkın tamamı bundan geliyor. Google'ın yazım ücreti 12 Ocak 2027'de başladığında aynı iş yükü Gemini 4 Carbon'da 1.330 dolar yerine 1.430 dolar tutacak. En yüksek fiyatlı iki modele doğrudan bakmak için [Claude Fable 5.2 ile GPT-6.3 Astra karşılaştırmasına](/tr/compare/claude-fable-5-2-vs-gpt-6-3-astra/) bakın.
+
+## Bu rakamların dışarıda bıraktıkları
+
+- İsabet oranları. İş yüklerimiz tekrar eden her tokenın önbellekten geldiğini varsayıyor. Gerçek isabet oranları istem düzenine, önbellek ömrüne ve trafiğe bağlı; Google'ın sayfası Gemini 4 Carbon'un yalnızca örtük önbelleği desteklediğini belirtiyor.
+- Token sayıları. Modeller aynı metni farklı tokenlara bölüyor ve akıl yürütme modelleri çıktı olarak faturalanan düşünme tokenları üretiyor; aynı iş her yerde aynı token sayısını üretmiyor.
+- Ek ücretler. Bölgesel işleme, yalnızca ABD'de çıkarım ve hızlı modlar yukarıdaki oranları yükseltiyor; [OpenAI genel bakışı](/tr/openai/) ve [Anthropic genel bakışı](/tr/anthropic/) her şirketin faturalama kurallarını anlatıyor.
+- Kalite. Buradaki hiçbir şey bir modelin işi ne kadar iyi yaptığını ölçmüyor. Bir görevin maliyeti kaç denemede bittiğine de bağlı.
+
+Fiyatlar sık değişiyor. Tüm oranlar 23 Aralık 2026 itibarıyla; [en ucuz yapay zekâ API'si sıralamamız](/tr/blog/en-ucuz-yapay-zeka-api-aralik-2026/) tüm güncel modelleri standart fiyata göre sıralıyor.
+
+Liste fiyatlarının nasıl değiştiği [yapay zekâ API fiyat indirimleri ve zamları](/tr/blog/yapay-zeka-api-fiyat-indirimleri-ve-zamlar/) yazısında kaydediliyor ve [yapay zekâ fiyatları düşecek mi](/tr/blog/yapay-zeka-fiyatlari-dusecek-mi/) yazısında değerlendiriliyor; fiyatın benchmark puanlarıyla karşılaştırması ise [yapay zekâ fiyat-performans](/tr/blog/yapay-zeka-fiyat-performans/) yazısında.

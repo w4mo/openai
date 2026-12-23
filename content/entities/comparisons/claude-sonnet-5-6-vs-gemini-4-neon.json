@@ -1,0 +1,12 @@
+{
+  "id": "claude-sonnet-5-6-vs-gemini-4-neon",
+  "kind": "models",
+  "items": [
+    "claude-sonnet-5-6",
+    "gemini-4-neon"
+  ],
+  "intro": {
+    "en": "Gemini 4 Neon and Claude Sonnet 5.6 are the middle tiers of Google's and Anthropic's newest line-ups. Neon came first, on November 18, 2026, slotted between Carbon and Hydrogen for software engineering, knowledge work and science. Sonnet 5.6 followed a little over a month later, on December 21. Sonnet is the cheaper of the two at $2 per million input tokens and $10 per million output tokens, against $3 / $15 for Neon, a 1.5-times difference on both sides (December 22, 2026). Neon is paid-only, with no free tier. For the higher price Neon adds audio and video input and a slightly larger window, 1,048,576 tokens against Sonnet's 1,000,000 for text and images. Google says Neon costs about 32% less per task than Carbon at its default thinking level, a vendor comparison with its own model rather than with Claude. Sonnet 5.6 also succeeds Claude Sonnet 4.5, which was retired on November 30. How the two compare on answers or speed is left to independent testing and not addressed here.",
+    "tr": "Gemini 4 Neon ve Claude Sonnet 5.6, Google ile Anthropic'in en yeni yelpazelerinin orta katmanları. Önce Neon geldi: 18 Kasım 2026'da, yazılım mühendisliği, bilgi işi ve bilim için Carbon ile Hydrogen arasına yerleştirildi. Sonnet 5.6 bir aydan biraz fazla sonra, 21 Aralık'ta çıktı. İkisinden ucuz olanı Sonnet: milyon girdi tokenı başına 2 $, milyon çıktı tokenı başına 10 $; Neon'da 3 $ / 15 $, yani iki yönde de 1,5 kat fark var (22 Aralık 2026). Neon yalnızca ücretli, ücretsiz katmanı yok. Neon, yüksek fiyatın karşılığında ses ve video girdisi ile biraz daha geniş bir pencere sunuyor: Sonnet'in metin ve görsel için 1.000.000 tokenına karşı 1.048.576 token. Google, Neon'un varsayılan düşünme düzeyinde görev başına Carbon'dan yaklaşık %32 daha ucuz olduğunu söylüyor; bu, Claude ile değil şirketin kendi modeliyle yapılmış bir karşılaştırma. Sonnet 5.6 ayrıca 30 Kasım'da kullanımdan kaldırılan Claude Sonnet 4.5'in ardılı. İki modelin yanıt ya da hız açısından nasıl karşılaştırıldığı bağımsız testlere bırakılıyor, burada ele alınmıyor."
+  }
+}

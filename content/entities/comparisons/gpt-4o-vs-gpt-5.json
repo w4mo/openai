@@ -1,0 +1,16 @@
+{
+  "id": "gpt-4o-vs-gpt-5",
+  "kind": "models",
+  "items": [
+    "gpt-4o",
+    "gpt-5"
+  ],
+  "title": {
+    "en": "GPT-4o vs GPT-5: prices, context and what replaced them",
+    "tr": "GPT-4o ile GPT-5: fiyat, bağlam ve yerlerine gelenler"
+  },
+  "intro": {
+    "en": "GPT-4o and GPT-5 are two generations of OpenAI's flagship, and both are at or near the end of their API life. GPT-4o launched on May 13, 2024 at $5 input and $15 output per million tokens; the August 6, 2024 snapshot cut that to $2.50 / $10, which is still its price on December 22, 2026. GPT-5 arrived on August 7, 2025 at $1.25 / $10, half GPT-4o's input price with the same output price, and that day it replaced GPT-4o as ChatGPT's default model. GPT-5 is a reasoning model, which GPT-4o is not, and its context window grew to 400,000 tokens (272,000 of them input) from GPT-4o's 128,000. In the API the order of exit is reversed. GPT-5 was shut down on December 11, 2026, with GPT-6.2 Sol named as its replacement, while GPT-4o remains deprecated but callable until January 14, 2027, after which OpenAI points users to GPT-6 Luna. Both accept text and images in the API. This page records dates, prices and limits; it does not revisit the benchmark results either model launched with.",
+    "tr": "GPT-4o ve GPT-5, OpenAI amiral gemisinin iki ayrı nesli ve ikisi de API ömrünün sonunda ya da sonuna yakın. GPT-4o 13 Mayıs 2024'te milyon girdi tokenı başına 5 $, milyon çıktı tokenı başına 15 $ ile çıktı; 6 Ağustos 2024 sürümü bunu 2,50 $ / 10 $'a indirdi ve 22 Aralık 2026'da fiyatı hâlâ bu. GPT-5 7 Ağustos 2025'te 1,25 $ / 10 $ ile geldi: girdide GPT-4o'nun yarı fiyatı, çıktıda aynı fiyat. Aynı gün ChatGPT'nin varsayılan modeli olarak GPT-4o'nun yerini aldı. GPT-5 bir akıl yürütme modeli, GPT-4o değil; bağlam penceresi de GPT-4o'nun 128.000 tokenından 400.000 tokena (bunun 272.000'i girdi) çıktı. API'den çıkış sırası ise tersine döndü. GPT-5 11 Aralık 2026'da kapatıldı ve yerine GPT-6.2 Sol gösterildi; GPT-4o ise kullanımdan kaldırılmış durumda ama 14 Ocak 2027'ye kadar çağrılabiliyor, sonrasında OpenAI kullanıcıları GPT-6 Luna'ya yönlendiriyor. API'de ikisi de metin ve görsel kabul ediyor. Bu sayfa tarihleri, fiyatları ve sınırları kaydeder; iki modelin çıkışta açıklanan benchmark sonuçlarını yeniden ele almaz."
+  }
+}

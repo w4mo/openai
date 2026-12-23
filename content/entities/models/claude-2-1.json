@@ -1,0 +1,29 @@
+{
+  "id": "claude-2-1",
+  "slug": "claude-2-1",
+  "name": "Claude 2.1",
+  "companyId": "anthropic",
+  "status": "retired",
+  "replacedBy": {
+    "modelId": "claude-opus-4-8",
+    "sourceUrl": "https://platform.claude.com/docs/en/about-claude/model-deprecations#deprecation-history"
+  },
+  "releaseDate": "2023-11-21",
+  "retirementDate": "2025-07-21",
+  "contextWindowTokens": 200000,
+  "modalities": [
+    "text"
+  ],
+  "priceHistory": [
+    {
+      "date": "2023-11-21",
+      "inputPerMTok": 8,
+      "outputPerMTok": 24,
+      "sourceUrl": "https://www.anthropic.com/news/claude-2-1"
+    }
+  ],
+  "summary": {
+    "en": "Claude 2.1 was released on November 21, 2023 and doubled Claude's context window to 200K tokens, about 150,000 words, while Anthropic reported fewer hallucinations than Claude 2 and added system prompts and tool use in beta. API pricing was $8 per million input tokens and $24 per million output tokens. The Claude 3 family replaced it in March 2024; it was deprecated on January 21, 2025 and retired on July 21, 2025. Anthropic's deprecation page names Claude Opus 4.8 as the recommended replacement.",
+    "tr": "Claude 2.1, 21 Kasım 2023'te yayımlandı ve Claude'un bağlam penceresini iki katına, yaklaşık 150.000 kelimeye denk gelen 200K tokena çıkardı. Anthropic, Claude 2'ye göre daha az halüsinasyon bildirdi; sistem istemleri ve beta olarak araç kullanımı da eklendi. API fiyatı milyon girdi token için 8 $, milyon çıktı token için 24 $ idi. Mart 2024'te yerini Claude 3 ailesi aldı; 21 Ocak 2025'te kullanımdan kaldırma süreci başladı ve 21 Temmuz 2025'te emekliye ayrıldı. Anthropic'in kullanımdan kaldırma sayfasında önerilen yeni model: Claude Opus 4.8."
+  }
+}

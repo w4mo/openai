@@ -1,0 +1,118 @@
+---
+title: "How to read AI API pricing: tokens, input, output and cost"
+description: "A guide to AI API price tables: what a token is, why input and output are priced separately, and how to estimate a request's cost with current prices."
+lang: en
+translationKey: how-to-read-ai-api-pricing
+type: guide
+publishedAt: 2026-12-22
+updatedAt: 2026-12-22
+companies:
+  - openai
+  - anthropic
+  - google
+models:
+  - gpt-6-3-astra
+  - gpt-6-2-sol
+  - gpt-6-luna
+  - claude-opus-5-6
+  - claude-sonnet-5-6
+  - gemini-4-carbon
+topics:
+  - api-pricing
+  - methodology
+summary:
+  - "API prices are quoted in US dollars per million tokens, with separate rates for input and output."
+  - "Cost of a request = input tokens x input rate + output tokens x output rate, each divided by one million."
+  - "At the same 3,000-in, 800-out request, current prices span from about $0.0007 to $0.056 per request."
+  - "Cached input, batch processing and long-context tiers change the rate, so read the footnotes."
+sources:
+  - title: "OpenAI API pricing"
+    url: "https://developers.openai.com/api/docs/pricing"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-22
+  - title: "GPT-6.3 Astra model page"
+    url: "https://developers.openai.com/api/docs/models/gpt-6.3-astra"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-22
+  - title: "Claude models overview"
+    url: "https://platform.claude.com/docs/en/models/overview"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-22
+  - title: "Gemini API pricing"
+    url: "https://aistudio.google.com/docs/pricing"
+    publisher: "Google"
+    retrievedAt: 2026-12-22
+  - title: "Claude pricing"
+    url: "https://platform.claude.com/docs/en/about-claude/pricing"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-22
+draft: false
+---
+
+AI model APIs charge per token, at one rate for the text you send and a different, usually higher, rate for the text the model returns. To estimate a request, multiply each token count by its rate and divide by one million. This guide shows the arithmetic with current prices.
+
+All prices below were read from the vendors' own pricing and model pages on 2026-12-22 (sources are listed at the end). Prices change, so treat the dollar figures as a snapshot and the method as the durable part. Our [pricing table](/pricing/) lists the current rates of every tracked model.
+
+## What a token is
+
+A token is a chunk of text that the model reads or writes. It is often a few characters or part of a word, and the exact split depends on the model's tokenizer. Different tokenizers can count the same text differently, so a prompt that is 1,000 tokens on one model may be a different number on another. Anthropic's documentation notes this directly: it gives an approximate conversion for its current tokenizer and says earlier models fit more words in the same number of tokens.[^tok]
+
+For budgeting, use the token counts the API returns with each response rather than estimating from word counts. How many tokens fit in one request is a separate limit, explained in our guide to [what a context window is](/blog/what-is-a-context-window/).
+
+## Input and output are priced separately
+
+Every price table has at least two columns.
+
+- **Input** covers everything you send: the system prompt, conversation history, documents and the user's question.
+- **Output** covers what the model generates. On models that reason before answering, the vendor may bill the reasoning tokens as output. Google's page, for example, labels its output price as including thinking.
+
+Output is priced higher than input on every model discussed here, by a factor of five on all of them. That ratio makes long answers, not long prompts, the larger cost driver per token.
+
+## Prices are per million tokens
+
+A price of "$2 / $10" means $2 for each million input tokens and $10 for each million output tokens. The formula is:
+
+cost = (input tokens / 1,000,000 x input rate) + (output tokens / 1,000,000 x output rate)
+
+## A worked example
+
+Take a request with 3,000 input tokens and 800 output tokens, such as a short document plus a question and a medium-length answer. The table uses the current standard rates from the vendors' pages.
+
+| Model | Input / output per 1M tokens | Cost of one request | Cost of 1,000 requests |
+| --- | --- | ---: | ---: |
+| GPT-6 Luna | $0.10 / $0.50 | $0.0007 | $0.70 |
+| GPT-6.2 Sol | $2 / $10 | $0.0140 | $14.00 |
+| Claude Sonnet 5.6 | $2 / $10 | $0.0140 | $14.00 |
+| Claude Opus 5.6 | $4 / $20 | $0.0280 | $28.00 |
+| Gemini 4 Carbon | $4 / $20 | $0.0280 | $28.00 |
+| GPT-6.3 Astra | $8 / $40 | $0.0560 | $56.00 |
+
+The arithmetic for GPT-6.2 Sol: 3,000 / 1,000,000 × $2 = $0.006 for input, and 800 / 1,000,000 × $10 = $0.008 for output, so $0.014 in total. The same request costs 80 times more on GPT-6.3 Astra than on GPT-6 Luna. Price alone says nothing about quality, so this table is a budgeting tool, not a ranking. Our list of the [cheapest LLM APIs](/blog/cheapest-llm-api-december-2026/) applies the same workload to every current model with a published price.
+
+## Adjustments that change the rate
+
+The headline rate is rarely the only one. Check these before trusting an estimate.
+
+### Cached input
+
+If the start of your prompt repeats between requests, vendors bill the repeated part at a lower cached rate. OpenAI lists cached input for GPT-6.2 Sol at $0.10 per million tokens against $2 for regular input. If 2,000 of the 3,000 input tokens above are cached, the request costs 1,000 × $2 + 2,000 × $0.10 + 800 × $10 per million, which is $0.0102 instead of $0.0140. Anthropic documents the same idea as a cache-read price: $0.10 per million for Claude Sonnet 5.6 and $0.20 for Claude Opus 5.6. Cache writes can carry their own, higher rate.
+
+### Batch processing
+
+OpenAI states that batch processing costs half the standard rate on GPT-6.3 Astra, and Anthropic states a 50 percent discount on input and output for its Batch API. Batch jobs are asynchronous, so they suit work that can wait. Our guide to [Batch API discounts and prompt caching](/blog/batch-api-discount-prompt-caching-pricing/) compares the rules at each lab.
+
+### Long-context tiers
+
+Some models charge more when a request is very large. On GPT-6.3 Astra, requests above 272,000 input tokens are billed at $16 input and $60 output for the whole request, instead of $8 and $40. Google's page lists prompt-size tiers for some other Gemini models but a single rate for Gemini 4 Carbon. The thresholds at each vendor are set out in our explainer on [long-context pricing](/blog/long-context-pricing-surcharges/).
+
+## A short checklist
+
+1. Confirm the unit (per million tokens, not per thousand).
+2. Read the input and output rates separately.
+3. Estimate output length, since it is the expensive side.
+4. Check for cache, batch and long-context rules that apply to your workload.
+5. Note the date on the price. Without one it cannot be verified.
+
+[^tok]: Anthropic's models overview says 1M tokens is roughly 555k words on its current tokenizer, while models before it fit about 750k words in 1M tokens.
+
+The same arithmetic, applied to caching and batch discounts across current models, is in [the effective cost of LLM APIs](/blog/llm-effective-cost-caching-batch/).

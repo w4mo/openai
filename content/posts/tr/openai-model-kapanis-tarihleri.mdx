@@ -1,0 +1,177 @@
+---
+title: "OpenAI model kapanış tarihleri ve yerine gelen modeller"
+description: "OpenAI API'de kapanan ve kapanacak modeller: GPT-4o ve GPT-4.1 14 Ocak 2027'de, GPT-5.1 1 Nisan 2027'de kapanıyor. Önerilen yeni modeller ve 2026 kapanışları."
+lang: tr
+translationKey: openai-deprecations
+type: guide
+publishedAt: 2026-12-22
+updatedAt: 2026-12-22
+companies:
+  - openai
+models:
+  - gpt-4o
+  - gpt-4o-mini
+  - gpt-4-1
+  - gpt-4-1-mini
+  - gpt-5-1
+  - gpt-5-4-nano
+  - gpt-6-luna
+  - gpt-6-2-sol
+  - gpt-6-1-terra
+  - gpt-5
+  - gpt-5-mini
+  - gpt-5-nano
+  - o3
+  - o1
+  - o3-mini
+  - o4-mini
+  - o1-preview
+  - gpt-3-5-turbo
+  - gpt-4
+  - gpt-4-turbo
+  - gpt-4-1-nano
+  - gpt-4-5
+  - gpt-5-6-sol
+  - gpt-5-6-terra
+  - gpt-5-6-luna
+topics:
+  - model-guides
+  - api-pricing
+  - history
+summary:
+  - "GPT-4o, GPT-4o mini, GPT-4.1 ve GPT-4.1 mini, OpenAI API'de 14 Ocak 2027'de kapanıyor; OpenAI dördünün yerine de GPT-6 Luna'yı öneriyor."
+  - "GPT-5.1, GPT-5.4 nano ve gpt-5.3-codex 1 Nisan 2027'de kapanıyor; yerlerine GPT-6.2 Sol ya da GPT-6 Luna öneriliyor."
+  - "OpenAI 2026'da GPT-3.5 Turbo, GPT-4, GPT-4 Turbo, o1, o3-mini, o4-mini, GPT-5 ve o3 dahil birçok modeli kapattı."
+  - "OpenAI'ın başlıca metin modelleri için bildirim süreleri üç ile altı ay arasında değişti; bir siber güvenlik önizlemesi için 20 gündü."
+sources:
+  - title: "OpenAI API deprecations"
+    url: "https://developers.openai.com/api/docs/deprecations"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-22
+  - title: "OpenAI API pricing"
+    url: "https://developers.openai.com/api/docs/pricing"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-22
+  - title: "OpenAI API changelog"
+    url: "https://developers.openai.com/api/docs/changelog"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-22
+  - title: "ChatGPT release notes"
+    url: "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+    publisher: "OpenAI Help Center"
+    retrievedAt: 2026-12-22
+  - title: "Introducing GPT-4.1 in the API"
+    url: "https://openai.com/index/gpt-4-1/"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-22
+  - title: "Azure OpenAI model retirements"
+    url: "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirements"
+    publisher: "Microsoft Learn"
+    retrievedAt: 2026-12-22
+  - title: "GPT-4o model page"
+    url: "https://developers.openai.com/api/docs/models/gpt-4o"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-22
+  - title: "GPT-4.1 model page"
+    url: "https://developers.openai.com/api/docs/models/gpt-4.1"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-22
+  - title: "GPT-5.1 model page"
+    url: "https://developers.openai.com/api/docs/models/gpt-5.1"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-22
+  - title: "GPT-5.4 nano model page"
+    url: "https://developers.openai.com/api/docs/models/gpt-5.4-nano"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-22
+  - title: "GPT-6 Luna model page"
+    url: "https://developers.openai.com/api/docs/models/gpt-6-luna"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-22
+  - title: "GPT-6.2 Sol model page"
+    url: "https://developers.openai.com/api/docs/models/gpt-6.2-sol"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-22
+draft: false
+---
+
+GPT-4o, OpenAI API'de 14 Ocak 2027'de kapanıyor; GPT-4o mini, GPT-4.1 ve GPT-4.1 mini de aynı gün kapanıyor ve OpenAI dördünün yerine GPT-6 Luna'yı öneriyor. Bu rehber, OpenAI'ın 2027 için açıkladığı tüm kapanış tarihlerini, 2026'da kapattığı modelleri, her biri için önerdiği yeni modeli ve ne kadar önceden haber verdiğini listeliyor. Bilgilerin tamamı OpenAI'ın kullanımdan kaldırma (deprecations), fiyat ve model sayfalarından, ayrıca ChatGPT sürüm notlarından ve Microsoft'un Azure model kullanımdan kaldırma sayfasından, 22 Aralık 2026'da okunarak alındı.
+
+Kullanımdan kaldırılmış (deprecated) bir model, kapanış tarihine kadar çalışmaya devam ediyor. O tarihten sonra modeli adıyla çağıran API istekleri hata veriyor; bu yüzden kodun daha önce başka bir model kimliğine geçmesi gerekiyor.
+
+## 2027'de kapanacak modeller
+
+OpenAI'ın kullanımdan kaldırma sayfasında bugünden sonraki bir tarihe sahip tüm model kapanışları, tarih sırasıyla:
+
+| Kapanış tarihi | Etkilenen model kimlikleri | OpenAI'ın önerdiği yeni model | Bildirim tarihi |
+| --- | --- | --- | --- |
+| 6 Ocak 2027 | `tts-1`, `tts-1-hd`, `gpt-4o-mini-tts` ve sürümleri | `gpt-realtime-2.1-mini` | 1 Ekim 2026 |
+| 14 Ocak 2027 | `gpt-4o`, `gpt-4o-2024-08-06`, `gpt-4o-2024-11-20` | `gpt-6-luna` | 14 Ekim 2026 |
+| 14 Ocak 2027 | `gpt-4o-mini`, `gpt-4o-mini-2024-07-18` | `gpt-6-luna` | 14 Ekim 2026 |
+| 14 Ocak 2027 | `gpt-4.1`, `gpt-4.1-2025-04-14` | `gpt-6-luna` | 14 Ekim 2026 |
+| 14 Ocak 2027 | `gpt-4.1-mini`, `gpt-4.1-mini-2025-04-14` | `gpt-6-luna` | 14 Ekim 2026 |
+| 20 Ocak 2027 | `gpt-realtime`, `gpt-4o-realtime`, `gpt-realtime-mini`, `gpt-4o-mini-realtime` | `gpt-realtime-2.1` ya da `gpt-realtime-2.1-mini` | 20 Temmuz 2026 |
+| 20 Ocak 2027 | `gpt-audio`, `gpt-4o-audio`, `gpt-audio-mini`, `gpt-4o-mini-audio` | `gpt-audio-1.5` | 20 Temmuz 2026 |
+| 20 Ocak 2027 | `gpt-4o-mini-transcribe-2025-03-20` | `gpt-4o-mini-transcribe-2025-12-15` | 20 Temmuz 2026 |
+| 1 Şubat 2027 | `gpt-5.5-cyber-preview` | "The most capable cyber model available to you" (site çevirisi: "erişiminiz olan en yetenekli siber güvenlik modeli") | 5 Kasım 2026 |
+| 10 Şubat 2027 | `gpt-image-2`, `gpt-image-2-2026-04-21` | `gpt-image-2.6-sunburst` ya da `gpt-image-2.6-flare` | 10 Kasım 2026 |
+| 26 Şubat 2027 | `whisper-1`, `gpt-4o-transcribe`, `gpt-4o-mini-transcribe`, `gpt-4o-transcribe-diarize` | `gpt-live-transcribe` ya da `gpt-transcribe` | 26 Ağustos 2026 |
+| 1 Nisan 2027 | `gpt-5.1`, `gpt-5.1-2025-11-13` | `gpt-6.2-sol` | 1 Ekim 2026 |
+| 1 Nisan 2027 | `gpt-5.3-codex` | `gpt-6.2-sol` | 1 Ekim 2026 |
+| 1 Nisan 2027 | `gpt-5.4-nano`, `gpt-5.4-nano-2026-03-17` | `gpt-6-luna` | 1 Ekim 2026 |
+| 1 Haziran 2027 | `gpt-realtime-2` | `gpt-realtime-2.1` | 1 Aralık 2026 |
+| 1 Haziran 2027 | `gpt-live-1` | `gpt-live-1.1` | 1 Aralık 2026 |
+
+Aynı sayfada iki özellik değişikliği de var. 11 Ocak 2027'den itibaren GPT-5.2, GPT-5.4 ve GPT-5.4 mini, AB veri yerleşimiyle (EU data residency) birlikte Fast ya da Priority hizmet katmanını kabul etmeyecek; Standard işlem ya da GPT-6.2 ailesi seçenek olarak kalıyor. 26 Şubat 2027'de `/v1/audio/translations` uç noktası kapanıyor, yerini `/v1/realtime/translations` alıyor.
+
+## Yeni modeller ne kadar tutuyor
+
+2027'de kapanacak metin modellerinde önerilen model genellikle token başına daha ucuz; tablodaki önerilen modellerin hepsinin bağlam penceresi 1.050.000 token. Fiyatlar, milyon girdi / çıktı tokenı başına OpenAI'ın standart kısa bağlam ücretleridir; bağlam pencereleri her modelin kendi sayfasından alındı.
+
+| Kapanacak model | Bugünkü fiyatı | Bağlam penceresi | Önerilen model | Önerilen modelin fiyatı |
+| --- | --- | --- | --- | --- |
+| GPT-4o | 2,50 $ / 10 $ | 128.000 | GPT-6 Luna | 0,10 $ / 0,50 $ |
+| GPT-4o mini | 0,15 $ / 0,60 $ | 128.000 | GPT-6 Luna | 0,10 $ / 0,50 $ |
+| GPT-4.1 | 2 $ / 8 $ | 1.047.576 | GPT-6 Luna | 0,10 $ / 0,50 $ |
+| GPT-4.1 mini | 0,40 $ / 1,60 $ | 1.047.576 | GPT-6 Luna | 0,10 $ / 0,50 $ |
+| GPT-5.1 | 1,25 $ / 10 $ | 400.000 | GPT-6.2 Sol | 2 $ / 10 $ |
+| GPT-5.4 nano | 0,20 $ / 1,25 $ | 400.000 | GPT-6 Luna | 0,10 $ / 0,50 $ |
+
+Bir durum ters yönde işliyor: [GPT-5.1](/tr/models/gpt-5-1/) kullanıcıları [GPT-6.2 Sol](/tr/models/gpt-6-2-sol/) modeline geçtiğinde girdi için daha fazla (1,25 $ yerine 2 $), çıktı için aynı ücreti ödüyor. GPT-4o'da girdi fiyatı oranı 2,50 / 0,10 = 25; yani aynı girdi tokenları [GPT-6 Luna](/tr/models/gpt-6-luna/) ile yirmi beşte bir maliyete geliyor. Düşük fiyat, yeni modelin aynı biçimde davranacağı anlamına gelmiyor: OpenAI, Luna'yı odaklı ve yüksek hacimli işler için konumlandırıyor; GPT-4o'ya göre ayarlanmış istemlerin geçişten önce denenmesi gerekiyor. Bunların hepsinin güncel ücretleri [fiyat tablomuzda](/tr/pricing/).
+
+## 2026'da kapanan modeller
+
+OpenAI eski model dizisinin büyük kısmını 2026'da kapattı. Başlıca dil modeli kapanışları ve OpenAI'ın o tarihte önerdiği yeni modeller:
+
+- 26 Mart 2026: `gpt-4-0314` ve `gpt-4-0125-preview`; yerine `gpt-5` ya da `gpt-4.1`.
+- 23 Temmuz 2026: GPT-5.x Codex sürümleri, `gpt-5-chat-latest`, `gpt-5.1-chat-latest`, `computer-use-preview` ve o3 ile o4-mini derin araştırma (deep research) modelleri; yerine `gpt-5.6-sol` ya da `gpt-5.6-terra`.
+- 10 Ağustos 2026: `gpt-5.2-chat-latest` ve `gpt-5.3-chat-latest`; yerine `gpt-5.6-sol`.
+- 28 Eylül 2026: `gpt-3.5-turbo-instruct`, `babbage-002`, `davinci-002` ve `gpt-3.5-turbo-1106`; yerine `gpt-5.6-terra`.
+- 23 Ekim 2026: `gpt-3.5-turbo`, `gpt-4`, `gpt-4-turbo`, `gpt-4-1106-preview`, `gpt-4o-2024-05-13`, `o1`, `o1-pro` ve `o3-mini` (yerine `gpt-5.6-sol`), `o4-mini` (yerine `gpt-5.6-terra`) ve `gpt-4.1-nano` (yerine `gpt-5.6-luna`).
+- 11 Aralık 2026: `gpt-5` ve `o3` (yerine `gpt-6.2-sol`), `gpt-5-mini` (yerine `gpt-6.1-terra`), `gpt-5-nano` (yerine `gpt-6-luna`), `gpt-5-pro` ve `o3-pro` (yerine pro akıl yürütme modunda `gpt-6.2-sol`).
+
+Bu yeni modellerin bazıları, örneğin GPT-5.6 Sol, o tarihten beri yerini daha yeni modellere bıraktı. 2026'da başka hizmetler de kapandı: 26 Ağustos'ta Assistants API (yerine Responses ve Conversations API), 24 Eylül'de doğrudan bir karşılığı olmadan Sora 2 video modelleri ve Videos API, 30 Kasım'da Agent Builder ve Evals API, 15 Aralık'ta da self-serve ince ayar (fine-tuning) API'si. Kullanımdan kaldırma sayfasına göre mevcut ince ayarlı modeller, temel modelleri kapanana kadar istek almaya devam ediyor; yani GPT-4o üzerinde yapılmış bir ince ayar 14 Ocak 2027'de duruyor.
+
+Daha eski kapanışlar arasında `text-davinci-003` gibi eski Completions modelleri (4 Ocak 2024), üç ay önceden [GPT-4.1 duyurusunda](https://openai.com/index/gpt-4-1/) bildirilen GPT-4.5 Preview (14 Temmuz 2025) ve o1-preview (28 Temmuz 2025) var. Her akıl yürütme modeline ne olduğunu [OpenAI'ın o serisi](/tr/blog/openai-o-serisi-akil-yurutme-modelleri/) yazımızda anlatıyoruz.
+
+## OpenAI ne kadar önceden haber veriyor
+
+Bildirim tarihi ile kapanış tarihi arasındaki süre değişiyor. Başlıca metin modelleri için süreler, kullanımdan kaldırma sayfasındaki tarihlerden hesaplandı:
+
+| Model | Bildirim | Kapanış | Bildirim süresi |
+| --- | --- | --- | --- |
+| o1-preview | 28 Nisan 2025 | 28 Temmuz 2025 | 3 ay |
+| GPT-3.5 Turbo | 22 Nisan 2026 | 23 Ekim 2026 | 6 ay |
+| GPT-5 | 11 Haziran 2026 | 11 Aralık 2026 | 6 ay |
+| GPT-5.1 | 1 Ekim 2026 | 1 Nisan 2027 | 6 ay |
+| GPT-4o | 14 Ekim 2026 | 14 Ocak 2027 | 3 ay |
+
+2024'te çıkan GPT-4o ailesi daha kısa süreyi aldı. Kullanımdan kaldırma sayfası genel kullanıma açık modeller için en az altı ay, Codex modelleri gibi özel sürümler için en az üç ay önceden bildirim sözü veriyor; önizleme modellerinin ise iki hafta gibi çok daha kısa bir bildirimle kaldırılabileceğini yazıyor. GPT-4o'ya tanınan üç ay, sayfanın belirttiği altı aylık alt sınırdan kısa. Siber güvenlik önizlemesi `gpt-5.4-cyber` için süre 11 Eylül'den 1 Ekim 2026'ya, 20 gündü.
+
+## ChatGPT ve Azure başka takvim izliyor
+
+ChatGPT'den kalkmak ile API'den kalkmak ayrı olaylar. OpenAI, GPT-4o, GPT-4.1, GPT-4.1 mini ve o4-mini'yi 13 Şubat 2026'da ChatGPT'den kaldırdı, GPT-5 Instant ve Thinking'i de onlarla birlikte; sürüm notları o tarihte API'de bir değişiklik olmadığını söylüyordu. Yukarıdaki API tarihleri aylar sonra geldi. Microsoft, aynı modeller için Azure'da kendi kapanış tarihlerini belirliyor: Microsoft'un model kullanımdan kaldırma sayfası `gpt-4o` modelinin Mayıs 2024 sürümünü 14 Ocak 2027 için listeliyor ve `gpt-5.1` sürümüne otomatik yükseltme öngörüyor; Azure'un OpenAI modellerini nasıl sattığı için [Microsoft sayfamıza](/tr/microsoft/) bakabilirsiniz.
+
+Bu tarihlerin arkasındaki çıkış geçmişi için [GPT modelleri listesi](/tr/blog/gpt-modelleri-listesi/) yazımıza, şirketin genel tablosu için [OpenAI sayfamıza](/tr/openai/) bakabilirsiniz.
+
+OpenAI'ın kurallarının diğer laboratuvarlarla karşılaştırması [yapay zekâ modeli emeklilik politikaları](/tr/blog/yapay-zeka-model-emeklilik-politikalari/) yazısında, tüm laboratuvarların 2027 kapanışları [2027'de kapanacak yapay zekâ modelleri](/tr/blog/2027-de-kapanacak-yapay-zeka-modelleri/) yazısında, laboratuvarların ne kadar önceden haber verdiği tartışması ise [kapatma bildirim sürelerine yönelik eleştiriler](/tr/blog/yapay-zeka-model-kapatma-bildirim-suresi-elestirisi/) yazısında.

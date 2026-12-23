@@ -1,0 +1,16 @@
+{
+  "id": "microsoft-vs-openai",
+  "kind": "companies",
+  "items": [
+    "openai",
+    "microsoft"
+  ],
+  "title": {
+    "en": "Microsoft vs OpenAI: partners with their own models",
+    "tr": "Microsoft ile OpenAI: ortaklık ve kendi modelleri"
+  },
+  "intro": {
+    "en": "Microsoft is both OpenAI's primary cloud partner and a maker of its own models, which makes this pair unusual. It first invested in OpenAI in 2019, resells OpenAI's models on Azure through Microsoft Foundry, and under an amendment signed on April 27, 2026 holds a licence to OpenAI's model IP through 2032 that is no longer exclusive. Azure's retail price list shows GPT-6.3 Astra at $8 / $40 per million input / output tokens in its Global Standard deployment, the same as buying from OpenAI directly. Microsoft's own catalogue is small by comparison: the Phi family from Microsoft Research, such as Phi-4 at $0.125 / $0.50 with a 16,384-token context, and MAI-Thinking-1 from Microsoft AI, a text-only reasoning model launched in preview on June 2, 2026 at $2 / $8 with a 256,000-token budget and a listed retirement date of March 2, 2027. OpenAI's current API models have 1,050,000-token windows. Prices are as of December 22, 2026. Microsoft's column lists only its own models; OpenAI models sold on Azure appear under OpenAI. The page does not rank the models on quality.",
+    "tr": "Microsoft hem OpenAI'ın birincil bulut ortağı hem de kendi modellerini geliştiren bir şirket; bu karşılaştırmayı farklı kılan da bu. OpenAI'a ilk yatırımını 2019'da yaptı, OpenAI modellerini Azure'da Microsoft Foundry üzerinden satıyor ve 27 Nisan 2026'da imzalanan değişiklikle OpenAI'ın model fikri mülkiyetine 2032'ye kadar artık münhasır olmayan bir lisansla sahip. Azure'un perakende fiyat listesinde GPT-6.3 Astra, Global Standard dağıtımında milyon girdi / çıktı tokenı başına 8 $ / 40 $; yani doğrudan OpenAI'dan almakla aynı fiyat. Microsoft'un kendi model listesi kısa: Microsoft Research'ün Phi ailesi (örneğin 16.384 token bağlamlı, 0,125 $ / 0,50 $'lık Phi-4) ve Microsoft AI'ın 2 Haziran 2026'da önizleme olarak 2 $ / 8 $ fiyatla çıkardığı, yalnızca metinle çalışan ve 256.000 tokenlık bütçesi olan ve kapanış tarihi 2 Mart 2027 olarak listelenen akıl yürütme modeli MAI-Thinking-1. OpenAI'ın güncel API modellerinde pencere 1.050.000 token. Fiyatlar 22 Aralık 2026 tarihli. Microsoft sütununda yalnızca kendi modelleri yer alıyor; Azure'da satılan OpenAI modelleri OpenAI tarafında. Sayfa modelleri kaliteye göre sıralamaz."
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "id": "orbit-2-mini",
+  "slug": "orbit-2-mini",
+  "name": "Orbit 2 Mini",
+  "companyId": "openai",
+  "status": "current",
+  "releaseDate": "2026-09-15",
+  "contextWindowTokens": 128000,
+  "modalities": ["text"],
+  "pricing": {
+    "inputPerMTok": 0.25,
+    "outputPerMTok": 1,
+    "currency": "USD",
+    "asOf": "2026-12-01",
+    "sourceUrl": "https://openai.com/api/pricing"
+  },
+  "summary": { "en": "Smaller fixture model.", "tr": "Daha küçük test modeli." }
+}

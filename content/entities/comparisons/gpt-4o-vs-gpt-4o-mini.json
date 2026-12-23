@@ -1,0 +1,16 @@
+{
+  "id": "gpt-4o-vs-gpt-4o-mini",
+  "kind": "models",
+  "items": [
+    "gpt-4o",
+    "gpt-4o-mini"
+  ],
+  "title": {
+    "en": "GPT-4o vs GPT-4o mini: prices, limits and shutdown date",
+    "tr": "GPT-4o ile GPT-4o mini farkı: fiyat, sınırlar, kapanış"
+  },
+  "intro": {
+    "en": "GPT-4o mini is the small, low-cost sibling of GPT-4o, released on July 18, 2024, two months after the larger model. Its price never moved: $0.15 per million input tokens and $0.60 per million output tokens, which OpenAI said at launch was more than 60% below GPT-3.5 Turbo. GPT-4o launched on May 13, 2024 at $5 / $15 and has cost $2.50 / $10 since its August 6, 2024 snapshot, so it is about 17 times the price of mini in both directions (December 22, 2026). Mini kept GPT-4o's 128,000-token context and image input, though its answers stop at 16,384 tokens. Mini also took over from GPT-3.5 in ChatGPT. They will leave the API together. Both are deprecated, both shut down on January 14, 2027, and OpenAI names GPT-6 Luna, at $0.10 / $0.50, as the replacement for each, which makes the successor cheaper than either of them. The pair is shown by price, dates and limits; launch-day benchmark scores are not part of it.",
+    "tr": "GPT-4o mini, GPT-4o'nun küçük ve düşük maliyetli kardeşi; büyük modelden iki ay sonra, 18 Temmuz 2024'te çıktı. Fiyatı hiç değişmedi: milyon girdi tokenı başına 0,15 $, milyon çıktı tokenı başına 0,60 $. OpenAI çıkışta bunun GPT-3.5 Turbo'dan %60'tan fazla ucuz olduğunu söylemişti. GPT-4o 13 Mayıs 2024'te 5 $ / 15 $ ile çıktı ve 6 Ağustos 2024 sürümünden beri 2,50 $ / 10 $; yani iki yönde de mini'nin yaklaşık 17 katı (22 Aralık 2026). Mini, GPT-4o'nun 128.000 tokenlık bağlamını ve görsel girdisini korudu; ancak yanıtları 16.384 tokenda duruyor. Mini, ChatGPT'de GPT-3.5'in yerini de almıştı. API'den birlikte ayrılacaklar. İkisi de kullanımdan kaldırılmış durumda, ikisi de 14 Ocak 2027'de kapanıyor ve OpenAI her ikisinin yerine de 0,10 $ / 0,50 $'lık GPT-6 Luna'yı gösteriyor; böylece ardıl model ikisinden de ucuz. Bu ikili fiyat, tarih ve sınırlarla gösteriliyor; çıkış günü benchmark skorları kapsamda değil."
+  }
+}

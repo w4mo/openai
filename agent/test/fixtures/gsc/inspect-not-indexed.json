@@ -1,0 +1,11 @@
+{
+  "inspectionResult": {
+    "indexStatusResult": {
+      "verdict": "NEUTRAL",
+      "coverageState": "Discovered - currently not indexed",
+      "robotsTxtState": "ALLOWED",
+      "indexingState": "INDEXING_ALLOWED",
+      "pageFetchState": "SUCCESSFUL"
+    }
+  }
+}

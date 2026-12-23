@@ -1,0 +1,33 @@
+{
+  "id": "gpt-4-turbo",
+  "slug": "gpt-4-turbo",
+  "name": "GPT-4 Turbo",
+  "aliases": [
+    "gpt-4-turbo"
+  ],
+  "companyId": "openai",
+  "status": "retired",
+  "replacedBy": {
+    "modelId": "gpt-5-6-sol",
+    "sourceUrl": "https://developers.openai.com/api/docs/deprecations#past-deprecations"
+  },
+  "releaseDate": "2023-11-06",
+  "retirementDate": "2026-10-23",
+  "contextWindowTokens": 128000,
+  "modalities": [
+    "text",
+    "image"
+  ],
+  "priceHistory": [
+    {
+      "date": "2023-11-06",
+      "inputPerMTok": 10,
+      "outputPerMTok": 30,
+      "sourceUrl": "https://openai.com/index/new-models-and-developer-products-announced-at-devday/"
+    }
+  ],
+  "summary": {
+    "en": "Faster, cheaper GPT-4 variant unveiled at OpenAI DevDay on 6 November 2023 with a 128,000-token context, priced at $10 input and $30 output per million tokens, a third and half of GPT-4's rates. The generally available version, with image input, followed on 9 April 2024, a month before GPT-4o. The API shut GPT-4 Turbo down on 23 October 2026. OpenAI's deprecations page lists GPT-5.6 Sol as the replacement.",
+    "tr": "OpenAI DevDay'de 6 Kasım 2023'te tanıtılan, 128.000 token bağlamlı, daha hızlı ve ucuz GPT-4 sürümü. Milyon token başına 10 dolar girdi ve 30 dolar çıktı fiyatıyla GPT-4'ün girdide üçte biri, çıktıda yarısı kadardı. Görsel girdili genel erişim sürümü 9 Nisan 2024'te, GPT-4o'dan bir ay önce geldi. API'de 23 Ekim 2026'da kapatıldı. OpenAI'ın kullanımdan kaldırma sayfasında gösterilen yeni model: GPT-5.6 Sol."
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "kimi-k2",
+  "slug": "kimi-k2",
+  "name": "Kimi K2",
+  "companyId": "moonshot",
+  "status": "retired",
+  "releaseDate": "2025-07-11",
+  "retirementDate": "2026-05-25",
+  "contextWindowTokens": 262144,
+  "modalities": [
+    "text"
+  ],
+  "priceHistory": [
+    {
+      "date": "2025-08-11",
+      "inputPerMTok": 0.6,
+      "outputPerMTok": 2.5,
+      "sourceUrl": "https://platform.moonshot.ai/docs/pricing/chat"
+    }
+  ],
+  "summary": {
+    "en": "Kimi K2 was released by Moonshot AI on July 11, 2025 as an open-weight mixture-of-experts model with 1 trillion total and 32 billion active parameters under a modified MIT license. The API offered kimi-k2-0711-preview with a 131,072 token context window, then kimi-k2-0905-preview on September 5, 2025 with 262,144 tokens, both at $0.60 per million input tokens and $2.50 per million output tokens. The K2 API models were discontinued on May 25, 2026.",
+    "tr": "Kimi K2, Moonshot AI tarafından 11 Temmuz 2025'te değiştirilmiş MIT lisansıyla, 1 trilyon toplam ve 32 milyar etkin parametreli, ağırlıkları açık bir uzmanlar karışımı (MoE) modeli olarak yayımlandı. API önce 131.072 token bağlam pencereli kimi-k2-0711-preview'u, ardından 5 Eylül 2025'te 262.144 tokenlık kimi-k2-0905-preview'u sundu; ikisinin fiyatı da milyon girdi token için 0,60 $, milyon çıktı token için 2,50 $ idi. K2 API modelleri 25 Mayıs 2026'da kullanımdan kaldırıldı."
+  }
+}

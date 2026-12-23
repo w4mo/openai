@@ -1,0 +1,30 @@
+{
+  "id": "claude-opus-4-5",
+  "slug": "claude-opus-4-5",
+  "name": "Claude Opus 4.5",
+  "companyId": "anthropic",
+  "status": "deprecated",
+  "replacedBy": {
+    "modelId": "claude-opus-5-6",
+    "sourceUrl": "https://platform.claude.com/docs/en/about-claude/model-deprecations#deprecation-history",
+    "note": {"en": "Claude Opus 5.5 is the alternative if an organization cannot meet the data retention requirement of Claude Opus 5.6.", "tr": "Bir kuruluş Claude Opus 5.6'nın veri saklama gereksinimini karşılayamıyorsa alternatif olarak Claude Opus 5.5 gösteriliyor."}
+  },
+  "releaseDate": "2025-11-24",
+  "retirementDate": "2027-01-22",
+  "contextWindowTokens": 200000,
+  "modalities": [
+    "text",
+    "image"
+  ],
+  "pricing": {
+    "inputPerMTok": 5,
+    "outputPerMTok": 25,
+    "currency": "USD",
+    "asOf": "2026-12-22",
+    "sourceUrl": "https://platform.claude.com/docs/en/about-claude/pricing"
+  },
+  "summary": {
+    "en": "Claude Opus 4.5 was launched on November 24, 2025 at $5 / $25 per million input / output tokens, a third of the $15 / $75 charged for Claude Opus 4.1. It has a 200K token context window and 64K output tokens and introduced the effort parameter in beta. Anthropic deprecated it on November 23, 2026 and will retire it on the Claude API on January 22, 2027, recommending Claude Opus 5.6 or Opus 5.5.",
+    "tr": "Claude Opus 4.5, 24 Kasım 2025'te milyon girdi / çıktı token başına 5 $ / 25 $ fiyatla çıktı; bu, Claude Opus 4.1'in 15 $ / 75 $ fiyatının üçte biri. 200K token bağlam penceresi ve 64K token çıktı sınırı var, effort parametresini beta olarak getirdi. Anthropic 23 Kasım 2026'da modeli kullanımdan kaldırma sürecine aldı; Claude API'de 22 Ocak 2027'de emekliye ayrılacak. Yerine Claude Opus 5.6 ya da Opus 5.5 öneriliyor."
+  }
+}

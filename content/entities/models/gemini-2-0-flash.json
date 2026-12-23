@@ -1,0 +1,28 @@
+{
+  "id": "gemini-2-0-flash",
+  "slug": "gemini-2-0-flash",
+  "name": "Gemini 2.0 Flash",
+  "aliases": ["gemini-2.0-flash"],
+  "companyId": "google",
+  "status": "retired",
+  "replacedBy": {
+    "modelId": "gemini-3-6-flash",
+    "sourceUrl": "https://ai.google.dev/gemini-api/docs/deprecations"
+  },
+  "releaseDate": "2025-02-05",
+  "retirementDate": "2026-06-01",
+  "contextWindowTokens": 1048576,
+  "modalities": ["text", "image", "audio", "video"],
+  "priceHistory": [
+    {
+      "date": "2025-02-05",
+      "inputPerMTok": 0.1,
+      "outputPerMTok": 0.4,
+      "sourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+    }
+  ],
+  "summary": {
+    "en": "The first model of the Gemini 2.0 generation. An experimental version appeared on December 11, 2024, and the stable gemini-2.0-flash followed on February 5, 2025 at $0.10 / $0.40 per million input / output tokens for text. It had a 1,048,576-token input limit and an 8,192-token output limit. Google shut it down on June 1, 2026 and points users to the Gemini 3.6 Flash and 3.8 Flash models.",
+    "tr": "Gemini 2.0 neslinin ilk modeli. Deneysel sürümü 11 Aralık 2024'te çıktı, kararlı gemini-2.0-flash ise 5 Şubat 2025'te metin için milyon girdi / çıktı tokenı başına 0,10 $ / 0,40 $ fiyatla geldi. Girdi sınırı 1.048.576, çıktı sınırı 8.192 tokendı. Google modeli 1 Haziran 2026'da kapattı ve kullanıcıları Gemini 3.6 Flash ile 3.8 Flash'a yönlendiriyor."
+  }
+}

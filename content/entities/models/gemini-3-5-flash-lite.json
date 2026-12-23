@@ -1,0 +1,22 @@
+{
+  "id": "gemini-3-5-flash-lite",
+  "slug": "gemini-3-5-flash-lite",
+  "name": "Gemini 3.5 Flash-Lite",
+  "aliases": ["gemini-3.5-flash-lite"],
+  "companyId": "google",
+  "status": "current",
+  "releaseDate": "2026-07-21",
+  "contextWindowTokens": 1048576,
+  "modalities": ["text", "image", "audio", "video"],
+  "pricing": {
+    "inputPerMTok": 0.3,
+    "outputPerMTok": 2.5,
+    "currency": "USD",
+    "asOf": "2026-12-22",
+    "sourceUrl": "https://aistudio.google.com/docs/pricing"
+  },
+  "summary": {
+    "en": "The fastest and cheapest model of the Gemini 3.5 line, generally available since July 21, 2026 for high-volume agent subtasks and simple extraction. It takes text, image, video, audio and PDF input up to 1,048,576 tokens and costs $0.30 / $2.50 per million input / output tokens, with a free tier. Since December 1, 2026 it also serves requests sent to the retired gemini-2.5-flash.",
+    "tr": "Gemini 3.5 serisinin en hızlı ve en ucuz modeli; yüksek hacimli ajan alt görevleri ve basit veri çıkarma için 21 Temmuz 2026'dan beri genel kullanımda. 1.048.576 tokena kadar metin, görsel, video, ses ve PDF girdisi alıyor; milyon girdi / çıktı tokenı başına 0,30 $ / 2,50 $ ve ücretsiz katmanı var. 1 Aralık 2026'dan bu yana kapatılan gemini-2.5-flash'a gönderilen istekleri de bu model karşılıyor."
+  }
+}

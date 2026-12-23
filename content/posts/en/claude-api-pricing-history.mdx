@@ -1,0 +1,177 @@
+---
+title: "Claude API pricing history: from Claude 2 to Opus 5.6"
+description: "Claude API prices from Claude 2 in 2023 to Opus 5.6 and Sonnet 5.6: launch prices for 29 models, every repricing, and how each tier's rate moved."
+lang: en
+translationKey: claude-api-pricing-history
+type: analysis
+publishedAt: 2026-12-22
+updatedAt: 2026-12-22
+companies:
+  - anthropic
+models:
+  - claude-2
+  - claude-2-1
+  - claude-3-opus
+  - claude-3-sonnet
+  - claude-3-haiku
+  - claude-3-5-sonnet
+  - claude-3-5-haiku
+  - claude-3-7-sonnet
+  - claude-opus-4
+  - claude-sonnet-4
+  - claude-opus-4-1
+  - claude-sonnet-4-5
+  - claude-haiku-4-5
+  - claude-opus-4-5
+  - claude-opus-4-6
+  - claude-sonnet-4-6
+  - claude-opus-4-7
+  - claude-opus-4-8
+  - claude-fable-5
+  - claude-sonnet-5
+  - claude-opus-5
+  - claude-fable-5-1
+  - claude-opus-5-5
+  - claude-sonnet-5-5
+  - claude-haiku-5-5
+  - claude-fable-5-2
+  - claude-mythos-5-2
+  - claude-opus-5-6
+  - claude-sonnet-5-6
+topics:
+  - api-pricing
+  - history
+summary:
+  - "Anthropic's Opus tier launched at $15 / $75 three times, then dropped to $5 / $25 with Opus 4.5 and to $4 / $20 with Opus 5.5."
+  - "Sonnet held $3 / $15 from March 2024 to February 2026; Sonnet 5 opened at $2 / $10, and a rise planned for September 2026 was cancelled."
+  - "Haiku is the one tier that got dearer: $0.25 / $1.25 for Haiku 3, $1 / $5 for Haiku 4.5, then $0.10 / $0.50 for Haiku 5.5 on short prompts."
+  - "Only two Claude models were repriced after launch in our record: Claude 2 in November 2023 and Claude Haiku 3.5 in December 2024."
+sources:
+  - title: "Claude API pricing"
+    url: "https://platform.claude.com/docs/en/about-claude/pricing"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-22
+  - title: "Claude Platform release notes"
+    url: "https://platform.claude.com/docs/en/release-notes/overview"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-22
+  - title: "Claude 2.1"
+    url: "https://www.anthropic.com/news/claude-2-1"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-22
+  - title: "Introducing the Claude 3 model family"
+    url: "https://www.anthropic.com/news/claude-3-family"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-22
+  - title: "Introducing computer use, a new Claude 3.5 Sonnet, and Claude 3.5 Haiku"
+    url: "https://www.anthropic.com/news/3-5-models-and-computer-use"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-22
+  - title: "Anthropic model pricing, July 2023 (archived PDF)"
+    url: "https://web.archive.org/web/20230913124029/https://www-files.anthropic.com/production/images/model_pricing_july2023.pdf"
+    publisher: "Anthropic, via Internet Archive"
+    retrievedAt: 2026-12-22
+  - title: "Anthropic model pricing, November 2023 (archived PDF)"
+    url: "https://web.archive.org/web/20231125081123/https://www-files.anthropic.com/production/images/model_pricing_nov2023.pdf"
+    publisher: "Anthropic, via Internet Archive"
+    retrievedAt: 2026-12-22
+  - title: "Claude 2"
+    url: "https://www.anthropic.com/news/claude-2"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-22
+  - title: "Claude 3 Haiku: our fastest model yet"
+    url: "https://www.anthropic.com/news/claude-3-haiku"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-22
+  - title: "Claude 3.5 Sonnet"
+    url: "https://www.anthropic.com/news/claude-3-5-sonnet"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-22
+  - title: "Claude 3.7 Sonnet and Claude Code"
+    url: "https://www.anthropic.com/news/claude-3-7-sonnet"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-22
+  - title: "Claude Haiku page, snapshot of 17 November 2024"
+    url: "https://web.archive.org/web/20241117123619/https://www.anthropic.com/claude/haiku"
+    publisher: "Anthropic, via Internet Archive"
+    retrievedAt: 2026-12-22
+draft: false
+---
+
+Claude API prices have fallen at the top of Anthropic's range and risen at the bottom. Claude Opus launched at $15 per million input tokens and $75 per million output tokens in 2024 and costs $4 / $20 as Claude Opus 5.6 in December 2026. The small Haiku tier went the other way for a while: Claude Haiku 3 launched at $0.25 / $1.25; Claude Haiku 4.5 launched at $1 / $5. Haiku 5.5 then brought it down again. This page lists the launch price of every Claude model we track and each change made after launch.
+
+## Method
+
+Prices are Anthropic's standard rates in US dollars per million tokens (input / output), from its launch posts, release notes and current pricing page, as recorded in our model files. Prompt-caching, Batch API and fast-mode rates are left out here and covered in our guide to [Batch API discounts and prompt caching prices](/blog/batch-api-discount-prompt-caching-pricing/). The basics of per-token billing are in [how to read AI API pricing](/blog/how-to-read-ai-api-pricing/).
+
+Anthropic renamed its older models: what launched as "Claude 3 Opus" is now "Claude Opus 3" in its documentation. We use the current names.
+
+## Every Claude model and its launch price
+
+| Model | Released | Launch price | Price on 22 Dec 2026 | Status |
+| --- | --- | --- | --- | --- |
+| Claude 2 | 11 Jul 2023 | $11.02 / $32.68 | $8 / $24 (last) | retired |
+| Claude 2.1 | 21 Nov 2023 | $8 / $24 | $8 / $24 (last) | retired |
+| Claude Opus 3 | 4 Mar 2024 | $15 / $75 | $15 / $75 (last) | retired |
+| Claude Sonnet 3 | 4 Mar 2024 | $3 / $15 | $3 / $15 (last) | retired |
+| Claude Haiku 3 | 13 Mar 2024 | $0.25 / $1.25 | $0.25 / $1.25 (last) | retired |
+| Claude Sonnet 3.5 | 20 Jun 2024 | $3 / $15 | $3 / $15 (last) | retired |
+| Claude Haiku 3.5 | 4 Nov 2024 | $1 / $5 | $0.80 / $4 (last) | retired |
+| Claude Sonnet 3.7 | 24 Feb 2025 | $3 / $15 | $3 / $15 (last) | retired |
+| Claude Opus 4 | 22 May 2025 | $15 / $75 | $15 / $75 (last) | retired |
+| Claude Sonnet 4 | 22 May 2025 | $3 / $15 | $3 / $15 (last) | retired |
+| Claude Opus 4.1 | 5 Aug 2025 | $15 / $75 | $15 / $75 (last) | retired |
+| Claude Sonnet 4.5 | 29 Sep 2025 | $3 / $15 | $3 / $15 (last) | retired |
+| Claude Haiku 4.5 | 15 Oct 2025 | $1 / $5 | $1 / $5 | current |
+| Claude Opus 4.5 | 24 Nov 2025 | $5 / $25 | $5 / $25 | deprecated |
+| Claude Opus 4.6 | 5 Feb 2026 | $5 / $25 | $5 / $25 | current |
+| Claude Sonnet 4.6 | 17 Feb 2026 | $3 / $15 | $3 / $15 | current |
+| Claude Opus 4.7 | 16 Apr 2026 | $5 / $25 | $5 / $25 | current |
+| Claude Opus 4.8 | 28 May 2026 | $5 / $25 | $5 / $25 | current |
+| Claude Fable 5 | 9 Jun 2026 | $10 / $50 | $10 / $50 | current |
+| Claude Sonnet 5 | 30 Jun 2026 | $2 / $10 | $2 / $10 | current |
+| Claude Opus 5 | 24 Jul 2026 | $5 / $25 | $5 / $25 | current |
+| Claude Fable 5.1 | 1 Sep 2026 | $10 / $50 | $10 / $50 | current |
+| Claude Opus 5.5 | 22 Sep 2026 | $4 / $20 | $4 / $20 | current |
+| Claude Sonnet 5.5 | 28 Sep 2026 | $2 / $10 | $2 / $10 | current |
+| Claude Haiku 5.5 | 7 Oct 2026 | $0.10 / $0.50 | $0.10 / $0.50 | current |
+| Claude Fable 5.2 | 9 Nov 2026 | $8 / $40 | $8 / $40 | current |
+| Claude Mythos 5.2 | 9 Nov 2026 | $8 / $40 | $8 / $40 | current |
+| Claude Opus 5.6 | 21 Dec 2026 | $4 / $20 | $4 / $20 | current |
+| Claude Sonnet 5.6 | 21 Dec 2026 | $2 / $10 | $2 / $10 | current |
+
+Claude Mythos 5.2 has limited availability: Anthropic's pricing page restricts it to organisations verified through its programmes. For Claude Haiku 5.5 the table shows the rate for prompts up to 100,000 tokens; longer prompts cost more, as our explainer on [long-context pricing](/blog/long-context-pricing-surcharges/) sets out.
+
+## The two repricings after launch
+
+Anthropic rarely changes a model's price once it is on sale. Our record has two cases.
+
+- 21 November 2023: with the Claude 2.1 launch, Anthropic said it was "updating our pricing". Its price sheet from that month lists both Claude 2.0 and Claude 2.1 at $8 / $24, against $11.02 / $32.68 for Claude 2 in July. That is a cut of 27 percent on both input and output.
+- 3 December 2024: an update note on the Claude 3.5 Haiku launch post says the model "is now priced at $0.80 MTok input / $4 MTok output". It had launched a month earlier at $1 / $5, so the cut was 20 percent on both sides.
+
+A third change was announced and then withdrawn. Claude Sonnet 5 launched on 30 June 2026 at what Anthropic called introductory pricing of $2 / $10, with a rise to $3 / $15 planned starting 1 September 2026. On 10 August Anthropic made $2 / $10 the standard price and cancelled the rise. Because the price billed never changed, it is not counted as a repricing.
+
+## How each tier's price moved
+
+Anthropic now sells four named tiers. The table follows the launch price of each tier over time.
+
+| Tier | First model and price | Highest launch price | Latest model and price | Change, first to latest |
+| --- | --- | --- | --- | ---: |
+| Opus | Opus 3, $15 / $75 | $15 / $75 (Opus 3, 4, 4.1) | Opus 5.6, $4 / $20 | -73% |
+| Sonnet | Sonnet 3, $3 / $15 | $3 / $15 (six models) | Sonnet 5.6, $2 / $10 | -33% |
+| Haiku | Haiku 3, $0.25 / $1.25 | $1 / $5 (Haiku 3.5, 4.5) | Haiku 5.5, $0.10 / $0.50 | -60% |
+| Fable | Fable 5, $10 / $50 | $10 / $50 (Fable 5, 5.1) | Fable 5.2, $8 / $40 | -20% |
+
+The Opus price was flat for three generations and then dropped twice: to $5 / $25 with Opus 4.5 in November 2025, which Anthropic described as a third of the cost of Opus 3, and to $4 / $20 with Opus 5.5 in September 2026. Since June 2026 Opus is no longer the most expensive tier; Fable sits above it at $8 / $40.
+
+Haiku is the exception to the downward trend. Haiku 3.5 launched at four times Haiku 3's price, and Haiku 4.5 kept that $1 / $5 rate. Haiku 5.5 reversed it, at a tenth of Haiku 4.5's price on short prompts.
+
+Every Claude tier since Claude 3 keeps a fixed five-to-one ratio between output and input, so a change in the input price has meant the same change in the output price.
+
+## What the prices leave out
+
+Two things affect real cost but not list prices. Anthropic's pricing page says Claude 4.7 and later models use a tokenizer that "produces approximately 30% more tokens for the same text", so the same document costs more tokens on Opus 4.7 than on Opus 4.6 at the same rate. And earlier Claude models were also sold through cloud platforms at their own prices, which are not covered here.
+
+The current rates sit next to other labs' on our [pricing table](/pricing/), and the [Anthropic overview](/anthropic/) describes the company and its line-up. For OpenAI's record on the same terms, see the [OpenAI API pricing history](/blog/openai-api-pricing-history/). Release dates and statuses for every model are in our [list of Claude versions](/blog/claude-versions-model-history/).
+
+For other labs, see the [Gemini API pricing history](/blog/gemini-api-pricing-history/); every change across labs is collected in [AI API price cuts and rises](/blog/ai-api-price-cuts-and-rises/), and flagship launch prices since 2023 in [what a million tokens cost from 2023 to 2026](/blog/llm-price-trend-flagship-launch-prices/).

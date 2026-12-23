@@ -1,0 +1,27 @@
+{
+  "id": "gpt-6-2-astra",
+  "slug": "gpt-6-2-astra",
+  "name": "GPT-6.2 Astra",
+  "aliases": [
+    "gpt-6.2-astra"
+  ],
+  "companyId": "openai",
+  "status": "current",
+  "releaseDate": "2026-11-17",
+  "contextWindowTokens": 1050000,
+  "modalities": [
+    "text",
+    "image"
+  ],
+  "pricing": {
+    "inputPerMTok": 8,
+    "outputPerMTok": 40,
+    "currency": "USD",
+    "asOf": "2026-12-22",
+    "sourceUrl": "https://developers.openai.com/api/docs/models/gpt-6.2-astra"
+  },
+  "summary": {
+    "en": "Astra-tier model released with GPT-6.2 Sol on 17 November 2026 for demanding reasoning and coding. It cut Astra pricing by 20% to $8 per million input and $40 per million output tokens, with cached input 60% cheaper at $0.40. It has a 1.05-million-token context. GPT-6.3 Astra replaced it as flagship on 11 December 2026 at the same price.",
+    "tr": "17 Kasım 2026'da GPT-6.2 Sol ile birlikte zorlu akıl yürütme ve kodlama için çıkan Astra katmanı modeli. Astra fiyatını yüzde 20 indirerek milyon token başına 8 dolar girdi ve 40 dolar çıktıya çekti; önbellekli girdi yüzde 60 ucuzlayarak 0,40 dolar oldu. Bağlamı 1,05 milyon token. 11 Aralık 2026'da aynı fiyatla GPT-6.3 Astra amiral gemisi oldu."
+  }
+}

@@ -1,0 +1,163 @@
+---
+title: "Batch API indirimi ve önbellek fiyatları: sağlayıcı rehberi"
+description: "On yapay zekâ API sağlayıcısının Aralık 2026'da yayımladığı toplu işlem, önbellekli girdi ve yoğun olmayan saat indirimleri, fiyat sayfalarından kontrol edildi."
+lang: tr
+translationKey: batch-api-discount-prompt-caching-pricing
+type: guide
+publishedAt: 2026-12-22
+updatedAt: 2026-12-23
+companies:
+  - openai
+  - anthropic
+  - google
+  - deepseek
+  - xai
+  - mistral
+  - alibaba
+  - moonshot
+  - meta
+  - microsoft
+models:
+  - gpt-6-3-astra
+  - gpt-6-2-sol
+  - claude-opus-5-6
+  - claude-sonnet-5-6
+  - gemini-4-carbon
+  - deepseek-v4-1-flash
+  - grok-4-7
+  - mistral-large-4
+  - kimi-k3
+  - muse-wonder
+topics:
+  - api-pricing
+  - model-guides
+summary:
+  - "Toplu işlem OpenAI, Anthropic, Google, Mistral AI, Alibaba Cloud ve Microsoft Foundry'de standart oranın yarısına; xAI'da yüzde 20, Moonshot AI'da yüzde 40 indirimli."
+  - "Önbellekli girdi, sağlayıcıya ve modele göre standart girdi oranından yüzde 75 ila 98 daha ucuza faturalanıyor."
+  - "DeepSeek'in fiyat sayfasında toplu işlem indirimi yok, ama hafta içi yoğun saatler dışında yarı fiyat alıyor."
+  - "Anthropic toplu işlem ve önbellek indirimlerinin birleştiğini söylüyor; Alibaba Cloud ise ikisinin aynı anda uygulanamayacağını belirtiyor."
+sources:
+  - title: "OpenAI API pricing"
+    url: "https://developers.openai.com/api/docs/pricing"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-22
+  - title: "Claude API pricing"
+    url: "https://platform.claude.com/docs/en/about-claude/pricing"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-22
+  - title: "Gemini API pricing"
+    url: "https://aistudio.google.com/docs/pricing"
+    publisher: "Google"
+    retrievedAt: 2026-12-22
+  - title: "Gemini API changelog"
+    url: "https://aistudio.google.com/docs/changelog"
+    publisher: "Google"
+    retrievedAt: 2026-12-22
+  - title: "DeepSeek models and pricing"
+    url: "https://api-docs.deepseek.com/quick_start/pricing"
+    publisher: "DeepSeek"
+    retrievedAt: 2026-12-22
+  - title: "Grok API pricing"
+    url: "https://docs.grok.com/developers/pricing"
+    publisher: "SpaceX Super Intelligence"
+    retrievedAt: 2026-12-22
+  - title: "Mistral AI API pricing"
+    url: "https://docs.mistral.ai/inference/pricing"
+    publisher: "Mistral AI"
+    retrievedAt: 2026-12-22
+  - title: "Mistral AI FAQ"
+    url: "https://docs.mistral.ai/resources/faq"
+    publisher: "Mistral AI"
+    retrievedAt: 2026-12-22
+  - title: "Alibaba Cloud Model Studio pricing"
+    url: "https://www.alibabacloud.com/help/en/model-studio/model-pricing"
+    publisher: "Alibaba Cloud"
+    retrievedAt: 2026-12-22
+  - title: "Kimi API pricing"
+    url: "https://platform.kimi.ai/docs/pricing/chat"
+    publisher: "Moonshot AI"
+    retrievedAt: 2026-12-22
+  - title: "Kimi K3"
+    url: "https://www.kimi.com/en/blog/kimi-k3"
+    publisher: "Moonshot AI"
+    retrievedAt: 2026-12-22
+  - title: "Meta Model API pricing"
+    url: "https://dev.meta.ai/docs/pricing-rate-limits"
+    publisher: "Meta"
+    retrievedAt: 2026-12-22
+  - title: "Deployment types in Microsoft Foundry Models"
+    url: "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/deployment-types"
+    publisher: "Microsoft"
+    retrievedAt: 2026-12-22
+  - title: "Prompt caching"
+    url: "https://developers.openai.com/api/docs/guides/prompt-caching"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+draft: false
+---
+
+Yapay zekâ API sağlayıcılarının çoğu, beklemeyi göze alırsanız ya da aynı istem başlangıcını tekrar tekrar gönderiyorsanız aynı tokenları daha ucuza satıyor. Toplu işlem (batch) OpenAI, Anthropic, Google, Mistral AI, Alibaba Cloud ve Microsoft Foundry'de standart oranın yarısına; xAI'da yüzde 20, Moonshot AI'da yüzde 40 daha ucuza geliyor. Önbellekli girdi, yani bir istemin tekrar eden başlangıcı, normal girdi oranından yüzde 75 ila 98 daha ucuza faturalanıyor. DeepSeek ise hafta içi yoğun saatler dışında fiyatını yarıya indiriyor. Aşağıdaki her indirim 22 Aralık 2026'da sağlayıcının kendi fiyat ya da belge sayfasından kontrol edildi.
+
+Bu rehber token başına fiyatların nasıl işlediğini bildiğinizi varsayıyor; bilmiyorsanız [yapay zekâ API fiyatları nasıl okunur](/tr/blog/yapay-zeka-api-fiyatlari-nasil-okunur/) rehberiyle başlayın.
+
+## Üç tür indirim
+
+- Toplu işlem: bir dosya dolusu isteği gönderiyor, sonuçları daha sonra, genellikle 24 saat içinde alıyorsunuz. Sağlayıcı bunları boş kapasitesi olduğunda çalıştırıyor ve daha az ücret alıyor.
+- Önbellekli girdi: bir istemin başlangıcı yakın zamanda gönderilen bir istemle aynıysa sağlayıcı bu tokenları önbellek okuma oranından faturalıyor. Bazı sağlayıcılar önbelleğe ilk yazma için ayrıca ek ücret alıyor.
+- Zamana ya da hıza bağlı katmanlar: bekleyebilecek istekler için daha düşük oranlar (OpenAI'ın arka plan pencereleri ve Flex'i, Google'ın Flex'i, DeepSeek'in yoğun olmayan saatleri), daha hızlı hizmet için daha yüksek oranlar.
+
+## Sağlayıcıya göre toplu işlem ve yoğun olmayan saat indirimleri
+
+| Sağlayıcı | Toplu işlem indirimi | Daha ucuz diğer katmanlar | Sağlayıcı sayfasındaki notlar |
+| --- | --- | --- | --- |
+| OpenAI | %50 | Bazı modellerde yarı fiyatına Flex; arka plan istekleri Standard'ın %30 altında (2 saatlik pencere) ya da %40 altında (8 saatlik pencere) | GPT-6.3 Astra, GPT-6.2 Astra ve GPT-6.2 Sol için yarı fiyatlı oranlar yalnızca Batch API'de geçerli |
+| Anthropic | Girdi ve çıktıda %50 | yok | Toplu işlem istem önbelleğiyle birleştirilebiliyor; hızlı mod toplu işlemde kullanılamıyor |
+| Google | %50 ("%50 maliyet düşüşü") | Standart oranın yarısıyla listelenen Flex | Priority, standart oranın 1,8 katı olarak listeleniyor |
+| Mistral AI | %50, tüm modeller (SSS) | listelenmemiş | Toplu işler varsayılan olarak 24 saat sonra zaman aşımına uğruyor (168 saate kadar ayarlanabiliyor) |
+| Alibaba Cloud | Toplu işlemi destekleyen modellerde %50 | listelenmemiş | Uluslararası kapsamda toplu işlem fiyatı qwen3.7-flash, qwen-flash ve qwen-max gibi eski modellerde listeleniyor, takip ettiğimiz dört modelde (qwen4-max, qwen3.8-max, qwen3.8-flash, qwen3.7-plus) listelenmiyor; toplu işlem ve önbellek indirimleri birlikte uygulanamıyor |
+| Microsoft Foundry | %50 (Global Batch, Data Zone Batch) | listelenmemiş | 24 saatlik hedef teslim süresi |
+| Moonshot AI | %40 (toplu işlem standart fiyatın %60'ıyla faturalanıyor) | listelenmemiş | Toplu işlem Kimi K3 ve Kimi K3.1 Pro'da destekleniyor |
+| xAI | %20 | listelenmemiş | Grok 4.3 ile 4.7 arası ve Grok 4.20 varyantlarında, tüm token türlerinde geçerli |
+| DeepSeek | Fiyat sayfasında yok | Yoğun olmayan saatlerde yoğun saat oranının yarısı | Yoğun saatler Pazartesi-Cuma 01:00-04:00 ve 06:00-10:00 UTC, Çin resmi tatilleri hariç |
+| Meta | listelenmemiş | listelenmemiş | Sayfadaki tek indirim önbellekli girdi oranı |
+
+OpenAI'ın fiyat sayfası toplu işlem yüzdesini sözle yazmıyor; listelediği toplu işlem oranları standart oranların yarısı (GPT-6.3 Astra için 8 dolara karşı 4 dolar toplu işlem girdisi). Google'ın Flex oranları da aynı şekilde, ikisini de listeleyen her modelde toplu işlem oranlarıyla aynı.
+
+## Önbellekli girdi fiyatları karşılaştırması
+
+Önbellek okuma fiyatları model başına belirleniyor. Tablo, model başına önbellek oranı yayımlayan her sağlayıcıdan bir güncel model alıyor.
+
+| Model | Standart girdi | Önbellekli girdi | Önbellekli tokenlarda tasarruf |
+| --- | --- | --- | ---: |
+| DeepSeek-V4.1-Flash | 0,30 $ | 0,006 $ | %98 |
+| GPT-6.3 Astra | 8 $ | 0,40 $ | %95 |
+| GPT-6.2 Sol | 2 $ | 0,10 $ | %95 |
+| Claude Opus 5.6 | 4 $ | 0,20 $ | %95 |
+| Claude Sonnet 5.6 | 2 $ | 0,10 $ | %95 |
+| Gemini 4 Carbon | 4 $ | 0,20 $ | %95 |
+| Muse Wonder | 4 $ | 0,20 $ | %95 |
+| Mistral Large 4 | 0,70 $ | 0,07 $ | %90 |
+| Kimi K3 | 3 $ | 0,30 $ | %90 |
+| Grok 4.7 | 2 $ | 0,50 $ | %75 |
+
+DeepSeek rakamları yoğun saat oranları; yoğun olmayan saatlerde ikisi de yarıya iniyor. Alibaba Cloud önbellek oranlarını ayrı bir sayfada veriyor ve örnek olarak girdi fiyatının yüzde 10'unu kullanıyor.
+
+Önbelleğe yazmanın ek maliyeti olabilir. Anthropic beş dakikalık önbellek yazımı için temel girdi fiyatının 1,25 katını, bir saatlik yazım için 2 katını alıyor; önbellek okuma çarpanı çoğu modelde 0,1'den Claude Fable 5.1 ve 5.2'de 0,025'e kadar iniyor. Alibaba Cloud açık önbellek oluşturmayı girdinin yüzde 125'i olarak fiyatlıyor. OpenAI'ın prompt caching rehberine göre GPT-5.6 ve sonraki modellerde 30 dakikalık önbellek yazımı önbelleksiz girdi oranının 1,25 katı, yalnızca Responses API'de seçilebilen 12 saatlik yazım ise 2,5 katı; daha eski modellerde ayrı bir yazım ücreti yok. Google, 12 Ocak 2027'den itibaren tüm Gemini 4 modellerinde önbellek yazımının temel girdi oranının 1,25 katı olacağını duyurdu. Anthropic, beş dakikalık önbelleğin bir okumadan, bir saatlik önbelleğin iki okumadan sonra kendini amorti ettiğini belirtiyor.
+
+## Çözümlü örnek: önbellek ve toplu işlem birlikte
+
+Claude Opus 5.6'ya gönderilen 1.000 isteği düşünün; her birinde 10.000 tokenlık ortak bir başlangıç (talimatlar ve bir başvuru belgesi), isteğe göre değişen 2.000 token ve 1.000 çıktı tokenı var. Başlangıcın zaten önbellekte olduğunu varsayalım; yazma maliyeti hesaba katılmıyor.
+
+- İndirimsiz: 12.000 × 4 $ / 1.000.000 + 1.000 × 20 $ / 1.000.000 = 0,048 $ + 0,02 $ = istek başına 0,068 $, 1.000 istek için 68 $.
+- Önbellek okumalarıyla: 10.000 × 0,20 $ / 1.000.000 + 2.000 × 4 $ / 1.000.000 + 1.000 × 20 $ / 1.000.000 = 0,002 $ + 0,008 $ + 0,02 $ = istek başına 0,030 $, toplam 30 $.
+- Önbellek okumaları ve Batch API ile: Anthropic çarpanların birleştiğini söylüyor; toplu işlem indirimi tutarı yeniden yarıya, 15 $'a indiriyor.
+
+Aynı iş, model değiştirmeden 68 dolardan 15 dolara, yüzde 78 daha ucuza iniyor. Alibaba Cloud'da son adım mümkün olmazdı; sayfası toplu işlem ve önbellek indirimlerinin aynı anda geçerli olamayacağını söylüyor.
+
+## Daha pahalıya gelenler
+
+Sağlayıcılar prim de yayımlıyor. OpenAI'ın Fast modu standart oranın yaklaşık iki katı olarak listeleniyor; bölgesel işleme 5 Mart 2026 ve sonrasında çıkan modellerde yüzde 10, Private Inference alfa sürümü yüzde 40 ekliyor. Anthropic, Claude 4.6 ve sonraki modellerde yalnızca ABD'de çıkarım için 1,1 kat alıyor ve bazı Opus ile Fable modellerinde hızlı modu standart oranın iki katına satıyor. xAI'ın ABD bölgesel uç noktası küresel oranların 1,1 katı. Uzun istemler de daha yüksek oranları tetikleyebiliyor; bkz. [uzun bağlam fiyatlandırması yazımız](/tr/blog/uzun-baglam-fiyatlandirmasi/).
+
+Bu indirimlerin başladığı standart oranlar [fiyat tablomuzda](/tr/pricing/); [en ucuz yapay zekâ API'leri sıralamamız](/tr/blog/en-ucuz-yapay-zeka-api-aralik-2026/) güncel modelleri bu oranlara göre diziyor. [OpenAI genel bakışı](/tr/openai/) ve [Anthropic genel bakışı](/tr/anthropic/) her şirketin diğer faturalama kurallarını özetliyor.
+
+Bu indirimlerin gerçek bir iş yükünün maliyetini model model nasıl değiştirdiği [gerçek API maliyeti](/tr/blog/gercek-api-maliyeti-onbellek-batch/) yazısında hesaplanıyor.

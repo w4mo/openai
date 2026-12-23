@@ -1,0 +1,153 @@
+---
+title: "AI agent nedir? Yapay zekâ ajanlarının tanımı ve ürünleri"
+description: "AI agent, adım planlayıp araç kullanarak bir işi bitiren modeldir. OpenAI, Anthropic, Google, Microsoft ve Mistral'ın tanımları ve sattıkları ajan ürünleri."
+lang: tr
+translationKey: what-is-an-ai-agent
+type: explainer
+publishedAt: 2026-12-23
+updatedAt: 2026-12-23
+companies:
+  - openai
+  - anthropic
+  - google
+  - microsoft
+  - mistral
+models:
+  - gemini-4-hydrogen
+topics:
+  - concepts
+  - products
+summary:
+  - "AI agent (yapay zekâ ajanı), bir dil modelinin sonraki adıma kendisi karar verdiği, araç çağırdığı ve bir işi kullanıcı adına bitirene kadar birçok adım boyunca çalıştığı yazılımdır."
+  - "Tanımlar farklı: Anthropic ajanı sabit iş akışlarından ayırıyor, Google kullanıcı adına hareket etmeyi öne çıkarıyor, Mistral ajanı model ile çalışma çerçevesinin toplamı sayıyor."
+  - "OpenAI, Anthropic ve Google barındırılan ajan çalıştırma ortamlarını Nisan ile Eylül 2026 arasında geliştiricilere açtı; üçü de hâlâ beta ya da önizleme aşamasında."
+  - "Ajanlar çoğunlukla model tokeni üzerinden faturalanıyor: Google'a göre tek bir etkileşim genellikle 100 bin ile 3 milyon token tüketiyor. Anthropic buna çalışma süresi ücreti ekliyor."
+sources:
+  - title: "Agents"
+    url: "https://developers.openai.com/api/docs/guides/agents"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+  - title: "OpenAI API changelog"
+    url: "https://developers.openai.com/api/docs/changelog"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+  - title: "Deprecations"
+    url: "https://developers.openai.com/api/docs/deprecations"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+  - title: "Introducing workspace agents in ChatGPT"
+    url: "https://openai.com/index/introducing-workspace-agents-in-chatgpt/"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+  - title: "Building effective AI agents"
+    url: "https://www.anthropic.com/engineering/building-effective-agents"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-23
+  - title: "Claude 3.7 Sonnet and Claude Code"
+    url: "https://www.anthropic.com/news/claude-3-7-sonnet"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-23
+  - title: "Agent SDK overview"
+    url: "https://platform.claude.com/docs/en/agent-sdk/overview"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-23
+  - title: "Claude Platform release notes"
+    url: "https://platform.claude.com/docs/en/release-notes/overview"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-23
+  - title: "Pricing"
+    url: "https://platform.claude.com/docs/en/about-claude/pricing"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-23
+  - title: "What are AI agents? Definition, examples, and types"
+    url: "https://cloud.google.com/discover/what-are-ai-agents"
+    publisher: "Google Cloud"
+    retrievedAt: 2026-12-23
+  - title: "AI | Google Public Policy"
+    url: "https://publicpolicy.google/ai/"
+    publisher: "Google"
+    retrievedAt: 2026-12-23
+  - title: "Agents overview - Gemini API"
+    url: "https://aistudio.google.com/docs/agents"
+    publisher: "Google"
+    retrievedAt: 2026-12-23
+  - title: "Gemini API release notes"
+    url: "https://aistudio.google.com/docs/changelog"
+    publisher: "Google"
+    retrievedAt: 2026-12-23
+  - title: "Google Antigravity"
+    url: "https://antigravity.google/"
+    publisher: "Google"
+    retrievedAt: 2026-12-23
+  - title: "Overview - Microsoft Copilot Studio"
+    url: "https://learn.microsoft.com/en-us/microsoft-copilot-studio/fundamentals-what-is-copilot-studio"
+    publisher: "Microsoft"
+    retrievedAt: 2026-12-23
+  - title: "What is Microsoft Foundry Agent Service?"
+    url: "https://learn.microsoft.com/en-us/azure/foundry/agents/overview"
+    publisher: "Microsoft"
+    retrievedAt: 2026-12-23
+  - title: "Managed Agents"
+    url: "https://docs.mistral.ai/agents/introduction"
+    publisher: "Mistral AI"
+    retrievedAt: 2026-12-23
+draft: false
+---
+
+AI agent (yapay zekâ ajanı), bir dil modelinin yalnızca yanıt vermekle kalmadığı yazılımdır: model sonraki adıma karar verir, web araması, kod çalıştırma ortamı ya da bir şirketin kendi sistemleri gibi araçları çağırır, sonuçları okur ve iş bitene kadar devam eder. Model satan laboratuvarlar artık kendi tanımlarını yayımlıyor; araç kullanımı, birden çok adım ve kullanıcı adına hareket etme konusunda hemfikirler. Ajanın nerede bitip önceden yazılmış bir iş akışının ya da bir sohbet botunun nerede başladığı konusunda ayrışıyorlar.
+
+Bu yazı her laboratuvarın tanımını kendi sözleriyle veriyor, ardından OpenAI, Anthropic, Google, Microsoft ve Mistral AI'ın geliştiricilere ve şirketlere sattığı ajan ürünlerini, 23 Aralık 2026 itibarıyla belgelerinde anlatıldığı haliyle karşılaştırıyor.
+
+## Laboratuvarlar ajanı nasıl tanımlıyor
+
+| Laboratuvar | Tanım (site çevirisi) | Yayımlandığı yer |
+| --- | --- | --- |
+| OpenAI | Ajanlar araç kullanarak görev planlayıp tamamlayabilir, başka ajanlarla çalışabilir ve adımlar boyunca bağlamı koruyabilir. | API belgelerindeki Agents rehberi |
+| Anthropic | Ajanlar, dil modellerinin kendi süreçlerini ve araç kullanımlarını dinamik olarak yönettiği, işi nasıl yapacaklarının kontrolünü elinde tuttuğu sistemlerdir. | Building effective agents, 19 Aralık 2024 |
+| Google | Yapay zekâ ajanları, kullanıcılar adına hedef izlemek ve görev tamamlamak için yapay zekâ kullanan yazılım sistemleridir. | Google Cloud, What are AI agents?, güncelleme 2 Nisan 2026 |
+| Microsoft | Ajan, konuşmaları yürüten ve görevleri tamamlayan bir yapay zekâ asistanıdır. | Copilot Studio genel bakışı, Microsoft Learn |
+| Mistral AI | Ajan, bir model ve bir çalışma çerçevesidir (harness). | Managed Agents belgeleri |
+
+Google'ın kamu politikası sayfası kontrolü de ekliyor: ajanlar insanların ve şirketlerin işlerini, onlar adına ve onların gözetiminde harekete geçerek yürütmelerine yardım ediyor. Microsoft'un Copilot Studio sayfasına göre ajan talimatlarını izliyor, bağladığınız bilgi kaynaklarından yararlanıyor ve harekete geçmek için araçlar kullanıyor.
+
+## Ajan, iş akışı ya da asistan
+
+[Anthropic](/tr/anthropic/)'in Aralık 2024 tarihli mühendislik yazısı, bir model ile araçlardan kurulan her şeyi ajan tabanlı sistemler (agentic systems) başlığı altında topluyor ve bunları ikiye ayırıyor. İş akışlarında (workflows) dil modelleri ve araçlar önceden tanımlanmış kod yolları üzerinden yönetiliyor; ajanda ise yolu modelin kendisi seçiyor. Yazı mümkün olan en basit çözümü bulmayı öneriyor ve bunun bazen hiç ajan tabanlı sistem kurmamak anlamına gelebileceğini söylüyor.
+
+Google Cloud ajanları asistanlardan karmaşıklık üzerinden ayırıyor: ajanlar karmaşık görevler ve iş akışları için tasarlanıyor, asistanlar ve botlar ise daha basit görevlere ve etkileşimlere uygun.
+
+Mistral AI'ın belgeleri ajanı parçalarına ayırıyor. Model sonraki adıma karar veriyor (yanıt vermek ya da bir araç çağırmak); çalışma çerçevesi ajan döngüsünü yürütüyor; oturum (session) olup bitenin kaydını tutuyor; ortam (environment) ise ajanın üzerinde çalıştığı bilgisayar. Bu ayrım aşağıdaki her ürünü okumak için işe yarıyor: her laboratuvar bir model satıyor ve giderek çalışma çerçevesini, oturum deposunu ve sanal alanı (sandbox) da satıyor.
+
+Yapı taşlarının kendi açıklayıcı yazıları var. Bir aracı çağırmak [function calling](/tr/blog/function-calling-nedir/), dış sistemlere ortak bir standartla bağlanmak [Model Context Protocol](/tr/blog/mcp-nedir-model-context-protocol/), adımlar arasındaki planlama ise [akıl yürütme modelleri](/tr/blog/akil-yurutme-modeli-nedir/) konusudur.
+
+## Laboratuvarların sattığı ajan ürünleri
+
+Beş laboratuvarın tamamı artık yalnızca model API'si değil, ajan çalıştırmak için barındırılan bir ortam da sunuyor. Durum ve tarihler her laboratuvarın belgelerinden ve sürüm notlarından alındı.
+
+| Laboratuvar | Barındırılan ajan ortamı | 23 Aralık 2026 itibarıyla durum | Geliştirici araç seti | Kişiler ve ekipler için ürünler |
+| --- | --- | --- | --- | --- |
+| OpenAI | Yönetilen bir Codex çalışma çerçevesi kullanan Agents API | 10 Eylül 2026'dan beri herkese açık beta | Agents SDK, 11 Mart 2025'te yayımlandı | Codex; ChatGPT'de workspace agents |
+| Anthropic | Claude Managed Agents | 8 Nisan 2026'dan beri beta; 1 Aralık 2026'dan itibaren Amazon Bedrock'ta beta | Claude Agent SDK | Claude Code, ilk kez 24 Şubat 2025'te tanıtıldı |
+| Google | Gemini API'de Managed Agents; Antigravity ve Deep Research ajanları | 19 Mayıs 2026'dan beri herkese açık önizleme | Antigravity ajanından türetilen özel ajanlar | Kodlama ve iş için bir ajan platformu olan Google Antigravity |
+| Microsoft | Foundry Agent Service | Sayfa hem genel kullanıma açık hem önizlemedeki özellikleri listeliyor | Barındırılan ajanlar Agent Framework, LangGraph, OpenAI Agents SDK ya da Claude Agent SDK ile yazılabiliyor | Copilot Studio |
+| Mistral AI | Studio ile dağıtılan Managed Agents | Herkese açık önizleme | Agents SDK (`mistralai-agents`), o da herkese açık önizlemede | Studio |
+
+Aynı kaynaklardan bazı ayrıntılar:
+
+- [OpenAI](/tr/openai/), çok ajanlı iş akışlarını görsel olarak kurmaya yarayan Agent Builder'ı 6 Ekim 2025'te başlattı, 3 Haziran 2026'da kullanımdan kaldırılacağını duyurdu ve kapanış tarihi olarak 30 Kasım 2026'yı listeliyor; yerine Agents SDK ya da ChatGPT workspace agents öneriliyor. Workspace agents 22 Nisan 2026'da araştırma önizlemesi olarak çıktı; OpenAI'ın sayfası artık bunların ChatGPT Business, Enterprise ve Edu'da genel kullanıma açık olduğunu söylüyor. ChatGPT'nin daha önceki ajan özellikleri [ChatGPT tarihçesi](/tr/blog/chatgpt-tarihcesi-ne-zaman-cikti/) yazısında anlatılıyor.
+- Anthropic, Agent SDK'nın geliştiricilere Claude Code'u çalıştıran araçların, ajan döngüsünün ve bağlam yönetiminin aynısını verdiğini söylüyor. 12 Kasım 2026'da Managed Agents'ın, müşterilerin tüm hizmeti kendi altyapısında çalıştırdığı kendi kendine barındırılan sürümünü başlattı.
+- [Google](/tr/google/)'ın sürüm notlarına göre Gemini Hydrogen 12 Kasım 2026'da Antigravity ajanının varsayılan modeli oldu; 18 Aralık 2026 tarihli kayıt ise [Gemini Helium](/tr/models/gemini-helium/) modelini Hydrogen'ın halefi olarak gösteriyor, ama Antigravity'nin varsayılan modelinin değişip değişmediğini söylemiyor. Hydrogen'ın token fiyatları [model sayfasında](/tr/models/gemini-4-hydrogen/). Google, Antigravity ajanının sanal alan konteyneri içinde özerk olarak plan yapabildiğini, akıl yürütebildiğini, kod yazıp çalıştırabildiğini, dosya yönetebildiğini ve web'de gezinebildiğini söylüyor.
+- [Microsoft](/tr/microsoft/), Foundry Agent Service'i yapay zekâ ajanları kurmak, dağıtmak ve ölçeklemek için yönetilen bir platform olarak tanımlıyor ve diğer laboratuvarların SDK'larıyla yazılmış ajanları da barındırıyor.
+- [Mistral AI](/tr/mistral/)'ın belgeleri, kodu eski Agents ve Conversations API'sinden Managed Agents'a taşımak için bir rehber içeriyor ve API'nin, davranışın ve sınırların önizleme süresince değişebileceği uyarısını yapıyor.
+
+## Bir ajanın maliyeti
+
+Burada anlatılan API'lerde bir ajanın faturası çoğunlukla [fiyat tablomuzdaki](/tr/pricing/) normal oranlarla model tokenlarından oluşuyor ve ajan bunlardan çok harcıyor, çünkü her adım büyüyen konuşmayı modele yeniden gönderiyor. Google'ın ajanlar sayfası buna bir sayı veriyor: tek bir etkileşim birden çok akıl yürütme döngüsünü tetikleyebiliyor ve genellikle 100 bin ile 3 milyon token tüketiyor.
+
+Tokenların üstüne laboratuvarlar sanal alan için farklı ücretlendiriyor:
+
+- Anthropic, Claude Managed Agents'ı iki boyutta faturalıyor: token ve oturum çalışma süresi. Çalışma süresi oturum saati başına 0,08 dolar ve yalnızca oturum çalışırken sayılıyor, beklerken sayılmıyor. Bir oturum içindeki web aramaları 1.000 arama başına 10 dolar.
+- Google, yönetilen ajanlarında ortam işlem gücünün önizleme süresince faturalanmadığını söylüyor; ara girdi ve akıl yürütme tokenları dahil tokenlar standart Gemini oranlarından ücretlendiriliyor.
+- OpenAI'ın sürüm notlarına göre 9 Ekim 2026'dan beri OpenAI'ın barındırdığı sanal alan işlem gücü yalnızca etkin turlarda faturalanıyor; turlar arasındaki boşta geçen süre artık ücretsiz.
+
+Bir ajanın isteminin büyük kısmı bir adımdan diğerine tekrarlandığı için önbellekli girdi indirimleri devreye girebiliyor; nasıl çalıştıklarını [prompt caching nedir](/tr/blog/prompt-caching-nedir/) yazısı anlatıyor. Token sayılarını paraya çevirme hesabı için [yapay zekâ API fiyatları nasıl okunur](/tr/blog/yapay-zeka-api-fiyatlari-nasil-okunur/) rehberine bakabilirsiniz.

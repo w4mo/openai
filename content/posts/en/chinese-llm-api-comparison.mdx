@@ -1,0 +1,117 @@
+---
+title: "Chinese LLM APIs compared: DeepSeek vs Qwen vs Kimi"
+description: "DeepSeek, Qwen and Kimi APIs compared in December 2026: nine models' prices, context windows, billing rules and where developers outside China can buy them."
+lang: en
+translationKey: chinese-llm-api-comparison
+type: comparison
+publishedAt: 2026-12-23
+updatedAt: 2026-12-23
+companies:
+  - deepseek
+  - alibaba
+  - moonshot
+models:
+  - deepseek-v4-1-flash
+  - deepseek-v4-pro
+  - qwen3-8-flash
+  - qwen3-7-plus
+  - qwen4-max
+  - qwen3-8-max
+  - kimi-k3-2-flash
+  - kimi-k3-1-pro
+  - kimi-k3
+topics:
+  - comparisons
+  - api-pricing
+summary:
+  - "As of 23 December 2026 we track eight current API models from DeepSeek, Alibaba (Qwen) and Moonshot AI (Kimi), plus the announced Kimi K3.2 Flash."
+  - "Qwen3.8-Flash is the cheapest at $0.15 / $0.47 per million tokens; Kimi K3 is the most expensive at $3 / $15."
+  - "All nine have context windows of about one million tokens; DeepSeek-V4-Pro is the only one that takes text alone."
+  - "Outside China, DeepSeek and Moonshot sell through their own APIs and through Alibaba Cloud Model Studio, which is also Alibaba's own route for Qwen."
+sources:
+  - title: "Models & Pricing"
+    url: "https://api-docs.deepseek.com/quick_start/pricing"
+    publisher: "DeepSeek"
+    retrievedAt: 2026-12-23
+  - title: "Alibaba Cloud Model Studio model prices"
+    url: "https://www.alibabacloud.com/help/en/model-studio/model-pricing"
+    publisher: "Alibaba Cloud"
+    retrievedAt: 2026-12-23
+  - title: "Region and service deployment scope"
+    url: "https://www.alibabacloud.com/help/en/model-studio/regions/"
+    publisher: "Alibaba Cloud"
+    retrievedAt: 2026-12-23
+  - title: "Model Inference Pricing - Kimi API Platform"
+    url: "https://platform.kimi.ai/docs/pricing/chat"
+    publisher: "Moonshot AI"
+    retrievedAt: 2026-12-23
+  - title: "Kimi K3.2 Flash - Kimi API Platform"
+    url: "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart"
+    publisher: "Moonshot AI"
+    retrievedAt: 2026-12-23
+  - title: "Kimi Open Platform: New Feature Release Log"
+    url: "https://platform.kimi.ai/blog/posts/changelog"
+    publisher: "Moonshot AI"
+    retrievedAt: 2026-12-23
+draft: false
+---
+
+DeepSeek, Alibaba's Qwen and Moonshot AI's Kimi sell the main Chinese model APIs that developers outside China use. On 23 December 2026 the cheapest of their models, Qwen3.8-Flash, costs $0.15 / $0.47 per million input / output tokens, and the most expensive, Kimi K3, costs $3 / $15. All of their current models have context windows of about one million tokens, so the differences lie in price, input types, billing rules and where each can be bought. This comparison puts the nine models side by side and explains those rules.
+
+The model tables are computed by a script from our model data as of 23 December 2026, which matches the vendors' pricing pages read that day. Prices are list prices in US dollars per million tokens: DeepSeek's peak rate, Alibaba Cloud Model Studio's International (Singapore) rate and Moonshot's Kimi API Platform rate. Benchmark claims are left out; a price says nothing about output quality.
+
+## The nine models side by side
+
+The reference workload is the one used in our [DeepSeek vs OpenAI comparison](/blog/deepseek-vs-openai-api-pricing/): 3 million input tokens and 800,000 output tokens, priced at list rates with no caching or discounts.
+
+| Model | Lab | Status on 23 December 2026 | Released | Context window (tokens) | Input types | Input / output per 1M | Reference workload |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| [Qwen3.8-Flash](/models/qwen3-8-flash/) | Alibaba Cloud | Current | 26 August 2026 | 1,000,000 | Text, image, video | $0.15 / $0.47 | $0.83 |
+| [DeepSeek-V4.1-Flash](/models/deepseek-v4-1-flash/) | DeepSeek | Current | 10 September 2026 | 1,000,000 | Text, image | $0.30 / $1.20 | $1.86 |
+| [Kimi K3.2 Flash](/models/kimi-k3-2-flash/) | Moonshot AI | Announced, not on the public API | 22 December 2026 | 1,048,576 | Text, image, video | $0.30 / $1.20 | $1.86 |
+| [Qwen3.7-Plus](/models/qwen3-7-plus/) | Alibaba Cloud | Current | 1 June 2026 | 1,000,000 | Text, image, video | $0.40 / $1.60 | $2.48 |
+| [DeepSeek-V4-Pro](/models/deepseek-v4-pro/) | DeepSeek | Current | 24 April 2026 | 1,000,000 | Text | $1.32 / $3.96 | $7.13 |
+| [Qwen4-Max](/models/qwen4-max/) | Alibaba Cloud | Current | 16 November 2026 | 1,000,000 | Text, image, video | $1.50 / $4.50 | $8.10 |
+| [Qwen3.8-Max](/models/qwen3-8-max/) | Alibaba Cloud | Current | 2 August 2026 | 1,000,000 | Text, image, video | $2 / $6 | $10.80 |
+| [Kimi K3.1 Pro](/models/kimi-k3-1-pro/) | Moonshot AI | Current | 24 October 2026 | 1,048,576 | Text, image, video | $2 / $10 | $14.00 |
+| [Kimi K3](/models/kimi-k3/) | Moonshot AI | Current | 16 July 2026 | 1,048,576 | Text, image, video | $3 / $15 | $21.00 |
+
+Qwen3.7-Plus is shown at its rate for prompts up to 256K tokens; Alibaba shows this as the original price, with a limited-time 20% discount on top. Two older Kimi models with a list price, Kimi K2.6 and Kimi K2.7 Code, are left out because Moonshot has closed its K2 series to new users and plans to retire it by the end of December 2026.
+
+On this workload the most expensive model costs about 25 times as much as the cheapest. The spread inside each lab is wide too: Alibaba's four models run from $0.83 to $10.80, and Moonshot's two available models start at $14.00, above every DeepSeek and Qwen model in the table.
+
+## The three labs in one view
+
+| Lab | Current models with a list price | Cheapest current model | Its price per 1M (input / output) | Reference workload on it | Context window |
+| --- | --- | --- | --- | --- | --- |
+| DeepSeek | 2 | DeepSeek-V4.1-Flash | $0.30 / $1.20 | $1.86 | 1,000,000 |
+| Alibaba Cloud (Qwen) | 4 | Qwen3.8-Flash | $0.15 / $0.47 | $0.83 | 1,000,000 |
+| Moonshot AI (Kimi) | 2 | Kimi K3.1 Pro | $2 / $10 | $14.00 | 1,048,576 |
+
+The counts exclude Kimi K3.2 Flash, which Moonshot lists at $0.30 / $1.20 but whose quickstart still says it "isn't available on the Kimi API Platform yet". Once it is, Moonshot will have a model priced level with DeepSeek's Flash model.
+
+## Billing rules that change the result
+
+List prices are only the starting point, and each lab adds its own rules:
+
+- **DeepSeek** charges the rates above only at peak times, 01:00 to 04:00 and 06:00 to 10:00 UTC on weekdays other than Chinese public holidays. All other hours are off-peak, at half price, so work that can run off-peak costs half as much. Cached input is billed far lower. Details are in our [DeepSeek API pricing](/blog/deepseek-api-pricing/) guide.
+- **Alibaba** prices by deployment scope as well as by model. The International scope is the one quoted here; the Global scope is cheaper for the same models, by about 4% to 30% in the entries we compared (about 25% for Qwen3.8-Flash), and Qwen3.7-Plus costs three times as much per token for prompts between 256K and 1M tokens. Batch calls cost half the real-time price on supported models.
+- **Moonshot** bills batch requests for Kimi K3.1 Pro and Kimi K3 at 60% of the standard price.
+
+Prices are per token, and the models do not split text into tokens in the same way, so the same prompt can count as a different number of tokens on each.
+
+## Where developers outside China can buy them
+
+| Lab | Own API | Also on Alibaba Cloud Model Studio | What differs there |
+| --- | --- | --- | --- |
+| DeepSeek | api.deepseek.com, in OpenAI and Anthropic formats; one USD price list | Yes: International scope in Singapore, Global scope in several regions including Tokyo, and a Hong Kong (China) scope | International scope matches DeepSeek's own peak and off-peak rates for the dated model IDs; Global is about 4% to 6% cheaper |
+| Alibaba Cloud (Qwen) | Model Studio is Alibaba's own API | Six regions: Beijing, Singapore, Virginia, Frankfurt, Tokyo, Hong Kong | Free quota of 1M tokens per eligible model for new users, in Singapore only |
+| Moonshot AI (Kimi) | platform.kimi.ai, whose international edition opened on 20 May 2025 | Yes: International scope in Singapore, Global scope in several regions, a United States scope in Virginia | International and United States scopes match Moonshot's own rates; Global is about 6% to 8% cheaper |
+
+Two details matter when buying through Model Studio. The model ID decides the price: an undated `deepseek-v4-pro` ID sits on a different, flat rate from the dated `deepseek-v4-pro-0813`, which follows DeepSeek's own peak and off-peak prices. And the deployment scope decides where the model runs: a European Union scope exists in Frankfurt and a United States scope in Virginia, which matters for buyers with data-location rules. The way Alibaba packages Model Studio is covered in our explainer on [Qwen Chat and Model Studio](/blog/qwen-chat-alibaba-model-studio/), and Moonshot's company background in our [Moonshot AI explainer](/blog/moonshot-ai-company-kimi/).
+
+## Limits of this comparison
+
+The table covers list prices on 23 December 2026 and the three labs' own channels plus Model Studio. Other clouds and resellers carry some of these models at their own prices and are not listed. Context windows are the vendors' figures; how well a model uses a long prompt is a separate question. Each lab's full line-up is on the [DeepSeek](/deepseek/), [Alibaba Cloud](/alibaba/) and [Moonshot AI](/moonshot/) pages, and every tracked model from every lab is in our [pricing table](/pricing/) and the [cheapest LLM API ranking](/blog/cheapest-llm-api-december-2026/).
+
+How Chinese and US models score on the same tests is compared in [DeepSeek vs ChatGPT vs Qwen](/blog/deepseek-vs-chatgpt-vs-qwen-benchmarks/).

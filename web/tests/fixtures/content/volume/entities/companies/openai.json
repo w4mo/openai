@@ -1,0 +1,12 @@
+{
+  "id": "openai",
+  "slug": "openai",
+  "name": "OpenAI",
+  "tagline": { "en": "Fixture company: the featured company of the site.", "tr": "Test şirketi: sitenin öne çıkan şirketi." },
+  "description": {
+    "en": "Fixture data for the edge-case test suite. This company has fully specified models and several posts.",
+    "tr": "Uç durum test paketi için test verisi. Bu şirketin tüm alanları dolu modelleri ve birkaç yazısı var."
+  },
+  "website": "https://openai.com",
+  "foundedYear": 2015
+}

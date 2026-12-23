@@ -1,0 +1,220 @@
+---
+title: "Open-source LLMs vs GPT, Claude and Gemini: the benchmarks"
+seoTitle: "Open-source LLM vs GPT: benchmarks, December 2026"
+description: "Kimi K3.1 Pro, DeepSeek V4.1 Flash and Mistral 5 against GPT-6.3 Astra, Claude Opus 5.6 and Gemini 4 Neon on independent indexes, coding runs and price."
+lang: en
+translationKey: open-source-llm-vs-gpt-benchmarks
+type: benchmark
+publishedAt: 2026-12-23
+updatedAt: 2026-12-23
+companies:
+  - moonshot
+  - deepseek
+  - mistral
+  - meta
+  - openai
+  - anthropic
+  - google
+models:
+  - kimi-k3-1-pro
+  - deepseek-v4-1-flash
+  - deepseek-v4-pro
+  - mistral-5-flash
+  - mistral-5-nano
+  - mistral-large-4
+  - muse-spark-open
+  - llama-4-maverick
+  - gpt-6-3-astra
+  - claude-opus-5-6
+  - claude-fable-5-2
+  - gemini-4-neon
+topics:
+  - open-models
+  - comparisons
+summary:
+  - "On the Artificial Analysis Intelligence Index v5.1, the highest open-weight score is 43 (Kimi K3.1 Pro); the closed flagships score 59 to 65."
+  - "Epoch AI's capability index shows the same order: Kimi K3.1 Pro at 161.1 against 174.8 for GPT-6.3 Astra."
+  - "In coding agents, DeepSeek V4.1 Flash scores 49.0 on Artificial Analysis's index for $0.43 a task; Claude Opus 5.6 scores 59.8 for $10.92."
+  - "No independent evaluator we read has a current index score for a Llama model; Epoch's newest Llama row is Llama 4 Maverick from April 2025."
+sources:
+  - title: "LLM Leaderboard - Comparison of AI models from OpenAI, Anthropic, Google, Meta & others"
+    url: "https://artificialanalysis.ai/leaderboards/models"
+    publisher: "Artificial Analysis"
+    retrievedAt: 2026-12-23
+  - title: "Comparison of Open Source AI Models across Intelligence, Performance, Price, Context Window, and more"
+    url: "https://artificialanalysis.ai/models/open-source"
+    publisher: "Artificial Analysis"
+    retrievedAt: 2026-12-23
+  - title: "Intelligence Benchmarking"
+    url: "https://artificialanalysis.ai/methodology/intelligence-benchmarking"
+    publisher: "Artificial Analysis"
+    retrievedAt: 2026-12-23
+  - title: "AI Coding Agent Benchmarks & Leaderboard"
+    url: "https://artificialanalysis.ai/agents/coding-agents"
+    publisher: "Artificial Analysis"
+    retrievedAt: 2026-12-23
+  - title: "Epoch Capabilities Index"
+    url: "https://epoch.ai/eci"
+    publisher: "Epoch AI"
+    retrievedAt: 2026-12-23
+  - title: "ECI scores (CSV)"
+    url: "https://epoch.ai/data/eci_scores.csv"
+    publisher: "Epoch AI"
+    retrievedAt: 2026-12-23
+  - title: "ECI documentation – Overview"
+    url: "https://epoch.ai/data/eci-documentation"
+    publisher: "Epoch AI"
+    retrievedAt: 2026-12-23
+  - title: "Mistral 5. Nano and Flash"
+    url: "https://mistral.ai/news/mistral-5/"
+    publisher: "Mistral AI"
+    retrievedAt: 2026-12-23
+  - title: "Muse Spark Open - Meta Model API"
+    url: "https://dev.meta.ai/docs/muse-spark-open"
+    publisher: "Meta"
+    retrievedAt: 2026-12-23
+  - title: "DeepSeek-V4.1-Flash-1214: More Autonomy, Less Effort"
+    url: "https://api-docs.deepseek.com/news/news261214/"
+    publisher: "DeepSeek"
+    retrievedAt: 2026-12-23
+  - title: "Models & Pricing"
+    url: "https://api-docs.deepseek.com/quick_start/pricing"
+    publisher: "DeepSeek"
+    retrievedAt: 2026-12-23
+  - title: "Model pricing"
+    url: "https://platform.kimi.ai/docs/pricing/chat"
+    publisher: "Moonshot AI"
+    retrievedAt: 2026-12-23
+  - title: "Pricing"
+    url: "https://docs.mistral.ai/inference/pricing"
+    publisher: "Mistral AI"
+    retrievedAt: 2026-12-23
+  - title: "Pricing"
+    url: "https://developers.openai.com/api/docs/pricing"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+  - title: "Pricing"
+    url: "https://platform.claude.com/docs/en/about-claude/pricing"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-23
+  - title: "Gemini Developer API pricing"
+    url: "https://aistudio.google.com/docs/pricing"
+    publisher: "Google"
+    retrievedAt: 2026-12-23
+---
+
+Open-weight models are behind the closed flagships on every independent index we could read in December 2026, and they cost far less per token. On [Artificial Analysis's Intelligence Index v5.1](https://artificialanalysis.ai/leaderboards/models), the top open-weight score is 43, for Moonshot AI's Kimi K3.1 Pro; GPT-6.3 Astra scores 61 and Claude Opus 5.6 scores 65. Epoch AI's capability index ranks the models it scores in the same order. The gap narrows in coding agents, where DeepSeek V4.1 Flash comes within 11 points of the top closed model for about one twenty-fifth of the cost per task.
+
+This page compares measured results only. For which labs publish weights and under which licences, see our [guide to open-weight models in 2026](/blog/open-weight-ai-models-2026/); for the country angle on DeepSeek, Qwen and Kimi, see [DeepSeek vs ChatGPT vs Qwen benchmarks](/blog/deepseek-vs-chatgpt-vs-qwen-benchmarks/).
+
+## Which models count as open weight here
+
+We use Artificial Analysis's definition: a model is open source, or open weights, when its weights can be downloaded. On its open-source page, Artificial Analysis names Kimi K3.1 Pro (max) and DeepSeek V4.1 Flash 1214 (max) as the highest-scoring open models, followed by Mistral 5 Flash (max). Epoch AI's data file also tags each model's accessibility; it marks [DeepSeek V4.1 Flash](/models/deepseek-v4-1-flash/) and DeepSeek V4 Pro as "Open weights (unrestricted)" and [Kimi K3.1 Pro](/models/kimi-k3-1-pro/), the Mistral 5 previews, Mistral Large 4 and Meta's Muse Spark Open as "Open weights (restricted use)". Mistral AI publishes Mistral 5 under what it calls the "Mistral Ecosystem Open-Weight 5 license (a modified MIT license)".
+
+The closed side is the three flagships with independent scores: [GPT-6.3 Astra](/models/gpt-6-3-astra/) from [OpenAI](/openai/), [Claude Opus 5.6](/models/claude-opus-5-6/) from [Anthropic](/anthropic/) and [Gemini 4 Neon](/models/gemini-4-neon/) from [Google](/google/).
+
+## The general index: Artificial Analysis
+
+The Artificial Analysis Intelligence Index v5.1 is a weighted average of nine evaluations in four equal categories: knowledge work, coding, science and general knowledge. Artificial Analysis runs every model itself under the same conditions and reports each effort setting separately. The chart uses each model's highest-scoring setting as of 23 December 2026.
+
+<BarChart caption="Artificial Analysis Intelligence Index v5.1 score at each model's highest-scoring effort setting, as retrieved on 23 December 2026. Open-weight models and closed flagships." unit="score" source="https://artificialanalysis.ai/leaderboards/models">
+
+| Model (effort) | Index score |
+| --- | ---: |
+| Claude Opus 5.6 (max, closed) | 65 |
+| GPT-6.3 Astra (max, closed) | 61 |
+| Gemini 4 Neon (xhigh, closed) | 59 |
+| Kimi K3.1 Pro (max, open) | 43 |
+| DeepSeek V4.1 Flash 1214 (max, open) | 38 |
+| Mistral 5 Flash (max, open) | 37 |
+| Mistral 5 Nano (max, open) | 33 |
+| Mistral Large 4 (high, open) | 24 |
+
+</BarChart>
+
+On this scale the top open model trails the top closed model by 22 points, according to the [Artificial Analysis leaderboard](https://artificialanalysis.ai/leaderboards/models). Two models are missing: Artificial Analysis lists DeepSeek V4 Pro 0813 and Muse Spark Open with speed and price data but no v5.1 index score.
+
+Vendor figures can differ because the index changes. Mistral AI's launch post gives Mistral 5 Flash "a score of 40.4 on the AA Intelligence Index", and its chart is labelled Intelligence Index v5.0.2. The current version, v5.1, replaced one science evaluation and upgraded two others, and shows Mistral 5 Flash at 37. Neither number is wrong; they measure different test sets.
+
+## A second index: Epoch AI
+
+Epoch AI's Capabilities Index (ECI) combines scores from over 50 benchmarks into one scale; models score higher when they do better on harder benchmarks. It covers more open models, including DeepSeek V4 Pro, Muse Spark Open and older releases. Claude Opus 5.6, released on 21 December, has no ECI score yet, so Anthropic is represented by Claude Fable 5.2.
+
+<BarChart caption="Epoch Capabilities Index score from Epoch AI's published data file, retrieved 23 December 2026. The DeepSeek V4.1 Flash row is the 1017 version." unit="score" source="https://epoch.ai/eci https://epoch.ai/data/eci_scores.csv">
+
+| Model | ECI |
+| --- | ---: |
+| GPT-6.3 Astra (closed) | 174.8 |
+| Claude Fable 5.2 (closed) | 172.1 |
+| Gemini 4 Neon (closed) | 170.9 |
+| Kimi K3.1 Pro (open) | 161.1 |
+| Mistral 5 Flash Preview (open) | 160.2 |
+| DeepSeek V4.1 Flash 1017 (open) | 158.8 |
+| Mistral 5 Nano Preview (open) | 157.2 |
+| DeepSeek V4 Pro 0813 (open) | 155.7 |
+| Muse Spark Open (open) | 155.2 |
+| Mistral Large 4 (open) | 153.9 |
+| gpt-oss-120b (open) | 139.7 |
+| Llama 4 Maverick (open) | 132.3 |
+
+</BarChart>
+
+On [Epoch's scale](https://epoch.ai/eci) the top open model, Kimi K3.1 Pro, is 13.7 points below GPT-6.3 Astra. Epoch publishes a confidence interval for each score, and the intervals of neighbouring open models overlap, so the order among Kimi K3.1 Pro, Mistral 5 Flash and DeepSeek V4.1 Flash is not settled by this index. Mistral describes both Mistral 5 models as preview releases; Epoch labels its rows "Preview", while Artificial Analysis lists them without that label.
+
+### What about Llama
+
+No current Llama model appears in either index. Epoch's newest Llama row is [Llama 4 Maverick](/models/llama-4-maverick/), released in April 2025, at 132.3, below OpenAI's own open-weight gpt-oss-120b at 139.7; our [gpt-oss explainer](/blog/gpt-oss-open-weight-models/) covers that model. Artificial Analysis lists Llama 4 Maverick and Llama 4 Scout with provider speed and price but without a v5.1 index score. Meta's newer open-weight model is [Muse Spark Open](/models/muse-spark-open/), which [Meta's documentation](https://dev.meta.ai/docs/muse-spark-open) describes as the open-weight release of Muse Spark, with 816B total and 42B active parameters; Epoch scores it at 155.2. The licence questions around Llama are in [our Llama licence article](/blog/llama-open-source-licence-criticism/).
+
+## Coding agents: the narrowest gap
+
+Artificial Analysis also runs models inside coding agents on FrontierCode-AA 2.0, Terminal-Bench 4.1 and SWE-Atlas-QnA-AA, three benchmarks weighted equally in its Coding Agent Index v2.1. Each model runs inside its own maker's coding agent (Claude Code, Codex, Antigravity CLI, DeepSeek's DSH, Kimi Code CLI or Mistral Vibe), at the effort that agent sets by default for a subscribed user, so the rows differ in harness as well as model.
+
+<BarChart caption="Artificial Analysis Coding Agent Index v2.1 score, each model inside its own maker's coding agent at that agent's default effort, retrieved 23 December 2026." unit="score" source="https://artificialanalysis.ai/agents/coding-agents">
+
+| Agent and model | Index score |
+| --- | ---: |
+| Claude Code, Claude Opus 5.6 (max) | 59.8 |
+| Antigravity CLI, Gemini 4 Neon (xhigh) | 58.8 |
+| Codex, GPT-6.3 Astra (max) | 55.3 |
+| DSH, DeepSeek V4.1 Flash 1214 (max) | 49.0 |
+| Kimi Code CLI, Kimi K3.1 Pro (max) | 48.6 |
+| Mistral Vibe, Mistral 5 Flash (max) | 43.1 |
+| Mistral Vibe, Mistral 5 Nano (max) | 31.3 |
+
+</BarChart>
+
+Here DeepSeek V4.1 Flash is 10.8 points behind Claude Opus 5.6. The components differ: Kimi K3.1 Pro's Terminal-Bench 4.1 result, 67.2%, is close to the 68.7% of Opus 5.6 in Claude Code, but its FrontierCode-AA 2.0 score is 22.0% against 53.2%.
+
+Artificial Analysis also reports the average API cost of one task at current per-token prices, including cache discounts.
+
+<BarChart caption="Average pay-per-token API cost of one Coding Agent Index task in US dollars, same runs as the chart above, retrieved 23 December 2026." unit="usd" sort="asc" source="https://artificialanalysis.ai/agents/coding-agents">
+
+| Agent and model | Cost per task |
+| --- | ---: |
+| Mistral Vibe, Mistral 5 Nano | $0.35 |
+| DSH, DeepSeek V4.1 Flash 1214 | $0.43 |
+| Mistral Vibe, Mistral 5 Flash | $0.67 |
+| Kimi Code CLI, Kimi K3.1 Pro | $2.94 |
+| Codex, GPT-6.3 Astra | $6.20 |
+| Antigravity CLI, Gemini 4 Neon | $6.86 |
+| Claude Code, Claude Opus 5.6 | $10.92 |
+
+</BarChart>
+
+One Opus 5.6 task costs about 25 times one DeepSeek V4.1 Flash task ($10.92 ÷ $0.43). For how these models fare against the full field of coding tools, see [the best AI model for coding by published benchmarks](/blog/best-ai-model-for-coding/).
+
+## Hosted prices
+
+Open weights can be run on your own hardware, but most developers buy them as an API. The prices below are each lab's own first-party API rates as of 22 December 2026; other hosts set their own. DeepSeek's rates are peak-hour rates, halved off-peak.
+
+<PriceBars models="claude-opus-5-6,gpt-6-3-astra,gemini-4-neon,kimi-k3-1-pro,deepseek-v4-pro,deepseek-v4-1-flash,mistral-large-4,mistral-5-flash,mistral-5-nano" caption="Input and output price per million tokens on each lab's own API, as of 22 December 2026; DeepSeek at peak-hour rates." />
+
+DeepSeek V4.1 Flash costs $0.30 per million input tokens and $1.20 per million output tokens; Claude Opus 5.6 costs $4 and $20, and GPT-6.3 Astra $8 and $40. Kimi K3.1 Pro, at $2 and $10, is priced like the closed mid tier rather than like the other open models here. Our [price-performance comparison](/blog/llm-price-performance-best-value/) relates these prices to the index scores, and the [pricing table](/pricing/) lists every model.
+
+## What the numbers show and what they do not
+
+On the general indexes, the closed flagships lead: Claude Opus 5.6 on Artificial Analysis's index and GPT-6.3 Astra on Epoch's among models with API access (Epoch's file also lists GPT-Ada, 177.4, which has limited access). Among open models, Kimi K3.1 Pro leads both general indexes, and DeepSeek V4.1 Flash has the highest coding-agent score among the open models in the chart above. DeepSeek itself writes that its newest Flash model rivals larger open models but that "a gap remains with leading proprietary models".
+
+The numbers do not show how an open model performs on your own hardware, where quantisation and serving choices can change results; Artificial Analysis measures each model through a representative API. They also miss work the indexes do not test, and they move with every index version, as the Mistral example shows. Our article on [benchmark claims and their criticism](/blog/ai-benchmark-claims-criticism/) explains why single scores need context. For two-model views, see [Claude Opus 5.5 vs Kimi K3.1 Pro](/compare/claude-opus-5-5-vs-kimi-k3-1-pro/) and [GPT-6 Luna vs Mistral Large 4](/compare/gpt-6-luna-vs-mistral-large-4/).
+
+Open models' speed is compared in [our LLM speed comparison](/blog/fastest-llm-tokens-per-second/), and their standing with human raters in [the LMArena leaderboard](/blog/lmarena-leaderboard-2026/).

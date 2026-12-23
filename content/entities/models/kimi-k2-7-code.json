@@ -1,0 +1,24 @@
+{
+  "id": "kimi-k2-7-code",
+  "slug": "kimi-k2-7-code",
+  "name": "Kimi K2.7 Code",
+  "companyId": "moonshot",
+  "status": "deprecated",
+  "contextWindowTokens": 262144,
+  "modalities": [
+    "text",
+    "image",
+    "video"
+  ],
+  "pricing": {
+    "inputPerMTok": 0.95,
+    "outputPerMTok": 4,
+    "currency": "USD",
+    "asOf": "2026-12-22",
+    "sourceUrl": "https://platform.kimi.ai/docs/pricing/chat"
+  },
+  "summary": {
+    "en": "Kimi K2.7 Code is Moonshot AI's coding-focused K2 model, released in June 2026 with open weights (1 trillion total, 32 billion active parameters) and a 262,144 token context window. The API price is $0.95 per million input tokens and $4 per million output tokens, with a faster HighSpeed variant at $1.90 / $8. Since October 31, 2026 K2 models are closed to new users, and Moonshot plans to retire them by the end of December 2026.",
+    "tr": "Kimi K2.7 Code, Moonshot AI'nin kodlamaya odaklanan K2 modeli. Haziran 2026'da açık ağırlıklarla (1 trilyon toplam, 32 milyar etkin parametre) ve 262.144 token bağlam penceresiyle yayımlandı. API fiyatı milyon girdi token için 0,95 $, milyon çıktı token için 4 $; daha hızlı HighSpeed sürümü 1,90 $ / 8 $. 31 Ekim 2026'dan beri K2 modelleri yeni kullanıcılara kapalı ve Moonshot bu modelleri Aralık 2026 sonuna kadar emekliye ayırmayı planlıyor."
+  }
+}

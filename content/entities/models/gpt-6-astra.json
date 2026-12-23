@@ -1,0 +1,27 @@
+{
+  "id": "gpt-6-astra",
+  "slug": "gpt-6-astra",
+  "name": "GPT-6 Astra",
+  "aliases": [
+    "gpt-6-astra"
+  ],
+  "companyId": "openai",
+  "status": "current",
+  "releaseDate": "2026-09-03",
+  "contextWindowTokens": 1050000,
+  "modalities": [
+    "text",
+    "image"
+  ],
+  "pricing": {
+    "inputPerMTok": 10,
+    "outputPerMTok": 50,
+    "currency": "USD",
+    "asOf": "2026-12-22",
+    "sourceUrl": "https://developers.openai.com/api/docs/models/gpt-6-astra"
+  },
+  "summary": {
+    "en": "First model of the GPT-6 generation and of OpenAI's Astra tier, released on 3 September 2026 in the API, ChatGPT and partner clouds. It costs $10 per million input and $50 per million output tokens ($1 cached input), with a 1.05-million-token context and an April 2026 knowledge cutoff. GPT-6.2 Astra replaced it as flagship on 17 November 2026 at a 20% lower price; it is still listed in the API.",
+    "tr": "GPT-6 kuşağının ve OpenAI'ın Astra katmanının ilk modeli; 3 Eylül 2026'da API'de, ChatGPT'de ve iş ortağı bulutlarında yayımlandı. Milyon token başına 10 dolar girdi ve 50 dolar çıktı (önbellekli girdi 1 dolar) fiyatlı, bağlamı 1,05 milyon token, bilgi kesim tarihi Nisan 2026. 17 Kasım 2026'da yüzde 20 daha düşük fiyatlı GPT-6.2 Astra amiral gemisi oldu; model API'de listelenmeye devam ediyor."
+  }
+}

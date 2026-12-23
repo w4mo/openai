@@ -1,0 +1,35 @@
+node_modules
+.next
+out
+.env*
+.DS_Store
+
+# Local agent workspaces and tool state
+.claude/worktrees/
+
+# Keys, credentials and dumps must never be committed
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa*
+id_ed25519*
+.ssh/
+.npmrc
+.netrc
+service-account*.json
+credentials*.json
+*.dump
+*.sql.gz
+id_ecdsa*
+
+# Agent reports (security audit C2): full reports hold spend, halts and Search Console data and
+# live in the agent's state directory (AGENT_REPORTS_DIR), never here. Only the opt-in redacted
+# public summaries (AGENT_COMMIT_PUBLIC_REPORTS=true) may be committed, under reports/public/.
+reports/*
+!reports/public/
+
+# Local tooling and working notes (kept on the owner's machine, not published)
+.claude/
+docs/superpowers/
+docs/research/

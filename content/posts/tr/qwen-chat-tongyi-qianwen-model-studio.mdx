@@ -1,0 +1,131 @@
+---
+title: "Qwen Chat ve Tongyi Qianwen nedir? Alibaba Model Studio rehberi"
+seoTitle: "Qwen Chat ve Tongyi Qianwen nedir? Model Studio rehberi"
+description: "Alibaba Qwen'i nasıl sunuyor: Çin'deki Qwen uygulaması (eski Tongyi), yurt dışında Qwen Chat ve geliştiriciler için Model Studio; bölgeler ve fiyatlar."
+lang: tr
+translationKey: qwen-chat-alibaba-model-studio
+type: explainer
+publishedAt: 2026-12-23
+updatedAt: 2026-12-23
+companies:
+  - alibaba
+models:
+  - qwen4-max
+  - qwen3-7-plus
+  - qwen3-8-flash
+topics:
+  - products
+  - api-pricing
+summary:
+  - "Alibaba Qwen'i üç biçimde sunuyor: Çin'deki tüketiciler için Qwen uygulaması, chat.qwen.ai adresindeki Qwen Chat ve geliştiriciler için Alibaba Cloud Model Studio."
+  - "Qwen uygulaması 17 Kasım 2025'te herkese açık betaya çıktı; Alibaba'nın yıllık raporuna göre tüketiciye dönük Qwen Mart 2026'da 295 milyon aylık aktif kullanıcıyı geçti."
+  - "Model Studio'nun öne çıkardığı modeller Qwen4-Max, Qwen3.7-Plus ve Qwen3.8-Flash; International kapsamında milyon token başına 0,15 $ / 0,47 $'dan başlıyor."
+  - "Model Studio altı bölgede çalışıyor, yeni kullanıcılara ücretsiz kotayı yalnızca Singapur'da veriyor ve DeepSeek, Kimi, GLM ve MiniMax modellerini de satıyor."
+sources:
+  - title: "Alibaba to roll out its rival to ChatGPT across all its products"
+    url: "https://www.cnbc.com/2023/04/11/alibaba-to-roll-out-its-rival-to-chatgpt-across-all-its-products.html"
+    publisher: "CNBC"
+    retrievedAt: 2026-12-23
+  - title: "Alibaba' Qwen App Surpasses 10 Million Downloads within the First Week of Public Beta Launch"
+    url: "https://www.alibabagroup.com/en-US/document-1928528945544691712"
+    publisher: "Alibaba Group"
+    retrievedAt: 2026-12-23
+  - title: "Alibaba's Qwen App Advances Agentic AI Strategy by Turning Core Ecosystem Services into Executable AI Capabilities"
+    url: "https://www.alibabagroup.com/en-US/document-1948497434959151104"
+    publisher: "Alibaba Group"
+    retrievedAt: 2026-12-23
+  - title: "Alibaba Group Holding Limited annual report on Form 20-F for the fiscal year ended March 31, 2026"
+    url: "https://www.sec.gov/Archives/edgar/data/0001577552/000119312526231755/baba-20260331.htm"
+    publisher: "U.S. Securities and Exchange Commission"
+    retrievedAt: 2026-12-23
+  - title: "千问-阿里 AI 助手"
+    url: "https://www.qianwen.com/"
+    publisher: "Alibaba Group"
+    retrievedAt: 2026-12-23
+  - title: "Qwen"
+    url: "https://chat.qwen.ai/"
+    publisher: "Alibaba Cloud"
+    retrievedAt: 2026-12-23
+  - title: "Qwen"
+    url: "https://qwen.ai/"
+    publisher: "Alibaba Cloud"
+    retrievedAt: 2026-12-23
+  - title: "Text, vision, and speech model API calling and training"
+    url: "https://www.alibabacloud.com/help/en/model-studio/what-is-model-studio"
+    publisher: "Alibaba Cloud"
+    retrievedAt: 2026-12-23
+  - title: "Alibaba Cloud Model Studio model prices"
+    url: "https://www.alibabacloud.com/help/en/model-studio/model-pricing"
+    publisher: "Alibaba Cloud"
+    retrievedAt: 2026-12-23
+  - title: "Region and service deployment scope"
+    url: "https://www.alibabacloud.com/help/en/model-studio/regions/"
+    publisher: "Alibaba Cloud"
+    retrievedAt: 2026-12-23
+  - title: "Explore Qwen3, Wan2.6 & Latest Models on Model Studio"
+    url: "https://www.alibabacloud.com/help/en/model-studio/newly-released-models"
+    publisher: "Alibaba Cloud"
+    retrievedAt: 2026-12-23
+  - title: "Coding Plan multi-model fixed monthly coding package"
+    url: "https://www.alibabacloud.com/help/en/model-studio/coding-plan"
+    publisher: "Alibaba Cloud"
+    retrievedAt: 2026-12-23
+  - title: "AI model subscription Token Plan"
+    url: "https://www.alibabacloud.com/help/en/model-studio/token-plan-overview"
+    publisher: "Alibaba Cloud"
+    retrievedAt: 2026-12-23
+draft: false
+---
+
+Alibaba, Qwen modellerini üç yoldan sunuyor: Çin'deki tüketiciler için Qwen uygulaması (千问, Qianwen), Çin dışındaki kullanıcılar için chat.qwen.ai adresindeki Qwen Chat ve geliştiricilerin token başına ya da abonelikle ödeme yaptığı, Bailian adıyla da bilinen Alibaba Cloud Model Studio. Tongyi Qianwen ise model ailesinin Nisan 2023'te duyurulan ilk adı. Bu yazı her ürünün ne olduğunu, kime yönelik olduğunu ve nasıl ücretlendirildiğini, Alibaba'nın 23 Aralık 2026'da okunan kendi sayfalarından, basın bültenlerinden ve yıllık raporundan derliyor.
+
+Modellerin tek tek tarihçesi burada tekrarlanmıyor; o konu [Qwen modelleri tarihçesi](/tr/blog/alibaba-qwen-modelleri-tarihcesi/) yazımızda. Tırnak içindeki ifadeler İngilizce özgün metinlerin Türkçesidir.
+
+## Ürünler bir bakışta
+
+| Ürün | Kimin için | Nerede | Nasıl ücretlendiriliyor |
+| --- | --- | --- | --- |
+| Qwen uygulaması (千问) | Çin'deki tüketiciler | qianwen.com, mobil ve PC uygulamaları | Okunan sayfalarda abonelik fiyatı bulunamadı |
+| Qwen Chat | Çin dışındaki tüketiciler | chat.qwen.ai ve mobil uygulamalar | Okunan sayfada fiyat listesi yok |
+| Model Studio, kullandıkça öde | Geliştiriciler ve şirketler | Altı bulut bölgesi, OpenAI ve Anthropic uyumlu API'ler | Model ve dağıtım kapsamına göre milyon token başına |
+| Coding Plan Pro | Yapay zekâ kodlama araçlarını kullanan geliştiriciler | Uluslararası site | Ayda 50 $, istek sayısıyla sınırlı |
+| Token Plan | Yapay zekâ araçlarını etkileşimli kullanan geliştiriciler | Model Studio | Kredi (Credits) ile faturalanan aylık abonelik |
+| Açık ağırlıklı Qwen modelleri | Modeli kendisi çalıştıran herkes | Hugging Face ve diğer platformlar | Her modelin lisansı altında ücretsiz indirme |
+
+## Tongyi Qianwen'den Qwen uygulamasına
+
+CNBC'nin haberine göre Alibaba Cloud, Tongyi Qianwen'i Nisan 2023'teki Alibaba Cloud Summit'te tanıttı: Çince ve İngilizce yetenekleri vardı, Çin'deki kurumsal müşterilere beta olarak açıldı ve ilk olarak DingTalk ile akıllı ev cihazı markası Tmall Genie'de kullanılması planlandı. Tongyi adı şirket içinde yaşıyor: Alibaba'nın yıllık raporu Jingren Zhou'yu "Tongyi Temel Model Bölümü"nün başı olarak gösteriyor.
+
+Tüketici uygulaması Qwen adını Kasım 2025'te aldı. Alibaba'ya göre Qwen uygulaması 17 Kasım 2025'te herkese açık betaya çıktı, ilk haftasında 10 milyon indirmeyi ve iki ay içinde 100 milyon aylık aktif kullanıcıyı geçti. 31 Mart 2026'da biten mali yıla ait Form 20-F yıllık raporunda Alibaba, Qwen uygulamasını "tüketiciye dönük amiral gemisi yapay zekâ uygulaması" olarak tanımlıyor ve Mart 2026'da "tüketiciye dönük Qwen'in tüm platformlarda 295 milyon aylık aktif kullanıcıyı aştığını" söylüyor. 23 Aralık 2026'da eski tongyi.com adresi, kendini Alibaba'nın resmi yapay zekâ asistanı olarak tanıtan qianwen.com'a yönleniyor.
+
+Alibaba'nın anlatımında uygulamayı ayıran şey grubun diğer hizmetleriyle bağlantıları. Ocak 2026 tarihli bülten, uygulamanın Taobao, Taobao Instant Commerce, Alipay, Fliggy ve Amap'e bağlandığını, kullanıcının açık onayıyla Alipay üzerinden ödeme yapabildiğini ve Çin'de test edildiğini söylüyor. Yıllık rapor listeye Tmall ve Damai'yi ekliyor.
+
+## Çin dışında Qwen Chat
+
+Çin dışındaki kullanıcılar aynı modellere chat.qwen.ai adresinden ve mobil uygulamalardan ulaşıyor. 23 Aralık 2026'da giriş sayfası seçili model olarak [Qwen3.7-Plus](/tr/models/qwen3-7-plus/)'ı gösteriyor; qwen.ai ise hizmeti sohbet, görsel ve video anlama, görsel üretimi, belge işleme, web araması, araç kullanımı ve artifacts olarak tanımlıyor. İki sayfada da abonelik fiyatı bulamadık ve bu yazı için okunan Alibaba kaynakları kullanım sınırı da vermiyor; bu yüzden Qwen Chat'in ücretsiz olup olmadığı ya da ne ölçüde ücretsiz olduğu burada söylenmiyor.
+
+## Geliştiriciler için Model Studio
+
+Model Studio, Alibaba Cloud'un ücretli API hizmeti. Genel bakış sayfası metin, görsel, ses, çok kipli (omni) ve gömme (embedding) modellerini, toplu çıkarımı, ayrılmış kapasiteyi, özel dağıtımları ve ince ayarı kapsıyor; kod örnekleri Qwen'i hem OpenAI uyumlu hem de Anthropic uyumlu uç noktalar üzerinden çağırıyor. Sayfa üç Qwen modelini öne çıkarıyor:
+
+| Model | Model Studio'nun tanımı | International fiyatı, milyon token başına (girdi / çıktı) |
+| --- | --- | --- |
+| [Qwen4-Max](/tr/models/qwen4-max/) | "En iyi kalite için amiral gemisi model" | 1,50 $ / 4,50 $ |
+| [Qwen3.7-Plus](/tr/models/qwen3-7-plus/) | "Dengeli bir seçim" | 256K tokena kadar istemlerde 0,40 $ / 1,60 $ |
+| [Qwen3.8-Flash](/tr/models/qwen3-8-flash/) | "En yüksek hız ve iyi fiyat" | 0,15 $ / 0,47 $ |
+
+Üçünün de bağlam penceresi 1M token. Fiyatlar International dağıtım kapsamının (Singapur) 23 Aralık 2026'da okunan liste fiyatları; fiyat sayfası promosyon indirimlerinin yalnızca konsolda göründüğünü belirtiyor ve o tarihte Plus modelinde sınırlı süreli %20 indirim gösteriyordu. Destekleyen modellerde toplu (batch) çağrılar gerçek zamanlı fiyatın yarısına.
+
+Model Studio iki ayarı birbirinden ayırıyor. Bölge, isteklerin nereye geldiğini ve verinin nerede saklandığını belirliyor; "hizmet dağıtım kapsamı" ise modelin fiilen nerede çalıştığını. Bölgeler sayfası altı bölge listeliyor: Pekin, Singapur, ABD (Virginia), Almanya (Frankfurt), Japonya (Tokyo) ve Hong Kong. Virginia, Global ve United States kapsamlarını; Frankfurt ise Global ve European Union kapsamlarını destekliyor. Fiyatlar kapsama göre değişiyor: örneğin Qwen4-Max, Global kapsamında International kapsamından yaklaşık %6 daha ucuz.
+
+Yeni hesaplar uygun her model için 90 gün geçerli bir milyon tokenlık ücretsiz kota alıyor, ama yalnızca Singapur bölgesinde; fiyat sayfası diğer bölgelerde ücretsiz kota olmadığını söylüyor.
+
+Model Studio diğer Çinli laboratuvarların modellerini de satıyor. 23 Aralık 2026'da fiyat listesinde DeepSeek'in V4 modelleri, Moonshot'ın Kimi modelleri ile GLM ve MiniMax modelleri birkaç bölgede yer alıyor. Bu yolların doğrudan [DeepSeek](/tr/deepseek/) ya da [Moonshot AI](/tr/moonshot/) üzerinden satın almakla karşılaştırması [Çin yapay zekâ API karşılaştırması](/tr/blog/cin-yapay-zeka-api-karsilastirmasi/) yazımızda.
+
+## Kodlama araçları için abonelikler
+
+Claude Code ya da Qwen Code gibi araçları kullanan geliştiriciler için Model Studio, token başına ödemeye alternatif olarak sabit aylık planlar satıyor. Artık "eski" (legacy) olarak listelenen Coding Plan'in Pro katmanı uluslararası sitede ayda 50 $ (sayfa bunu kontenjanı sınırlı, süreli bir teklif olarak tanımlıyor); sınırları beş saatte 6.000, haftada 45.000 ve ayda 90.000 istek. Kapsadığı modeller arasında Qwen3.7-Plus, Qwen3.6-Plus, Kimi K2.5, GLM-5 ve MiniMax-M2.5 var. Lite katmanı 20 Mart 2026'da yeni satışa kapandı. Daha yeni Token Plan ise kredi (Credits) ile faturalanıyor; 3 Aralık 2026'da güncellenen tanıtım sayfası fiyat vermediği için burada fiyat yazılmıyor.
+
+## Açık modellerin yeri
+
+Qwen ekibi açık ağırlıklı modeller de yayımlıyor; örneğin Model Studio'nun sürüm listesi Qwen4-35B-A3B'yi 4 Aralık 2026 tarihiyle veriyor ve onu en yeni amiral gemisi serisinin açık kaynak sürümü olarak tanımlıyor. Açık ağırlıklı modeller Model Studio olmadan indirilip çalıştırılabiliyor. Lisanslar ve boyutlar [Qwen modelleri tarihçesi](/tr/blog/alibaba-qwen-modelleri-tarihcesi/) ile [2026'nın açık kaynak yapay zekâ modelleri](/tr/blog/acik-kaynak-yapay-zeka-modelleri-2026/) yazılarımızda. İzlenen tüm Qwen modellerinin güncel Model Studio fiyatları [fiyat tablomuzda](/tr/pricing/), izlediğimiz her Qwen modeli ise [Alibaba Cloud sayfasında](/tr/alibaba/).

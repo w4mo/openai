@@ -1,0 +1,29 @@
+{
+  "id": "gpt-4",
+  "slug": "gpt-4",
+  "name": "GPT-4",
+  "companyId": "openai",
+  "status": "retired",
+  "replacedBy": {
+    "modelId": "gpt-5-6-sol",
+    "sourceUrl": "https://developers.openai.com/api/docs/deprecations#past-deprecations"
+  },
+  "releaseDate": "2023-03-14",
+  "retirementDate": "2026-10-23",
+  "contextWindowTokens": 8192,
+  "modalities": [
+    "text"
+  ],
+  "priceHistory": [
+    {
+      "date": "2023-03-14",
+      "inputPerMTok": 30,
+      "outputPerMTok": 60,
+      "sourceUrl": "https://openai.com/index/gpt-4-research/"
+    }
+  ],
+  "summary": {
+    "en": "OpenAI's large model announced on 14 March 2023, which OpenAI said scored in the top 10% on a simulated bar exam. The API version had an 8,192-token context and cost $30 per million input and $60 per million output tokens, a price that never changed. After GPT-4 Turbo and GPT-4o took over, it was shut down on 23 October 2026 with GPT-5.6 Sol as the named replacement.",
+    "tr": "OpenAI'ın 14 Mart 2023'te duyurduğu büyük model; OpenAI'a göre simüle baro sınavında en iyi yüzde 10'a girdi. API sürümünün bağlamı 8.192 token, fiyatı milyon token başına 30 dolar girdi ve 60 dolar çıktıydı ve bu fiyat hiç değişmedi. Yerini GPT-4 Turbo ve GPT-4o aldıktan sonra 23 Ekim 2026'da kapatıldı; resmi önerilen geçiş modeli GPT-5.6 Sol."
+  }
+}

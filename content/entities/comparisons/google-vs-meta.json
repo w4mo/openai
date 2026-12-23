@@ -1,0 +1,16 @@
+{
+  "id": "google-vs-meta",
+  "kind": "companies",
+  "items": [
+    "google",
+    "meta"
+  ],
+  "title": {
+    "en": "Google vs Meta: Gemini and Muse API models compared",
+    "tr": "Google ile Meta: Gemini ve Muse API modelleri"
+  },
+  "intro": {
+    "en": "Two large consumer-internet companies, two model catalogues: Google DeepMind's Gemini on the Gemini API, and Meta Superintelligence Labs' Muse, three models of which are sold through the Meta Model API while others are published as open weights. The Muse price ladder maps onto Gemini's at several points. Muse Wonder at $4 / $20 per million input / output tokens costs exactly what Gemini 4 Carbon costs. The nearest Gemini models to Muse Spark 1.3 ($1.25 / $4.25) are Gemini 4 Hydrogen and Gemini Helium, both $1.50 / $7.50. At the bottom, Muse Ember 1.1 ($0.07 / $0.35) is cheaper than every current Gemini model tracked here, including Gemini 2.5 Flash-Lite at $0.10 / $0.40 (all December 22, 2026). Specifications are unusually close: every current model on both sides lists text, image, audio and video input and a 1,048,576-token window. The differences lie in access. A free tier is available on some Gemini models, such as Gemini Helium, while Meta's open-weight releases, from Llama 2 to Muse Spark Open in October 2026, can be run outside its API. Google's line-up is also larger, ten current models against four. Llama models have no recorded price, and model quality is not compared.",
+    "tr": "İki büyük tüketici internet şirketi, iki katalog: Google DeepMind'ın Gemini API'de sattığı Gemini modelleri ve Meta Superintelligence Labs'in, üçü Meta Model API'de satılan, diğerleri açık ağırlıklı yayımlanan Muse modelleri. Muse fiyatları birkaç noktada Gemini'ninkilerle örtüşüyor. Milyon girdi / çıktı tokenı başına 4 $ / 20 $'lık Muse Wonder, tam olarak Gemini 4 Carbon'un fiyatında. Muse Spark 1.3'e (1,25 $ / 4,25 $) en yakın Gemini modelleri, ikisi de 1,50 $ / 7,50 $ olan Gemini 4 Hydrogen ve Gemini Helium. En altta Muse Ember 1.1 (0,07 $ / 0,35 $), 0,10 $ / 0,40 $'lık Gemini 2.5 Flash-Lite dahil burada takip edilen tüm güncel Gemini modellerinden ucuz (tümü 22 Aralık 2026). Özellikler alışılmadık ölçüde yakın: iki taraftaki tüm güncel modeller metin, görsel, ses ve video girdisi ile 1.048.576 tokenlık pencere listeliyor. Farklar erişimde. Gemini Helium gibi bazı Gemini modelleri ücretsiz katmanda da kullanılabiliyor; Meta'nın Llama 2'den Ekim 2026'daki Muse Spark Open'a kadar açık ağırlıklı modelleri ise API dışında da çalıştırılabiliyor. Google'ın yelpazesi daha büyük: dörde karşı 10 güncel model. Llama'nın kayıtlı fiyatı yok; kalite karşılaştırılmıyor."
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "google",
+  "slug": "google",
+  "name": "Google DeepMind",
+  "tagline": {
+    "en": "Google's AI research lab and the maker of the Gemini model family.",
+    "tr": "Google'ın yapay zekâ araştırma laboratuvarı ve Gemini model ailesinin geliştiricisi."
+  },
+  "description": {
+    "en": "Google DeepMind develops the Gemini models, which developers reach through the Gemini API in Google AI Studio. The current line-up spans several tiers and specialised models for audio, image and live use. Model Ledger is independent and not affiliated with Google.",
+    "tr": "Google DeepMind, geliştiricilerin Google AI Studio'daki Gemini API üzerinden eriştiği Gemini modellerini geliştiriyor. Güncel model yelpazesi birkaç katmanı ve ses, görsel ile canlı kullanım için özelleşmiş modelleri kapsıyor. Model Ledger bağımsızdır ve Google ile bağlantılı değildir."
+  },
+  "website": "https://deepmind.google",
+  "officialDomains": ["deepmind.google", "google.com", "google.dev", "blog.google", "googleblog.com"]
+}

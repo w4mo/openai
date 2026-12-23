@@ -1,0 +1,24 @@
+{
+  "id": "claude-fable-5-1",
+  "slug": "claude-fable-5-1",
+  "name": "Claude Fable 5.1",
+  "companyId": "anthropic",
+  "status": "current",
+  "releaseDate": "2026-09-01",
+  "contextWindowTokens": 1000000,
+  "modalities": [
+    "text",
+    "image"
+  ],
+  "pricing": {
+    "inputPerMTok": 10,
+    "outputPerMTok": 50,
+    "currency": "USD",
+    "asOf": "2026-12-22",
+    "sourceUrl": "https://platform.claude.com/docs/en/about-claude/pricing"
+  },
+  "summary": {
+    "en": "Claude Fable 5.1 was released on September 1, 2026 together with Claude Mythos 5.1, with a 1M token context window, 128K output tokens and a price of $10 per million input tokens and $50 per million output tokens. Cache reads dropped to $0.25 per million tokens from the $1 charged on Fable 5. It is still available on the API, but Anthropic now points Fable users to Claude Fable 5.2, which costs $8 / $40.",
+    "tr": "Claude Fable 5.1, 1 Eylül 2026'da Claude Mythos 5.1 ile birlikte yayımlandı. 1M token bağlam penceresi, 128K token çıktı sınırı ve milyon girdi token için 10 $, milyon çıktı token için 50 $ fiyatla geldi. Önbellek okuma ücreti, Fable 5'teki 1 $ seviyesinden milyon token başına 0,25 $'a indi. API'de hâlâ kullanılabiliyor, ancak Anthropic Fable kullanıcılarını 8 $ / 40 $ fiyatlı Claude Fable 5.2'ye yönlendiriyor."
+  }
+}

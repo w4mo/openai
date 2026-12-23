@@ -1,0 +1,80 @@
+---
+lang: en
+company: anthropic
+updatedAt: 2026-12-23
+description: "Anthropic in brief: what the company says it is, the Claude plans, the current Claude API models and prices, how billing works and recent changes."
+summary:
+  - "Anthropic describes itself as a public benefit corporation; it makes the Claude models and the Claude app."
+  - "Its pricing page lists Claude Opus 5.6 at $4 / $20 and Claude Sonnet 5.6 at $2 / $10 per million input / output tokens."
+  - "All API prices and payments are in US dollars, and the API has no free tier."
+  - "Anthropic's shares have traded on Nasdaq under the ticker ANT since November 19, 2026."
+sources:
+  - title: "Company"
+    url: "https://www.anthropic.com/company"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-22
+  - title: "Models overview"
+    url: "https://platform.claude.com/docs/en/models/overview"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-22
+  - title: "Pricing"
+    url: "https://platform.claude.com/docs/en/about-claude/pricing"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-22
+  - title: "Claude Platform release notes"
+    url: "https://platform.claude.com/docs/en/release-notes/overview"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-22
+  - title: "Model deprecations"
+    url: "https://platform.claude.com/docs/en/about-claude/model-deprecations"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-22
+  - title: "Anthropic announces closing of initial public offering"
+    url: "https://www.anthropic.com/news/ipo-close"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-22
+  - title: "Supported regions policy"
+    url: "https://www.anthropic.com/supported-countries"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-22
+draft: false
+---
+
+Anthropic is the company behind the Claude models. Its company page states the mission as "the responsible development and maintenance of advanced AI for the long-term benefit of humanity" and calls Anthropic "a public benefit corporation". Founded in January 2021, it has been listed on Nasdaq under the ticker ANT since November 19, 2026; our [Anthropic history](/blog/anthropic-history-timeline/) gives the dated steps in between. The money it raised is covered in [Anthropic's funding rounds and IPO](/blog/anthropic-funding-valuation-ipo/), and its deals with Amazon and Google in [Anthropic, Amazon and Google](/blog/anthropic-amazon-google-partnerships/). This overview covers its current API models, how it bills and what changed recently, from Anthropic's own pages retrieved on December 22, 2026.
+
+## What Anthropic offers
+
+Anthropic offers Claude in two forms: the Claude app at claude.ai, with consumer and team plans, and the Claude API for developers, managed in the Claude Console at platform.claude.com. The API is also sold through cloud platforms, which set and invoice their own prices. According to Anthropic's release notes, the Max, Ultra and Team plans have included monthly API credits since October 7, 2026. The plans and their prices are compared in [Claude Pro vs Max](/blog/claude-pro-vs-max-plans-compared/), the cloud routes in [Claude on Bedrock, Vertex AI and Foundry vs the Anthropic API](/blog/claude-bedrock-vertex-foundry-vs-anthropic-api/), and the coding tool in [what is Claude Code](/blog/what-is-claude-code/).
+
+## Current API models
+
+The models overview lists four current models. Anthropic's advice on its pricing page is to "start with Claude Opus 5.6 for most workloads."
+
+| Model | How Anthropic describes it | Input / output per 1M tokens |
+| --- | --- | --- |
+| Claude Fable 5.2 | "For demanding reasoning and long-horizon agentic work" | $8 / $40 |
+| Claude Opus 5.6 | "For long-running agentic coding and knowledge work" | $4 / $20 |
+| Claude Sonnet 5.6 | "The best combination of speed and intelligence" | $2 / $10 |
+| Claude Haiku 5.5 | "For high-volume, latency-sensitive tasks such as classification, extraction, and routing" | $0.10 / $0.50 |
+
+The Haiku 5.5 rates apply to prompts up to 100,000 tokens. Anthropic also sells Claude Mythos 5.2, the same model as Fable 5.2, to verified organizations only, and keeps older models such as [Claude Opus 5.5](/models/claude-opus-5-5/) and [Claude Sonnet 4.6](/models/claude-sonnet-4-6/) available. What each tier is for, in Anthropic's words, is in our [guide to Opus, Sonnet, Haiku, Fable and Mythos](/blog/claude-opus-sonnet-haiku-fable-mythos-explained/), and our [comparison of the OpenAI and Anthropic API line-ups](/blog/openai-vs-anthropic-api-lineups-compared/) sets the current models against OpenAI's tiers.
+
+We track 29 Claude models, from Claude 2 in July 2023 to the December 2026 releases, including the retired ones and their launch prices: 16 are current, 1 is deprecated and 12 are retired. Our [list of every Claude version](/blog/claude-versions-model-history/) puts them in one table, and the [Claude deprecation guide](/blog/claude-model-deprecations-retirement-dates/) lists every retirement date and replacement. How each tier's price moved is in our [Claude API pricing history](/blog/claude-api-pricing-history/). To choose among the current models, see [which Claude model to use](/blog/which-claude-model-to-use/), and for the generations side by side, [Claude 3 vs Claude 4 vs Claude 5](/blog/claude-3-vs-claude-4-vs-claude-5/).
+
+## How API pricing works
+
+Anthropic charges per million tokens, and its pricing page states that "all prices are in USD" and "all payments are in USD." The Batch API gives "a 50 percent discount on both input and output tokens." Writing to the prompt cache costs 1.25 or 2 times the base input price, depending on how long the cache lasts, while cache reads cost a fraction of it. Claude 4.6 and later models, except Haiku 5.5, charge the same per-token rate across the full one-million-token context window. The API has no free tier; the minimum credit purchase is $5. Our [pricing table](/pricing/) lists Anthropic's tracked rates next to other labs'.
+
+## Recent changes
+
+Anthropic's release notes record these model changes, newest first:
+
+- **December 21, 2026:** Claude Opus 5.6 and Claude Sonnet 5.6 launched.
+- **November 30, 2026:** Claude Sonnet 4.5 was retired on the Claude API.
+- **November 23, 2026:** Claude Opus 4.5 was deprecated; it retires on the Claude API on January 22, 2027.
+- **November 9, 2026:** Claude Fable 5.2 and Claude Mythos 5.2 launched.
+- **October 7, 2026:** Claude Haiku 5.5 launched.
+
+## Access and this site
+
+Anthropic's supported regions list includes "Türkiye (Turkey)". Model Ledger is independent and not affiliated with Anthropic; accounts and billing are handled on anthropic.com, claude.ai and platform.claude.com. The [comparison page](/compare/anthropic-vs-openai/) shows Anthropic and OpenAI side by side.

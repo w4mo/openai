@@ -1,0 +1,133 @@
+---
+title: "Claude Opus, Sonnet, Haiku, Fable ve Mythos farkı"
+description: "Anthropic'e göre her Claude katmanı ne için: Haiku'dan Fable'a ve erişimi kısıtlı Mythos'a kadar, Aralık 2026 itibarıyla milyon token başına fiyatlarıyla."
+lang: tr
+translationKey: claude-opus-sonnet-haiku-fable-mythos-explained
+type: explainer
+publishedAt: 2026-12-22
+updatedAt: 2026-12-23
+companies:
+  - anthropic
+models:
+  - claude-fable-5-2
+  - claude-mythos-5-2
+  - claude-opus-5-6
+  - claude-sonnet-5-6
+  - claude-haiku-5-5
+  - claude-opus-5-5
+  - claude-fable-5
+  - claude-3-opus
+topics:
+  - model-guides
+  - api-pricing
+summary:
+  - "Anthropic beş Claude hattı satıyor: Haiku, Sonnet, Opus ve Fable herkese, Mythos ise yalnızca doğrulanmış kuruluşlara açık."
+  - "Milyon girdi / çıktı tokenı başına güncel API fiyatları: Fable 5.2 8 $ / 40 $, Opus 5.6 4 $ / 20 $, Sonnet 5.6 2 $ / 10 $, Haiku 5.5 0,10 $ / 0,50 $'dan başlıyor."
+  - "Anthropic çoğu iş için Claude Opus 5.6 ile başlamayı, Opus yetmediğinde Fable 5.2'ye geçmeyi öneriyor."
+  - "Mythos 5.2'nin özellikleri ve fiyatı Fable 5.2 ile aynı; fark, onu kimin kullanabildiği."
+sources:
+  - title: "Models overview"
+    url: "https://platform.claude.com/docs/en/models/overview"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-22
+  - title: "Choosing the right model"
+    url: "https://platform.claude.com/docs/en/about-claude/models/choosing-a-model"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-22
+  - title: "Pricing"
+    url: "https://platform.claude.com/docs/en/about-claude/pricing"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-22
+  - title: "Claude Mythos 5.2 model page"
+    url: "https://platform.claude.com/docs/en/models/mythos-5-2/overview"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-22
+  - title: "Claude Haiku 5.5 model page"
+    url: "https://platform.claude.com/docs/en/models/haiku-5-5/overview"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-22
+  - title: "Claude Fable 5 model page"
+    url: "https://platform.claude.com/docs/en/models/fable-5/overview"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-22
+  - title: "Claude Fable 5.1 model page"
+    url: "https://platform.claude.com/docs/en/models/fable-5-1/overview"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-22
+  - title: "Project Glasswing"
+    url: "https://www.anthropic.com/glasswing"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-22
+  - title: "Introducing the next generation of Claude (Claude 3)"
+    url: "https://www.anthropic.com/news/claude-3-family"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-22
+draft: false
+---
+
+Claude Opus, Sonnet ve Haiku aynı model ailesinin üç fiyat katmanıdır: Anthropic, Opus'u uzun süren ajan tabanlı kodlama ve bilgi işi için, Sonnet'i hız ile yetenek arasındaki denge olarak, Haiku'yu ise yüksek hacimli ve gecikmeye duyarlı işler için konumluyor. Haziran 2026'dan beri bunların üstünde iki hat daha var: zorlu akıl yürütme ve uzun soluklu ajan işleri için Fable ve Fable'ın aynısı olan ama yalnızca doğrulanmış kuruluşlara açık Mythos. 22 Aralık 2026'da her serinin en yeni modelinin fiyatı milyon girdi tokenı başına 0,10 $ ile 8 $ arasında; hâlâ satışta olan eski Claude Fable 5 ve 5.1 ise 10 $.
+
+Aşağıda bir katmanın ne için olduğuna dair her şey Anthropic'in kendi tanımıdır; model genel bakış sayfasından, "doğru modeli seçme" rehberinden ve model sayfalarından 22 Aralık 2026'da alındı. Bu yazı modelleri kaliteye göre sıralamıyor. Fiyatlar Claude API'de milyon girdi / çıktı tokenı başına ABD dolarıdır; [fiyat tablomuz](/tr/pricing/) bunları diğer laboratuvarların fiyatlarıyla yan yana gösteriyor.
+
+## Beş hat bir bakışta
+
+| Hat | Güncel model | Anthropic'in tanımı | Milyon token başına fiyat (girdi / çıktı) | Yayın tarihi | Varsayılan efor |
+| --- | --- | --- | --- | --- | --- |
+| Fable | Claude Fable 5.2 | "Zorlu akıl yürütme ve uzun soluklu ajan işleri için" | 8 $ / 40 $ | 9 Kasım 2026 | high |
+| Mythos | Claude Mythos 5.2 | "Doğrulanmış kuruluşlar için Claude Fable 5.2" | 8 $ / 40 $ | 9 Kasım 2026 | high |
+| Opus | Claude Opus 5.6 | "Uzun süren ajan tabanlı kodlama ve bilgi işi için" | 4 $ / 20 $ | 21 Aralık 2026 | medium |
+| Sonnet | Claude Sonnet 5.6 | "Hız ve zekânın en iyi birleşimi" | 2 $ / 10 $ | 21 Aralık 2026 | medium |
+| Haiku | Claude Haiku 5.5 | "Sınıflandırma, bilgi çıkarma ve yönlendirme gibi yüksek hacimli, gecikmeye duyarlı işler için" | 0,10 $ / 0,50 $'dan başlayan | 7 Ekim 2026 | medium |
+
+Beşinin de bağlam penceresi bir milyon token, en yüksek çıktısı 128.000 token; hepsi metin ve görsel alıp metin üretiyor. Anthropic'in genel bakış sayfası göreli gecikmeyi Fable, Mythos ve Opus için orta, Sonnet için hızlı, Haiku için en hızlı olarak listeliyor.
+
+## Haiku: yüksek hacim katmanı
+
+Anthropic'in Haiku 5.5 sayfası modelin "sınıflandırma, yönlendirme, bilgi çıkarma ve alt ajan görevleri" için yapıldığını söylüyor. Seçim rehberinde Anthropic, Haiku'yu "en düşük gecikme ve fiyat" gerektiğinde öneriyor; örnek olarak gerçek zamanlı uygulamaları ve maliyete duyarlı kurulumları veriyor ve Haiku ile başlayıp yalnızca gerekirse üst modele geçen "önce verimlilik" yaklaşımını öneriyor.
+
+Claude Haiku 5.5, istem uzunluğuna göre fiyatlanan tek güncel model: 100.000 tokena kadar istemler için 0,10 $ / 0,50 $, 100.000 tokenın üstündeki istemler için 0,50 $ / 2,50 $. Genel bakış sayfasının fiyatı "başlayan" diye etiketlemesinin nedeni bu.
+
+## Sonnet: orta katman
+
+Anthropic, Sonnet 5.6'yı "hız ve zekânın en iyi birleşimi" olarak tanımlıyor. Seçim tablosu Sonnet'i "kapsamı net kodlama, ajan ve kurumsal iş yükleri için hız ve yetenek" gerektiğinde öneriyor; örnek olarak hata düzeltme, hedefli kod üretimi, veri analizi ve içerik üretimini sayıyor. 2 $ / 10 $ fiyatıyla Claude Sonnet 5.6, Opus 5.6'nın yarı fiyatına.
+
+## Opus: varsayılan başlangıç noktası
+
+Anthropic'in genel bakış sayfası, hangi modeli kullanacağından emin olmayanlara çoğu iş yükü için Claude Opus 5.6 ile başlamalarını söylüyor. Seçim tablosu Opus'u "karmaşık ajan tabanlı kodlama ve kurumsal işler" için listeliyor; örnekler saatlerce süren otonom kodlama ajanları, büyük ölçekli yeniden yapılandırma ve bilgisayar kullanımı. Fiyat sayfası da maliyet kontrolü için aynı tavsiyeyi veriyor: Opus 5.6 ile başlayın, sonra daha düşük bir efor düzeyi ya da daha ucuz bir model deneyin.
+
+Opus zamanla ucuzladı da. Claude 3 Opus Mart 2024'te 15 $ / 75 $ fiyatla çıktı; Claude Opus 5.5 ve Opus 5.6 ise 4 $ / 20 $. Hâlâ etkin olan Opus 5 ve Opus 4.8 gibi eski Opus modelleri 5 $ / 25 $'da kalıyor.
+
+## Fable: herkese açık en üst katman
+
+Fable ilk kez 9 Haziran 2026'da çıktı. Anthropic'in seçim rehberi Claude Fable 5.2'yi "Anthropic'in tüm müşterilere açık en yetenekli modeli" olarak tanımlıyor ve Opus 5.6'da "`xhigh` ya da `max` eforla yapılan değerlendirmeler hâlâ yetersiz kalırsa" bu modele geçilmesini öneriyor. Verdiği örnekler saatlerce süren ajan oturumları, çok adımlı derin araştırma ve bitmiş bir belge, tablo ya da sunuma kadar götürülen analizler.
+
+Tablodaki beş model içinde varsayılan eforu high olanlar yalnızca Fable 5.2 ve Mythos 5.2 (daha eski Fable 5 ve Fable 5.1'in varsayılanı da high); 5.2 modellerinin önbellekten okumaları da girdi fiyatının 0,025 katından faturalanıyor. Fable modellerinin, Opus 5.6 gibi, veri saklama koşulları var: Anthropic'in sürüm notları Fable 5'in 30 günlük veri saklama gerektirdiğini ve sıfır veri saklama düzeninde kullanılamadığını belirtiyor; genel bakış sayfası da bu düzene sahip kuruluşlara Fable 5.2 ya da Opus 5.6'yı seçmeden önce saklama kurallarını kontrol etmelerini söylüyor. İlk sürüm Claude Fable 5 hâlâ 10 $ / 50 $.
+
+## Mythos: kısıtlı hat
+
+Mythos, çoğu kişinin kullanamadığı hat. Anthropic'in Mythos 5.2 sayfası onu "doğrulanmış kuruluşlar için Claude Fable 5.2" olarak tanımlıyor ve "aynı özellikler ve fiyatlandırmaya" sahip olduğunu söylüyor. Erişim, Anthropic'in Cyber Verification Program gibi doğrulama programları üzerinden sağlanıyor; Fable 5 sayfası da Mythos'un "savunma amaçlı siber güvenlik iş akışları için ayrıca sunulduğunu" yazıyor.
+
+Hat, 7 Nisan 2026'da Claude Mythos Preview ile başladı. Anthropic'in Project Glasswing sayfası bu modeli "genel amaçlı, yayımlanmamış bir öncü model" olarak tanımlıyor; model, savunma amaçlı güvenlik çalışmaları için davetle sunuldu. Aynı sayfa Anthropic'in genel kullanıma açma planı olmadığını ve kredilerle finanse edilen önizleme sonrasında katılımcıların milyon token başına 25 $ / 125 $ ödeyeceğini belirtiyor. Mythos Preview 9 Haziran 2026'dan beri kullanımdan kalkma sürecinde.
+
+## Tek bir isteğin her katmandaki maliyeti
+
+Tablo, 10.000 girdi ve 2.000 çıktı tokenlık tek bir isteği önbellek ya da toplu işlem indirimi olmadan standart fiyatlarla hesaplıyor. Opus 5.6 için hesap şöyle: girdi için 10.000 / 1.000.000 × 4 $ = 0,04 $, çıktı için 2.000 / 1.000.000 × 20 $ = 0,04 $, toplam 0,08 $.
+
+| Model | 10.000 girdi + 2.000 çıktı tokenının maliyeti | Haiku 5.5'e göre |
+| --- | --- | --- |
+| Claude Fable 5.2 | 0,16 $ | 80 kat |
+| Claude Opus 5.6 | 0,08 $ | 40 kat |
+| Claude Sonnet 5.6 | 0,04 $ | 20 kat |
+| Claude Haiku 5.5 | 0,002 $ | taban |
+
+Mythos 5.2'nin maliyeti Fable 5.2 ile aynı. Batch API bu rakamların hepsini yarıya indiriyor.
+
+## Katman adları nasıl başladı
+
+Anthropic ilk üç adı 4 Mart 2024'te Claude 3 ile tanıttı. Tanıtım yazısı Claude 3 Opus'u görev otomasyonu ve araştırma gibi işler için en yüksek yetenekli model, Claude 3 Sonnet'i kurumsal iş yükleri için yetenek ile hız arasındaki orta yol, Claude 3 Haiku'yu ise canlı müşteri desteği gibi neredeyse anlık yanıtlar için hızlı ve hafif bir model olarak sunuyordu. Fable ve Mythos 2026'da eklendi. Her katmanın hangi sırayla güncellendiğini [tüm Claude sürümleri listemizde](/tr/blog/claude-modelleri-tum-surumler/) görebilirsiniz; şirketin nasıl faturaladığını ise [Anthropic sayfamız](/tr/anthropic/) özetliyor.
+
+## Bu yazının sınırları
+
+Anthropic'in tanımları test sonuçları değil, pazarlama konumlandırmalarıdır ve bu yazı kıyaslama verisi eklemiyor. Katman fiyatları her kuşakta değişiyor; bütçe yapmadan önce buradaki [Claude Opus 5.6](/tr/models/claude-opus-5-6/) ve diğer model sayfalarına ya da Anthropic'in fiyat sayfasına bakın.
+
+Bu katmanlardan hangisinin hangi işe uyduğu [hangi Claude modeli](/tr/blog/hangi-claude-modeli/) yazısında, OpenAI'ın katman adları ise [OpenAI'ın güncel API modelleri](/tr/blog/openai-guncel-api-modelleri-aciklandi/) yazısında ele alınıyor.

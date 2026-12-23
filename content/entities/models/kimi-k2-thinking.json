@@ -1,0 +1,25 @@
+{
+  "id": "kimi-k2-thinking",
+  "slug": "kimi-k2-thinking",
+  "name": "Kimi K2 Thinking",
+  "companyId": "moonshot",
+  "status": "retired",
+  "releaseDate": "2025-11-06",
+  "retirementDate": "2026-05-25",
+  "contextWindowTokens": 262144,
+  "modalities": [
+    "text"
+  ],
+  "priceHistory": [
+    {
+      "date": "2025-11-28",
+      "inputPerMTok": 0.6,
+      "outputPerMTok": 2.5,
+      "sourceUrl": "https://platform.moonshot.ai/docs/pricing/chat"
+    }
+  ],
+  "summary": {
+    "en": "Kimi K2 Thinking was Moonshot AI's reasoning version of Kimi K2, released on November 6, 2025 with open weights, native INT4 quantization and a 262,144 token context window. Moonshot said it could run 200 to 300 sequential tool calls and reported 44.9% on Humanity's Last Exam with tools. The API price was $0.60 per million input tokens and $2.50 per million output tokens. It was discontinued on May 25, 2026 with the rest of the original K2 API series.",
+    "tr": "Kimi K2 Thinking, Moonshot AI'nin Kimi K2'nin akıl yürütme sürümüydü; 6 Kasım 2025'te açık ağırlıklarla, yerleşik INT4 nicemlemeyle ve 262.144 token bağlam penceresiyle yayımlandı. Moonshot modelin art arda 200 ila 300 araç çağrısı yapabildiğini söyledi ve araçlarla Humanity's Last Exam'de yüzde 44,9 sonuç bildirdi. API fiyatı milyon girdi token için 0,60 $, milyon çıktı token için 2,50 $ idi. İlk K2 API serisinin geri kalanıyla birlikte 25 Mayıs 2026'da kullanımdan kaldırıldı."
+  }
+}

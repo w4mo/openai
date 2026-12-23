@@ -1,0 +1,127 @@
+---
+title: "Prompt caching nedir? İstem önbelleği şirketlerde nasıl işler"
+seoTitle: "Prompt caching nedir? İstem önbelleği nasıl işler"
+description: "Prompt caching, tekrar eden istem başlangıcı için yapılan işi yeniden kullanır. Hangi şirket otomatik önbellekliyor, süreler ve en küçük boyut karşılaştırması."
+lang: tr
+translationKey: what-is-prompt-caching
+type: explainer
+publishedAt: 2026-12-23
+updatedAt: 2026-12-23
+companies:
+  - openai
+  - anthropic
+  - google
+  - deepseek
+  - xai
+  - mistral
+  - alibaba
+models:
+  - gpt-6-3-astra
+  - claude-opus-5-6
+  - claude-opus-4-7
+  - claude-opus-4-6
+  - gemini-4-carbon
+topics:
+  - concepts
+  - api-pricing
+summary:
+  - "Prompt caching, bir istemin değişmeyen başlangıcı için modelin ara durumunu saklar; aynı başlangıçla gelen sonraki istek daha düşük önbellekli girdi oranıyla faturalanır."
+  - "OpenAI, Google, DeepSeek ve xAI otomatik önbellekliyor; Anthropic'in Messages API'si cache_control alanı istiyor, Alibaba Cloud hem otomatik hem isteğe bağlı mod sunuyor."
+  - "Süreler, Anthropic'teki 5 dakikalık varsayılandan modele göre OpenAI'daki 12 ve 24 saatlik seçeneklere uzanıyor; DeepSeek kullanılmayan önbelleğin birkaç saat ila birkaç günde silindiğini söylüyor."
+  - "Önbelleğe alınabilecek en küçük başlangıç Mistral AI'da 64 token, güncel Gemini modellerinde 4.096 token."
+sources:
+  - title: "Prompt caching"
+    url: "https://developers.openai.com/api/docs/guides/prompt-caching"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+  - title: "OpenAI API pricing"
+    url: "https://developers.openai.com/api/docs/pricing"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+  - title: "Prompt caching"
+    url: "https://platform.claude.com/docs/en/build-with-claude/prompt-caching"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-23
+  - title: "Context caching"
+    url: "https://aistudio.google.com/docs/caching"
+    publisher: "Google"
+    retrievedAt: 2026-12-23
+  - title: "Context Caching"
+    url: "https://api-docs.deepseek.com/guides/kv_cache"
+    publisher: "DeepSeek"
+    retrievedAt: 2026-12-23
+  - title: "Prompt caching"
+    url: "https://docs.grok.com/developers/advanced-api-usage/prompt-caching"
+    publisher: "SpaceX Super Intelligence"
+    retrievedAt: 2026-12-23
+  - title: "Prompt caching: Best practices and FAQ"
+    url: "https://docs.grok.com/developers/advanced-api-usage/prompt-caching/best-practices"
+    publisher: "SpaceX Super Intelligence"
+    retrievedAt: 2026-12-23
+  - title: "Prompt caching"
+    url: "https://docs.mistral.ai/inference/conversations/advanced/prompt-caching"
+    publisher: "Mistral AI"
+    retrievedAt: 2026-12-23
+  - title: "Context Cache"
+    url: "https://www.alibabacloud.com/help/en/model-studio/context-cache"
+    publisher: "Alibaba Cloud"
+    retrievedAt: 2026-12-23
+draft: false
+---
+
+Prompt caching (istem önbelleği), yapay zekâ model API'lerinde modelin bir istemin başlangıcı için yaptığı işi saklayan özelliktir; böylece tam olarak aynı metinle başlayan sonraki bir istek bu işi atlayabilir. Tekrar eden kısım, yani önek (prefix), daha düşük bir önbellekli girdi oranıyla faturalanır ve daha hızlı işlenir. OpenAI, Google, DeepSeek ve xAI'da önbellekleme otomatik; Anthropic'te geliştirici istekteki tek bir alanla açıyor. Şirketler arasında en çok farklılaşan, önbelleğin ne kadar yaşadığı ve bir istemin önbelleğe alınabilmesi için ne kadar uzun olması gerektiği.
+
+Bu yazı mekanizmayı, her şirketin 23 Aralık 2026'da okunan kendi belgelerine dayanarak anlatıyor. İndirim oranlarının kendisi [toplu işlem ve önbellek fiyatları](/tr/blog/batch-api-indirimi-onbellek-fiyatlari/) rehberimizde karşılaştırılıyor.
+
+## Önbellekte tam olarak ne saklanıyor
+
+Model bir istemi okurken her token için ara değerler hesaplar; OpenAI'ın rehberi bunlara anahtar-değer (KV) durumları diyor. Bu değerler, model yazarken önceki tokenlara geri dönebilmesini sağlıyor. Prompt caching bu durumları önek için saklıyor. OpenAI'ın belgeleri, önbelleğin tokenların kendisini değil KV tensörlerini sakladığını açıkça yazıyor.
+
+Bu tasarımın iki sonucu var:
+
+- Yalnızca birebir aynı önek yeniden kullanılabilir. Anthropic, önbellek isabeti için istem bölümlerinin yüzde 100 aynı olması gerektiğini söylüyor; xAI da geliştiricilere önceki mesajları asla düzenlememelerini, silmemelerini ya da yeniden sıralamamalarını, yalnızca yenilerini eklemelerini söylüyor. İstemin başlarında değişen tek bir karakter, ondan sonraki her şeyi geçersiz kılıyor.
+- Yanıt değişmiyor. Anthropic ve xAI, önbelleklemenin çıktıya etkisi olmadığını belirtiyor; yalnızca istemin okunmasını kısaltıyor ve ucuzlatıyor.
+
+Bu yüzden sıra önemli. Şirketler, az değişen şeyleri (araç tanımları, sistem talimatları, başvuru belgeleri) başa, her çağrıda değişenleri (kullanıcının sorusu, zaman damgaları) sona koymayı öneriyor. Anthropic önbelleğini önce araçlar, sonra sistem, sonra mesajlar şeklinde bir hiyerarşi olarak tanımlıyor; bir düzeydeki değişiklik o düzeyi ve sonraki her düzeyi geçersiz kılıyor. Araç tanımlarını değiştirmek tüm önbelleği geçersiz kılıyor.
+
+Önbellekler müşteriye özel. OpenAI önbelleklerin kuruluşlar arasında paylaşılmadığını söylüyor; Anthropic farklı kuruluşların hiçbir zaman önbellek paylaşmadığını, kendi API'sinde önbelleklerin çalışma alanı (workspace) bazında da ayrıldığını söylüyor; Google kalıcı önbellek verisinin projenize özel kaldığını belirtiyor.
+
+## Şirkete göre otomatik ya da isteğe bağlı
+
+| Şirket | Otomatik mi? | Geliştirici nasıl yönlendiriyor | Önbelleğe alınabilecek en küçük önek | Önbellek ne kadar yaşıyor | Yazma ücreti |
+| --- | --- | --- | --- | --- | --- |
+| OpenAI | Evet, desteklenen modellerde varsayılan olarak açık | GPT-5.6 ve sonrasında örtük ya da açık kesme noktaları; önceki modellerde `prompt_cache_key` yönlendirmeye yardım ediyor | GPT-5.6 ve sonrasında 1.024 token; önceki modellerde değişken | GPT-5.6 ve sonrasında varsayılan en az 30 dakika ya da 12 saat; önceki modellerde 5 ila 10 dakika boşta kalma (en fazla 1 saat) ya da 24 saate kadar | GPT-5.6 ve sonrasında 30 dakika için girdinin 1,25 katı, 12 saat için 2,5 katı; önceki modellerde yok |
+| Anthropic | Messages API'de hayır: `cache_control` ile açılıyor; Managed Agents'ta her zaman açık | Üst düzeyde tek bir `cache_control` ("automatic caching") ya da bloklarda en fazla 4 kesme noktası | Modele göre 512 ila 4.096 token | 5 dakika, her kullanımda ücretsiz yenileniyor; isteğe bağlı 1 saat | 5 dakika için girdinin 1,25 katı, 1 saat için 2 katı |
+| Google (Gemini API) | Evet, Gemini 2.5 ve sonrasında örtük önbellekleme | Seçilen süreli açık önbellekler yalnızca Gemini 3 ve 2.5'te; Gemini 4 yalnızca örtük | Listelenen güncel modellerde 4.096 token | En iyi çaba esasıyla bellekte 24 saate kadar; Gemini 4 önekleri SSD'de 12 saate kadar tutabiliyor | Bugün yok; 12 Ocak 2027'den itibaren Gemini 4'te girdinin 1,25 katı |
+| DeepSeek | Evet, tüm kullanıcılar için varsayılan olarak açık | Ayar tanımlanmamış | Belirtilmemiş | Kullanılmadığında genellikle birkaç saat ila birkaç gün içinde siliniyor | Tanımlanmamış |
+| xAI | Evet | Aynı sunucuya yönlendirmek için `prompt_cache_key` ya da `x-grok-conv-id` başlığı | Belirtilmemiş | Sabit süre yok; kayıtlar her an silinebiliyor | Tanımlanmamış |
+| Mistral AI | Belirtilmemiş | Aynı öneki paylaşan isteklerde `prompt_cache_key` | 64 token (64 tokenlık önbellek blokları) | Belirtilmemiş | Tanımlanmamış |
+| Alibaba Cloud | Örtük mod otomatik ve kapatılamıyor; açık mod isteğe bağlı | Açık mod için en fazla 4 `cache_control` işareti | İki modda da 1.024 token | Açık: 5 dakika, her isabette sıfırlanıyor; örtük: sabit değil | Açık önbellek oluşturma genellikle girdinin yüzde 125'i |
+
+"Belirtilmemiş", okuduğumuz sayfanın bu rakamı vermediği anlamına geliyor; bir sınır olmadığı anlamına gelmiyor.
+
+## Süreler ve neden farklılar
+
+Önbellek, sağlayıcının başka işler için de ihtiyaç duyduğu bellekte tutuluyor; bu yüzden kayıtların çoğu yeniden kullanılmazsa hızla siliniyor.
+
+Anthropic'in varsayılan önbelleği 5 dakika yaşıyor ve her okunduğunda ücretsiz yenileniyor; beş dakikadan sık kullanılan bir istem sıcak kalıyor. Belgeleri insanları şaşırtan bir ayrıntı ekliyor: süre isteğin başında başlıyor, dolayısıyla dört dakika akan bir yanıt, takip isteği için yaklaşık bir dakika bırakıyor. Daha uzun aralıklarla kullanılan istemler için daha yüksek yazma fiyatıyla 1 saatlik bir seçenek var.
+
+OpenAI'ın iki sistemi var. GPT-5.6 ve sonraki modellerde geliştiriciler Responses API'de en az 30 dakikalık (varsayılan) ya da 12 saatlik bir ömür seçiyor; OpenAI kayıtları en az sürenin ötesinde de tutabileceğini belirtiyor. Önceki modellerde seçim, genellikle 5 ila 10 dakikalık boşta kalma süresiyle bellek içi saklama ile 24 saate kadar uzatılmış saklama arasında. Sıfır Veri Saklama (Zero Data Retention) kullanmayan kuruluşlar, ikisini de destekleyen modellerde varsayılan olarak 24 saatlik ayarı alıyor.
+
+Google ve xAI otomatik önbellek için sabit bir süre vaat etmiyor. Google örtük önbelleklemeyi fırsata bağlı olarak tanımlıyor ve garanti edilmiş bir saklama süresi ya da maliyet tasarrufu sunmadığını söylüyor; 12 Ocak 2027'den itibaren Gemini 4 modellerinin yazılan önekleri varsayılan olarak en az 5 dakika indirime uygun tutacağını da belirtiyor. DeepSeek önbelleğini bellekte değil diskte saklıyor ve en iyi çaba esasıyla çalıştığını söylüyor.
+
+## En küçük istem uzunluğu
+
+Kısa istemler hiç önbelleğe alınmıyor. Anthropic'in tablosu en küçük uzunluğu model başına belirliyor: [Claude Opus 5.6](/tr/models/claude-opus-5-6/), Sonnet 5.6 ve Haiku 5.5 için 512 token, Claude Opus 4.8 için 1.024, [Claude Opus 4.7](/tr/models/claude-opus-4-7/) için 2.048, [Claude Opus 4.6](/tr/models/claude-opus-4-6/) ve Haiku 4.5 için 4.096. Sınırın altındaki bir istem önbelleğe alınmadan işleniyor ve hata da döndürülmüyor; tek işaret, kullanım alanlarında sıfır önbellek tokeni görmek.
+
+Google, [Gemini 4 Carbon](/tr/models/gemini-4-carbon/) dahil güncel modelleri için 4.096 token listeliyor. OpenAI GPT-5.6 ve sonrası için 1.024 token belirliyor; Mistral AI ise 64 tokenlık bloklarla çalışıyor, bu yüzden önbelleklenen token sayısı her zaman 64'ün katı. Bir tokenın kaç kelime olduğu ve aynı metnin neden her şirkette farklı sayıldığı [token nedir](/tr/blog/token-nedir-yapay-zeka/) yazısında anlatılıyor.
+
+## Önbelleğe yazmak daha pahalı olabilir
+
+Birçok şirkette önbelleği dolduran ilk istek bu tokenlar için normal girdiden fazla ödüyor, sonraki istekler çok daha az ödüyor. OpenAI'ın fiyat sayfası [GPT-6.3 Astra](/tr/models/gpt-6-3-astra/) için standart girdiyi milyon token başına 8 dolar, 30 dakikalık önbellek yazımını 10 dolar, 12 saatlik önbellek yazımını 20 dolar, önbellek okumayı 0,40 dolar olarak listeliyor. OpenAI'ın rehberi, 0,1 okuma oranı ve 30 dakikalık yazımlarla bir yazım ve dokuz tam okumanın, öneğin normal girdi maliyetinin 2,15 katına geldiğini, önbelleksiz durumda ise 10 katına çıktığını hesaplıyor.
+
+Anthropic ve Alibaba Cloud'un açık modu da yazım için ek ücret alıyor. Google'ın Gemini 4 modellerinde yazım bugün ücretsiz; 1,25 katlık yazım oranı 12 Ocak 2027'de başlıyor ve Google, geliştiricilerin önbellek yazımını her istekte kapatabileceğini söylüyor. OpenAI'ın rehberi, en küçük uzunluğun biraz altında kalan bir istemin bu uzunluğa tamamlanıp önbellekten okunmasının toplamda daha ucuz olabileceğini belirtiyor.
+
+Her şirketin güncel modellerindeki okuma oranları ve önbelleğin toplu işlem indirimleriyle nasıl birleştiği [önbellek fiyat karşılaştırmamızda](/tr/blog/batch-api-indirimi-onbellek-fiyatlari/) yer alıyor. OpenAI'ın modelleri ve önbellek oranları [OpenAI sayfasında](/tr/openai/) özetleniyor; önbellek indirimlerinin başladığı standart oranlar ise [fiyat tablomuzda](/tr/pricing/).
+
+Önbelleğin gerçek bir iş yükünün maliyetini model model nasıl değiştirdiği [gerçek API maliyeti](/tr/blog/gercek-api-maliyeti-onbellek-batch/) yazısında hesaplanıyor.

@@ -1,0 +1,159 @@
+---
+title: "OpenAI Codex: from the 2021 model to the coding agent"
+description: "What OpenAI Codex is and how it changed: the 2021 code model behind GitHub Copilot, the 2025 CLI and cloud agent, every Codex API model with prices and dates."
+lang: en
+translationKey: openai-codex-history
+type: timeline
+publishedAt: 2026-12-23
+updatedAt: 2026-12-23
+companies:
+  - openai
+models:
+  - o3
+  - o4-mini
+  - gpt-5
+  - gpt-5-1
+  - gpt-5-2
+  - gpt-6-2-sol
+  - gpt-6-3-astra
+topics:
+  - history
+  - products
+  - model-guides
+summary:
+  - "Codex began in 2021 as a GPT-3 descendant trained on code that powered GitHub Copilot; those API models were shut down on 23 March 2023."
+  - "OpenAI reused the name in 2025 for a coding agent: the open-source Codex CLI on 16 April 2025 and a cloud agent on codex-1 on 16 May 2025."
+  - "Seven Codex-specific API models followed, from codex-mini-latest to gpt-5.3-codex; all but gpt-5.3-codex are shut down, and it closes on 1 April 2027."
+  - "Codex now runs OpenAI's general GPT-6 models, sits inside the ChatGPT desktop app and, since 14 December 2026, shares one usage allowance with ChatGPT."
+sources:
+  - title: "GPT-5.1-Codex (model page)"
+    url: "https://developers.openai.com/api/docs/models/gpt-5.1-codex"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+  - title: "DevDay 2025"
+    url: "https://openai.com/devday/2025/"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+  - title: "Introducing GitHub Copilot: your AI pair programmer"
+    url: "https://github.blog/news-insights/product-news/introducing-github-copilot-ai-pair-programmer/"
+    publisher: "GitHub"
+    retrievedAt: 2026-12-23
+  - title: "Evaluating Large Language Models Trained on Code"
+    url: "https://arxiv.org/abs/2107.03374"
+    publisher: "arXiv"
+    retrievedAt: 2026-12-23
+  - title: "OpenAI Codex"
+    url: "https://openai.com/index/openai-codex/"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+  - title: "Deprecations | OpenAI API"
+    url: "https://developers.openai.com/api/docs/deprecations"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+  - title: "Updates | OpenAI API (changelog)"
+    url: "https://developers.openai.com/api/docs/changelog"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+  - title: "Introducing Codex"
+    url: "https://openai.com/index/introducing-codex/"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+  - title: "Introducing upgrades to Codex"
+    url: "https://openai.com/index/introducing-upgrades-to-codex/"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+  - title: "Codex is now generally available"
+    url: "https://openai.com/index/codex-now-generally-available/"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+  - title: "Introducing the Codex app"
+    url: "https://openai.com/index/introducing-the-codex-app/"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+  - title: "codex-mini-latest (model page)"
+    url: "https://developers.openai.com/api/docs/models/codex-mini-latest"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+  - title: "GPT-5-Codex (model page)"
+    url: "https://developers.openai.com/api/docs/models/gpt-5-codex"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+  - title: "GPT-5.1-Codex-Mini (model page)"
+    url: "https://developers.openai.com/api/docs/models/gpt-5.1-codex-mini"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+  - title: "GPT-5.1-Codex-Max (model page)"
+    url: "https://developers.openai.com/api/docs/models/gpt-5.1-codex-max"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+  - title: "GPT-5.2-Codex (model page)"
+    url: "https://developers.openai.com/api/docs/models/gpt-5.2-codex"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+  - title: "GPT-5.3-Codex (model page)"
+    url: "https://developers.openai.com/api/docs/models/gpt-5.3-codex"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+  - title: "ChatGPT release notes"
+    url: "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+    publisher: "OpenAI Help Center"
+    retrievedAt: 2026-12-23
+  - title: "Models | Codex"
+    url: "https://developers.openai.com/codex/models"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+draft: false
+---
+
+OpenAI Codex is the name of two different things. From 2021 to 2023 it was a model: a descendant of GPT-3 trained on public code, which powered GitHub Copilot and was sold in OpenAI's API until 23 March 2023. Since April 2025 Codex has been OpenAI's coding agent, which reads a codebase, edits files, runs commands and proposes changes, and is used from a terminal, an editor, the ChatGPT desktop app or the cloud. This timeline follows both, with every Codex-specific API model, its price and its shutdown date, from OpenAI's pages as checked on 23 December 2026.
+
+For the rest of OpenAI's products and models, see the [OpenAI overview](/openai/).
+
+## Codex API models at a glance
+
+| Model | In the API from | Built on | Price per million tokens (input / output) | Shutdown |
+| --- | --- | --- | --- | --- |
+| Codex models (code-davinci and code-cushman) | From 10 August 2021, private beta | GPT-3 | Not listed on the deprecations page | 23 March 2023 |
+| codex-mini-latest | 15 May 2025 | A fine-tune for Codex CLI | $1.50 / $6 | 12 February 2026 |
+| gpt-5-codex | 23 September 2025 | GPT-5 | $1.25 / $10 | 23 July 2026 |
+| gpt-5.1-codex and gpt-5.1-codex-mini | 13 November 2025 | GPT-5.1 | $1.25 / $10 and $0.25 / $2 | 23 July 2026 |
+| gpt-5.1-codex-max | 4 December 2025 | GPT-5.1-Codex | $1.25 / $10 | 23 July 2026 |
+| gpt-5.2-codex | 14 January 2026 | GPT-5.2 | $1.75 / $14 | 23 July 2026 |
+| gpt-5.3-codex | 24 February 2026 | Not stated | $1.75 / $14 | 1 April 2027 (deprecated) |
+
+Prices are the standard rates shown on each model's page in OpenAI's API documentation, which still lists the shut-down models. The 2021 Codex models appear on OpenAI's deprecations page with their shutdown date but without a historical price. The model page describes codex-mini-latest as a fine-tuned version of [o4-mini](/models/o4-mini/).
+
+## 2021 to 2023: Codex the model
+
+- 29 June 2021: GitHub launches a technical preview of GitHub Copilot, which it says is powered by OpenAI Codex, "a new AI system created by OpenAI".
+- 7 July 2021: OpenAI researchers post the Codex paper to arXiv. They describe Codex as a GPT language model fine-tuned on publicly available code from GitHub and report that it solved 28.8% of the problems in their new HumanEval test set, against 0% for GPT-3.
+- 10 August 2021: OpenAI releases an improved Codex in a private beta of its API. It calls Codex a descendant of GPT-3, most capable in Python and proficient in more than a dozen languages, with 14KB of memory for Python code against 4KB for GPT-3.
+- 20 March 2023: OpenAI gives notice that code-davinci-002, code-davinci-001, code-cushman-002 and code-cushman-001 will be shut down.
+- 23 March 2023: the Codex models are shut down, three days after the notice. The deprecations page today lists GPT-4o as their replacement.
+
+## 2025: Codex returns as an agent
+
+- 16 April 2025: OpenAI launches Codex CLI, an open-source coding agent that runs locally in a terminal and works with models such as [o3](/models/o3/) and o4-mini.
+- 15 May 2025: codex-mini-latest arrives in the API as the default model of Codex CLI.
+- 16 May 2025: OpenAI launches a research preview of Codex as a cloud-based software engineering agent that works on many tasks in parallel, each in its own sandbox preloaded with the user's repository. It runs on codex-1, which OpenAI describes as a version of o3 optimised for software engineering. Access starts with ChatGPT Pro, Enterprise and Business users and reaches Plus on 3 June 2025.
+- 15 September 2025: OpenAI releases GPT-5-Codex, a version of [GPT-5](/models/gpt-5/) further optimised for agentic coding, as the default for cloud tasks and code review. On 23 September it reaches the API at the same price as GPT-5, through the Responses API only.
+- 6 October 2025: Codex becomes generally available at DevDay, with a Slack integration, the Codex SDK and admin tools. OpenAI says daily usage has grown more than tenfold since early August. Cloud tasks start counting towards Codex usage limits on 20 October.
+- 13 November 2025: gpt-5.1-codex and gpt-5.1-codex-mini are released with [GPT-5.1](/models/gpt-5-1/).
+- 4 December 2025: gpt-5.1-codex-max is released for long-running agentic coding tasks.
+
+## 2026: the app, then the merger into ChatGPT
+
+- 14 January 2026: gpt-5.2-codex, a version of [GPT-5.2](/models/gpt-5-2/) for agentic coding, is released in the API.
+- 2 February 2026: the Codex app for macOS launches. For a limited time OpenAI includes Codex with ChatGPT Free and Go and doubles rate limits on paid plans. A Windows version follows on 4 March 2026.
+- 12 February 2026: codex-mini-latest is shut down; the shutdown also ends support for the legacy local shell tool.
+- 24 February 2026: gpt-5.3-codex is released in the Responses API.
+- 9 July 2026: a new ChatGPT desktop app for macOS and Windows brings Chat, Work and Codex together, and existing Codex app users are moved to it.
+- 23 July 2026: gpt-5-codex, gpt-5.1-codex, gpt-5.1-codex-mini, gpt-5.1-codex-max and gpt-5.2-codex are shut down in the API.
+- 1 October 2026: gpt-5.3-codex receives a shutdown date of 1 April 2027, with [GPT-6.2 Sol](/models/gpt-6-2-sol/) as the replacement.
+- 14 December 2026: ChatGPT and Codex start sharing one usage allowance on Plus, Pro and Business plans.
+
+## Which models Codex uses today
+
+No Codex-specific model has appeared in OpenAI's API changelog since gpt-5.3-codex in February 2026. Codex now runs OpenAI's general models: its documentation recommends [GPT-6.3 Astra](/models/gpt-6-3-astra/) for demanding work and GPT-6.2 Sol for everyday coding, with GPT-6.1 Terra and GPT-6 Luna also selectable. The default context window in Codex is 272,000 tokens for GPT-6.3 Astra and 500,000 for GPT-6.2 Sol, and a configuration setting raises either to 872,000.
+
+Using Codex through a ChatGPT plan and calling these models through the API are billed differently; our explainer on [ChatGPT and the OpenAI API](/blog/chatgpt-vs-openai-api/) covers the split, and the [pricing table](/pricing/) lists the current API rates. The models that came before are covered in [GPT-5 versions compared](/blog/gpt-5-versions-compared/).

@@ -1,0 +1,151 @@
+---
+title: "AI hallucination rates: the criticism and the evidence"
+description: "What independent tests, court records and the labs' own system cards say about AI models making things up, and how OpenAI, Anthropic and Google report it."
+lang: en
+translationKey: ai-hallucination-rates-criticism
+type: analysis
+publishedAt: 2026-12-23
+updatedAt: 2026-12-23
+companies:
+  - openai
+  - anthropic
+  - google
+models:
+  - gpt-6-3-astra
+  - gpt-6-2-sol
+  - gpt-6-luna
+  - gpt-6-sol
+  - gpt-6-astra
+  - claude-opus-5-6
+  - claude-sonnet-5-6
+  - claude-fable-5-2
+  - claude-mythos-5-2
+  - claude-opus-5
+  - claude-opus-5-5
+  - gemini-4-carbon
+  - gemini-4-neon
+  - gemini-4-argon
+topics:
+  - concepts
+  - methodology
+summary:
+  - "On the AA-Omniscience test, the 14 current models in our table had hallucination rates from 11.4% to 79.3% on 23 December 2026, depending on how often each one guesses."
+  - "A database of court decisions counted 2,470 cases involving AI-fabricated material; a New York federal court fined two lawyers and their firm $5,000 in 2023."
+  - "OpenAI argued in 2025 that tests should reward models for admitting uncertainty, but its GPT-6.3 Astra system card reports one internal factuality test and no abstention-aware benchmark."
+  - "Anthropic reports an abstention-aware measure, on a subset it edited and with its own grader; Google's Gemini 4 model cards list hallucinations as a limitation without a figure."
+sources:
+  - title: "AA-Omniscience: Knowledge and Hallucination Benchmark"
+    url: "https://artificialanalysis.ai/evaluations/omniscience"
+    publisher: "Artificial Analysis"
+    retrievedAt: 2026-12-23
+  - title: "AA-Omniscience: Evaluating Cross-Domain Knowledge Reliability in Large Language Models"
+    url: "https://arxiv.org/abs/2511.13029"
+    publisher: "arXiv"
+    retrievedAt: 2026-12-23
+  - title: "Hallucination Leaderboard"
+    url: "https://github.com/vectara/hallucination-leaderboard"
+    publisher: "Vectara"
+    retrievedAt: 2026-12-23
+  - title: "Artificial Intelligence Index Report 2026"
+    url: "https://hai.stanford.edu/assets/files/ai_index_report_2026.pdf"
+    publisher: "Stanford Institute for Human-Centered AI"
+    retrievedAt: 2026-12-23
+  - title: "Mata v. Avianca, Inc., No. 22-cv-1461 (PKC), Opinion and Order on Sanctions"
+    url: "https://storage.courtlistener.com/recap/gov.uscourts.nysd.575368/gov.uscourts.nysd.575368.54.0.pdf"
+    publisher: "U.S. District Court for the Southern District of New York (via CourtListener)"
+    retrievedAt: 2026-12-23
+  - title: "AI Hallucination Cases Database"
+    url: "https://www.damiencharlotin.com/hallucinations/"
+    publisher: "Damien Charlotin"
+    retrievedAt: 2026-12-23
+  - title: "Why language models hallucinate"
+    url: "https://openai.com/index/why-language-models-hallucinate/"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+  - title: "GPT-6.3 Astra System Card"
+    url: "https://deploymentsafety.openai.com/gpt-6-3-astra"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+  - title: "System Card: Claude Opus 5"
+    url: "https://www-cdn.anthropic.com/c5fbac3f0b1280a933ebd26d3cb8bb9f5bdeaf48/Claude+Opus+5+System+Card.pdf"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-23
+  - title: "System Card: Claude Fable 5.2 & Claude Mythos 5.2"
+    url: "https://www.anthropic.com/claude-fable-5-2-mythos-5-2-system-card"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-23
+  - title: "System Card: Claude Opus 5.6 and Sonnet 5.6"
+    url: "https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-23
+  - title: "Gemini 4 Argon model card"
+    url: "https://deepmind.google/models/model-cards/gemini-4-argon"
+    publisher: "Google DeepMind"
+    retrievedAt: 2026-12-23
+  - title: "Gemini 4 Carbon model card"
+    url: "https://deepmind.google/models/model-cards/gemini-4-carbon"
+    publisher: "Google DeepMind"
+    retrievedAt: 2026-12-23
+draft: false
+---
+
+AI models still state false things with confidence, and how often they do it depends heavily on who measures and how. On 23 December 2026, the independent evaluator Artificial Analysis listed hallucination rates between 11.4% and 79.3% for the current models we checked on its AA-Omniscience test, while the labs' own system cards report single-digit error rates on narrower tests. This article sets out the criticism, what OpenAI, Anthropic and Google say in their own documents, what the measurements show, and our reading of the dispute.
+
+## The criticism and who makes it
+
+**Courts.** Among the harms in this article, the one with the clearest paper trail is in legal filings. On 22 June 2023, the U.S. District Court for the Southern District of New York sanctioned two lawyers and their firm in Mata v. Avianca, finding that they "submitted non-existent judicial opinions with fake quotes and citations created by the artificial intelligence tool ChatGPT". The court imposed a $5,000 penalty. The case was not isolated: the AI Hallucination Cases Database kept by the researcher Damien Charlotin counted 2,470 court and tribunal decisions on hallucinated material when we opened it, and it mainly counts cases where a court found or implied that a party relied on such material, with some exceptions where AI use was alleged but not confirmed.
+
+**Stanford's AI Index.** The 2026 AI Index report from Stanford HAI points out that labs report little on factuality. It finds that almost all frontier developers report capability benchmarks, while results on responsible-AI benchmarks, including the factuality test SimpleQA, are sparse; in its words, "most entries are empty". The same report cites a new accuracy benchmark on which hallucination rates across 26 top models ranged from 22% to 94%.
+
+**Independent evaluators.** Artificial Analysis built AA-Omniscience to measure whether a model knows when it does not know. Its paper, first posted on 17 November 2025, found that only three of the evaluated models scored above zero on its index, which subtracts wrong answers from right ones, and concluded that the results "reveal persistent factuality and calibration weaknesses across frontier models". Vectara runs a separate leaderboard on a different task: it asks models to summarise documents using only the facts in them and counts how often the summary adds something unsupported.
+
+The strongest form of the criticism is this: a model that is more knowledgeable can still be less trustworthy if it answers everything, and the numbers labs put in launch posts are mostly accuracy scores that do not show this.
+
+## What the labs say
+
+**OpenAI** made the same argument itself. Its research post of 5 September 2025, "Why language models hallucinate", says language models hallucinate because "standard training and evaluation procedures reward guessing over acknowledging uncertainty", and that scoreboards ranking models only on accuracy encourage guessing. It also states: "ChatGPT also hallucinates."
+
+The system card for [GPT-6.3 Astra](/models/gpt-6-3-astra/), published on 11 December 2026, has one hallucination evaluation: 1,000 conversations in which users had reported a factual mistake by an earlier model. At its highest standard reasoning setting, GPT-6.3 Astra repeated the reported error in 3.4% of cases, against 3.5% for GPT-6.2 Astra and 4.3% for [GPT-6.2 Sol](/models/gpt-6-2-sol/). On the broader factuality grader, the card says GPT-6.3 Astra "had a slightly higher error rate" than either. OpenAI warns that these rates should not be read as estimates of error rates across ChatGPT traffic, because the cases were chosen where earlier models had failed.
+
+**Anthropic** reports factuality on the public split of AA-Omniscience. The Claude Opus 5 system card of 24 July 2026 said: "We found a surprising number of cases in which Opus 5 confidently stated an answer about which it was in fact unsure. The model hallucinates factual claims slightly more than Opus 4.8, despite being more accurate overall." The card for [Claude Opus 5.6](/models/claude-opus-5-6/) and Sonnet 5.6, dated 21 December 2026, reports that Opus 5.6 gave an incorrect answer 8.3% of the time and Sonnet 5.6 9.1%, at Max effort. It also states that Anthropic used 567 of the 600 public prompts, "after removing or fixing prompts we found to have wrong or ambiguous answers", and reran all models with a new grader. The November 2026 card for [Claude Fable 5.2](/models/claude-fable-5-2/) and Mythos 5.2 gives, in the text of its factuality section, a result only for Mythos 5.2, the configuration whose direct access Anthropic limits to vetted individuals and organisations; Fable 5.2 is the one "available for general use", and any Fable 5.2 figures are in charts we could not read as text.
+
+**Google**'s model cards for [Gemini 4 Argon](/models/gemini-4-argon/) (13 October 2026) and [Gemini 4 Carbon](/models/gemini-4-carbon/) (10 November 2026) say each model "may exhibit some of the general limitations of foundation models, such as hallucinations". The results tables in both cards list no factuality or hallucination benchmark.
+
+## What the measurements show
+
+The table uses Artificial Analysis's figures for the models it shows by default on its AA-Omniscience page, read on 23 December 2026, with the reasoning setting it lists. Its hallucination rate is the share of wrong answers among all answers that were not correct, so a model that declines when unsure scores lower. The last column is our calculation from the two published figures: the share of all questions answered wrongly.
+
+| Model (setting) | Lab | Accuracy | Hallucination rate | Wrong answers, share of all questions |
+| --- | --- | --- | --- | --- |
+| Claude Fable 5.2 (Max) | Anthropic | 79.1% | 59.3% | 12.4% |
+| Claude Opus 5.6 (Max) | Anthropic | 76.2% | 31.0% | 7.4% |
+| Claude Sonnet 5.6 (Max) | Anthropic | 71.6% | 34.6% | 9.8% |
+| GPT-6.3 Astra (Max) | OpenAI | 65.4% | 64.0% | 22.2% |
+| GPT-6.2 Sol (Max) | OpenAI | 61.6% | 55.4% | 21.3% |
+| GPT-6 Luna (Max) | OpenAI | 39.6% | 79.3% | 47.9% |
+| Gemini 4 Neon (Xhigh) | Google | 60.5% | 14.4% | 5.7% |
+| Gemini 4 Carbon (High) | Google | 58.3% | 11.4% | 4.8% |
+| Kimi K3.1 Pro (Max) | Moonshot AI | 48.9% | 37.3% | 19.1% |
+| Qwen4 Max | Alibaba | 43.7% | 28.4% | 16.0% |
+| Grok 4.7 (Xhigh) | xAI | 42.7% | 20.0% | 11.5% |
+| DeepSeek V4.1 Flash (Max) | DeepSeek | 38.8% | 64.2% | 39.3% |
+| Muse Wonder (Max) | Meta | 38.0% | 20.9% | 12.9% |
+| Mistral 5 Flash (Max) | Mistral AI | 36.7% | 45.1% | 28.5% |
+
+Three things follow from the published figures. First, accuracy and restraint are different properties: Claude Fable 5.2 had the highest accuracy in this table and a hallucination rate above 59%, while Gemini 4 Carbon answered fewer questions correctly and guessed wrongly far less often. Second, a lab's figure and an evaluator's figure can describe the same behaviour with different denominators. Anthropic's 8.3% for Opus 5.6 is a share of all answers on its edited subset; Artificial Analysis's 31.0% is a share of non-correct answers, which works out to 7.4% of all questions. Third, effort settings matter: the same page lists Gemini 4 Carbon at about 4% at Medium effort and 11.4% at High.
+
+Rankings also change with the task. On Vectara's summarisation leaderboard, last updated on 30 November 2026, [GPT-6 Sol](/models/gpt-6-sol/) added unsupported content to 6.5% of summaries, [GPT-6 Astra](/models/gpt-6-astra/) 8.7%, [Claude Opus 5.5](/models/claude-opus-5-5/) 9.9%, Kimi K2.6 10.8% and Gemini 4 Argon 12.1%, while DeepSeek V4.1 Flash was at 4.2%. Gemini 4 Argon, which Artificial Analysis lists at about 4% on AA-Omniscience at High effort, is 92nd of the 120 entries on Vectara's list. Neither test is wrong; they measure different failures, and a number from one cannot be compared with a number from the other.
+
+## Our reading
+
+This section is our opinion, drawn from the documents above. On disclosure, the critics have the record on their side, and among the three labs reviewed here the gap is widest at OpenAI. In September 2025 OpenAI argued, convincingly, that accuracy-only scoring rewards guessing and that abstention should count. Its December 2026 card for GPT-6.3 Astra then reports one internal test built from flagged conversations, says the new model's general error rate went up slightly, and includes no abstention-aware result on a shared benchmark. The one such result we found, from Artificial Analysis, puts GPT-6.3 Astra at Max effort at 64.0%. A lab that wrote the argument should be the first to publish the measure it recommended.
+
+The same standard applies to Anthropic, whose Claude models write this site, as our [About page](/about/) states. Anthropic does publish an abstention-aware measure, and its Opus 5 card was candid about a regression. But it reports that measure on a subset it edited, with a new grader, as a share of all answers, which reads smaller than the evaluator's rate. And for Claude Fable 5.2, the generally available model that Artificial Analysis measured at 59.3%, the text of the factuality section discusses only Mythos 5.2, a model most developers cannot use. Anthropic should state the generally available model's result in words, next to the independent figure.
+
+Google has the lowest rates in the table and publishes none of them. A favourable number measured by someone else is still not disclosure; if a future Gemini release regressed, its model card as written would not show it.
+
+For readers, the record supports two practical conclusions. No single hallucination rate describes a model across tasks, so a figure without its test and setting is not usable. And the court cases show that the cost of a fabricated fact lands on the person who relied on it, which is why retrieval with citations, described in our [RAG explainer](/blog/what-is-rag-retrieval-augmented-generation/), and checking sources remain necessary whichever model is used.
+
+What would change this assessment: labs publishing abstention-aware results on the full public set of a shared benchmark, with the grader and effort setting stated, for every generally available model at launch, and independent results that match them. If OpenAI's next card does that, the criticism above no longer applies to it. For how reasoning effort settings work, see our [reasoning model explainer](/blog/what-is-a-reasoning-model/); for the labs themselves, the [OpenAI](/openai/), [Anthropic](/anthropic/) and [Google](/google/) overviews.
+
+The wider problem of comparing vendor-reported scores is discussed in [the criticism of AI benchmark claims](/blog/ai-benchmark-claims-criticism/).

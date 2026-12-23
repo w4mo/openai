@@ -1,0 +1,12 @@
+{
+  "id": "claude-3-5-sonnet-vs-gpt-4o",
+  "kind": "models",
+  "items": [
+    "gpt-4o",
+    "claude-3-5-sonnet"
+  ],
+  "intro": {
+    "en": "This is a 2024 pair that people still look up. GPT-4o was released on May 13, 2024 and Claude 3.5 Sonnet five weeks later, on June 20, 2024; Anthropic now writes the name as Claude Sonnet 3.5. Claude 3.5 Sonnet cost $3 per million input tokens and $15 per million output tokens throughout its life, including the upgraded version of October 22, 2024 that added computer use. GPT-4o started at $5 / $15 and dropped to $2.50 / $10 with the August 6, 2024 snapshot. The Claude model had the larger context window, 200,000 tokens against 128,000, and both read text and images. Their endings differ. Anthropic retired both Claude 3.5 Sonnet versions on October 28, 2025, and the Sonnet line has since reached Claude Sonnet 5.6. GPT-4o can still be called at $2.50 / $10 (December 22, 2026) but is deprecated, with its shutdown set for January 14, 2027. The page is a record of published prices and dates, not a verdict on which model wrote better code or text.",
+    "tr": "Bu, 2024'ten kalma ama hâlâ aranan bir karşılaştırma. GPT-4o 13 Mayıs 2024'te, Claude 3.5 Sonnet ise beş hafta sonra, 20 Haziran 2024'te çıktı; Anthropic bugün modelin adını Claude Sonnet 3.5 olarak yazıyor. Claude 3.5 Sonnet'in fiyatı, bilgisayar kullanımını ekleyen 22 Ekim 2024 tarihli yükseltilmiş sürüm dahil, ömrü boyunca milyon girdi tokenı başına 3 $, milyon çıktı tokenı başına 15 $ kaldı. GPT-4o 5 $ / 15 $ ile başladı, 6 Ağustos 2024 sürümüyle 2,50 $ / 10 $'a indi. Bağlam penceresi Claude'da daha büyüktü (128.000'e karşı 200.000 token); ikisi de metin ve görsel okuyordu. Sonları farklı oldu. Anthropic iki Claude 3.5 Sonnet sürümünü de 28 Ekim 2025'te emekliye ayırdı ve Sonnet serisi o zamandan bu yana Claude Sonnet 5.6'ya ulaştı. GPT-4o ise 2,50 $ / 10 $ fiyatla hâlâ çağrılabiliyor (22 Aralık 2026), ancak kullanımdan kaldırılmış durumda ve 14 Ocak 2027'de kapanacak. Sayfa yayımlanmış fiyat ve tarihlerin kaydıdır; hangi modelin daha iyi kod ya da metin yazdığına dair bir hüküm vermez."
+  }
+}

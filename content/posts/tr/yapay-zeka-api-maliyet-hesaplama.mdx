@@ -1,0 +1,168 @@
+---
+title: "Yapay zekâ API maliyet hesaplama: 10 amiral gemisi modelde 3 iş yükü"
+seoTitle: "Yapay zekâ API maliyet hesaplama: 10 modelde 3 iş yükü"
+description: "Bir destek botu, özetleme işi ve kodlama ajanı her laboratuvarın amiral gemisi modelinde ne tutuyor: token sayıları ve hesabın kendisiyle, Aralık 2026."
+lang: tr
+translationKey: llm-cost-comparison-flagships
+type: comparison
+publishedAt: 2026-12-23
+updatedAt: 2026-12-23
+companies:
+  - openai
+  - anthropic
+  - google
+  - meta
+  - moonshot
+  - microsoft
+  - xai
+  - alibaba
+  - deepseek
+  - mistral
+models:
+  - gpt-6-3-astra
+  - claude-fable-5-2
+  - gemini-4-carbon
+  - muse-wonder
+  - kimi-k3-1-pro
+  - mai-thinking-1
+  - grok-4-7
+  - qwen4-max
+  - deepseek-v4-pro
+  - mistral-large-4
+topics:
+  - api-pricing
+  - comparisons
+summary:
+  - "10.000 konuşmalık bir destek sohbet botu, 23 Aralık 2026 standart fiyatlarıyla GPT-6.3 Astra ya da Claude Fable 5.2'de 280 $, Mistral Large 4'te 20,30 $ tutuyor."
+  - "Üç iş yükünde, on amiral gemisi modelin en pahalısı en ucuzunun 12 ila 16 katına mal oluyor."
+  - "Sıralama karışıma göre değişiyor: çıktı ağırlıklı kodlama işinde Grok 4.7 88 $ tutarak Kimi K3.1 Pro'nun 120 $'ının altında kalıyor, özetlemede ise ikisi arasında 4 $ fark var."
+  - "Token başına fiyat; kalite, hız ya da her modelin aynı iş için kaç token harcadığı hakkında bir şey söylemiyor."
+sources:
+  - title: "Pricing"
+    url: "https://developers.openai.com/api/docs/pricing"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+  - title: "Pricing"
+    url: "https://platform.claude.com/docs/en/about-claude/pricing"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-23
+  - title: "Gemini Developer API pricing"
+    url: "https://aistudio.google.com/docs/pricing"
+    publisher: "Google"
+    retrievedAt: 2026-12-23
+  - title: "Pricing and rate limits"
+    url: "https://dev.meta.ai/docs/pricing-rate-limits"
+    publisher: "Meta"
+    retrievedAt: 2026-12-23
+  - title: "Model Inference Pricing"
+    url: "https://platform.kimi.ai/docs/pricing/chat"
+    publisher: "Moonshot AI"
+    retrievedAt: 2026-12-23
+  - title: "Foundry Models Pricing"
+    url: "https://azure.microsoft.com/en-us/pricing/details/ai-foundry-models/microsoft/"
+    publisher: "Microsoft"
+    retrievedAt: 2026-12-23
+  - title: "Building a hill-climbing machine: Launching seven new MAI models"
+    url: "https://microsoft.ai/news/building-a-hillclimbing-machine-launching-seven-new-mai-models/"
+    publisher: "Microsoft"
+    retrievedAt: 2026-12-23
+  - title: "API Pricing"
+    url: "https://docs.grok.com/docs/pricing"
+    publisher: "SpaceX Super Intelligence"
+    retrievedAt: 2026-12-23
+  - title: "Introducing Grok 4.7"
+    url: "https://spacexsi.com/news/grok-4-7"
+    publisher: "SpaceX Super Intelligence"
+    retrievedAt: 2026-12-23
+  - title: "Alibaba Cloud Model Studio model prices"
+    url: "https://www.alibabacloud.com/help/en/model-studio/model-pricing"
+    publisher: "Alibaba Cloud"
+    retrievedAt: 2026-12-23
+  - title: "Models & Pricing"
+    url: "https://api-docs.deepseek.com/quick_start/pricing"
+    publisher: "DeepSeek"
+    retrievedAt: 2026-12-23
+  - title: "Pricing"
+    url: "https://docs.mistral.ai/inference/pricing"
+    publisher: "Mistral AI"
+    retrievedAt: 2026-12-23
+  - title: "Deploy and use MAI-Thinking-1 in Microsoft Foundry"
+    url: "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/how-to/use-foundry-models-mai-thinking"
+    publisher: "Microsoft Learn"
+    retrievedAt: 2026-12-23
+draft: false
+---
+
+Aynı işi takip ettiğimiz on yapay zekâ laboratuvarının her birinin amiral gemisi modelinde çalıştırmak, modele ve işe göre yaklaşık 20 dolarla 480 dolar arasında tutuyor. 10.000 konuşmayı yanıtlayan bir müşteri destek botu, OpenAI'ın GPT-6.3 Astra ya da Anthropic'in Claude Fable 5.2 modelinde 280 $, Google'ın Gemini 4 Carbon modelinde 140 $, Mistral Large 4'te 20,30 $ tutuyor. Aşağıdaki tablolar, tanımlı üç iş yükünü on amiral gemisi modelde 23 Aralık 2026'daki standart liste fiyatlarıyla fiyatlıyor ve her rakamın nasıl hesaplandığını gösteriyor; böylece hesabı kendi rakamlarınızla yeniden yapabilirsiniz.
+
+Bu çalışma, fiyatı olan 66 modelin hepsini tek bir iş yükünden geçiren [en ucuz yapay zekâ API'leri](/tr/blog/en-ucuz-yapay-zeka-api-aralik-2026/) sıralamamızdan farklı. Burada modeller sabit, her laboratuvardan bir tane; değişen iş yükü. Çünkü girdi ve çıktı tokenlarının karışımı, hangi modelin daha ucuz olduğunu değiştiriyor.
+
+## Üç iş yükü
+
+Her iş yükü, akla yatkın bir uygulamanın bir aylık hacmi. Token sayıları istek başına; toplamlar milyon token (M) cinsinden.
+
+| İş yükü | İstek | İstek başına gönderilen token | İstek başına üretilen token | Toplam gönderilen | Toplam üretilen |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| A. Destek sohbet botu | 10.000 konuşma | 2.000 | 300 | 20M | 3M |
+| B. Belge özetleri | 1.000 belge | 50.000 | 1.000 | 50M | 1M |
+| C. Kodlama ajanı | 1.000 görev | 20.000 | 8.000 | 20M | 8M |
+
+B iş yükü neredeyse tamamen okuma; C'de üretilen metnin payı en yüksek. Hiçbir istek 50.000 tokenı aşmıyor; bu da her modeli, bazı laboratuvarların fiyat artırdığı istem boyutu eşiklerinin altında tutuyor. Bu eşikleri [uzun bağlam fiyatlandırması](/tr/blog/uzun-baglam-fiyatlandirmasi/) yazımız listeliyor.
+
+## Hangi modeller amiral gemisi sayıldı
+
+Her laboratuvarın API'si üzerinden sattığı en üst serinin en yeni güncel modelini aldık: OpenAI'ın Astra'sı, Anthropic'in Fable'ı, Google'ın Gemini 4 Carbon'ı, Meta'nın Muse Wonder'ı, Moonshot AI'ın K3.1 Pro'su, Microsoft'un MAI-Thinking-1'i, xAI'ın Grok 4.7'si, Alibaba Cloud'un Qwen Max serisi, DeepSeek'in Pro serisi ve Mistral AI'ın Large serisi. Bu her zaman laboratuvarın en pahalı modeli değil: 10 $ / 50 $ fiyatlı Claude Fable 5 ve 5.1, Claude Fable 5.2'den; GPT-6 Astra da GPT-6.3 Astra'dan pahalı. Anthropic'in fiyat sayfası Claude Mythos modellerini de karşılık gelen Fable sürümleriyle aynı fiyattan listeliyor; biz Anthropic'in en üst serisi olarak Fable'ı aldık. Google Gemini 4 Carbon'ı "most capable reasoning model" (en yetenekli akıl yürütme modeli), xAI Grok 4.7'yi "most capable model for coding and knowledge work" (kodlama ve bilgi işi için en yetenekli model), Microsoft da MAI-Thinking-1'i "flagship reasoning model" (amiral gemisi akıl yürütme modeli) olarak tanımlıyor.
+
+## Her iş yükünün maliyeti
+
+Fiyatlar milyon token başına ABD doları cinsinden standart fiyatlar; Qwen4-Max için Alibaba'nın Uluslararası (International) bölge fiyatı kullanıldı. Maliyetler iş yükünün tamamı için.
+
+| Model | Laboratuvar | 1M başına fiyat (gönderilen / üretilen) | A. Destek sohbet botu | B. Belge özetleri | C. Kodlama ajanı |
+| --- | --- | --- | ---: | ---: | ---: |
+| [Claude Fable 5.2](/tr/models/claude-fable-5-2/) | Anthropic | 8 $ / 40 $ | 280,00 $ | 440,00 $ | 480,00 $ |
+| [GPT-6.3 Astra](/tr/models/gpt-6-3-astra/) | OpenAI | 8 $ / 40 $ | 280,00 $ | 440,00 $ | 480,00 $ |
+| [Gemini 4 Carbon](/tr/models/gemini-4-carbon/) | Google DeepMind | 4 $ / 20 $ | 140,00 $ | 220,00 $ | 240,00 $ |
+| [Muse Wonder](/tr/models/muse-wonder/) | Meta | 4 $ / 20 $ | 140,00 $ | 220,00 $ | 240,00 $ |
+| [Kimi K3.1 Pro](/tr/models/kimi-k3-1-pro/) | Moonshot AI | 2 $ / 10 $ | 70,00 $ | 110,00 $ | 120,00 $ |
+| [MAI-Thinking-1](/tr/models/mai-thinking-1/) | Microsoft | 2 $ / 8 $ | 64,00 $ | 108,00 $ | 104,00 $ |
+| [Grok 4.7](/tr/models/grok-4-7/) | xAI | 2 $ / 6 $ | 58,00 $ | 106,00 $ | 88,00 $ |
+| [Qwen4-Max](/tr/models/qwen4-max/) | Alibaba Cloud | 1,50 $ / 4,50 $ | 43,50 $ | 79,50 $ | 66,00 $ |
+| [DeepSeek-V4-Pro](/tr/models/deepseek-v4-pro/) | DeepSeek | 1,32 $ / 3,96 $ | 38,28 $ | 69,96 $ | 58,08 $ |
+| [Mistral Large 4](/tr/models/mistral-large-4/) | Mistral AI | 0,70 $ / 2,10 $ | 20,30 $ | 37,10 $ | 30,80 $ |
+
+Hesap her satır için aynı: gönderilen milyon token çarpı girdi fiyatı, artı üretilen milyon token çarpı çıktı fiyatı. GPT-6.3 Astra için A iş yükü 20 × 8 $ + 3 × 40 $ = 160 $ + 120 $ = 280 $; B iş yükü 50 × 8 $ + 1 × 40 $ = 440 $; C iş yükü 20 × 8 $ + 8 × 40 $ = 480 $.
+
+En pahalı ve en ucuz amiral gemisi arasındaki fark sohbet botunda 13,8, özetlerde 11,9, kodlama ajanında 15,6 kat. Fark çıktı ağırlıklı iş yükünde en geniş, çünkü amiral gemisi en ucuz olan laboratuvarlar çıktı için de en küçük farkı uyguluyor. [Çıktı tokenı neden pahalı](/tr/blog/cikti-tokeni-neden-pahali/) analizimizin gösterdiği gibi Grok 4.7, Qwen4-Max, DeepSeek-V4-Pro ve Mistral Large 4 çıktı için girdi fiyatının üç katını istiyor; buradaki en pahalı dört modelde bu oran beş kat.
+
+Sıralamanın değişmesinin nedeni de bu. Kodlama ajanında Grok 4.7 88 $, Kimi K3.1 Pro 120 $ tutuyor. Az metin üreten belge özetlerinde ise Grok 4.7 (106 $), MAI-Thinking-1 (108 $) ve Kimi K3.1 Pro (110 $) birbirinden en fazla 4 $ farklı.
+
+## Aynı sonuçlar milyon token başına
+
+Her toplamı iş yükünün toplam token sayısına bölmek, karışık bir iş yükünün gerçekte ödediği etkin milyon token fiyatını veriyor.
+
+| Model | A. Destek sohbet botu, 1M token başına | B. Belge özetleri, 1M token başına | C. Kodlama ajanı, 1M token başına |
+| --- | ---: | ---: | ---: |
+| [Claude Fable 5.2](/tr/models/claude-fable-5-2/) | 12,17 $ | 8,63 $ | 17,14 $ |
+| [GPT-6.3 Astra](/tr/models/gpt-6-3-astra/) | 12,17 $ | 8,63 $ | 17,14 $ |
+| [Gemini 4 Carbon](/tr/models/gemini-4-carbon/) | 6,09 $ | 4,31 $ | 8,57 $ |
+| [Muse Wonder](/tr/models/muse-wonder/) | 6,09 $ | 4,31 $ | 8,57 $ |
+| [Kimi K3.1 Pro](/tr/models/kimi-k3-1-pro/) | 3,04 $ | 2,16 $ | 4,29 $ |
+| [MAI-Thinking-1](/tr/models/mai-thinking-1/) | 2,78 $ | 2,12 $ | 3,71 $ |
+| [Grok 4.7](/tr/models/grok-4-7/) | 2,52 $ | 2,08 $ | 3,14 $ |
+| [Qwen4-Max](/tr/models/qwen4-max/) | 1,89 $ | 1,56 $ | 2,36 $ |
+| [DeepSeek-V4-Pro](/tr/models/deepseek-v4-pro/) | 1,66 $ | 1,37 $ | 2,07 $ |
+| [Mistral Large 4](/tr/models/mistral-large-4/) | 0,88 $ | 0,73 $ | 1,10 $ |
+
+GPT-6.3 Astra'da sohbet botunun 23 milyon tokenı 280 $, yani milyon başına 12,17 $ tutuyor: bu karışımın bir milyon tokenı, yalnızca 8 $'lık girdi fiyatına değil, modelin girdi fiyatının yaklaşık bir buçuk katına mal oluyor.
+
+## Faturayı ne değiştirir
+
+- İndirimler. Toplu işlem ve önbelleğe alınmış girdi, çoğu laboratuvarda bu rakamları düşürüyor. Örneğin Kimi'nin fiyat sayfası Kimi K3.1 Pro'daki toplu işleri standart fiyatın yüzde 60'ıyla faturalıyor. [Batch API indirimi ve önbellek fiyatları](/tr/blog/batch-api-indirimi-onbellek-fiyatlari/) rehberimize bakabilirsiniz.
+- Günün saati. DeepSeek'in buradaki fiyatları yoğun saat fiyatları; fiyat sayfası bu saatlerin dışında daha az alıyor.
+- Önizleme durumu. MAI-Thinking-1, Microsoft Foundry'de önizleme olarak listeleniyor.
+- Gizli tokenlar. Akıl yürütme modellerinde düşünme tokenları çıktı olarak faturalanıyor; bu yüzden bir kodlama görevi, görünen yanıttan daha fazla faturalı token üretebiliyor.
+- Tokenizer'lar (token ayrıştırıcılar). Aynı metin farklı modellerde farklı sayıda token ediyor.
+
+Bu rakamların hiçbiri, her modelin işi ne kadar iyi yaptığı hakkında bir şey söylemiyor. Her modelin güncel fiyatı [fiyat tablomuzda](/tr/pricing/); en pahalı iki serinin üreticilerinin yelpazesindeki yerini [OpenAI sayfamız](/tr/openai/) ve [Anthropic sayfamız](/tr/anthropic/) anlatıyor.
+
+Önbellek ve batch indirimlerinin bu rakamlarda neyi değiştirdiği [gerçek API maliyeti](/tr/blog/gercek-api-maliyeti-onbellek-batch/) yazısında hesaplanıyor.

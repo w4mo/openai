@@ -1,0 +1,215 @@
+---
+title: "GPT-6.2 Sol, Claude Sonnet 5.6 ve Gemini Flash karşılaştırma"
+description: "OpenAI, Anthropic ve Google'ın orta fiyatlı modelleri: liste fiyatları, bağımsız endeks puanları, ölçülen görev başı maliyet ve üretici rakamlarıyla farklar."
+lang: tr
+translationKey: gpt-sol-vs-claude-sonnet-vs-gemini-flash
+type: comparison
+publishedAt: 2026-12-23
+updatedAt: 2026-12-23
+companies:
+  - openai
+  - anthropic
+  - google
+  - moonshot
+models:
+  - gpt-6-2-sol
+  - claude-sonnet-5-6
+  - gemini-3-8-flash
+  - gemini-helium
+  - gemini-4-hydrogen
+  - gpt-6-1-terra
+  - kimi-k3-1-pro
+  - claude-sonnet-5-5
+  - gemini-4-neon
+topics:
+  - comparisons
+  - model-guides
+summary:
+  - "GPT-6.2 Sol ve Claude Sonnet 5.6'nın liste fiyatı milyon token için 2 $ / 10 $. Gemini 3.8 Flash 31 Aralık 2026'ya kadar 0,75 $ / 3,75 $, Gemini Helium 1,50 $ / 7,50 $."
+  - "Artificial Analysis Intelligence Index v5.1'de en yüksek ayarda Sonnet 5.6 59, Helium 55, Sol 54, Hydrogen 50, Terra 47 puan alıyor; Gemini 3.8 Flash'ın v5.1 puanı yok."
+  - "Ölçülen endeks görevi başı maliyet liste fiyatından çok daha fazla ayrışıyor: aynı token fiyatlarıyla en yüksek ayarda Sol için 1,14 $, Sonnet 5.6 için 7,89 $."
+  - "Terminal-Bench 4.1'de üretici tabloları ile bağımsız ölçümler 5,3 puana kadar ayrışıyor; Sonnet 5.6 için Anthropic %67,9, Artificial Analysis %62,6 veriyor."
+sources:
+  - title: "Pricing | OpenAI API"
+    url: "https://developers.openai.com/api/docs/pricing"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+  - title: "Models overview - Claude Platform Docs"
+    url: "https://platform.claude.com/docs/en/models/overview"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-23
+  - title: "Gemini Developer API pricing - Gemini API | Google AI Studio"
+    url: "https://aistudio.google.com/docs/pricing"
+    publisher: "Google"
+    retrievedAt: 2026-12-23
+  - title: "Model Inference Pricing - Kimi API Platform"
+    url: "https://platform.kimi.ai/docs/pricing/chat"
+    publisher: "Moonshot AI"
+    retrievedAt: 2026-12-23
+  - title: "LLM Leaderboard - Comparison of AI models from OpenAI, Anthropic, Google, Meta & others"
+    url: "https://artificialanalysis.ai/leaderboards/models"
+    publisher: "Artificial Analysis"
+    retrievedAt: 2026-12-23
+  - title: "Intelligence Benchmarking"
+    url: "https://artificialanalysis.ai/methodology/intelligence-benchmarking"
+    publisher: "Artificial Analysis"
+    retrievedAt: 2026-12-23
+  - title: "Gemini 3.8 Flash Models - Intelligence, Performance & Price Comparison"
+    url: "https://artificialanalysis.ai/models/gemini-3-8-flash"
+    publisher: "Artificial Analysis"
+    retrievedAt: 2026-12-23
+  - title: "GPT-6.2 Sol Models - Intelligence, Performance & Price Comparison"
+    url: "https://artificialanalysis.ai/models/gpt-6-2-sol"
+    publisher: "Artificial Analysis"
+    retrievedAt: 2026-12-23
+  - title: "Claude Sonnet 5.6 Models - Intelligence, Performance & Price Comparison"
+    url: "https://artificialanalysis.ai/models/claude-sonnet-5-6"
+    publisher: "Artificial Analysis"
+    retrievedAt: 2026-12-23
+  - title: "Gemini Helium Models - Intelligence, Performance & Price Comparison"
+    url: "https://artificialanalysis.ai/models/gemini-helium"
+    publisher: "Artificial Analysis"
+    retrievedAt: 2026-12-23
+  - title: "Epoch Capabilities Index"
+    url: "https://epoch.ai/eci"
+    publisher: "Epoch AI"
+    retrievedAt: 2026-12-23
+  - title: "ECI scores (CSV)"
+    url: "https://epoch.ai/data/eci_scores.csv"
+    publisher: "Epoch AI"
+    retrievedAt: 2026-12-23
+  - title: "ECI documentation – Overview"
+    url: "https://epoch.ai/data/eci-documentation"
+    publisher: "Epoch AI"
+    retrievedAt: 2026-12-23
+  - title: "Introducing Claude Opus 5.6 and Claude Sonnet 5.6"
+    url: "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-23
+  - title: "Gemini Helium - Model Card"
+    url: "https://deepmind.google/models/model-cards/gemini-helium/"
+    publisher: "Google DeepMind"
+    retrievedAt: 2026-12-23
+  - title: "Gemini 4 Hydrogen - Model Card"
+    url: "https://deepmind.google/models/model-cards/gemini-4-hydrogen/"
+    publisher: "Google DeepMind"
+    retrievedAt: 2026-12-23
+---
+
+GPT-6.2 Sol ile Claude Sonnet 5.6'nın token fiyatı aynı: milyon girdi tokeni için 2 dolar, milyon çıktı tokeni için 10 dolar. Gemini 3.8 Flash ise 2026 sonuna kadar bunun yarısından da ucuz. Artificial Analysis'in bağımsız Intelligence Index v5.1 endeksinde Sonnet 5.6 en yüksek ayarında 59, Sol 54 puan alıyor; Gemini 3.8 Flash'ın güncel puanı yok, Google'ın daha yeni modeli Gemini Helium ise 55 alıyor. Asıl fark, akıl yürütme tokenları hesaba katıldığında bir görevin maliyetinde çıkıyor: Artificial Analysis en yüksek çaba ayarında endeks görevi başına Sol için 1,14 $, Sonnet 5.6 için 7,89 $ ölçtü.
+
+Bu yazı ABD'nin üç büyük laboratuvarının orta fiyatlı modellerini, Google'ın iki yeni hızlı modelini, OpenAI'ın daha ucuz GPT-6.1 Terra'sını ve aynı 2 $ / 10 $ fiyatlı Moonshot AI modeli Kimi K3.1 Pro'yu karşılaştırıyor. Tek bir ikili için [Claude Sonnet 5.6 ile GPT-6.2 Sol karşılaştırma](/tr/compare/claude-sonnet-5-6-vs-gpt-6-2-sol/) sayfamıza, en ucuz kademe için [küçük modeller karşılaştırmamıza](/tr/blog/kucuk-yapay-zeka-modelleri-karsilastirma/) bakabilirsiniz.
+
+## Fiyatlar ve girdiler
+
+<PriceBars models="gpt-6-2-sol,claude-sonnet-5-6,kimi-k3-1-pro,gemini-helium,gemini-4-hydrogen,gpt-6-1-terra,gemini-3-8-flash" caption="Orta fiyatlı yedi modelin milyon girdi ve çıktı tokeni başına standart API fiyatı, 22 Aralık 2026 itibarıyla." />
+
+Sol, Sonnet 5.6 ve Kimi K3.1 Pro'nun liste fiyatı 2 $ / 10 $. Google, Helium ve Gemini 4 Hydrogen için 1,50 $ / 7,50 $ istiyor. Gemini 3.8 Flash 0,75 $ / 3,75 $; ancak Google'ın fiyat sayfasına göre bu oran 31 Aralık 2026'ya kadar geçerli, 1 Ocak 2027'den itibaren 1,50 $ / 7,50 $ uygulanacak ve model Helium ile aynı fiyata gelecek. [OpenAI](/tr/openai/), GPT-6.1 Terra'yı bir alt kademeye koyuyor: 1 $ / 5 $. Önbellekli, toplu ve uzun bağlam fiyatları [fiyat tablomuzda](/tr/pricing/).
+
+<ModalityMatrix models="gpt-6-2-sol,claude-sonnet-5-6,gemini-3-8-flash,gemini-helium,kimi-k3-1-pro" caption="Beş modelin kabul ettiği girdi türleri: metin, görsel, ses ve video." />
+
+Google modelleri ses ve videoyu doğrudan alıyor; Sol ve Sonnet 5.6 metin ve görsel kabul ediyor, Kimi K3.1 Pro bunlara videoyu ekliyor. Yedi modelin bağlam penceresi de yaklaşık 1 milyon token, dolayısıyla bağlam boyutu onları ayırmıyor.
+
+## Bağımsız puanlar: tek endeks, beş ayar
+
+Artificial Analysis her modeli Intelligence Index v5.1'in dokuz değerlendirmesinden (bilgi işi, kodlama, bilim ve genel bilgi, her biri %25) üreticinin sunduğu her akıl yürütme çabası ayarında geçiriyor. Bir modelin en düşük ve en yüksek ayarı arasındaki fark çoğu zaman modeller arasındaki farktan büyük.
+
+<RangeChart caption="Artificial Analysis Intelligence Index v5.1 puanı, her modelin en düşük ve en yüksek akıl yürütme ayarında, 23 Aralık 2026'da yayımlandığı haliyle." unit="score" source="https://artificialanalysis.ai/leaderboards/models">
+
+| Model | En düşük ayar | En yüksek ayar |
+| --- | ---: | ---: |
+| Claude Sonnet 5.6 | 46 | 59 |
+| Gemini Helium | 21 | 55 |
+| GPT-6.2 Sol | 36 | 54 |
+| Gemini 4 Hydrogen | 22 | 50 |
+| GPT-6.1 Terra | 25 | 47 |
+
+</RangeChart>
+
+Ayarların adı üreticiye göre değişiyor. Sonnet 5.6 low ayarında 46, max ayarında 59 alıyor; Artificial Analysis, Claude modellerini Anthropic'in varsayılan güvenlik yedeği (fallback) açıkken çalıştırıyor. Sol low'da 36, max'ta 54. Helium'un beş seviyesi var, minimal'de 21, xhigh'ta 55; Hydrogen'ın dört seviyesi var, low'da 22, xhigh'ta 50. Terra low'da 25, max'ta 47 alıyor; akıl yürütmesiz modu 28. Kimi K3.1 Pro için tek bir puan yayımlanmış: max ayarında 43.
+
+Gemini 3.8 Flash grafikte yok. Artificial Analysis'in bu modelin sayfası high ayarında saniyede 121 çıktı tokeni hız ve ilk yanıt tokeni için 15,87 saniye bekleme gösteriyor, ama güncel endekste puan vermiyor; sayfa verisi modeli, yerini Gemini 4 Hydrogen'ın aldığı bir model olarak işaretliyor.
+
+## Bir görevin ölçülen maliyeti
+
+| Model | Liste fiyatı (girdi / çıktı) | Endeks, en yüksek ayar | Endeks görevi başı maliyet | Çıktı hızı |
+| --- | --- | ---: | ---: | ---: |
+| Claude Sonnet 5.6 (max) | 2 $ / 10 $ | 59 | 7,89 $ | 169 token/sn |
+| Gemini Helium (xhigh) | 1,50 $ / 7,50 $ | 55 | 3,80 $ | 241 token/sn |
+| GPT-6.2 Sol (max) | 2 $ / 10 $ | 54 | 1,14 $ | 66 token/sn |
+| Gemini 4 Hydrogen (xhigh) | 1,50 $ / 7,50 $ | 50 | 3,61 $ | 223 token/sn |
+| GPT-6.1 Terra (max) | 1 $ / 5 $ | 47 | 1,08 $ | 61 token/sn |
+| Kimi K3.1 Pro (max) | 2 $ / 10 $ | 43 | 4,59 $ | 34 token/sn |
+
+<BarChart caption="Her modelin en yüksek ayarında bir Artificial Analysis Intelligence Index v5.1 görevini liste fiyatlarıyla çalıştırmanın ortalama maliyeti, ABD doları, 23 Aralık 2026." unit="usd" source="https://artificialanalysis.ai/leaderboards/models">
+
+| Model | Görev başı maliyet |
+| --- | ---: |
+| Claude Sonnet 5.6 | 7,89 $ |
+| Kimi K3.1 Pro | 4,59 $ |
+| Gemini Helium | 3,80 $ |
+| Gemini 4 Hydrogen | 3,61 $ |
+| GPT-6.2 Sol | 1,14 $ |
+| GPT-6.1 Terra | 1,08 $ |
+
+</BarChart>
+
+Artificial Analysis görev başı maliyeti her sağlayıcının API'sinin bildirdiği token sayılarından, güncel fiyatlarla hesaplıyor. Sol ile Sonnet 5.6'nın token fiyatı aynı olduğuna göre yedi katlık fark, en yüksek çabada her birinin harcadığı token miktarından geliyor. Daha düşük ayarlarda tablo değişiyor: medium ayarında Sonnet 5.6 görev başına 0,74 $ ile 49, Sol 0,47 $ ile 48 puan alıyor.
+
+Daha kaba bir ölçü yalnızca liste fiyatını kullanır. Girdi ve çıktıyı üç girdi tokenine bir çıktı tokeni oranında harmanlarsak formül (3 × girdi fiyatı + çıktı fiyatı) ÷ 4 olur. Sol için bu (3 × 2 $ + 10 $) ÷ 4 = milyon token başına 4 $; en yüksek endeks puanı 54 olduğundan harmanlanmış dolar başına 13,5 puan eder.
+
+| Model | Milyon token başına harmanlanmış liste fiyatı | Harmanlanmış dolar başına endeks puanı |
+| --- | ---: | ---: |
+| GPT-6.1 Terra | 2,00 $ | 23,5 |
+| Gemini Helium | 3,00 $ | 18,3 |
+| Gemini 4 Hydrogen | 3,00 $ | 16,7 |
+| Claude Sonnet 5.6 | 4,00 $ | 14,8 |
+| GPT-6.2 Sol | 4,00 $ | 13,5 |
+| Kimi K3.1 Pro | 4,00 $ | 10,8 |
+
+İki ölçü modelleri farklı sıralıyor, çünkü liste fiyatı bir modelin kaç akıl yürütme tokeni harcadığını hesaba katmıyor.
+
+## İkinci bir endeks: Epoch AI
+
+Epoch AI'ın Capabilities Index'i 50'den fazla benchmark'ın sonuçlarını tek bir ölçekte birleştiriyor; Artificial Analysis'in artık puanlamadığı bazı modelleri kapsıyor ama en yenilerini henüz kapsamıyor. Sonnet 5.6 ve Helium'un ECI puanı yok; bu yüzden grafikte Sonnet 5.6'nın aynı fiyatla yerini aldığı Sonnet 5.5 yer alıyor.
+
+<BarChart caption="Orta fiyatlı altı modelin Epoch Capabilities Index puanı, Epoch AI'ın 23 Aralık 2026'da yayımladığı haliyle; Claude Sonnet 5.6 ve Gemini Helium'un henüz puanı yok." unit="score" source="https://epoch.ai/data/eci_scores.csv">
+
+| Model | ECI |
+| --- | ---: |
+| GPT-6.2 Sol | 169,4 |
+| GPT-6.1 Terra | 167,5 |
+| Claude Sonnet 5.5 | 165,9 |
+| Gemini 4 Hydrogen | 165,6 |
+| Kimi K3.1 Pro | 161,1 |
+| Gemini 3.8 Flash | 158,2 |
+
+</BarChart>
+
+Epoch'un ölçeğinde bu grubun başında GPT-6.2 Sol var; Gemini 3.8 Flash 158,2 ile Hydrogen'ın 165,6'sının altında. Epoch her puan için bir güven aralığı yayımlıyor; Sol için aralık 166,4 ile 172,8 arasında ve Terra ile Sonnet 5.5'in aralıklarıyla örtüşüyor.
+
+## Üretici tabloları ve bağımsız ölçümler
+
+Anthropic'in Sonnet 5.6 lansman tablosu her modeli, bildirildiği yerde en yüksek çaba ayarında gösteriyor. Terminal-Bench 4.1'de Sonnet 5.6'ya %67,9, GPT-6.2 Sol'a %61,5, Gemini Helium'a %60,0 veriyor; FrontierCode 2.0'da Sonnet 5.6'ya %52,1 (xhigh ayarı), Sol'a %43,8, Helium'a %37,0. Google'ın Helium model kartı ise kendi ayarlarıyla hazırlanmış farklı bir tablo: Terminal-Bench 4.1'de Helium %60,0, GPT-6.1 Terra %53,3, Sonnet 5.5 %63,9.
+
+<BarChart caption="Terminal-Bench 4.1 başarı oranı, yüzde: üretici lansman tablosu ya da model kartındaki rakam (gri; Google'ınkiler hile düzeltmeli) ve Artificial Analysis'in en yüksek ayardaki kendi ölçümü (siyah)." unit="percent" source="https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6 https://deepmind.google/models/model-cards/gemini-helium/ https://deepmind.google/models/model-cards/gemini-4-hydrogen/ https://artificialanalysis.ai/leaderboards/models">
+
+| Model (üretici kaynağı) | Üretici tablosu | Artificial Analysis |
+| --- | ---: | ---: |
+| Claude Sonnet 5.6 (Anthropic tablosu) | %67,9 | %62,6 |
+| GPT-6.2 Sol (Anthropic tablosu) | %61,5 | %60,1 |
+| Gemini Helium (Google kartı, hile düzeltmeli) | %60,0 | %61,6 |
+| Gemini 4 Hydrogen (Google kartı, hile düzeltmeli) | %57,0 | %55,1 |
+| GPT-6.1 Terra (Google kartı, hile düzeltmeli) | %53,3 | %56,6 |
+
+</BarChart>
+
+Üretici sütunu farklı kaynaklardan geliyor: Sonnet 5.6 ve Sol Anthropic'in tablosundan, Helium ve Terra Google'ın Helium kartından, Hydrogen kendi model kartından. Google'ın kartları hile düzeltmeli (cheating-adjusted) skor veriyor; Anthropic'in tablosunda bu etiket yok. Google'ın belgeleri Hydrogen konusunda birbirini tutmuyor: Hydrogen'ın kendi kartı %57,0, sonraki Helium kartı %59,7 diyor. En büyük fark Sonnet 5.6'da; üretici rakamı bağımsız ölçümden 5,3 puan yüksek. Bu tür rakamların neden kaydığını [yapay zekâ benchmark iddiaları](/tr/blog/yapay-zeka-benchmark-iddialari-elestirisi/) yazımız anlatıyor.
+
+## Hangi model nerede önde
+
+Yukarıdaki Artificial Analysis ve Epoch ölçümlerine göre bu grupta Artificial Analysis endeksinde en yüksek puan (59) Claude Sonnet 5.6'nın; Anthropic'in tablosu da onu kendi seçtiği kodlama benchmark'larında önde gösteriyor. GPT-6.2 Sol, Epoch'un puanladığı modeller arasında en yüksek puana ve ölçülen en düşük iki görev başı maliyetten birine sahip. Gemini Helium ve Hydrogen, Artificial Analysis ölçümlerinde saniyede en çok çıktı tokeni üreten modeller (241 ve 223) ve ses ile video girdisi alıyor. GPT-6.1 Terra, puanlanan modeller arasında en düşük liste fiyatına ve görev başı maliyete sahip.
+
+Bu rakamlar hiçbir modelin sizin istemlerinizde nasıl davranacağını göstermiyor; en yüksek çabadaki endeks puanları da birçok kullanıcının ödemeyeceği bir ayarı anlatıyor. [Sonnet 5.6 ile Gemini 4 Neon](/tr/compare/claude-sonnet-5-6-vs-gemini-4-neon/), [Sonnet 5.6 ile GPT-6.1 Terra](/tr/compare/claude-sonnet-5-6-vs-gpt-6-1-terra/) ve [Gemini 3.8 Flash ile GPT-6 Luna](/tr/compare/gemini-3-8-flash-vs-gpt-6-luna/) sayfaları her ikilinin teknik özelliklerini veriyor; [Anthropic](/tr/anthropic/) ve [Google](/tr/google/) sayfaları her laboratuvarın tüm modellerini listeliyor. OpenAI'ın diğer modelleri için [hangi GPT modelini kullanmalı](/tr/blog/hangi-gpt-modeli/) rehberimize bakın.
+
+Aynı laboratuvarların üst katmanları [ChatGPT, Claude, Gemini ve Grok karşılaştırmasında](/tr/blog/chatgpt-claude-gemini-grok-karsilastirma/), tüm laboratuvarlarda fiyat-performans ise [yapay zekâ fiyat-performans](/tr/blog/yapay-zeka-fiyat-performans/) yazısında karşılaştırılıyor.

@@ -1,0 +1,15 @@
+{
+  "id": "anthropic",
+  "slug": "anthropic",
+  "name": "Anthropic",
+  "tagline": {
+    "en": "AI safety and research company that builds the Claude models.",
+    "tr": "Claude modellerini geliştiren yapay zekâ güvenliği ve araştırma şirketi."
+  },
+  "description": {
+    "en": "Anthropic describes itself as a Public Benefit Corporation focused on the responsible development of advanced AI, aiming to build systems that are reliable, interpretable and steerable. It offers the Claude model family through the Claude API and several cloud platforms. Model Ledger is independent and not affiliated with Anthropic.",
+    "tr": "Anthropic kendini, gelişmiş yapay zekânın sorumlu biçimde geliştirilmesine odaklanan bir Kamu Yararı Şirketi (Public Benefit Corporation) olarak tanımlıyor ve güvenilir, yorumlanabilir ve yönlendirilebilir sistemler kurmayı hedefliyor. Claude model ailesini Claude API ve çeşitli bulut platformları üzerinden sunuyor. Model Ledger bağımsızdır ve Anthropic ile bağlantılı değildir."
+  },
+  "website": "https://www.anthropic.com",
+  "officialDomains": ["anthropic.com", "claude.com"]
+}

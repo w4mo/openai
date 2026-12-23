@@ -1,0 +1,41 @@
+{
+  "id": "gpt-5-6-terra",
+  "slug": "gpt-5-6-terra",
+  "name": "GPT-5.6 Terra",
+  "aliases": [
+    "gpt-5.6-terra"
+  ],
+  "companyId": "openai",
+  "status": "current",
+  "releaseDate": "2026-07-09",
+  "contextWindowTokens": 1050000,
+  "modalities": [
+    "text",
+    "image"
+  ],
+  "pricing": {
+    "inputPerMTok": 2,
+    "outputPerMTok": 12,
+    "currency": "USD",
+    "asOf": "2026-12-22",
+    "sourceUrl": "https://developers.openai.com/api/docs/models/gpt-5.6-terra"
+  },
+  "priceHistory": [
+    {
+      "date": "2026-07-09",
+      "inputPerMTok": 2.5,
+      "outputPerMTok": 15,
+      "sourceUrl": "https://openai.com/index/gpt-5-6/"
+    },
+    {
+      "date": "2026-07-30",
+      "inputPerMTok": 2,
+      "outputPerMTok": 12,
+      "sourceUrl": "https://developers.openai.com/api/docs/changelog"
+    }
+  ],
+  "summary": {
+    "en": "Middle tier of GPT-5.6, released on 9 July 2026 to balance capability and cost for everyday work. It launched at $2.50 per million input and $15 per million output tokens, and OpenAI cut its price by 20% on 30 July 2026 to $2 and $12. It shares the family's 1.05-million-token context. GPT-6.1 Terra, released in October 2026, is the newer Terra model.",
+    "tr": "GPT-5.6'nın orta katmanı; 9 Temmuz 2026'da günlük işlerde yetenek ve maliyeti dengelemek için çıktı. Milyon token başına 2,50 dolar girdi ve 15 dolar çıktıyla başladı; OpenAI 30 Temmuz 2026'da fiyatı yüzde 20 indirerek 2 ve 12 dolara çekti. Ailenin 1,05 milyon token bağlamını paylaşıyor. Daha yeni Terra modeli Ekim 2026'da çıkan GPT-6.1 Terra."
+  }
+}

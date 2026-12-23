@@ -1,0 +1,22 @@
+{
+  "id": "phi-4-mini",
+  "slug": "phi-4-mini",
+  "name": "Phi-4-mini",
+  "aliases": ["Phi-4-mini-instruct"],
+  "companyId": "microsoft",
+  "status": "current",
+  "releaseDate": "2025-02-26",
+  "contextWindowTokens": 131072,
+  "modalities": ["text"],
+  "pricing": {
+    "inputPerMTok": 0.075,
+    "outputPerMTok": 0.3,
+    "currency": "USD",
+    "asOf": "2026-12-22",
+    "sourceUrl": "https://azure.microsoft.com/en-us/pricing/details/ai-foundry-models/microsoft/"
+  },
+  "summary": {
+    "en": "A 3.8-billion-parameter text model in Microsoft's Phi family, released on February 26, 2025 together with Phi-4-multimodal. Microsoft Foundry lists it as Phi-4-mini-instruct with a 131,072-token input limit and 4,096 output tokens. Built to run on small hardware and on devices, it was still available in December 2026, at $0.075 per million input tokens and $0.30 per million output tokens. Microsoft's Foundry retirement schedule lists it for retirement on January 17, 2027 and names a Foundry Managed Compute deployment as the replacement.",
+    "tr": "Microsoft'un Phi ailesinden 3,8 milyar parametreli bir metin modeli; 26 Şubat 2025'te Phi-4-multimodal ile birlikte yayımlandı. Microsoft Foundry'de Phi-4-mini-instruct adıyla, 131.072 token girdi ve 4.096 token çıktı sınırıyla listeleniyor. Küçük donanımlarda ve cihaz üzerinde çalışmak için tasarlanan model, Aralık 2026'da milyon girdi tokeni için 0,075 dolar, milyon çıktı tokeni için 0,30 dolar fiyatla hâlâ kullanılabiliyordu. Microsoft'un Foundry takvimi modeli 17 Ocak 2027'de kaldırılacak olarak listeliyor ve yerine Foundry Managed Compute dağıtımını gösteriyor."
+  }
+}

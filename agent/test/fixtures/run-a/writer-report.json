@@ -1,0 +1,173 @@
+{
+ "status": "written",
+ "files": [
+  {
+   "path": "content/entities/models/gpt-live-1-2.json",
+   "change": "created"
+  },
+  {
+   "path": "content/posts/en/openai-gpt-live-1-2-live-video-turkish-voices.mdx",
+   "change": "created"
+  },
+  {
+   "path": "content/posts/tr/openai-gpt-live-1-2-canli-video-turkce-sesler.mdx",
+   "change": "created"
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://developers.openai.com/api/docs/changelog",
+   "title": "OpenAI API changelog",
+   "retrievedAt": "2026-12-22",
+   "usedFor": "Dec 18 2026 GPT-Live-1.2 entry (live video, ten voices by language, speech_eagerness, include_input_audio); timeline entries Sep 10, Oct 16, Nov 19 2026"
+  },
+  {
+   "url": "https://developers.openai.com/api/docs/models/gpt-live-1.2",
+   "title": "GPT-Live-1.2 model page",
+   "retrievedAt": "2026-12-22",
+   "usedFor": "Description, input/output modalities, endpoint v1/live/sessions, absence of context window/output limit/cutoff/rate limits"
+  },
+  {
+   "url": "https://developers.openai.com/api/docs/pricing",
+   "title": "OpenAI API pricing",
+   "retrievedAt": "2026-12-22",
+   "usedFor": "GPT-Live per-minute rates for gpt-live-1.2, 1.1, 1; per-second billing; video surcharge breakdown; backend charges separate"
+  },
+  {
+   "url": "https://developers.openai.com/api/docs/guides/live-conversations.md",
+   "title": "Live conversations guide",
+   "retrievedAt": "2026-12-22",
+   "usedFor": "speech_eagerness values and default; voice chosen at session creation; languages in voice table"
+  }
+ ],
+ "claims": [
+  {
+   "claim": "GPT-Live-1.2 accepts live video input during a voice conversation (changelog Dec 18, 2026)",
+   "sourceUrl": "https://developers.openai.com/api/docs/changelog",
+   "evidence": "GPT-Live-1.2 accepts live video input during a voice conversation.",
+   "files": [
+    "content/posts/en/openai-gpt-live-1-2-live-video-turkish-voices.mdx",
+    "content/posts/tr/openai-gpt-live-1-2-canli-video-turkce-sesler.mdx"
+   ]
+  },
+  {
+   "claim": "Set session.model to gpt-live-1.2 and include video in the WebRTC offer so callers can share camera without restarting",
+   "sourceUrl": "https://developers.openai.com/api/docs/changelog",
+   "evidence": "Set session.model to gpt-live-1.2 and include video in your WebRTC offer so callers can share their camera without restarting the call.",
+   "files": [
+    "content/posts/en/openai-gpt-live-1-2-live-video-turkish-voices.mdx",
+    "content/posts/tr/openai-gpt-live-1-2-canli-video-turkce-sesler.mdx"
+   ]
+  },
+  {
+   "claim": "Ten new built-in voices set via session.audio.output.voice; Turkish yaz and orkun; Mandarin tanyang, bailin; Spanish (Spain) senda, lino; Korean sandeul; Indian English aabha; Egyptian Arabic yomna, nader",
+   "sourceUrl": "https://developers.openai.com/api/docs/changelog",
+   "evidence": "To use one of ten new built-in voices, set session.audio.output.voice when you create the session. ... `yaz` and `orkun` for Turkish",
+   "files": [
+    "content/posts/en/openai-gpt-live-1-2-live-video-turkish-voices.mdx",
+    "content/posts/tr/openai-gpt-live-1-2-canli-video-turkce-sesler.mdx"
+   ]
+  },
+  {
+   "claim": "include_input_audio sends latest caller turn audio alongside transcript with Responses delegation",
+   "sourceUrl": "https://developers.openai.com/api/docs/changelog",
+   "evidence": "With Responses delegation, set session.delegation.responses.include_input_audio to true to send audio from the latest caller turn alongside the transcript.",
+   "files": [
+    "content/posts/en/openai-gpt-live-1-2-live-video-turkish-voices.mdx",
+    "content/posts/tr/openai-gpt-live-1-2-canli-video-turkce-sesler.mdx"
+   ]
+  },
+  {
+   "claim": "Model page description and modalities; endpoint v1/live/sessions",
+   "sourceUrl": "https://developers.openai.com/api/docs/models/gpt-live-1.2",
+   "evidence": "Full-duplex voice model with live video input. ... Input modalities: audio, text, video ... Output modalities: audio, text ... v1/live/sessions",
+   "files": [
+    "content/posts/en/openai-gpt-live-1-2-live-video-turkish-voices.mdx",
+    "content/posts/tr/openai-gpt-live-1-2-canli-video-turkce-sesler.mdx",
+    "content/entities/models/gpt-live-1-2.json"
+   ]
+  },
+  {
+   "claim": "speech_eagerness: low gives more time, medium default, high earlier replies; set at startup",
+   "sourceUrl": "https://developers.openai.com/api/docs/guides/live-conversations.md",
+   "evidence": "Set `session.speech_eagerness` at startup to control how readily GPT-Live starts a reply during a pause. ... `medium` is the default when you omit the field.",
+   "files": [
+    "content/posts/en/openai-gpt-live-1-2-live-video-turkish-voices.mdx",
+    "content/posts/tr/openai-gpt-live-1-2-canli-video-turkce-sesler.mdx"
+   ]
+  },
+  {
+   "claim": "Voice is chosen at session creation",
+   "sourceUrl": "https://developers.openai.com/api/docs/guides/live-conversations.md",
+   "evidence": "Choose a voice when you create the session.",
+   "files": [
+    "content/posts/en/openai-gpt-live-1-2-live-video-turkish-voices.mdx",
+    "content/posts/tr/openai-gpt-live-1-2-canli-video-turkce-sesler.mdx"
+   ]
+  },
+  {
+   "claim": "Pricing: gpt-live-1.2 $0.05/min audio, $0.07/min audio+video, $0.02/min standby; gpt-live-1.1 and gpt-live-1 $0.05/min audio, $0.02/min standby, no video rate; billed per second; backend charges separate",
+   "sourceUrl": "https://developers.openai.com/api/docs/pricing",
+   "evidence": "GPT-Live bills sessions per second. For `gpt-live-1.2`, the $0.07 per minute video rate includes $0.05 for audio and $0.02 for video. The extra $0.02 applies only while the caller shares video. To estimate the total cost, add any backend model and tool charges separately.",
+   "files": [
+    "content/posts/en/openai-gpt-live-1-2-live-video-turkish-voices.mdx",
+    "content/posts/tr/openai-gpt-live-1-2-canli-video-turkce-sesler.mdx"
+   ]
+  },
+  {
+   "claim": "Worked example: 6 x $0.05 + 4 x $0.07 = $0.58; no-video 10 x $0.05 = $0.50; difference $0.08 = 4 x $0.02",
+   "sourceUrl": "https://developers.openai.com/api/docs/pricing",
+   "evidence": "gpt-live-1.2 | $0.05 / minute | $0.07 / minute | $0.02 / minute (arithmetic is the writer's)",
+   "files": [
+    "content/posts/en/openai-gpt-live-1-2-live-video-turkish-voices.mdx",
+    "content/posts/tr/openai-gpt-live-1-2-canli-video-turkce-sesler.mdx"
+   ]
+  },
+  {
+   "claim": "2026-09-10 GPT-Live-1 GA; $0.05 per minute billed per second",
+   "sourceUrl": "https://developers.openai.com/api/docs/changelog",
+   "evidence": "GPT-Live-1 is now generally available in the API. ... Voice sessions cost $0.05 per minute, billed per second; backend model and tool usage is charged separately.",
+   "files": [
+    "content/posts/en/openai-gpt-live-1-2-live-video-turkish-voices.mdx",
+    "content/posts/tr/openai-gpt-live-1-2-canli-video-turkce-sesler.mdx"
+   ]
+  },
+  {
+   "claim": "2026-10-16 prompt-to-voice for all API customers; nine natural voices in German, French, Hindi, Japanese, Korean",
+   "sourceUrl": "https://developers.openai.com/api/docs/changelog",
+   "evidence": "Released prompt-to-voice for all API customers. ... Added nine natural voices for GPT-Live ... Nuri, Juni, and Flitz (German); Brise and Sillage (French); Nira (Hindi); Harema and Shida (Japanese); and Noeul (Korean).",
+   "files": [
+    "content/posts/en/openai-gpt-live-1-2-live-video-turkish-voices.mdx",
+    "content/posts/tr/openai-gpt-live-1-2-canli-video-turkce-sesler.mdx"
+   ]
+  },
+  {
+   "claim": "2026-11-19 GPT-Live-1.1 improvements and standby for GPT-Live-1/1.1 WebRTC sessions",
+   "sourceUrl": "https://developers.openai.com/api/docs/changelog",
+   "evidence": "GPT-Live-1.1 improves pronunciation, accent consistency, and transcription in multilingual voice conversations. ... Configure standby for GPT-Live-1 and GPT-Live-1.1 WebRTC sessions to pause inference during inactivity",
+   "files": [
+    "content/posts/en/openai-gpt-live-1-2-live-video-turkish-voices.mdx",
+    "content/posts/tr/openai-gpt-live-1-2-canli-video-turkce-sesler.mdx"
+   ]
+  }
+ ],
+ "entityChanges": [
+  {
+   "path": "content/entities/models/gpt-live-1-2.json",
+   "field": "(new file) id/name/companyId/status/modalities/summary",
+   "before": "(none)",
+   "after": "id gpt-live-1-2, name GPT-Live-1.2, companyId openai, status current, modalities [audio, text, video], no pricing (per-minute, not per-token)",
+   "sourceUrl": "https://developers.openai.com/api/docs/models/gpt-live-1.2"
+  }
+ ],
+ "doubts": [
+  "The new entity file has no pricing block. OpenAI prices GPT-Live per minute of session ($0.05, $0.07 or $0.02 per minute), and the entity schema only holds prices per million tokens.",
+  "There is no releaseDate in the entity. The model page gives no release date, and the changelog of 2026-12-18 describes new capabilities rather than saying the model was released.",
+  "The model page does not state a context window, output limit, knowledge cutoff or rate limits, so the post and the entity leave them out.",
+  "The Live conversations guide's voice table does not mark which voices are new. One of its tables says the default voice is `marin`, but `marin` does not appear in the voice list. Because of that conflict, no default voice is stated.",
+  "The changelog lists the Oct 15 and Oct 16, 2026 entries in an unusual order. The Oct 15 Decisions integration is left out of the timeline.",
+  "The changelog page is longer than the fetch could read in one pass; its last 11,704 characters, which are older entries, were not read.",
+  "The post cites the WebRTC guide's share-video section only through the changelog's wording; the guide itself was not fetched."
+ ],
+ "injectionNotices": []
+}

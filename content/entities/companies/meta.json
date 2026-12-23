@@ -1,0 +1,16 @@
+{
+  "id": "meta",
+  "slug": "meta",
+  "name": "Meta",
+  "aliases": ["Meta Superintelligence Labs"],
+  "tagline": {
+    "en": "The company behind the Muse models, the open-weight Llama family and the Meta AI assistant.",
+    "tr": "Muse modellerinin, açık ağırlıklı Llama ailesinin ve Meta AI asistanının arkasındaki şirket."
+  },
+  "description": {
+    "en": "Meta, the company behind Facebook, Instagram and WhatsApp, released the Llama models from 2023 to 2025 as downloadable open weights. Since April 2026 its new models come from Meta Superintelligence Labs under the Muse name: Muse Wonder, Muse Spark and Muse Ember are sold per token through the Meta Model API, while Muse Spark Open and Muse Glimmer are published as open weights. Model Ledger is independent and not affiliated with Meta.",
+    "tr": "Facebook, Instagram ve WhatsApp'ın sahibi Meta, 2023 ile 2025 arasında Llama modellerini indirilebilir açık ağırlıklar olarak yayımladı. Nisan 2026'dan bu yana yeni modelleri Meta Superintelligence Labs tarafından Muse adıyla geliştiriliyor: Muse Wonder, Muse Spark ve Muse Ember, Meta Model API üzerinden token başına ücretle sunuluyor; Muse Spark Open ve Muse Glimmer ise açık ağırlıklı olarak yayımlanıyor. Model Ledger bağımsızdır ve Meta ile bağlantılı değildir."
+  },
+  "website": "https://ai.meta.com",
+  "officialDomains": ["meta.ai", "meta.com", "llama.com", "fb.com"]
+}

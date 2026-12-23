@@ -1,0 +1,16 @@
+{
+  "id": "grok-4-6-vs-grok-4-7",
+  "kind": "models",
+  "items": [
+    "grok-4-7",
+    "grok-4-6"
+  ],
+  "title": {
+    "en": "Grok 4.7 vs Grok 4.6: same price, what differs",
+    "tr": "Grok 4.7 ile Grok 4.6: aynı fiyat, farklar neler"
+  },
+  "intro": {
+    "en": "Grok 4.6 and Grok 4.7 are consecutive xAI releases at exactly the same price, so this pair is not about cost per token. Both list $2 per million input tokens and $6 per million output tokens for prompts under 200,000 tokens, and both bill a prompt of 200,000 tokens or more at double those rates for the whole request (December 22, 2026). Context (500,000 tokens) and inputs (text and images) do not differ either. Grok 4.6 came out on August 12, 2026, first in Cursor, Grok Build and the Grok API, and within two weeks also on GitHub Copilot, Amazon Bedrock, Google's Gemini Enterprise Agent Platform and Microsoft Foundry. Grok 4.7 arrived five and a half weeks later, on September 21, introduced by xAI as a coding and agent model, and xAI has kept 4.6 on the API alongside it. When token prices are identical, the cost of a job depends on how many tokens each model spends on it; this page measures neither that nor quality.",
+    "tr": "Grok 4.6 ve Grok 4.7, xAI'ın art arda çıkardığı ve fiyatı birebir aynı iki model; yani bu karşılaştırma token başına maliyetle ilgili değil. İkisi de 200.000 tokenın altındaki istemlerde milyon girdi tokenı başına 2 $, milyon çıktı tokenı başına 6 $ listeliyor ve 200.000 token ya da üzerindeki bir istemin tamamını bu fiyatın iki katından faturalıyor (22 Aralık 2026). Bağlam (500.000 token) ve girdiler (metin ve görsel) de farklı değil. Grok 4.6, 12 Ağustos 2026'da önce Cursor, Grok Build ve Grok API'de çıktı; iki hafta içinde GitHub Copilot, Amazon Bedrock, Google'ın Gemini Enterprise Agent Platform'u ve Microsoft Foundry'ye de geldi. Grok 4.7 beş buçuk hafta sonra, 21 Eylül'de, xAI'ın kodlama ve ajan modeli olarak tanıttığı model olarak geldi; xAI 4.6'yı da API'de onun yanında tutuyor. Token fiyatları aynı olduğunda bir işin maliyeti, her modelin o işe kaç token harcadığına bağlı; bu sayfa ne bunu ne de kaliteyi ölçüyor."
+  }
+}

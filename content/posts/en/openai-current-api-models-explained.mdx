@@ -1,0 +1,103 @@
+---
+title: "OpenAI's current API models explained: Astra, Sol, Terra and Luna"
+seoTitle: "OpenAI API models: Astra, Sol, Terra and Luna"
+description: "What OpenAI offers through its API as of December 2026: four GPT-6 family tiers, what each is for, their prices and limits, and the specialised models."
+lang: en
+translationKey: openai-current-api-models-explained
+type: explainer
+publishedAt: 2026-12-22
+updatedAt: 2026-12-22
+companies:
+  - openai
+models:
+  - gpt-6-3-astra
+  - gpt-6-2-sol
+  - gpt-6-1-terra
+  - gpt-6-luna
+topics:
+  - model-guides
+  - api-pricing
+summary:
+  - "OpenAI's API lists four flagship tiers: GPT-6.3 Astra, GPT-6.2 Sol, GPT-6.1 Terra and GPT-6 Luna."
+  - "Astra is the top tier at $8 / $40 per million tokens; Luna is the cheapest at $0.10 / $0.50."
+  - "All four share a 1.05M-token context window and a 128K-token output limit."
+  - "Separate specialised models cover images, voice, transcription and security research."
+sources:
+  - title: "OpenAI API models"
+    url: "https://developers.openai.com/api/docs/models"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-22
+  - title: "OpenAI API pricing"
+    url: "https://developers.openai.com/api/docs/pricing"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-22
+  - title: "GPT-6.3 Astra model page"
+    url: "https://developers.openai.com/api/docs/models/gpt-6.3-astra"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-22
+  - title: "GPT-6.2 Sol model page"
+    url: "https://developers.openai.com/api/docs/models/gpt-6.2-sol"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-22
+  - title: "OpenAI API changelog"
+    url: "https://developers.openai.com/api/docs/changelog"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-22
+draft: false
+---
+
+OpenAI's API currently centres on four general-purpose models in the GPT-6 family, named Astra, Sol, Terra and Luna, which run from a high-priced flagship down to a low-cost high-volume model. This article summarises what OpenAI's own pages say about each, plus the specialised models alongside them.
+
+Every figure here comes from OpenAI's models page, pricing page, individual model pages and API changelog, all retrieved on 22 December 2026. Prices are US dollars per million tokens at the standard tier and short-context rates. Where OpenAI's pages do not state something, this article leaves it out.
+
+## The four flagship tiers
+
+OpenAI's models page describes each model in a sentence. The descriptions below are quoted from it, and the dates come from the changelog.
+
+| Model | OpenAI's description | Input / output per 1M tokens | Cached input per 1M | Released |
+| --- | --- | --- | ---: | --- |
+| GPT-6.3 Astra | "Our flagship model for your hardest projects" | $8 / $40 | $0.40 | 11 December 2026 |
+| GPT-6.2 Sol | "Our go-to model for everyday work, from coding to powering agents at scale." | $2 / $10 | $0.10 | 17 November 2026 |
+| GPT-6.1 Terra | "A fast, efficient model for visual reasoning, precise computer use, and clear, natural writing." | $1 / $5 | $0.05 | 26 October 2026 |
+| GPT-6 Luna | "Our most efficient model for focused, high-volume tasks." | $0.10 / $0.50 | $0.01 | 22 September 2026 |
+
+The model IDs are `gpt-6.3-astra`, `gpt-6.2-sol`, `gpt-6.1-terra` and `gpt-6-luna`. Each tier has its own version number, so the numbers do not line up: Astra is at 6.3, Sol at 6.2, Terra at 6.1 and Luna at 6.
+
+### What they share
+
+According to OpenAI's models page, all four have a 1.05M-token context window, a maximum output of 128K tokens, and support for functions, web search, file search and computer use. The page states that the latest models accept text and image input and produce text output. GPT-6.3 Astra's own page additionally lists audio input.
+
+They differ on two fields. Knowledge cutoffs are 18 May 2026 for Astra and Luna and 1 June 2026 for Sol and Terra. Reasoning effort settings also differ: Astra and Sol list low, medium, high, xhigh and max, while Terra and Luna add a "none" setting.
+
+### Which one for what
+
+OpenAI's wording suggests this mapping, which is a reading of its descriptions and not an OpenAI recommendation table.
+
+- **Astra** is positioned for the hardest projects. Its model page describes complex coding, visual design and research, and says it can follow a project's conventions and check its own work.
+- **Sol** is the everyday model. At $2 / $10 it costs a quarter of Astra for both input and output, which matters for agents that make many calls.
+- **Terra** is positioned for visual reasoning, computer use and writing at $1 / $5.
+- **Luna** is for focused, high-volume tasks, at one-eightieth of Astra's price per token.
+
+### Pricing details that matter
+
+Two rules on Astra's page change the bill. Requests above 272,000 input tokens are billed at $16 input and $60 output across the whole request. Batch processing costs half the standard rate, and "Fast mode" costs twice it. Sol's page lists cache writes at $2.50 per million tokens. For how these adjustments enter a cost estimate, see our guide on [how to read AI API pricing](/blog/how-to-read-ai-api-pricing/).
+
+## Specialised models
+
+OpenAI lists a second group on the same page, each with a short description and no price on that page:
+
+- **Image generation and editing:** GPT-Image-2.6 Sunburst and Flare, and GPT-Image-2.5 Sunburst and Flare. Sunburst variants are described for detailed work and Flare variants for fast iteration.
+- **Voice and realtime:** GPT-Live-1.2 (full-duplex voice with live video input), GPT-Realtime-2.1 and its mini variant, and GPT-Realtime-Translate.
+- **Transcription:** GPT-Transcribe, GPT-Live-Transcribe and GPT-Realtime-Whisper.
+- **Security research:** GPT-6.2 Cyber, GPT-6 Cyber and GPT-5.6 Cyber, for authorised vulnerability work.
+- **Life sciences:** GPT-Rosalind, for approved organisations.
+
+## Older models still priced
+
+OpenAI's pricing page continues to list earlier generations, including the GPT-5.6 family (for example gpt-5.6-sol at $5 / $30), GPT-5.5, GPT-5.4, GPT-4.1 and GPT-4o. Pricing alone does not show which are recommended for new work. The models page presents the four tiers above as the flagships. Several older models already have shutdown dates, listed in our guide to [OpenAI model deprecations](/blog/openai-model-deprecations-shutdown-dates/), and our [list of GPT models in order](/blog/gpt-models-list-in-order/) shows how the line-up got here. The [OpenAI overview](/openai/) summarises the company and its current prices, and our [comparison with Anthropic's line-up](/blog/openai-vs-anthropic-api-lineups-compared/) puts the four tiers next to the Claude models.
+
+## What this page does not establish
+
+The pages used here give no benchmark results, and this article makes no claim about quality differences between tiers. OpenAI's models page also has a "view all models" listing that was not expanded, so the specialised list may be incomplete.
+
+For a recommendation by task, see [which GPT model to use](/blog/which-gpt-model-to-use/); the equivalent guides for other labs are [which Claude model to use](/blog/which-claude-model-to-use/) and [which Gemini model to use](/blog/which-gemini-model-to-use/).

@@ -1,0 +1,9 @@
+{
+  "id": "acme-ghost-vs-orbit-2",
+  "kind": "models",
+  "items": ["orbit-2", "acme-ghost"],
+  "intro": {
+    "en": "Fixture comparison of two models: one with every field recorded and one with no price, no release date and no context window. Missing values must show as an em dash.",
+    "tr": "İki modelin test karşılaştırması: biri tüm alanları kayıtlı, diğerinin fiyatı, çıkış tarihi ve bağlam penceresi yok. Eksik değerler uzun tire olarak görünmeli."
+  }
+}

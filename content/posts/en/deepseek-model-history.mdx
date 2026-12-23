@@ -1,0 +1,159 @@
+---
+title: "DeepSeek model history: every version from V2.5 to V4.1"
+description: "DeepSeek's models in order, from DeepSeek-V2.5 in September 2024 to DeepSeek-V4.1-Flash: release dates, API names, context windows and what each one replaced."
+lang: en
+translationKey: deepseek-model-history
+type: timeline
+publishedAt: 2026-12-22
+updatedAt: 2026-12-23
+companies:
+  - deepseek
+models:
+  - deepseek-v2-5
+  - deepseek-v3
+  - deepseek-r1
+  - deepseek-v3-1
+  - deepseek-v3-2
+  - deepseek-v4-flash
+  - deepseek-v4-pro
+  - deepseek-v4-1-flash
+topics:
+  - history
+  - model-guides
+  - open-models
+summary:
+  - "DeepSeek released eight main model versions between September 2024 and September 2026, plus dated snapshots of several of them."
+  - "Until July 2026 the API used two fixed names, deepseek-chat and deepseek-reasoner, and DeepSeek swapped the model behind them."
+  - "Today the API serves DeepSeek-V4.1-Flash (deepseek-flash) and DeepSeek-V4-Pro, both with a 1M-token context window."
+  - "Every generation was also published as open weights; the current Flash snapshot is under the MIT licence on Hugging Face."
+sources:
+  - title: "Change Log"
+    url: "https://api-docs.deepseek.com/updates"
+    publisher: "DeepSeek"
+    retrievedAt: 2026-12-22
+  - title: "Models & Pricing"
+    url: "https://api-docs.deepseek.com/quick_start/pricing"
+    publisher: "DeepSeek"
+    retrievedAt: 2026-12-22
+  - title: "DeepSeek-V2.5 release"
+    url: "https://api-docs.deepseek.com/news/news0905"
+    publisher: "DeepSeek"
+    retrievedAt: 2026-12-22
+  - title: "Introducing DeepSeek-V3"
+    url: "https://api-docs.deepseek.com/news/news1226"
+    publisher: "DeepSeek"
+    retrievedAt: 2026-12-22
+  - title: "DeepSeek-R1 Release"
+    url: "https://api-docs.deepseek.com/news/news250120"
+    publisher: "DeepSeek"
+    retrievedAt: 2026-12-22
+  - title: "Models & Pricing, archived 11 September 2024"
+    url: "https://web.archive.org/web/20240911172527/https://platform.deepseek.com/api-docs/pricing/"
+    publisher: "Internet Archive"
+    retrievedAt: 2026-12-22
+  - title: "Models & Pricing, archived 2 March 2025"
+    url: "https://web.archive.org/web/20250302032242/https://api-docs.deepseek.com/quick_start/pricing"
+    publisher: "Internet Archive"
+    retrievedAt: 2026-12-22
+  - title: "DeepSeek-V3-0324 Release"
+    url: "https://api-docs.deepseek.com/news/news250325"
+    publisher: "DeepSeek"
+    retrievedAt: 2026-12-22
+  - title: "DeepSeek-V3.1 Release"
+    url: "https://api-docs.deepseek.com/news/news250821"
+    publisher: "DeepSeek"
+    retrievedAt: 2026-12-22
+  - title: "Introducing DeepSeek-V3.2-Exp"
+    url: "https://api-docs.deepseek.com/news/news250929"
+    publisher: "DeepSeek"
+    retrievedAt: 2026-12-22
+  - title: "DeepSeek-V3.2 Release"
+    url: "https://api-docs.deepseek.com/news/news251201"
+    publisher: "DeepSeek"
+    retrievedAt: 2026-12-22
+  - title: "DeepSeek V4 Preview Release"
+    url: "https://api-docs.deepseek.com/news/news260424"
+    publisher: "DeepSeek"
+    retrievedAt: 2026-12-22
+  - title: "DeepSeek-V4.1-Flash Release"
+    url: "https://api-docs.deepseek.com/news/news260910"
+    publisher: "DeepSeek"
+    retrievedAt: 2026-12-22
+  - title: "DeepSeek-V4.1-Flash-1214 Update"
+    url: "https://api-docs.deepseek.com/news/news261214"
+    publisher: "DeepSeek"
+    retrievedAt: 2026-12-22
+  - title: "deepseek-ai/DeepSeek-V4.1-Flash-1214 model card"
+    url: "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
+    publisher: "Hugging Face"
+    retrievedAt: 2026-12-22
+  - title: "DeepSeek-R1-Lite-Preview is now live: unleashing supercharged reasoning power!"
+    url: "https://api-docs.deepseek.com/news/news1120"
+    publisher: "DeepSeek"
+    retrievedAt: 2026-12-23
+draft: false
+---
+
+DeepSeek's models, in order, are DeepSeek-V2.5 (September 2024), DeepSeek-V3 (December 2024), DeepSeek-R1 (January 2025), DeepSeek-V3.1 (August 2025), DeepSeek-V3.2 (December 2025), DeepSeek-V4-Flash and DeepSeek-V4-Pro (April 2026) and DeepSeek-V4.1-Flash (September 2026). This timeline gives each version's release date, the API name it ran under and the model it replaced, using DeepSeek's own release notes and change log as read on 22 December 2026.
+
+## Why the version history is hard to follow
+
+For most of its life the DeepSeek API exposed two fixed model names, `deepseek-chat` and `deepseek-reasoner`, and DeepSeek changed the model behind them without changing the name. A developer calling `deepseek-chat` in November 2024 got V2.5, in January 2025 V3, in September 2025 V3.1 and in December 2025 V3.2. Most versions also received dated snapshots (V3-0324, R1-0528, V4.1-Flash-1214) that replaced the previous build under the same name. DeepSeek publishes no separate retirement date for the older versions: each one stopped being served when its successor took over the alias.
+
+That changed with V4. DeepSeek retired both old names on 24 July 2026 and moved the API to model-specific names, `deepseek-flash` and `deepseek-v4-pro`. Those are the only two models DeepSeek sells today, and our [AI API pricing table](/pricing/) shows their rates next to other labs' models.
+
+## The main versions at a glance
+
+| Version | Released | API name | Context on the API | What it replaced |
+| --- | --- | --- | --- | --- |
+| DeepSeek-V2.5 | 5 September 2024 | deepseek-chat and deepseek-coder | 128K | DeepSeek-V2-0628 and DeepSeek-Coder-V2-0724, merged |
+| DeepSeek-V3 | 26 December 2024 | deepseek-chat | 64K | V2.5 behind deepseek-chat |
+| DeepSeek-R1 | 20 January 2025 | deepseek-reasoner (new) | 64K | Nothing; first reasoning model on the API |
+| DeepSeek-V3.1 | 21 August 2025 | deepseek-chat and deepseek-reasoner | 128K | V3 and R1, as one hybrid model |
+| DeepSeek-V3.2 | 1 December 2025 | deepseek-chat and deepseek-reasoner | 128K | V3.2-Exp (29 September 2025), which replaced V3.1-Terminus |
+| DeepSeek-V4-Flash | 24 April 2026 | deepseek-v4-flash | 1M | V3.2 |
+| DeepSeek-V4-Pro | 24 April 2026 | deepseek-v4-pro | 1M | Nothing; new top tier |
+| DeepSeek-V4.1-Flash | 10 September 2026 | deepseek-flash | 1M | V4-Flash and V4-Flash-Vision-Exp |
+
+Context windows are the figures DeepSeek's pricing page gave in each period, written as DeepSeek writes them ("64K", "128K", "1M"). The open-weight releases themselves can differ from what the API served.
+
+## Timeline, 2024 to 2026
+
+### 2024
+
+- 5 September 2024: [DeepSeek-V2.5](/models/deepseek-v2-5/) merges DeepSeek-V2-0628 and DeepSeek-Coder-V2-0724 into one model, served through both `deepseek-chat` and `deepseek-coder`. Its launch price was $0.14 per million input tokens and $0.28 per million output tokens.
+- 10 December 2024: `deepseek-chat` is upgraded to the DeepSeek-V2.5-1210 snapshot.
+- 26 December 2024: [DeepSeek-V3](/models/deepseek-v3/) takes over `deepseek-chat`. DeepSeek describes it as a 671B-parameter mixture-of-experts model with 37B parameters active per token.
+
+### 2025
+
+- 20 January 2025: [DeepSeek-R1](/models/deepseek-r1/) launches under a new name, `deepseek-reasoner`, with open weights. It is DeepSeek's first reasoning model on the API; DeepSeek-R1-Lite-Preview, announced on 20 November 2024, was available only in DeepSeek's chat, with the API described as "coming soon".
+- 24 March 2025: the DeepSeek-V3-0324 snapshot replaces V3 behind `deepseek-chat` and is released under the MIT licence.
+- 28 May 2025: DeepSeek-R1-0528 replaces R1 behind `deepseek-reasoner` and adds JSON output and function calling.
+- 21 August 2025: [DeepSeek-V3.1](/models/deepseek-v3-1/) becomes the first hybrid model: `deepseek-chat` is its non-thinking mode and `deepseek-reasoner` its thinking mode, so V3 and R1 stop being served as separate models. The API context grows to 128K.
+- 22 September 2025: DeepSeek-V3.1-Terminus, an update aimed at fewer mixed-language replies and better coding and search agents.
+- 29 September 2025: DeepSeek-V3.2-Exp replaces V3.1-Terminus, which stays on a temporary endpoint until 15 October 2025.
+- 1 December 2025: [DeepSeek-V3.2](/models/deepseek-v3-2/) succeeds V3.2-Exp. DeepSeek says it is its first model to use thinking inside tool calls. A reasoning-focused variant without tool calls, V3.2-Speciale, runs on a temporary endpoint until 15 December 2025.
+
+### 2026
+
+- 24 April 2026: the V4 preview brings two models with open weights and a 1M-token context window: [DeepSeek-V4-Pro](/models/deepseek-v4-pro/) (1.6T parameters, 49B active) and [DeepSeek-V4-Flash](/models/deepseek-v4-flash/) (284B, 13B active). DeepSeek announces that `deepseek-chat` and `deepseek-reasoner` will be retired and, until then, routes them to V4-Flash.
+- 24 July 2026: `deepseek-chat` and `deepseek-reasoner` are retired at 15:59 UTC.
+- 31 July 2026: DeepSeek-V4-Flash-0731, a re-post-trained V4-Flash with the same architecture.
+- 13 August 2026: V4-Pro reaches general availability as DeepSeek-V4-Pro-0813, and DeepSeek adds low, high and max thinking-effort levels.
+- 21 August 2026: DeepSeek-V4-Flash-Vision-Exp, an experimental vision model.
+- 10 September 2026: [DeepSeek-V4.1-Flash](/models/deepseek-v4-1-flash/) launches as `deepseek-flash` with native image understanding. V4-Flash and V4-Flash-Vision-Exp are retired and their old names route to V4.1-Flash. DeepSeek also announced that V4-Pro requests would be routed to V4.1-Flash from 14 September, then reversed that and kept V4-Pro running.
+- 17 October 2026: the DeepSeek-V4.1-Flash-1017 snapshot, alongside an in-house search API.
+- 14 December 2026: the DeepSeek-V4.1-Flash-1214 snapshot adds parallel tool calls and computer use, and its weights go up on Hugging Face and ModelScope.
+
+## What V4.1-Flash is, and one figure that does not agree
+
+DeepSeek's release note describes V4.1-Flash as a 552B-parameter mixture-of-experts model with a causal encoder-decoder design that activates 8B parameters for input and 16B for output. The Hugging Face model card for the 1214 snapshot lists 763B parameters and the MIT licence. DeepSeek does not explain the difference on the pages read for this article, so both figures are given here as published.
+
+## Where the line-up stands
+
+Two models are on DeepSeek's API today: V4.1-Flash, which DeepSeek's pricing page calls `deepseek-flash`, and V4-Pro. Both offer thinking and non-thinking modes, a 1M-token context window and up to 384K output tokens; only Flash reads images. Our [overview of DeepSeek](/deepseek/) summarises the current offer, and our separate article on [DeepSeek API pricing](/blog/deepseek-api-pricing/) lists every price change since 2024. For a cost comparison with OpenAI's line-up, see [DeepSeek vs OpenAI API pricing](/blog/deepseek-vs-openai-api-pricing/).
+
+This timeline lists dates and specifications that DeepSeek published. Benchmark results in DeepSeek's release notes are the company's own measurements and are not repeated here.
+
+How DeepSeek's current models score against OpenAI's and Alibaba's is compared in [DeepSeek vs ChatGPT vs Qwen](/blog/deepseek-vs-chatgpt-vs-qwen-benchmarks/).

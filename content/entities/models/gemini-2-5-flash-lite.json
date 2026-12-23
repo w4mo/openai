@@ -1,0 +1,22 @@
+{
+  "id": "gemini-2-5-flash-lite",
+  "slug": "gemini-2-5-flash-lite",
+  "name": "Gemini 2.5 Flash-Lite",
+  "aliases": ["gemini-2.5-flash-lite"],
+  "companyId": "google",
+  "status": "current",
+  "releaseDate": "2025-07-22",
+  "contextWindowTokens": 1048576,
+  "modalities": ["text", "image", "audio", "video"],
+  "pricing": {
+    "inputPerMTok": 0.1,
+    "outputPerMTok": 0.4,
+    "currency": "USD",
+    "asOf": "2026-12-22",
+    "sourceUrl": "https://aistudio.google.com/docs/pricing"
+  },
+  "summary": {
+    "en": "The cheapest model of the Gemini 2.5 family, released as stable on July 22, 2025 for classification, simple extraction and other high-volume work. It costs $0.10 / $0.40 per million input / output tokens for text, image and video input. Google has not deprecated it, but since September 2026 only projects that used 2.5 models before can call it, and Google suggests Gemini 3.5 Flash-Lite for new projects.",
+    "tr": "Gemini 2.5 ailesinin en ucuz modeli; sınıflandırma, basit veri çıkarma ve yüksek hacimli işler için 22 Temmuz 2025'te kararlı olarak yayımlandı. Metin, görsel ve video girdisinde milyon girdi / çıktı tokenı başına 0,10 $ / 0,40 $. Google modeli kullanımdan kaldırmadı, ancak Eylül 2026'dan beri yalnızca daha önce 2.5 modellerini kullanmış projeler çağırabiliyor; yeni projeler için Gemini 3.5 Flash-Lite öneriliyor."
+  }
+}

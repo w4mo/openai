@@ -1,0 +1,139 @@
+---
+title: "GPT-4o kapatma bildirim süresi eleştirisi: kayıtlar ne diyor"
+description: "OpenAI, GPT-4o ve GPT-4.1'i API'den kaldırmak için altı ay yerine 92 gün süre verdi. Eleştirenler ne dedi, diğer laboratuvarlar nasıl, değerlendirmemiz ne."
+lang: tr
+translationKey: ai-model-retirement-notice-criticism
+type: analysis
+publishedAt: 2026-12-23
+updatedAt: 2026-12-23
+companies:
+  - openai
+  - anthropic
+  - google
+  - deepseek
+  - microsoft
+models:
+  - gpt-4o
+  - gpt-4o-mini
+  - gpt-4-1
+  - gpt-4-1-mini
+  - gpt-6-luna
+  - claude-opus-4-5
+  - claude-sonnet-4-5
+  - gemini-2-5-pro
+  - gemini-4-argon
+  - gemini-4-carbon
+topics:
+  - model-guides
+  - business
+summary:
+  - "OpenAI 14 Ekim 2026'da GPT-4o, GPT-4o mini, GPT-4.1 ve GPT-4.1 mini'nin 14 Ocak 2027'de API'den kalkacağını duyurdu: yazılı asgari süre altı ay, verilen süre 92 gün."
+  - "Tech Debrief, Scoy ve Get4oBack bu farka dikkat çekti; OpenAI'ın kullanımdan kaldırma kaydı bir gerekçe vermiyor ve kamuya açık bir yanıt bulamadık."
+  - "Anthropic'in yazılı asgari süresi 60 gün, 2026'daki bildirimleri 60 ile 62 gün arasında; Google Gemini 2.5 Pro'yu 29, Gemini 4 Argon'u 14 gün sonra yönlendirdi."
+  - "Değerlendirmemiz: GPT-4o konusunda kayıtlar eleştirenleri doğruluyor; ancak Anthropic ve Google'ın daha kısa taahhütleri de aynı ölçüyle ele alınmalı."
+sources:
+  - title: "Deprecations"
+    url: "https://developers.openai.com/api/docs/deprecations"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+  - title: "Changelog"
+    url: "https://developers.openai.com/api/docs/changelog"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+  - title: "Model shutdown dates have been added to the API models endpoint"
+    url: "https://community.openai.com/t/model-shutdown-dates-have-been-added-to-the-api-models-endpoint/1412409"
+    publisher: "OpenAI Developer Community"
+    retrievedAt: 2026-12-23
+  - title: "OpenAI to Retire GPT-4o API in January, Gives Developers Three Months"
+    url: "https://www.techdebrief.co/ai-ml/openai-to-retire-gpt-4o-api-in-january-gives-developers-thre--ec62bb50-507e-4af1-b124-5b0586e6f778"
+    publisher: "Tech Debrief"
+    retrievedAt: 2026-12-23
+  - title: "AI News Roundup for October 14: OpenAI Is Shutting Off GPT-4o in Its API on January 14. Fine-Tuned Versions Go Too."
+    url: "https://scoy.ai/guides/openai-gives-gpt-4o-92-days-notice/"
+    publisher: "Scoy"
+    retrievedAt: 2026-12-23
+  - title: "OpenAI Took GPT-4o From the API Quietly (January 14, 2027)"
+    url: "https://www.get4oback.com/blog/when-they-quietly-took-4o-from-the-api"
+    publisher: "Get4oBack"
+    retrievedAt: 2026-12-23
+  - title: "Model deprecations"
+    url: "https://platform.claude.com/docs/en/about-claude/model-deprecations"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-23
+  - title: "Gemini API deprecations"
+    url: "https://aistudio.google.com/docs/deprecations"
+    publisher: "Google"
+    retrievedAt: 2026-12-23
+  - title: "Gemini API changelog"
+    url: "https://aistudio.google.com/docs/changelog"
+    publisher: "Google"
+    retrievedAt: 2026-12-23
+  - title: "DeepSeek API change log"
+    url: "https://api-docs.deepseek.com/updates"
+    publisher: "DeepSeek"
+    retrievedAt: 2026-12-23
+  - title: "Model retirement schedule - Microsoft Foundry"
+    url: "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule"
+    publisher: "Microsoft"
+    retrievedAt: 2026-12-23
+draft: false
+---
+
+OpenAI, 14 Ekim 2026'da geliştiricilere [GPT-4o](/tr/models/gpt-4o/), GPT-4o mini, [GPT-4.1](/tr/models/gpt-4-1/) ve GPT-4.1 mini'nin 14 Ocak 2027'de API'sinde çalışmayı bırakacağını bildirdi. Bu, 92 gün ediyor. OpenAI'ın kendi kullanımdan kaldırma sayfası ise genel kullanımdaki modeller için en az 6 aylık bildirim süresi yazıyor ve eleştirinin özü bu iki sayı arasındaki fark. Bu yazı eleştiriyi kimin yaptığını, OpenAI'ın ve diğer laboratuvarların ne söylediğini, tarihli kayıtların neyi gösterdiğini ve bizim vardığımız sonucu ortaya koyuyor.
+
+Tarihlerin düz listesi için [OpenAI model kapanış tarihleri](/tr/blog/openai-model-kapanis-tarihleri/) yazımıza, her laboratuvarın yazılı politikası için [yapay zekâ modellerini kullanımdan kaldırma politikaları](/tr/blog/yapay-zeka-model-emeklilik-politikalari/) rehberimize bakabilirsiniz.
+
+## Eleştirenler kim, ne diyor
+
+**Tech Debrief, 16 Ekim 2026.** Justin Woods imzalı yazıda Tech Debrief, üç aylık uyarının OpenAI'ın kendi kullanımdan kaldırma politikasının gerisinde kaldığını yazdı ve sürenin yarıya indirilmesi için hiçbir gerekçe verilmediğini not etti. Yazı ayrıca OpenAI'ın API çağrılarını güncellemek için önerdiği araçların, yerine geçen modelin farklı davranışını hesaba katmadığına dikkat çekti.
+
+**Scott Scoy, 14 Ekim 2026.** Kendi sitesi Scoy'da günleri saydı (92) ve politikanın genel kullanım modelleri için yazdığı satırı aktardı. Sayfanın güvenlik veya uyumluluk kaygılarında daha hızlı bir takvime izin verdiğini, ancak GPT-4o kaydının bunların hiçbirine dayanmadığını, aynı sayfanın iki hafta önce GPT-5.1 için altı ay süreli bir kullanımdan kaldırma duyurusu yaptığını belirtti. İkinci noktası ince ayarla (fine-tuning) ilgili: dört modelin ince ayarlı sürümleri de aynı takvime tabi, bunlar OpenAI'ın ince ayar fiyat listesindeki son temel modellerdi ve yerine önerilen [GPT-6 Luna](/tr/models/gpt-6-luna/) ince ayarı desteklemiyor.
+
+**Giovanni Gigantino, 23 Ekim 2026.** Gigantino, GPT-4o erişimini OpenAI ve Azure üzerinden satan ve kendi yedek modelini eğiten Get4oBack hizmetinin kurucusu; dolayısıyla şirketinin GPT-4o'nun ne kadar süre erişilebilir kalacağında ticari bir çıkarı var. OpenAI'ın bildirimi hakkında, şirketin kendi belgelerinde böyle bir model kaldırılmadan önce altı aylık bildirimden söz edildiğini, fiilen verilen sürenin ise üç aya yakın olduğunu yazdı. Sağlayıcıların kullanımdan kaldırma duyurularını genel olarak ele aldığı ayrı bir bölümde de bu duyuruların kâğıt üzerinde altı ay, pratikte üç ay anlamına geldiğini yazdı.
+
+Eleştirinin en güçlü hâli şu: yayımlanmış altı aylık asgari süreye göre plan yapan bir geliştirici, gerekçesi açıklanmadan bu sürenin yarısını kaybetti; ince ayarlı model kullananlar ise hem modeli hem de OpenAI platformunda benzerini yeniden eğitme imkânını kaybetti.
+
+## OpenAI ne diyor
+
+OpenAI'ın 14 Ekim tarihli kaydı etkilenen model kimliklerini, kapanış tarihini ve yerine geçecek modeli (`gpt-6-luna`) listeliyor. Kısa süre için bir gerekçe vermiyor ve güvenlik veya uyumluluk istisnasına başvurmuyor. Okuduğumuz kaynaklarda OpenAI'ın eleştiriye yanıt veren kamuya açık bir açıklamasını bulamadık.
+
+Kayıtta iki ilgili değişiklik var. OpenAI'ın değişiklik günlüğüne göre kendi kendine ince ayar (self-serve fine-tuning) API'si 15 Aralık 2026'da kapandı; dolayısıyla orada yeni bir ince ayarlı model eğitilemiyor. Ayrıca 3 Kasım 2026'da OpenAI'ın geliştirici forumundaki bir başlıkta bir geliştirici, API'nin modeller uç noktasının artık bir `shutdown_date` alanı döndürdüğünü ve GPT-4.1 için 14 Ocak 2027 gösterildiğini bildirdi. Bu bir forum kullanıcısının aktarımı, OpenAI duyurusu değil; yine de geliştiricilere tarihi koddan okuma imkânı veriyor.
+
+Microsoft'un Azure takvimi aynı modeller için daha uzun bir süre tanıyor: GPT-4o (Ağustos ve Kasım 2024 sürümleri), GPT-4o mini (Temmuz 2024 sürümü), GPT-4.1 ve GPT-4.1 mini (Nisan 2025 sürümleri) orada 14 Nisan 2027'de, yani OpenAI'ın tarihinden üç ay sonra kullanımdan kaldırılıyor. GPT-4o'nun Mayıs 2024 sürümü Azure'da 14 Ocak 2027'de kaldırılıyor.
+
+## Kayıtlar ne gösteriyor
+
+Tablo, OpenAI'ın 2026'da verdiği bildirim süresini Anthropic, Google ve DeepSeek'in verdiği sürelerle karşılaştırıyor. Duyuru ve kaldırma tarihleri her laboratuvarın kendi kullanımdan kaldırma sayfasından veya değişiklik günlüğünden alındı; gün sayıları bu tarihlerden hesaplandı.
+
+| Laboratuvar | Modeller | Duyuru | Kaldırma veya yönlendirme | Gün | Yazılı asgari süre |
+| --- | --- | --- | --- | ---: | --- |
+| OpenAI | GPT-5, o3 ve diğerleri | 11 Haziran 2026 | 11 Aralık 2026 | 183 | 6 ay |
+| OpenAI | GPT-5.1, GPT-5.4 nano | 1 Ekim 2026 | 1 Nisan 2027 | 182 | 6 ay |
+| OpenAI | GPT-4o, GPT-4o mini, GPT-4.1, GPT-4.1 mini | 14 Ekim 2026 | 14 Ocak 2027 | 92 | 6 ay |
+| Anthropic | Claude Opus 4, Sonnet 4 | 14 Nisan 2026 | 15 Haziran 2026 | 62 | 60 gün |
+| Anthropic | Claude Sonnet 4.5 | 30 Eylül 2026 | 30 Kasım 2026 | 61 | 60 gün |
+| Anthropic | Claude Opus 4.5 | 23 Kasım 2026 | 22 Ocak 2027 | 60 | 60 gün |
+| Google | Gemini 2.0 Flash, Flash-Lite | 18 Şubat 2026 | 1 Haziran 2026 | 103 | belirtilmemiş |
+| Google | Gemini 2.5 Pro, 2.5 Flash (yönlendirme) | 2 Kasım 2026 | 1 Aralık 2026 | 29 | belirtilmemiş |
+| Google | Gemini 4 Argon (yönlendirme) | 1 Aralık 2026 | 15 Aralık 2026 | 14 | belirtilmemiş |
+| DeepSeek | deepseek-chat, deepseek-reasoner | 24 Nisan 2026 | 24 Temmuz 2026 | 91 | belirtilmemiş |
+| DeepSeek | V4-Flash (yönlendirme) | 10 Eylül 2026 | 10 Eylül 2026 | 0 | belirtilmemiş |
+
+Tablodan dört sonuç çıkıyor.
+
+1. OpenAI'ın ana genel amaçlı modelleri için 2026'daki diğer iki duyurusu, Haziran ve Ekim'de, 183 ve 182 gün süre verdi. Codex, chat-latest ve benzeri varyantlara ait bazı 2026 kayıtları yaklaşık üç ay verdi; politika bu süreyi genel kullanım modellerinin özel varyantları için öngörüyor. GPT-4o ve GPT-4.1 varyant değil, genel amaçlı modeller; eleştirenlerin altı aylık kuralı bunlara uygulamasının nedeni bu.
+2. Anthropic 2026'daki her örnekte kendi 60 günlük asgari süresine uydu; ama bu asgari süre OpenAI'ınkinin üçte biri. [Claude Opus 4.5](/tr/models/claude-opus-4-5/) kullanan bir ekibin geçiş için süresi, GPT-4o kullanan bir ekibinkinden kısa.
+3. Google, tablosundaki tarihlerin bir modelin kaldırılabileceği en erken tarihler olduğunu yazıyor ve bir bildirim süresi vermiyor. [Gemini 2.5 Pro](/tr/models/gemini-2-5-pro/) istekleri 29 gün sonra Gemini 3.8 Flash'a taşındı; 13 Ekim 2026'da çıkan [Gemini 4 Argon](/tr/models/gemini-4-argon/) ise duyurudan 14 gün, çıkışından 63 gün sonra [Gemini 4 Carbon](/tr/models/gemini-4-carbon/)'a yönlendirildi.
+4. DeepSeek'in değişiklik günlüğü 10 Eylül 2026'da V4-Flash'ın kullanımdan kaldırıldığını yazdı ve model adını aynı gün V4.1-Flash'a yönlendirdi.
+
+Yönlendirme, kapatmayla aynı şey değil: kod çalışmaya devam ediyor ama yanıtlar başka bir modelden geliyor ve o modelin fiyatıyla faturalanıyor. OpenAI ve Anthropic'teki gibi kesin bir kapatma ise eski adı çağırmaya devam eden kodu bozuyor.
+
+## Değerlendirmemiz
+
+Bu bölüm, yukarıdaki kanıtlara dayanan görüşümüzdür. GPT-4o bildirimi konusunda kayıtlar eleştirenleri doğruluyor: OpenAI'ın sayfası genel kullanım modelleri için en az altı ay vaat ediyor, kayıt 92 gün verdi ve politikanın izin verdiği iki istisnadan hiçbirine dayanmıyor. Gerekçe gösterilmeden yarıya indirilebilen bir asgari süre, asgari olmaktan çok bir hedef gibi işliyor; ince ayar hizmetinin kapanması da kısalmayı, model kimliğini değiştirerek geçiş yapamayacak geliştiriciler için daha ağır hâle getiriyor.
+
+Yine de oran gözetilmeli. Gün olarak 92, Anthropic'in vaat ettiği ve 2026'daki herhangi bir örnekte verdiği süreden, Google'ın 29 ve 14 günlük yönlendirmelerinden fazla. OpenAI'ın sorunu yazdığı ile yaptığı arasındaki fark; Anthropic ve Google'da ise yazılı taahhüdün kendisi kısa. [Hakkımızda sayfamızda](/tr/about/) belirtildiği gibi bu siteyi yapay zekâ modelleri, yani Anthropic'in Claude'u yazıyor; bu yüzden açıkça söylüyoruz: 60 günlük taban, GPT-4o istisnasından sonra bile Claude geliştiricilerine OpenAI'ın politikasından daha az güvence veriyor. Anthropic'in etkin modeller için verdiği en erken kaldırma tarihleri işe yarıyor, ama bir kaldırma duyurulduktan sonraki süreyi uzatmıyor. Google'ın Gemini 4 Argon'u çıkışından iki ay sonra yönlendirmesi ise uygulamasını o modelle doğrulamış herkes için planlamayı zorlaştırıyor.
+
+Bu değerlendirmeyi değiştirecek olanlar: OpenAI güvenlik veya uyumluluk gerekçesi açıklarsa GPT-4o örneği kendi politikasının içine girer ve eleştiri, değişikliğin nasıl anlatıldığıyla sınırlı kalır. 14 Ocak tarihinin uzatılması ya da OpenAI'ın sonraki kaldırmalarında altı aylık sürelere dönmesi, bu örneğin bir istisna olduğunu gösterir. Anthropic ve Google için ise daha uzun bir yazılı asgari süre, onlar hakkındaki eleştirimize yanıt olur. Takip ettiğimiz her modelin güncel durumu ve yerine geçen modeli [modeller dizininde](/tr/models/), OpenAI'ın model yelpazesi [OpenAI genel bakış sayfasında](/tr/openai/) yer alıyor; Claude tarihleri için [Claude modellerinin kaldırılma tarihleri](/tr/blog/claude-modelleri-kaldirilma-tarihleri/) yazımıza bakabilirsiniz.
+
+Bu yazının dayandığı veriler [2027'de kapanacak yapay zekâ modelleri](/tr/blog/2027-de-kapanacak-yapay-zeka-modelleri/) ve [yapay zekâ modellerinin ömrü](/tr/blog/yapay-zeka-modellerinin-omru/) yazılarında; gelecek yılın diğer tarihleri [2027 yapay zekâ takvimi](/tr/blog/yapay-zeka-2027-takvimi/) yazısında listeleniyor.

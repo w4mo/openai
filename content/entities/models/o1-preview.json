@@ -1,0 +1,29 @@
+{
+  "id": "o1-preview",
+  "slug": "o1-preview",
+  "name": "o1-preview",
+  "companyId": "openai",
+  "status": "retired",
+  "replacedBy": {
+    "modelId": "o3",
+    "sourceUrl": "https://developers.openai.com/api/docs/deprecations#past-deprecations"
+  },
+  "releaseDate": "2024-09-12",
+  "retirementDate": "2025-07-28",
+  "contextWindowTokens": 128000,
+  "modalities": [
+    "text"
+  ],
+  "priceHistory": [
+    {
+      "date": "2024-09-12",
+      "inputPerMTok": 15,
+      "outputPerMTok": 60,
+      "sourceUrl": "https://developers.openai.com/api/docs/models/o1-preview"
+    }
+  ],
+  "summary": {
+    "en": "The first model in OpenAI's o-series of reasoning models, released on 12 September 2024. It spent extra tokens thinking before answering, took text only, and cost $15 per million input and $60 per million output tokens. The full o1 replaced it in December 2024, and OpenAI shut o1-preview down on 28 July 2025, recommending o3.",
+    "tr": "OpenAI'ın akıl yürüten o serisinin ilk modeli; 12 Eylül 2024'te çıktı. Yanıt vermeden önce ek token harcayarak düşünüyordu, yalnızca metin alıyordu ve fiyatı milyon token başına 15 dolar girdi, 60 dolar çıktıydı. Aralık 2024'te tam sürüm o1 yerini aldı; OpenAI o1-preview'u 28 Temmuz 2025'te kapattı ve o3'ü önerdi."
+  }
+}

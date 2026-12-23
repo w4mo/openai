@@ -1,0 +1,27 @@
+{
+  "id": "gpt-5-4",
+  "slug": "gpt-5-4",
+  "name": "GPT-5.4",
+  "aliases": [
+    "gpt-5.4"
+  ],
+  "companyId": "openai",
+  "status": "current",
+  "releaseDate": "2026-03-05",
+  "contextWindowTokens": 1050000,
+  "modalities": [
+    "text",
+    "image"
+  ],
+  "pricing": {
+    "inputPerMTok": 2.5,
+    "outputPerMTok": 15,
+    "currency": "USD",
+    "asOf": "2026-12-22",
+    "sourceUrl": "https://developers.openai.com/api/docs/models/gpt-5.4"
+  },
+  "summary": {
+    "en": "OpenAI's professional-work model released on 5 March 2026, the first GPT-5 version with a 1-million-token API context. It costs $2.50 per million input and $15 per million output tokens, with higher rates above 272,000 input tokens. OpenAI reported 75.0% on OSWorld-Verified, above the 72.4% human baseline it cited. It remains available, while GPT-5.5 and later models took over as flagship.",
+    "tr": "OpenAI'ın 5 Mart 2026'da çıkan profesyonel iş modeli; API'de 1 milyon token bağlam sunan ilk GPT-5 sürümü. Fiyatı milyon token başına 2,50 dolar girdi ve 15 dolar çıktı; 272.000 girdi tokenını aşan isteklerde daha yüksek. OpenAI OSWorld-Verified'da yüzde 75,0 bildirdi ve bunu andığı yüzde 72,4'lük insan sonucunun üzerinde gösterdi. Hâlâ kullanılabiliyor; amiral gemisi rolünü GPT-5.5 ve sonraki modeller devraldı."
+  }
+}

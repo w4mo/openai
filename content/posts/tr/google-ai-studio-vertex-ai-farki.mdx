@@ -1,0 +1,97 @@
+---
+title: "Google AI Studio ve Vertex AI farkı: Gemini API nasıl kullanılır"
+seoTitle: "Google AI Studio ve Vertex AI farkı: Gemini API"
+description: "AI Studio'daki Gemini Developer API ile Google Cloud'un Vertex AI'ı, yeni adıyla Gemini Enterprise Agent Platform: kayıt, ücretsiz kullanım, fiyat ve kotalar."
+lang: tr
+translationKey: ai-studio-vertex
+type: comparison
+publishedAt: 2026-12-23
+updatedAt: 2026-12-23
+companies:
+  - google
+models:
+  - gemini-4-neon
+  - gemini-helium
+  - gemini-4-carbon
+  - gemini-3-8-flash
+topics:
+  - comparisons
+  - api-pricing
+summary:
+  - "Google, Gemini'yi iki API ürünüyle sunuyor: Google AI Studio'dan API anahtarıyla kullanılan Gemini Developer API ve Google Cloud'daki, eski adı Vertex AI olan Gemini platform API."
+  - "Vertex AI 22 Nisan 2026'da Gemini Enterprise Agent Platform oldu; Google tüm Vertex AI hizmetlerinin artık bu platform üzerinden sunulduğunu söylüyor."
+  - "Cloud platformunun global uç noktasındaki liste fiyatları Developer API ile aynı, örneğin Gemini 4 Neon için 3 $ / 15 $; global olmayan uç noktalar yüzde 10 daha pahalı."
+  - "Google çoğu geliştiriciye Developer API ile başlamasını, kurumsal kontroller, ayrılmış kapasite veya yüksek temellendirme kotası gerektiğinde Cloud platformuna geçmesini söylüyor."
+sources:
+  - title: "Gemini Developer API vs. Gemini platform"
+    url: "https://aistudio.google.com/docs/migrate-to-cloud"
+    publisher: "Google"
+    retrievedAt: 2026-12-23
+  - title: "Gemini Developer API pricing"
+    url: "https://aistudio.google.com/docs/pricing"
+    publisher: "Google"
+    retrievedAt: 2026-12-23
+  - title: "Billing"
+    url: "https://aistudio.google.com/docs/billing"
+    publisher: "Google"
+    retrievedAt: 2026-12-23
+  - title: "Gemini platform pricing"
+    url: "https://cloud.google.com/model-garden/pricing"
+    publisher: "Google Cloud"
+    retrievedAt: 2026-12-23
+  - title: "Introducing Gemini Enterprise Agent Platform, powering the next wave of agents"
+    url: "https://cloud.google.com/blog/products/ai-machine-learning/introducing-gemini-enterprise-agent-platform"
+    publisher: "Google Cloud"
+    retrievedAt: 2026-12-23
+  - title: "The Gemini platform in express mode overview"
+    url: "https://docs.cloud.google.com/gemini/platform/models/start/express-mode"
+    publisher: "Google Cloud"
+    retrievedAt: 2026-12-23
+draft: false
+---
+
+Google, Gemini modellerine erişimi iki ayrı API ürünüyle satıyor. Gemini Developer API, Google AI Studio'dan bir API anahtarıyla kullanılan üründür. Gemini platform API ise Google Cloud içinde çalışıyor ve eskiden Vertex AI olarak biliniyordu; 22 Nisan 2026'dan beri adı Gemini Enterprise Agent Platform. Google'ın kendi belgeleri, belirli kurumsal kontrollere ihtiyaç olmadıkça çoğu geliştiricinin Gemini Developer API'yi kullanması gerektiğini söylüyor. İkisi aynı modelleri ve SDK'ları paylaşıyor; kayıt, ücretsiz kullanım, fiyat seçenekleri, kotalar ve modelin etrafındaki özellikler ise farklı.
+
+Bu karşılaştırma Google'ın 23 Aralık 2026'da okunan belge ve fiyat sayfalarına dayanıyor. Tek tek modellerin fiyatları [yapay zekâ model fiyatları tablomuzda](/tr/pricing/), Google'ın şirket sayfası ise [Google DeepMind](/tr/google/) sayfasında.
+
+## Vertex AI adına ne oldu
+
+Google Cloud 22 Nisan 2026'da Gemini Enterprise Agent Platform'u duyurdu ve onu "Vertex AI'ın evrimi" olarak tanımladı. Duyuruya göre bundan sonra tüm Vertex AI hizmetleri ve yol haritası ayrı bir hizmet olarak değil, yalnızca Agent Platform üzerinden sunulacak. Google'ın geliştirici belgeleri adı artık "Gemini platform" olarak kısaltıyor; buna karşın Python SDK'sındaki örnekler `generateContent` API'si için eski `vertexai=True` ayarını, Interactions API için de yeni `enterprise=True` seçeneğini kullanıyor. Kullanıcılar hâlâ Vertex AI diye aradığı için bu yazı iki adı birlikte kullanıyor.
+
+## İki ürün yan yana
+
+| | Gemini Developer API (Google AI Studio) | Gemini platform API (eski adıyla Vertex AI) |
+| --- | --- | --- |
+| Google'ın kime önerdiği | Çoğu geliştirici; üretime "en hızlı yol" | Google Cloud'da kurumsal kontrol isteyen ekipler |
+| Kimlik doğrulama | AI Studio'da oluşturulan API anahtarı | Google Cloud hizmet hesapları; express modda API anahtarı |
+| Ücretsiz kullanım | Seçili modellerde ücretsiz katman | Express mod: uygun yeni kullanıcılar için kotalar dahilinde 90 güne kadar ücretsiz deneme |
+| Ödeme | Varsayılan olarak ön ödemeli kredi, genellikle 5 dolardan başlıyor, ya da Postpay | Google Cloud faturalandırması; Flexible Savings Plans seçeneği var |
+| Gemini 4 Neon, standart, 1M token başına | 3 $ girdi / 15 $ çıktı | Global uç noktada 3 $ / 15 $; bölgesel uç noktalarda yüzde 10 fazlası |
+| Ayrılmış kapasite | Yalnızca Cloud platformuna yönlendiren Enterprise seçeneğiyle; harcama tavanlı kullanım katmanları | Provisioned Throughput; GSU başına, 1 haftadan 1 yıla taahhütle |
+| Arama ile temellendirme kotası | Gemini 3 ve sonrasında proje başına varsayılan olarak günde 1.500 istek üst sınırı | Günde 1 milyon temellendirme isteminin üzerinde hesap ekibiyle görüşülmesi gerekiyor |
+| Diğer modeller | Gemini modelleri ve Gemma | Anthropic'in Claude'u dahil 200'den fazla model içeren Model Garden |
+| Gemma 4 | Yalnızca ücretsiz katman; ücretli katman "Not available" | Gemma 4 26B, 1M token başına 0,15 $ / 0,60 $ |
+
+## Kod ve geçiş
+
+İki ürüne de aynı Google GenAI SDK'larıyla (Python, JavaScript ve TypeScript, Go) erişiliyor ve Google ikisinde de aynı Interactions API'yi öneriyor. Google'ın yan yana örneklerinde Cloud platformu için tek değişiklik istemcinin kurulumu: API anahtarı yerine bir proje kimliği ve `global` gibi bir konum. Model adı, örneğin [Gemini Helium](/tr/models/gemini-helium/) için `gemini-helium`, aynı kalıyor.
+
+Google'ın geçiş notları neyin değiştiğini sıralıyor. Kimlik doğrulama Google Cloud hizmet hesaplarına geçiyor. Desteklenen bölgeler farklı olabiliyor ve önizleme süresince Gemini platformundaki Interactions API yalnızca `global` uç noktasında çalışıyor. Google AI Studio'da oluşturduğunuz modellerin Gemini platformunda yeniden eğitilmesi gerekiyor.
+
+## Fiyatlar: çoğunlukla aynı, iki istisnayla
+
+Global uç noktada Gemini platformunun standart liste fiyatları Developer API ile aynı. [Gemini 4 Neon](/tr/models/gemini-4-neon/) iki tarafta da milyon girdi / çıktı tokenı başına 3 $ / 15 $, Gemini Helium 1,50 $ / 7,50 $, [Gemini 4 Carbon](/tr/models/gemini-4-carbon/) ise 4 $ / 20 $. [Gemini 3.8 Flash](/tr/models/gemini-3-8-flash/) iki sayfada da 31 Aralık 2026'da sona eren 0,75 $ / 3,75 $ tanıtım fiyatıyla görünüyor; Developer API fiyat sayfası 1 Ocak 2027'den itibaren 1,50 $ / 7,50 $ listeliyor.
+
+İlk istisna konum. Gemini platformu global olmayan (bölgesel) uç noktalarda daha fazla ücret alıyor: Neon orada 3,30 $ / 16,50 $, yani global ücretin yüzde 10 üzerinde. Fiyat sayfası bu bölgesel fiyatın genel kullanımdaki Gemini 3 ve sonraki modellere 1 Temmuz 2026'dan beri uygulandığını söylüyor. Developer API'nin bölgesel fiyat sütunu yok.
+
+İkincisi indirim seçenekleri. Developer API'de Batch, Flex ve Priority işleme var. Gemini platformunda Priority ve "Batch / Deferred" katmanı ile Provisioned Throughput bulunuyor; burada müşteri bir haftadan bir yıla kadar üretken yapay zekâ ölçek birimi (GSU) taahhüt ediyor ve uzun taahhütlerde GSU başına fiyat düşüyor. Developer API'nin kendi fiyat sayfası da ayrılmış kapasite, hacim indirimi ve özel destek isteyen müşterileri Cloud platformuna yönlendiriyor.
+
+## İki tarafta ücretsiz kullanım
+
+Developer API'nin ücretsiz katmanı yalnızca bazı modelleri kapsıyor, proje başına hız limitleri uyguluyor ve Google'ın istemleri ve yanıtları ürünlerini geliştirmek için kullanmasına izin veriyor. Ayrıntılar [Gemini API ücretsiz katman rehberimizde](/tr/blog/gemini-api-ucretsiz-mi-limitler/). Gemini platformundaki karşılığı önizleme aşamasındaki express mod: gmail.com hesabı olan uygun yeni Google Cloud kullanıcıları, fatura bilgisi vermeden, belirtilen kotalar dahilinde Gemini'yi 90 güne kadar ücretsiz deneyebiliyor. 90 gün sonunda hesap Cloud Billing eklemezse erişim duruyor.
+
+300 dolarlık Google Cloud hoş geldin kredisi ikisinin arasında kalıyor. Google'ın AI Studio faturalandırma sayfasına göre 2 Mart 2026'dan sonra açılan hesaplar bu krediyi Gemini API veya AI Studio için kullanamıyor, ancak diğer Google Cloud ürünlerinde kullanabiliyor.
+
+## Hangisiyle başlamalı
+
+Google'ın kendi önerisi Developer API ve AI Studio ile başlamak. Zaten Google Cloud üzerinde çalışıyorsanız ya da hizmet hesabıyla kimlik doğrulama, bölgesel uç noktalar, ayrılmış kapasite, yüksek hacimli arama temellendirmesi veya Claude gibi Google dışı modelleri aynı faturada istiyorsanız Gemini platformu daha pratik yol oluyor. [Claude'un hangi platformlarda sunulduğunu](/tr/blog/claude-bedrock-vertex-ai-anthropic-api-farki/) anlatan karşılaştırmamız Anthropic modellerinin Google Cloud'daki durumunu, [Gemini API fiyat geçmişi](/tr/blog/gemini-api-fiyat-gecmisi/) ise liste fiyatlarının nasıl bugüne geldiğini gösteriyor. Model Ledger bağımsızdır ve Google ile bağlantılı değildir.

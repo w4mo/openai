@@ -1,0 +1,8 @@
+{
+  "slug": "api-pricing",
+  "name": { "en": "API pricing", "tr": "API fiyatlandırması" },
+  "description": {
+    "en": "What AI model APIs cost and how prices change over time.",
+    "tr": "Yapay zekâ model API'lerinin maliyeti ve fiyatların zaman içindeki değişimi."
+  }
+}

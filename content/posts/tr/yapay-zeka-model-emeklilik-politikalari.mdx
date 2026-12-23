@@ -1,0 +1,180 @@
+---
+title: "Model kullanımdan kaldırma politikaları: kim ne kadar haber veriyor"
+seoTitle: "Yapay zekâ modeli kullanımdan kaldırma politikaları"
+description: "OpenAI, Anthropic, Google, Microsoft, Mistral AI ve diğerleri bir modeli kapatmadan ne kadar önce haber veriyor, kapanıştan sonra isteklere ne oluyor."
+lang: tr
+translationKey: ai-model-deprecation-policies
+type: guide
+publishedAt: 2026-12-22
+updatedAt: 2026-12-23
+companies:
+  - openai
+  - anthropic
+  - google
+  - microsoft
+  - mistral
+  - alibaba
+  - deepseek
+  - xai
+  - moonshot
+  - meta
+models:
+  - gpt-4o
+  - gpt-4o-mini
+  - gpt-4-1
+  - gpt-4-1-mini
+  - gpt-5
+  - gpt-5-1
+  - gpt-6-luna
+  - claude-opus-4-5
+  - claude-opus-5-6
+  - claude-sonnet-4-5
+  - claude-opus-4-1
+  - claude-opus-4
+  - claude-sonnet-4
+  - claude-3-opus
+  - gemini-2-5-pro
+  - gemini-2-0-flash
+  - gemini-3-8-flash
+  - gemini-4-argon
+  - gemini-4-carbon
+  - mistral-large-3
+  - grok-4-3
+topics:
+  - model-guides
+  - methodology
+summary:
+  - "Genel kullanımdaki bir model için yayımlanan asgari bildirim süresi 60 gün (Anthropic, Microsoft) ile 3 ay (Alibaba Cloud) ve 6 ay (OpenAI, Mistral AI) arasında değişiyor."
+  - "Google, xAI, DeepSeek, Moonshot AI ve Meta okunan sayfalarda sabit bir bildirim süresi yayımlamıyor; Google listelediği tarihleri mümkün olan en erken tarih olarak tanımlıyor."
+  - "Tarih geldikten sonra laboratuvara göre istekler ya hatayla sonuçlanıyor ya da daha yeni bir modele yönlendirilip o modelin fiyatıyla faturalanıyor."
+  - "OpenAI'ın GPT-4o modeline Ekim 2026'da 92 gün önceden haber verildi; bu, sayfasının genel kullanımdaki modeller için belirttiği altı aydan kısa."
+sources:
+  - title: "OpenAI API deprecations"
+    url: "https://developers.openai.com/api/docs/deprecations"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-22
+  - title: "Claude model deprecations"
+    url: "https://platform.claude.com/docs/en/about-claude/model-deprecations"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-22
+  - title: "Gemini API deprecations"
+    url: "https://aistudio.google.com/docs/deprecations"
+    publisher: "Google"
+    retrievedAt: 2026-12-22
+  - title: "Gemini API changelog"
+    url: "https://aistudio.google.com/docs/changelog"
+    publisher: "Google"
+    retrievedAt: 2026-12-22
+  - title: "Foundry Models lifecycle and support policy"
+    url: "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirements"
+    publisher: "Microsoft"
+    retrievedAt: 2026-12-22
+  - title: "Mistral AI model lifecycle"
+    url: "https://docs.mistral.ai/inference/model-lifecycle"
+    publisher: "Mistral AI"
+    retrievedAt: 2026-12-22
+  - title: "Mistral AI models overview"
+    url: "https://docs.mistral.ai/getting-started/models/models_overview/"
+    publisher: "Mistral AI"
+    retrievedAt: 2026-12-22
+  - title: "Model Studio model deprecation"
+    url: "https://www.alibabacloud.com/help/en/model-studio/model-depreciation"
+    publisher: "Alibaba Cloud"
+    retrievedAt: 2026-12-22
+  - title: "DeepSeek V4 preview release"
+    url: "https://api-docs.deepseek.com/news/news260424"
+    publisher: "DeepSeek"
+    retrievedAt: 2026-12-22
+  - title: "May 15 model retirement"
+    url: "https://docs.grok.com/developers/migration/may-15-retirement"
+    publisher: "SpaceX Super Intelligence"
+    retrievedAt: 2026-12-22
+  - title: "Kimi API pricing"
+    url: "https://platform.kimi.ai/docs/pricing/chat"
+    publisher: "Moonshot AI"
+    retrievedAt: 2026-12-22
+  - title: "Meta Model API pricing"
+    url: "https://dev.meta.ai/docs/pricing-rate-limits"
+    publisher: "Meta"
+    retrievedAt: 2026-12-22
+draft: false
+---
+
+Bir yapay zekâ laboratuvarı bir modeli kapattığında, model adı API'de çalışmayı bırakır; bu genellikle laboratuvarın kendi belirlediği bir bildirim süresinin ardından olur. Bu süreyi bazı laboratuvarlar yayımlıyor, bazıları yayımlamıyor: 22 Aralık 2026 itibarıyla genel kullanımdaki bir model için asgari bildirim süresi Anthropic ve Microsoft'ta 60 gün, Alibaba Cloud'da 3 ay, OpenAI ve Mistral AI'da 6 aydı; Google, xAI, DeepSeek, Moonshot AI ve Meta ise okuduğumuz sayfalarda sabit bir rakam vermiyordu.
+
+Bu rehber, kuralları her laboratuvarın kendi kullanımdan kaldırma sayfasından karşılaştırıyor ve son kapanışlarda gerçekte ne kadar önceden haber verildiğini kontrol ediyor. Belirli OpenAI modellerinin hangi tarihlerde çalışmayı bıraktığı için [OpenAI genel bakış sayfamıza](/tr/openai/) bakabilirsiniz.
+
+## Laboratuvarların kullandığı terimler
+
+Laboratuvarların çoğu aynı üç adımı biraz farklı sözcüklerle anlatıyor:
+
+- **Kullanımdan kaldırıldı (deprecated):** laboratuvar bir kapanış tarihi açıkladı ve yerine geçecek modeli belirtti. Model hâlâ çalışıyor; OpenAI'ın sayfasına göre kapanış tarihine kadar kullanılabiliyor.
+- **Kapatıldı (retired, shut down):** model artık yanıt vermiyor. Anthropic'in sayfasına göre kapatılan modellere giden istekler başarısız oluyor.
+- **Eski (legacy):** Anthropic ve Microsoft'ta daha erken bir aşama (Microsoft'ta isteğe bağlı); daha yeni modeller var ve eski model güncelleme almayı bırakacak demek.
+
+Microsoft bir ayrıntı ekliyor: Azure'da kullanımdan kaldırılmış bir modeli mevcut müşteriler dağıtmaya devam edebiliyor, yeni müşteriler edemiyor; Models API ise kapatılmış bir modeli `Deprecated` durumuyla bildiriyor. İki sözcük kolayca karıştırıldığı için belgeleri bu noktayı ayrıca açıklıyor.
+
+## Yayımlanmış politikaların karşılaştırması
+
+| Laboratuvar | Genel kullanım modelleri için asgari bildirim | Önizleme veya diğer modeller | Sonrasında isteklere ne oluyor |
+| --- | --- | --- | --- |
+| OpenAI | En az 6 ay | Özel varyantlar ve görsel modelleri için 3 ay; önizleme modellerinde 2 haftaya kadar inebiliyor | Standart API üzerinden istek kabul edilmiyor |
+| Anthropic | Herkese açık modeller için en az 60 gün | Ayrıca belirtilmemiş | İstekler başarısız; Claude API 404 `not_found_error` döndürüyor |
+| Microsoft (Foundry) | 60 gün, 6 veya 12 aylık asgari ömrün ardından | Önizleme modelleri: 15 gün | Tüm çıkarım istekleri `410 Gone` döndürüyor; standart dağıtımlar otomatik yükseltilebiliyor |
+| Mistral AI | 6 ay | Labs, önizleme ve üçüncü taraf modelleri: 1 ay | 400 `invalid_model` hatası ya da yerine geçen modele, onun fiyatıyla yönlendirme |
+| Alibaba Cloud | En az 3 ay; yeni satın almalar bildirimden 30 gün sonra duruyor | Önizleme modelleri: 14 gün | Kullandıkça öde API çağrıları başarısız |
+| Google (Gemini API) | Sabit süre yok; listelenen tarihler "mümkün olan en erken" tarih | Ayrıca belirtilmemiş | Bazı uç noktalar kapatılıyor, bazıları daha yeni bir modele yönlendiriliyor |
+| xAI, DeepSeek, Moonshot AI, Meta | Okunan sayfalarda genel politika yok | Belirtilmemiş | Duyurudan duyuruya değişiyor |
+
+OpenAI ve Microsoft daha hızlı hareket etme hakkını saklı tutuyor. OpenAI'ın bildirim süreleri, güvenlik veya uyumluluk kaygıları daha hızlı bir takvim gerektirmedikçe geçerli; Microsoft da uyumluluk veya güvenlik sorunlarında kısaltılmış bildirimle bir modeli acilen kapatabiliyor.
+
+Anthropic bir yönde daha ileri gidiyor: kullanımdan kaldırma sayfası her aktif model için o tarihten önce kapatılmayacağı bir tarih listeliyor. 21 Aralık 2026'da yayımlanan [Claude Opus 5.6](/tr/models/claude-opus-5-6/), yayından bir yıl sonrası olan 21 Aralık 2027'den önce kapatılmayacak şekilde listeleniyor. Anthropic ayrıca model ağırlıklarını uzun süre saklamayı taahhüt ettiğini söylüyor. Microsoft da Azure'da benzer bir ön taahhüt veriyor: her genel kullanım modeline çıkışta, en az 6 veya 12 ay sonrasına bir kapanış tarihi veriliyor.
+
+## Gerçekte verilen bildirim süresi
+
+Aşağıdaki tablo, son örneklerde duyuru ile kapanış tarihi arasındaki farkı, her laboratuvarın kendi kullanımdan kaldırma sayfasındaki veya değişiklik günlüğündeki tarihlere göre ölçüyor.
+
+| Laboratuvar | Modeller | Duyuru | Kapanış | Bildirim (gün) |
+| --- | --- | --- | --- | --- |
+| OpenAI | GPT-3.5 Turbo, GPT-4, o1, o4-mini ve diğerleri | 22 Nisan 2026 | 23 Ekim 2026 | 184 |
+| OpenAI | GPT-5, GPT-5 mini, GPT-5 nano, o3 | 11 Haziran 2026 | 11 Aralık 2026 | 183 |
+| OpenAI | GPT-5.1, GPT-5.4 nano | 1 Ekim 2026 | 1 Nisan 2027 | 182 |
+| OpenAI | GPT-4o, GPT-4o mini, GPT-4.1, GPT-4.1 mini | 14 Ekim 2026 | 14 Ocak 2027 | 92 |
+| Anthropic | Claude Opus 3 | 30 Haziran 2025 | 5 Ocak 2026 | 189 |
+| Anthropic | Claude Opus 4, Claude Sonnet 4 | 14 Nisan 2026 | 15 Haziran 2026 | 62 |
+| Anthropic | Claude Sonnet 4.5 | 30 Eylül 2026 | 30 Kasım 2026 | 61 |
+| Anthropic | Claude Opus 4.5 | 23 Kasım 2026 | 22 Ocak 2027 | 60 |
+| Google | Gemini 2.0 Flash ve Flash-Lite | 18 Şubat 2026 | 1 Haziran 2026 | 103 |
+| Google | Gemini 2.5 Pro ve 2.5 Flash (yönlendirildi) | 2 Kasım 2026 | 1 Aralık 2026 | 29 |
+| DeepSeek | deepseek-chat, deepseek-reasoner | 24 Nisan 2026 | 24 Temmuz 2026 | 91 |
+| Mistral AI | Mistral Large 3 | 31 Ekim 2026 | 30 Nisan 2027 | 181 |
+
+İki sonuç dikkat çekiyor. OpenAI'ın [GPT-4o](/tr/models/gpt-4o/) ve GPT-4.1 için verdiği bildirim 92 gündü; bu, sayfasının genel kullanımdaki modeller için listelediği altı ayın yaklaşık yarısı; kullanımdan kaldırma kaydı ise bir gerekçe vermiyor. Google, [Gemini 2.5 Pro](/tr/models/gemini-2-5-pro/) yönlendirilmeden önce 29 gün verdi; bu da sabit süre vaat etmeyen politikasıyla uyumlu.
+
+## Kapanış mı, yönlendirme mi
+
+Laboratuvarlar kapatılan bir model adının ne yapacağı konusunda ayrılıyor.
+
+**Tam kapanış.** OpenAI, Anthropic, Alibaba Cloud ve Microsoft hata döndürüyor. Anthropic'in Messages API'si 404 hatasıyla, Microsoft `410 Gone` ile yanıt veriyor. Eski adı çağırmaya devam eden kod o gün çalışmaz hâle geliyor.
+
+**Otomatik yönlendirme.** Google, xAI ve Mistral AI isteği çoğu zaman daha yeni bir modele gönderiyor. 1 Aralık 2026'dan itibaren `gemini-2.5-pro` istekleri [Gemini 3.8 Flash](/tr/models/gemini-3-8-flash/) modeline gidiyor ve onun oranlarıyla faturalanıyor; 15 Aralık 2026'dan itibaren mevcut projelerden [Gemini 4 Argon](/tr/models/gemini-4-argon/) istekleri Gemini 4 Carbon'a, Carbon oranlarıyla gidiyor; Google bunu 14 gün önce, 1 Aralık'ta duyurmuştu. xAI 15 Mayıs 2026'da sekiz modeli kapattı ve çoğunu [Grok 4.3](/tr/models/grok-4-3/) modeline yönlendirdi; faturalama Grok 4.3'ün milyon girdi / çıktı tokenı başına 1,25 $ / 2,50 $ fiyatıyla yapılıyor. Mistral AI'ın yaşam döngüsü sayfası, kapatılan bir modelin ya 400 hatası verdiğini ya da yerine geçen modele gittiğini ve faturanın o modelin fiyatıyla kesildiğini söylüyor.
+
+Yönlendirme kodu çalışır tutuyor, ama yanıtlar farklı bir modelden, farklı bir fiyatla geliyor. Bir modelin davranışına göre yazılmış bir programın her iki durumda da değişiklik gerektirmesi olası.
+
+**Kısmi kaldırma.** Microsoft'un otomatik yükseltmeleri yalnızca Global Standard, Data Zone Standard ve Standard dağıtımlarına uygulanıyor; provisioned dağıtımların elle taşınması gerekiyor. Microsoft ayrıca GPT-4o'nun Mayıs 2024 sürümünü 14 Ocak 2027'de kapatırken otomatik olarak GPT-5.1'e yükseltiyor; OpenAI ise kendi API'sinde yerine GPT-6 Luna'yı öneriyor. [Azure OpenAI ve OpenAI API karşılaştırmamız](/tr/blog/azure-openai-nedir-openai-api-farki/) bu farkı anlatıyor.
+
+## Yayımlanmış politikası olmayan laboratuvarlar
+
+- **xAI**, 15 Mayıs 2026 kapanışı için modelleri ve yönlendirildikleri yerleri listeleyen bir geçiş sayfası yayımladı, ama genel bir bildirim süresi vermedi.
+- **DeepSeek**, 24 Nisan 2026'da `deepseek-chat` ve `deepseek-reasoner` modellerinin üç ay sonra, 24 Temmuz 2026 UTC 15:59'dan sonra tamamen kapatılıp erişilemez olacağını duyurdu.
+- **Moonshot AI**, K2 serisini 31 Ekim 2026'da yeni kaydolan kullanıcılara kapattı ve tüm K2 serisi modellerini Aralık 2026 sonuna kadar kapatmayı planladığını açıkladı, ancak gün vermedi.
+- **Meta**, 16 Aralık 2026'da iki Muse Spark contributor varyantını Model API'sinden kaldırdı; fiyat sayfasına göre bu modellere giden istekler başarısız oluyor.
+
+## Kapanış tarihinden önce yapılacaklar
+
+1. Gerçekten kullandığınız platformun kullanımdan kaldırma sayfasını kontrol edin. Anthropic, Amazon Bedrock ile Google tarafından yönetilen Google Cloud'un Claude için kendi kapanış takvimlerini belirlediğini, Microsoft da OpenAI modelleri için kendi tarihlerini koyduğunu belirtiyor.
+2. E-postaları takip edin: OpenAI, Anthropic ve Microsoft etkilenen müşterilere e-posta ile bildirim yaptıklarını söylüyor.
+3. Yerine geçecek modeli erkenden test edin. Anthropic, Microsoft ve Mistral AI, yönlendirmeye güvenmek yerine tarihten önce geçiş yapılmasını öneriyor.
+4. Yeni modelin fiyatını kontrol edin. Google, xAI veya Mistral AI'daki bir yönlendirme sizi yeni modelin oranıyla faturalıyor; [fiyat tablomuz](/tr/pricing/) ve takip ettiğimiz her modelin kapanış tarihini kaydeden [modeller dizini](/tr/models/) rakamları yan yana gösteriyor.
+
+Bu politikaların ortaya çıkardığı tarihler [OpenAI modellerinin kapanış tarihleri](/tr/blog/openai-model-kapanis-tarihleri/), [Claude modellerinin kaldırılma tarihleri](/tr/blog/claude-modelleri-kaldirilma-tarihleri/) ve [2027'de kapanacak yapay zekâ modelleri](/tr/blog/2027-de-kapanacak-yapay-zeka-modelleri/) yazılarında listeleniyor; bildirim sürelerinin yeterli olup olmadığı [kapatma bildirim sürelerine yönelik eleştiriler](/tr/blog/yapay-zeka-model-kapatma-bildirim-suresi-elestirisi/) yazısında tartışılıyor.

@@ -1,0 +1,24 @@
+{
+  "id": "claude-opus-4-6",
+  "slug": "claude-opus-4-6",
+  "name": "Claude Opus 4.6",
+  "companyId": "anthropic",
+  "status": "current",
+  "releaseDate": "2026-02-05",
+  "contextWindowTokens": 1000000,
+  "modalities": [
+    "text",
+    "image"
+  ],
+  "pricing": {
+    "inputPerMTok": 5,
+    "outputPerMTok": 25,
+    "currency": "USD",
+    "asOf": "2026-12-22",
+    "sourceUrl": "https://platform.claude.com/docs/en/about-claude/pricing"
+  },
+  "summary": {
+    "en": "Claude Opus 4.6 was launched on February 5, 2026 for complex agentic tasks and long-horizon work at $5 / $25 per million input / output tokens. It made adaptive thinking the recommended mode, dropped assistant prefill and was the first Opus offered with a 1M token context window, initially in beta. Fast mode first appeared as a research preview on this model. It remains active with retirement not sooner than February 5, 2027.",
+    "tr": "Claude Opus 4.6, 5 Şubat 2026'da karmaşık ajan görevleri ve uzun soluklu işler için milyon girdi / çıktı token başına 5 $ / 25 $ fiyatla yayımlandı. Uyarlanabilir düşünmeyi önerilen mod yaptı, asistan ön doldurmayı (prefill) kaldırdı ve başta beta olarak 1M token bağlam penceresi sunulan ilk Opus oldu. Fast mode da ilk kez bu modelde araştırma önizlemesi olarak çıktı. Hâlâ etkin; emeklilik tarihi 5 Şubat 2027'den önce olmayacak."
+  }
+}

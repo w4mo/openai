@@ -1,0 +1,21 @@
+{
+  "id": "phi-4",
+  "slug": "phi-4",
+  "name": "Phi-4",
+  "companyId": "microsoft",
+  "status": "current",
+  "releaseDate": "2024-12-12",
+  "contextWindowTokens": 16384,
+  "modalities": ["text"],
+  "pricing": {
+    "inputPerMTok": 0.125,
+    "outputPerMTok": 0.5,
+    "currency": "USD",
+    "asOf": "2026-12-22",
+    "sourceUrl": "https://azure.microsoft.com/en-us/pricing/details/ai-foundry-models/microsoft/"
+  },
+  "summary": {
+    "en": "Microsoft's 14-billion-parameter small language model, announced on December 12, 2024 with a focus on math and complex reasoning. It is text-only with a 16,384-token input limit and is still listed in Microsoft Foundry in December 2026 at $0.125 per million input tokens and $0.50 per million output tokens. Its weights are open, and later Phi-4 variants for reasoning, vision and audio build on it. Microsoft's Foundry retirement schedule lists it for retirement on January 17, 2027 and names a Foundry Managed Compute deployment as the replacement.",
+    "tr": "Microsoft'un 12 Aralık 2024'te matematik ve karmaşık akıl yürütmeye odaklanarak duyurduğu 14 milyar parametreli küçük dil modeli. Yalnızca metinle çalışıyor, girdi sınırı 16.384 token ve Aralık 2026'da Microsoft Foundry'de milyon girdi tokeni için 0,125 dolar, milyon çıktı tokeni için 0,50 dolar fiyatla hâlâ listeleniyor. Ağırlıkları açık; akıl yürütme, görsel ve ses için çıkan sonraki Phi-4 sürümleri bu modelin üzerine kuruldu. Microsoft'un Foundry takvimi modeli 17 Ocak 2027'de kaldırılacak olarak listeliyor ve yerine Foundry Managed Compute dağıtımını gösteriyor."
+  }
+}

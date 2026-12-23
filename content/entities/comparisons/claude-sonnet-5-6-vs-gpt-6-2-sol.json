@@ -1,0 +1,12 @@
+{
+  "id": "claude-sonnet-5-6-vs-gpt-6-2-sol",
+  "kind": "models",
+  "items": [
+    "gpt-6-2-sol",
+    "claude-sonnet-5-6"
+  ],
+  "intro": {
+    "en": "A developer choosing a mid-priced model from OpenAI or Anthropic in December 2026 pays the same base rate for either: $2 per million input tokens and $10 per million output tokens for both GPT-6.2 Sol and Claude Sonnet 5.6 (December 22, 2026). Sol, OpenAI's general-purpose model for work from coding to agents at scale, has been out since November 17, 2026. Sonnet 5.6 is five weeks newer, released on December 21 for well-scoped coding, agent and enterprise tasks. Long prompts are where the bills can differ. Sol switches to $4 / $15 for requests above 272,000 input tokens, while Sonnet has no such threshold anywhere in its 1,000,000-token window; Sol's window is 1,050,000 tokens. Both take text and images and return up to 128,000 tokens. Each also stands in for a retired model: Sonnet 5.6 succeeds Claude Sonnet 4.5, retired on November 30, 2026, and Sol replaces GPT-5, shut down on December 11. For buyers, that leaves token efficiency and answer quality as the deciding factors, and running those tests on real workloads is beyond what this page does.",
+    "tr": "Aralık 2026'da OpenAI ya da Anthropic'ten orta fiyatlı bir model seçen geliştirici, ikisinde de aynı temel fiyatı ödüyor: GPT-6.2 Sol ve Claude Sonnet 5.6 için milyon girdi tokenı başına 2 $, milyon çıktı tokenı başına 10 $ (22 Aralık 2026). OpenAI'ın kodlamadan büyük ölçekli ajanlara kadar işler için genel amaçlı modeli Sol, 17 Kasım 2026'dan beri sunuluyor. Sonnet 5.6 beş hafta daha yeni; 21 Aralık'ta kapsamı belli kodlama, ajan ve kurumsal işler için çıktı. Faturaların ayrışabildiği yer uzun istemler. Sol, 272.000 girdi tokenını aşan isteklerde 4 $ / 15 $'a geçiyor; Sonnet'in 1.000.000 tokenlık penceresinin hiçbir yerinde böyle bir eşik yok. Sol'ün penceresi 1.050.000 token. İkisi de metin ve görsel alıyor, 128.000 tokena kadar çıktı veriyor. Her biri emekliye ayrılmış bir modelin de yerini tutuyor: Sonnet 5.6, 30 Kasım 2026'da kullanımdan kaldırılan Claude Sonnet 4.5'in ardılı; Sol ise 11 Aralık'ta kapatılan GPT-5'in yerine geçiyor. Alıcı için belirleyici olan böylece token verimliliği ve yanıt kalitesi kalıyor; bunları gerçek iş yükleriyle test etmek bu sayfanın yaptığı bir şey değil."
+  }
+}

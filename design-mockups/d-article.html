@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Design D — Clean white, article</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&display=swap" rel="stylesheet">
+<script>
+tailwind.config = { theme: { extend: {
+  fontFamily: { sans: ['Inter', 'system-ui', 'sans-serif'], serif: ['"Source Serif 4"', 'Georgia', 'serif'] },
+  colors: { ink: '#191919', soft: '#6B6B6B', line: '#F2F2F2', chip: '#F2F2F2' }
+}}}
+</script>
+</head>
+<body class="bg-white text-ink font-sans antialiased">
+
+<header class="border-b border-line">
+  <div class="max-w-6xl mx-auto px-6 h-16 flex items-center gap-6">
+    <a href="d-home.html" class="font-serif text-2xl font-bold tracking-tight">Model Ledger</a>
+    <nav aria-label="Primary" class="ml-auto flex items-center gap-6 text-sm text-soft">
+      <a href="#" class="hidden md:inline hover:text-ink">Models</a>
+      <a href="#" class="hidden md:inline hover:text-ink">Compare</a>
+      <a href="#" class="hidden md:inline hover:text-ink">Pricing</a>
+      <a href="#" class="hover:text-ink">About</a>
+    </nav>
+  </div>
+</header>
+
+<main class="max-w-[680px] mx-auto px-6 pt-12 pb-20">
+  <nav aria-label="Breadcrumb" class="text-sm text-soft">
+    <a href="d-home.html" class="hover:text-ink">Home</a> <span aria-hidden="true">›</span> <a href="#" class="hover:text-ink">OpenAI</a> <span aria-hidden="true">›</span> <span>Pricing</span>
+  </nav>
+
+  <h1 class="text-[2.6rem] font-bold leading-[1.15] tracking-tight mt-6">What the new API price cut means for everyone building on GPT</h1>
+  <p class="text-xl text-soft leading-snug mt-4">Input tokens got cheaper, output tokens did not. Here is who actually saves money.</p>
+
+  <div class="flex items-center gap-3 text-sm text-soft py-5 mt-8 border-y border-line">
+    <span>Dec 22, 2026</span><span aria-hidden="true">·</span><span>9 min read</span><span aria-hidden="true">·</span><a href="#sources" class="underline underline-offset-4 hover:text-ink">12 sources</a><span aria-hidden="true">·</span><span>Updated 2 hours ago</span>
+  </div>
+
+  <div class="font-serif text-[1.3rem] leading-[1.6] mt-10 space-y-7">
+    <p>OpenAI lowered the input price of its flagship model today while leaving the output price untouched. For workloads that read a lot and write a little, the bill drops sharply. For everything else, almost nothing changes.</p>
+
+    <div class="font-sans not-prose border-l-2 border-ink pl-5 py-1">
+      <p class="text-sm font-semibold">The short version</p>
+      <ul class="text-base text-soft mt-2 space-y-1 list-disc pl-5">
+        <li>Input price fell 40%; output price is unchanged.</li>
+        <li>Retrieval and classification workloads save the most.</li>
+        <li>Three rival models remain cheaper per input token.</li>
+      </ul>
+    </div>
+
+    <h2 class="font-sans text-2xl font-bold tracking-tight pt-4">Who benefits</h2>
+    <p>The saving depends on the ratio of tokens read to tokens written. A support bot that reads long documents and replies in two sentences sees most of the cut. A code generator that writes long files sees very little.</p>
+
+    <figure class="font-sans">
+      <div class="overflow-x-auto">
+        <table class="w-full text-left text-base min-w-[480px]">
+          <thead class="text-sm text-soft"><tr class="border-b border-neutral-300"><th class="py-3 font-medium">Model</th><th class="font-medium text-right">Input / 1M</th><th class="font-medium text-right">Output / 1M</th><th class="font-medium text-right">Change</th></tr></thead>
+          <tbody class="divide-y divide-line">
+            <tr><td class="py-3"><a href="#" class="underline underline-offset-4">OpenAI flagship</a></td><td class="text-right tabular-nums">$0.00</td><td class="text-right tabular-nums">$0.00</td><td class="text-right tabular-nums font-semibold">−40%</td></tr>
+            <tr><td class="py-3"><a href="#" class="underline underline-offset-4">Anthropic flagship</a></td><td class="text-right tabular-nums">$0.00</td><td class="text-right tabular-nums">$0.00</td><td class="text-right text-soft">none</td></tr>
+            <tr><td class="py-3"><a href="#" class="underline underline-offset-4">Google flagship</a></td><td class="text-right tabular-nums">$0.00</td><td class="text-right tabular-nums">$0.00</td><td class="text-right text-soft">none</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <figcaption class="text-sm text-soft mt-3">Sample data. Prices in USD per million tokens, from each lab's public pricing page.</figcaption>
+    </figure>
+
+    <h2 class="font-sans text-2xl font-bold tracking-tight pt-4">What did not change</h2>
+    <p>Rate limits, context window and the batch discount are the same as last week. Teams that hit rate limits before will keep hitting them<sup><a href="#sources" class="font-sans text-sm text-soft">[3]</a></sup>.</p>
+  </div>
+
+  <section id="sources" class="mt-14 pt-8 border-t border-line">
+    <h2 class="font-semibold">Sources</h2>
+    <ol class="mt-4 space-y-2 text-sm text-soft list-decimal pl-5">
+      <li><a href="#" class="underline underline-offset-4 hover:text-ink">OpenAI API pricing page</a>, retrieved Dec 22, 2026</li>
+      <li><a href="#" class="underline underline-offset-4 hover:text-ink">OpenAI changelog entry</a>, Dec 22, 2026</li>
+      <li><a href="#" class="underline underline-offset-4 hover:text-ink">OpenAI rate limits documentation</a>, retrieved Dec 22, 2026</li>
+    </ol>
+  </section>
+
+  <div class="flex flex-wrap gap-2 mt-10 text-sm">
+    <a href="#" class="bg-chip rounded-full px-4 py-2 hover:bg-neutral-200">OpenAI</a>
+    <a href="#" class="bg-chip rounded-full px-4 py-2 hover:bg-neutral-200">API pricing</a>
+    <a href="#" class="bg-chip rounded-full px-4 py-2 hover:bg-neutral-200">Comparison</a>
+  </div>
+
+  <section class="mt-14 pt-8 border-t border-line">
+    <h2 class="font-semibold">Keep reading</h2>
+    <ul class="mt-5 space-y-5">
+      <li><p class="text-xs text-soft">OpenAI</p><a href="#" class="text-lg font-bold leading-snug hover:underline">A plain-language guide to every current OpenAI model</a></li>
+      <li><p class="text-xs text-soft">Comparison</p><a href="#" class="text-lg font-bold leading-snug hover:underline">OpenAI vs Anthropic: where each lab is ahead this quarter</a></li>
+    </ul>
+  </section>
+</main>
+</body>
+</html>

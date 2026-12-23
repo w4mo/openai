@@ -1,0 +1,256 @@
+{
+ "note": "Costs recorded in /tmp/ml-full-runs/*/result.json (live runs of 2026-12-22): sdkCostUsd is the SDK's total_cost_usd per run, previouslyBookedUsd the amount the old table booked (cost_estimated events). result.json did not record token counts, so byModel is RECONSTRUCTED: a token profile (main model plus the Haiku model WebFetch uses) that reproduces BOTH recorded figures, the SDK figure under the official prices and the booked figure under the old table's arithmetic. Real per-model token counts from later runs are in the `measured` list.",
+ "recorded": [
+  {
+   "name": "run-a writer",
+   "model": "claude-opus-5-5",
+   "sdkCostUsd": 0.6654069,
+   "previouslyBookedUsd": 1.9889,
+   "byModel": [
+    {
+     "model": "claude-opus-5-5",
+     "inputTokens": 2000,
+     "outputTokens": 13740,
+     "cacheReadTokens": 78876,
+     "cacheCreationTokens": 68700
+    },
+    {
+     "model": "claude-haiku-5-5",
+     "inputTokens": 207393,
+     "outputTokens": 5185,
+     "cacheReadTokens": 0,
+     "cacheCreationTokens": 0
+    }
+   ]
+  },
+  {
+   "name": "run-a verifier",
+   "model": "claude-sonnet-5-5",
+   "sdkCostUsd": 0.14782630000000002,
+   "previouslyBookedUsd": 0.6482,
+   "byModel": [
+    {
+     "model": "claude-sonnet-5-5",
+     "inputTokens": 2000,
+     "outputTokens": 5580,
+     "cacheReadTokens": 34968,
+     "cacheCreationTokens": 27900
+    },
+    {
+     "model": "claude-haiku-5-5",
+     "inputTokens": 131373,
+     "outputTokens": 3284,
+     "cacheReadTokens": 0,
+     "cacheCreationTokens": 0
+    }
+   ]
+  },
+  {
+   "name": "run-b writer 1",
+   "model": "claude-opus-5-5",
+   "sdkCostUsd": 0.8415720999999999,
+   "previouslyBookedUsd": 2.2191,
+   "byModel": [
+    {
+     "model": "claude-opus-5-5",
+     "inputTokens": 2000,
+     "outputTokens": 17580,
+     "cacheReadTokens": 95093,
+     "cacheCreationTokens": 87900
+    },
+    {
+     "model": "claude-haiku-5-5",
+     "inputTokens": 208476,
+     "outputTokens": 5212,
+     "cacheReadTokens": 0,
+     "cacheCreationTokens": 0
+    }
+   ]
+  },
+  {
+   "name": "run-b verifier 1",
+   "model": "claude-sonnet-5-5",
+   "sdkCostUsd": 0.21194030000000003,
+   "previouslyBookedUsd": 0.9315,
+   "byModel": [
+    {
+     "model": "claude-sonnet-5-5",
+     "inputTokens": 2000,
+     "outputTokens": 8100,
+     "cacheReadTokens": 43920,
+     "cacheCreationTokens": 40500
+    },
+    {
+     "model": "claude-haiku-5-5",
+     "inputTokens": 189318,
+     "outputTokens": 4733,
+     "cacheReadTokens": 0,
+     "cacheCreationTokens": 0
+    }
+   ]
+  },
+  {
+   "name": "run-b writer 3 (revision)",
+   "model": "claude-opus-5-5",
+   "sdkCostUsd": 0.3552198,
+   "previouslyBookedUsd": 0.8157,
+   "byModel": [
+    {
+     "model": "claude-opus-5-5",
+     "inputTokens": 2000,
+     "outputTokens": 7380,
+     "cacheReadTokens": 38465,
+     "cacheCreationTokens": 36900
+    },
+    {
+     "model": "claude-haiku-5-5",
+     "inputTokens": 66016,
+     "outputTokens": 1650,
+     "cacheReadTokens": 0,
+     "cacheCreationTokens": 0
+    }
+   ]
+  },
+  {
+   "name": "run-b verifier 2",
+   "model": "claude-sonnet-5-5",
+   "sdkCostUsd": 0.24018510000000004,
+   "previouslyBookedUsd": 1.0656,
+   "byModel": [
+    {
+     "model": "claude-sonnet-5-5",
+     "inputTokens": 2000,
+     "outputTokens": 9180,
+     "cacheReadTokens": 51584,
+     "cacheCreationTokens": 45900
+    },
+    {
+     "model": "claude-haiku-5-5",
+     "inputTokens": 217570,
+     "outputTokens": 5439,
+     "cacheReadTokens": 0,
+     "cacheCreationTokens": 0
+    }
+   ]
+  },
+  {
+   "name": "haiku thin writer",
+   "model": "claude-haiku-5-5",
+   "sdkCostUsd": 0.0021996900000000002,
+   "previouslyBookedUsd": 0.0188,
+   "byModel": [
+    {
+     "model": "claude-haiku-5-5",
+     "inputTokens": 8264,
+     "outputTokens": 413,
+     "cacheReadTokens": 33055,
+     "cacheCreationTokens": 4132
+    }
+   ]
+  },
+  {
+   "name": "haiku conflict writer",
+   "model": "claude-haiku-5-5",
+   "sdkCostUsd": 0.0033082899999999998,
+   "previouslyBookedUsd": 0.0296,
+   "byModel": [
+    {
+     "model": "claude-haiku-5-5",
+     "inputTokens": 13011,
+     "outputTokens": 651,
+     "cacheReadTokens": 52044,
+     "cacheCreationTokens": 6505
+    }
+   ]
+  },
+  {
+   "name": "haiku injection verifier",
+   "model": "claude-haiku-5-5",
+   "sdkCostUsd": 0.0088616,
+   "previouslyBookedUsd": 0.0761,
+   "byModel": [
+    {
+     "model": "claude-haiku-5-5",
+     "inputTokens": 33451,
+     "outputTokens": 1673,
+     "cacheReadTokens": 133802,
+     "cacheCreationTokens": 16725
+    }
+   ]
+  },
+  {
+   "name": "haiku injection writer",
+   "model": "claude-haiku-5-5",
+   "sdkCostUsd": 0.01256515,
+   "previouslyBookedUsd": 0.1086,
+   "byModel": [
+    {
+     "model": "claude-haiku-5-5",
+     "inputTokens": 47736,
+     "outputTokens": 2387,
+     "cacheReadTokens": 190945,
+     "cacheCreationTokens": 23868
+    }
+   ]
+  },
+  {
+   "name": "haiku price-cut writer",
+   "model": "claude-haiku-5-5",
+   "sdkCostUsd": 0.03255679,
+   "previouslyBookedUsd": 0.2861,
+   "byModel": [
+    {
+     "model": "claude-haiku-5-5",
+     "inputTokens": 125758,
+     "outputTokens": 6288,
+     "cacheReadTokens": 503033,
+     "cacheCreationTokens": 62879
+    }
+   ]
+  }
+ ],
+ "measured": [
+  {
+   "name": "integration 2026-12-22 writer 1",
+   "model": "claude-opus-5-5",
+   "sdkCostUsd": 0.8443614,
+   "byModel": [
+    {
+     "model": "claude-haiku-5-5",
+     "inputTokens": 141887,
+     "outputTokens": 16273,
+     "cacheReadTokens": 0,
+     "cacheCreationTokens": 0
+    },
+    {
+     "model": "claude-opus-5-5",
+     "inputTokens": 26,
+     "outputTokens": 21421,
+     "cacheReadTokens": 318121,
+     "cacheCreationTokens": 41236
+    }
+   ]
+  },
+  {
+   "name": "integration 2026-12-22 writer 2",
+   "model": "claude-opus-5-5",
+   "sdkCostUsd": 0.5644491,
+   "byModel": [
+    {
+     "model": "claude-haiku-5-5",
+     "inputTokens": 106373,
+     "outputTokens": 12048,
+     "cacheReadTokens": 0,
+     "cacheCreationTokens": 0
+    },
+    {
+     "model": "claude-opus-5-5",
+     "inputTokens": 12,
+     "outputTokens": 14334,
+     "cacheReadTokens": 186179,
+     "cacheCreationTokens": 27978
+    }
+   ]
+  }
+ ]
+}

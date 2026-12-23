@@ -1,0 +1,23 @@
+{
+  "id": "deepseek-v3",
+  "slug": "deepseek-v3",
+  "name": "DeepSeek-V3",
+  "aliases": ["DeepSeek V3"],
+  "companyId": "deepseek",
+  "status": "retired",
+  "releaseDate": "2024-12-26",
+  "contextWindowTokens": 64000,
+  "modalities": ["text"],
+  "priceHistory": [
+    {
+      "date": "2024-12-26",
+      "inputPerMTok": 0.27,
+      "outputPerMTok": 1.1,
+      "sourceUrl": "https://api-docs.deepseek.com/news/news1226"
+    }
+  ],
+  "summary": {
+    "en": "DeepSeek-V3 is the 671B-parameter mixture-of-experts model (37B active) that DeepSeek released on December 26, 2024 behind the deepseek-chat API name, with a 64K context window on the API. Its list price was $0.27 per million input tokens and $1.10 per million output tokens; until February 8, 2025 it was billed at the older V2 rates. DeepSeek-V3-0324 updated it in March 2025, and DeepSeek-V3.1 took over deepseek-chat in August 2025. It is no longer served by DeepSeek's API.",
+    "tr": "DeepSeek-V3, DeepSeek'in 26 Aralık 2024'te deepseek-chat API adıyla yayımladığı 671 milyar parametreli (37 milyarı etkin) uzman karışımı modeldir; API'de bağlam penceresi 64K idi. Liste fiyatı milyon girdi tokeni için 0,27 dolar, milyon çıktı tokeni için 1,10 dolardı; 8 Şubat 2025'e kadar eski V2 fiyatlarıyla faturalandı. Mart 2025'te DeepSeek-V3-0324 sürümüyle güncellendi, Ağustos 2025'te deepseek-chat adını DeepSeek-V3.1 devraldı. Bugün DeepSeek API'sinde sunulmuyor."
+  }
+}

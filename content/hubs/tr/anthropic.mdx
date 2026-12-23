@@ -1,0 +1,80 @@
+---
+lang: tr
+company: anthropic
+updatedAt: 2026-12-23
+description: "Anthropic kısaca: şirketin kendini nasıl tanımladığı, Claude planları, güncel Claude API modelleri ve fiyatları, faturalandırma ve son değişiklikler."
+summary:
+  - "Anthropic kendini bir kamu yararı şirketi olarak tanımlıyor; Claude modellerini ve Claude uygulamasını geliştiriyor."
+  - "Fiyat sayfasına göre Claude Opus 5.6 milyon girdi / çıktı tokenı başına 4 $ / 20 $; Claude Sonnet 5.6 ise 2 $ / 10 $."
+  - "API fiyatları ve ödemeler ABD doları cinsinden; API'nin ücretsiz katmanı yok."
+  - "Anthropic hisseleri 19 Kasım 2026'dan beri Nasdaq'ta ANT koduyla işlem görüyor."
+sources:
+  - title: "Company"
+    url: "https://www.anthropic.com/company"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-22
+  - title: "Models overview"
+    url: "https://platform.claude.com/docs/en/models/overview"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-22
+  - title: "Pricing"
+    url: "https://platform.claude.com/docs/en/about-claude/pricing"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-22
+  - title: "Claude Platform release notes"
+    url: "https://platform.claude.com/docs/en/release-notes/overview"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-22
+  - title: "Model deprecations"
+    url: "https://platform.claude.com/docs/en/about-claude/model-deprecations"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-22
+  - title: "Anthropic announces closing of initial public offering"
+    url: "https://www.anthropic.com/news/ipo-close"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-22
+  - title: "Supported regions policy"
+    url: "https://www.anthropic.com/supported-countries"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-22
+draft: false
+---
+
+Anthropic, Claude modellerini geliştiren şirkettir. Şirket sayfasında misyonunu "ileri yapay zekânın insanlığın uzun vadeli yararına sorumlu biçimde geliştirilmesi ve sürdürülmesi" olarak açıklıyor ve kendini bir kamu yararı şirketi (public benefit corporation) diye tanımlıyor. Ocak 2021'de kurulan şirket 19 Kasım 2026'dan beri Nasdaq'ta ANT koduyla işlem görüyor; aradaki adımları [Anthropic tarihçemiz](/tr/blog/anthropic-nedir-tarihcesi/) tarih sırasıyla veriyor; toplanan para [Anthropic'in yatırım turları ve halka arzı](/tr/blog/anthropic-yatirim-turlari-degerleme-halka-arz/) yazısında, en büyük iki yatırımcısı ve bulut ortağı ise [Anthropic, Amazon ve Google](/tr/blog/anthropic-amazon-google-ortakliklari/) yazısında anlatılıyor. Bu sayfa, Anthropic'in güncel API modellerini, faturalandırmasını ve son değişiklikleri şirketin 22 Aralık 2026'da okunan kendi sayfalarına dayanarak özetliyor.
+
+## Anthropic neler sunuyor?
+
+Anthropic, Claude'u iki biçimde sunuyor: bireysel ve ekip planları olan claude.ai adresindeki Claude uygulaması ve geliştiriciler için platform.claude.com adresindeki Claude Console'dan yönetilen Claude API. API, kendi fiyatlarını belirleyip kendileri faturalayan bulut platformları üzerinden de satılıyor. Sürüm notlarına göre Max, Ultra ve Team planları 7 Ekim 2026'dan beri aylık API kredisi içeriyor. Planlar ve fiyatları [Claude Pro ve Max planları](/tr/blog/claude-pro-max-fiyatlari-planlar/) yazısında, bulut yolları [Claude'un Bedrock, Vertex AI ve Anthropic API farkı](/tr/blog/claude-bedrock-vertex-ai-anthropic-api-farki/) yazısında, kodlama aracı ise [Claude Code nedir](/tr/blog/claude-code-nedir/) yazısında anlatılıyor.
+
+## Güncel API modelleri
+
+Modellere genel bakış sayfası dört güncel model listeliyor. Anthropic fiyat sayfasında çoğu iş için Claude Opus 5.6 ile başlamayı öneriyor.
+
+| Model | Anthropic'in tanımı | Milyon token başına girdi / çıktı |
+| --- | --- | --- |
+| Claude Fable 5.2 | "Zorlu akıl yürütme ve uzun soluklu ajan işleri için" | 8 $ / 40 $ |
+| Claude Opus 5.6 | "Uzun süren ajan tabanlı kodlama ve bilgi işi için" | 4 $ / 20 $ |
+| Claude Sonnet 5.6 | "Hız ve zekânın en iyi birleşimi" | 2 $ / 10 $ |
+| Claude Haiku 5.5 | "Sınıflandırma, bilgi çıkarma ve yönlendirme gibi yüksek hacimli, gecikmeye duyarlı işler için" | 0,10 $ / 0,50 $ |
+
+Haiku 5.5 fiyatları 100.000 tokena kadar olan istemler için geçerli. Anthropic ayrıca Fable 5.2 ile aynı model olan Claude Mythos 5.2'yi yalnızca doğrulanmış kuruluşlara satıyor ve [Claude Opus 5.5](/tr/models/claude-opus-5-5/) ile [Claude Sonnet 4.6](/tr/models/claude-sonnet-4-6/) gibi eski modelleri de sunmaya devam ediyor. Her katmanın Anthropic'e göre ne için olduğunu [Opus, Sonnet, Haiku, Fable ve Mythos rehberimizde](/tr/blog/claude-opus-sonnet-haiku-fable-mythos-farki/) anlatıyoruz; güncel modelleri OpenAI'ın katmanlarıyla ise [OpenAI ve Anthropic API karşılaştırmamızda](/tr/blog/openai-anthropic-api-model-karsilastirmasi/) yan yana koyuyoruz.
+
+Temmuz 2023'teki Claude 2'den Aralık 2026 sürümlerine kadar, kaldırılanlar ve çıkış fiyatları dahil 29 Claude modelini takip ediyoruz: 16'sı güncel, 1'i kullanımdan kaldırıldı, 12'si kapatıldı. [Tüm Claude sürümleri listemiz](/tr/blog/claude-modelleri-tum-surumler/) bunları tek tabloda topluyor; [Claude kaldırılma tarihleri rehberimiz](/tr/blog/claude-modelleri-kaldirilma-tarihleri/) ise her kaldırma tarihini ve yerine önerilen modeli listeliyor. Her katmanın fiyatının nasıl değiştiğini [Claude API fiyat geçmişi](/tr/blog/claude-api-fiyatlari-gecmisi/) yazımız anlatıyor. Güncel modeller arasında seçim [hangi Claude modeli](/tr/blog/hangi-claude-modeli/) yazısında, nesillerin yan yana karşılaştırması ise [Claude 3, Claude 4 ve Claude 5 karşılaştırmasında](/tr/blog/claude-3-claude-4-claude-5-karsilastirma/) yer alıyor.
+
+## API fiyatlandırması nasıl işler?
+
+Anthropic milyon token başına ücret alıyor; fiyat sayfası tüm fiyatların ve ödemelerin ABD doları cinsinden olduğunu belirtiyor. Batch API, girdi ve çıktı tokenlarında yüzde 50 indirim sağlıyor. İstem önbelleğine yazmak, önbelleğin süresine göre temel girdi fiyatının 1,25 ya da 2 katı; önbellekten okumak ise bu fiyatın küçük bir kesri. Claude 4.6 ve sonraki modeller, Haiku 5.5 dışında, bir milyon tokenlık bağlam penceresinin tamamında aynı token ücretini uyguluyor. API'nin ücretsiz katmanı yok; en düşük kredi alımı 5 $. Takip ettiğimiz Anthropic fiyatlarını diğer şirketlerinkiyle [fiyat tablosunda](/tr/pricing/) görebilirsiniz.
+
+## Son değişiklikler
+
+Anthropic'in sürüm notlarındaki model değişiklikleri, en yenisi önce:
+
+- **21 Aralık 2026:** Claude Opus 5.6 ve Claude Sonnet 5.6 kullanıma sunuldu.
+- **30 Kasım 2026:** Claude Sonnet 4.5, Claude API'de kullanımdan kaldırıldı.
+- **23 Kasım 2026:** Claude Opus 4.5'in kullanımdan kalkacağı duyuruldu; 22 Ocak 2027'de Claude API'den kaldırılacak.
+- **9 Kasım 2026:** Claude Fable 5.2 ve Claude Mythos 5.2 kullanıma sunuldu.
+- **7 Ekim 2026:** Claude Haiku 5.5 kullanıma sunuldu.
+
+## Erişim ve bu site
+
+Anthropic'in desteklenen bölgeler listesinde "Türkiye (Turkey)" yer alıyor. Model Ledger bağımsızdır ve Anthropic ile bağlantılı değildir; hesap ve fatura işlemleri anthropic.com, claude.ai ve platform.claude.com üzerinden yürütülüyor. Anthropic ile OpenAI'ı yan yana görmek için [karşılaştırma sayfasına](/tr/compare/anthropic-vs-openai/) bakabilirsiniz.

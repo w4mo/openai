@@ -1,0 +1,27 @@
+{
+  "id": "gpt-5-5",
+  "slug": "gpt-5-5",
+  "name": "GPT-5.5",
+  "aliases": [
+    "gpt-5.5"
+  ],
+  "companyId": "openai",
+  "status": "current",
+  "releaseDate": "2026-04-24",
+  "contextWindowTokens": 1050000,
+  "modalities": [
+    "text",
+    "image"
+  ],
+  "pricing": {
+    "inputPerMTok": 5,
+    "outputPerMTok": 30,
+    "currency": "USD",
+    "asOf": "2026-12-22",
+    "sourceUrl": "https://developers.openai.com/api/docs/models/gpt-5.5"
+  },
+  "summary": {
+    "en": "Frontier model for complex professional work, announced on 23 April 2026 and released in the API the next day. It doubled flagship pricing to $5 per million input and $30 per million output tokens, with a 1-million-token context. OpenAI reported 82.7% on Terminal-Bench 2.0 and 84.9% on GDPval. GPT-5.6 Sol replaced it as flagship in July 2026; GPT-5.5 is still available.",
+    "tr": "Karmaşık profesyonel işler için geliştirilen ön saf model; 23 Nisan 2026'da duyuruldu, ertesi gün API'ye geldi. Amiral gemisi fiyatını iki katına çıkararak milyon token başına 5 dolar girdi ve 30 dolar çıktı oldu; bağlamı 1 milyon token. OpenAI Terminal-Bench 2.0'da yüzde 82,7, GDPval'da yüzde 84,9 bildirdi. Temmuz 2026'da amiral gemisi rolünü GPT-5.6 Sol aldı; GPT-5.5 hâlâ kullanılabiliyor."
+  }
+}

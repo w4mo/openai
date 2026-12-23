@@ -1,0 +1,12 @@
+{
+  "id": "mistral-vs-openai",
+  "kind": "companies",
+  "items": [
+    "openai",
+    "mistral"
+  ],
+  "intro": {
+    "en": "Mistral AI has published most of its models as open weights since Mistral 7B in September 2023 and sells API access to them; OpenAI sells API access to closed GPT models, and its open-weight gpt-oss models date from August 2025. Mistral's list prices sit well below OpenAI's upper tiers. Mistral Large 4, launched on October 6, 2026, costs $0.70 / $2.10 per million input / output tokens with a 1M-token context, and the Mistral 5 Flash and Mistral 5 Nano public previews from December 17, 2026 cost $0.21 / $0.60 and $0.105 / $0.30. On OpenAI's side, GPT-6.2 Sol costs $2 / $10 and GPT-6 Luna $0.10 / $0.50 (prices December 22, 2026). Context is about the same on the newest models of both: 1,000,000 tokens at Mistral, 1,050,000 at OpenAI. The Mistral 5 models are still previews, which matters for production use. This page compares prices and specifications only; it does not compare output quality, and third-party models that Mistral also hosts are not included.",
+    "tr": "Mistral AI, Eylül 2023'teki Mistral 7B'den bu yana modellerinin çoğunu açık ağırlıklı olarak yayımlıyor ve bunlara API erişimi satıyor; OpenAI ise kapalı GPT modellerine API erişimi satıyor; açık ağırlıklı gpt-oss modelleri Ağustos 2025 tarihli. Mistral'ın liste fiyatları OpenAI'ın üst katmanlarının epey altında. 6 Ekim 2026'da çıkan Mistral Large 4, 1 milyon token bağlamla milyon girdi / çıktı tokenı başına 0,70 $ / 2,10 $; 17 Aralık 2026'da genel önizlemeye açılan Mistral 5 Flash ve Mistral 5 Nano ise 0,21 $ / 0,60 $ ve 0,105 $ / 0,30 $. OpenAI tarafında GPT-6.2 Sol 2 $ / 10 $, GPT-6 Luna 0,10 $ / 0,50 $ (fiyatlar 22 Aralık 2026). İki şirketin en yeni modellerinde bağlam hemen hemen aynı: Mistral'da 1.000.000, OpenAI'da 1.050.000 token. Mistral 5 modelleri hâlâ önizleme aşamasında; bu, üretim kullanımı için önemli. Sayfa yalnızca fiyat ve özellikleri karşılaştırır; çıktı kalitesini karşılaştırmaz, Mistral'ın barındırdığı üçüncü taraf modelleri de kapsamaz."
+  }
+}

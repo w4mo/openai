@@ -1,0 +1,9 @@
+{
+  "id": "anthropic-vs-openai",
+  "kind": "companies",
+  "items": ["anthropic", "openai"],
+  "intro": {
+    "en": "Anthropic and OpenAI both sell API access to general-purpose language models. This page puts their tracked models side by side, with context windows and published prices, and links the articles we have written about each company.",
+    "tr": "Anthropic ve OpenAI, genel amaçlı dil modellerine API üzerinden erişim satıyor. Bu sayfada iki şirketin takip ettiğimiz modelleri bağlam pencereleri ve yayımlanmış fiyatlarıyla yan yana duruyor; her şirket hakkında yazdığımız yazılara da buradan ulaşabilirsiniz."
+  }
+}

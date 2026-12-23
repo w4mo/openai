@@ -1,0 +1,28 @@
+{
+  "id": "mistral-large-3",
+  "slug": "mistral-large-3",
+  "name": "Mistral Large 3",
+  "aliases": ["mistral-large-2512"],
+  "companyId": "mistral",
+  "status": "deprecated",
+  "replacedBy": {
+    "modelId": "mistral-large-4",
+    "sourceUrl": "https://docs.mistral.ai/getting-started/models/models_overview/"
+  },
+  "releaseDate": "2025-12-02",
+  "retirementDate": "2027-04-30",
+  "contextWindowTokens": 256000,
+  "modalities": ["text", "image"],
+  "priceHistory": [
+    {
+      "date": "2025-12-02",
+      "inputPerMTok": 0.5,
+      "outputPerMTok": 1.5,
+      "sourceUrl": "https://mistral.ai/news/mistral-3"
+    }
+  ],
+  "summary": {
+    "en": "Mistral AI's December 2, 2025 flagship and the first Mistral Large released with open weights under Apache 2.0: a mixture-of-experts with 675 billion total and 41 billion active parameters that reads text and images. It launched on the API at $0.50 input and $1.50 output per million tokens. Mistral deprecated it on October 31, 2026 in favour of Mistral Large 4, and its API endpoint is scheduled to retire on April 30, 2027; the weights stay on Hugging Face.",
+    "tr": "Mistral AI'nin 2 Aralık 2025'te çıkan amiral gemisi ve açık ağırlıkları Apache 2.0 lisansıyla yayımlanan ilk Mistral Large: toplam 675 milyar, etkin 41 milyar parametreli, metin ve görsel okuyan bir uzmanlar karışımı (MoE). API'ye milyon token başına 0,50 dolar girdi ve 1,50 dolar çıktı fiyatıyla geldi. Mistral onu 31 Ekim 2026'da Mistral Large 4 lehine kullanımdan kaldırdı (deprecated); API uç noktasının 30 Nisan 2027'de kapanması planlanıyor. Ağırlıklar Hugging Face'te kalıyor."
+  }
+}

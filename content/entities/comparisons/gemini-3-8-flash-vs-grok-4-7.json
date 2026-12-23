@@ -1,0 +1,12 @@
+{
+  "id": "gemini-3-8-flash-vs-grok-4-7",
+  "kind": "models",
+  "items": [
+    "gemini-3-8-flash",
+    "grok-4-7"
+  ],
+  "intro": {
+    "en": "Gemini 3.8 Flash and Grok 4.7 came out in the same month, Flash on September 2, 2026 and Grok on September 21, and both are pitched at coding and agent work. Grok 4.7 costs $2 input and $6 output per million tokens for prompts under 200,000 tokens and doubles both for longer ones. Flash is cheaper on both sides for now, at $0.75 / $3.75, but only until December 31, 2026. Google's list then doubles it to $1.50 / $7.50 from January 1, 2027, which would leave Flash below Grok on input and above it on output (prices checked December 22, 2026). Flash's context window is about twice Grok's, 1,048,576 tokens against 500,000, although Flash returns at most 65,536 tokens per response. Only Flash handles audio, video and PDF input; Grok 4.7 is limited to text and images. Since December 1 Flash has also served requests addressed to the retired Gemini 2.5 Pro. Published rankings of the two point in different directions, and none of them is weighed on this page.",
+    "tr": "Gemini 3.8 Flash ve Grok 4.7 aynı ay çıktı: Flash 2 Eylül 2026'da, Grok 21 Eylül'de; ikisi de kodlama ve ajan işleri için konumlanıyor. Grok 4.7, 200.000 tokenın altındaki istemlerde milyon girdi tokenı başına 2 $, milyon çıktı tokenı başına 6 $ ve daha uzun istemlerde ikisini de iki katına çıkarıyor. Flash şimdilik iki yönde de daha ucuz, 0,75 $ / 3,75 $; ama yalnızca 31 Aralık 2026'ya kadar. Google'ın listesi 1 Ocak 2027'den itibaren fiyatı iki katına, 1,50 $ / 7,50 $'a çıkarıyor; bu durumda Flash girdide Grok'un altında, çıktıda üstünde kalacak (fiyatlar 22 Aralık 2026'da kontrol edildi). Flash'ın bağlam penceresi Grok'un yaklaşık iki katı, 500.000'e karşı 1.048.576 token; ancak Flash yanıt başına en fazla 65.536 token veriyor. Ses, video ve PDF girdisini yalnızca Flash işliyor; Grok 4.7 metin ve görselle sınırlı. Flash, 1 Aralık'tan beri kullanımdan kaldırılan Gemini 2.5 Pro'ya gönderilen istekleri de karşılıyor. İki model hakkında yayımlanan sıralamalar farklı yönleri gösteriyor ve bu sayfada hiçbiri tartılmıyor."
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "grok-4",
+  "slug": "grok-4",
+  "name": "Grok 4",
+  "aliases": ["grok-4-0709"],
+  "companyId": "xai",
+  "status": "retired",
+  "replacedBy": {
+    "modelId": "grok-4-3",
+    "sourceUrl": "https://docs.grok.com/developers/migration/may-15-retirement"
+  },
+  "releaseDate": "2025-07-09",
+  "retirementDate": "2026-05-15",
+  "contextWindowTokens": 256000,
+  "modalities": ["text"],
+  "summary": {
+    "en": "xAI's flagship from July 9, 2025, launched for SuperGrok and Premium+ subscribers and on the API as grok-4-0709 with a 256,000-token context window; a Grok 4 Heavy variant needed the SuperGrok Heavy plan. xAI reported 25.4% on Humanity's Last Exam with tools and 15.9% on ARC-AGI-2. The API model was retired on May 15, 2026; requests to grok-4-0709 now go to Grok 4.3 at low reasoning effort and are billed at Grok 4.3 prices.",
+    "tr": "xAI'ın 9 Temmuz 2025 tarihli amiral gemisi; SuperGrok ve Premium+ abonelerine ve API'de grok-4-0709 adıyla, 256 bin tokenlık bağlam penceresiyle sunuldu. Grok 4 Heavy sürümü için SuperGrok Heavy planı gerekiyordu. xAI, araç kullanımıyla Humanity's Last Exam'de yüzde 25,4, ARC-AGI-2'de yüzde 15,9 sonuç bildirdi. API modeli 15 Mayıs 2026'da emekliye ayrıldı; grok-4-0709'a gelen istekler artık düşük akıl yürütme düzeyinde Grok 4.3'e gidiyor ve Grok 4.3 fiyatından faturalanıyor."
+  }
+}

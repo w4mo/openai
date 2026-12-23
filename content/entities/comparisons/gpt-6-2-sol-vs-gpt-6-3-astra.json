@@ -1,0 +1,16 @@
+{
+  "id": "gpt-6-2-sol-vs-gpt-6-3-astra",
+  "kind": "models",
+  "items": [
+    "gpt-6-3-astra",
+    "gpt-6-2-sol"
+  ],
+  "title": {
+    "en": "GPT-6.3 Astra vs GPT-6.2 Sol: which OpenAI tier to use",
+    "tr": "GPT-6.3 Astra ile GPT-6.2 Sol: farkları ve fiyatları"
+  },
+  "intro": {
+    "en": "Both models belong to OpenAI's current line-up, on different rungs. GPT-6.2 Sol, released on November 17, 2026, is the general-purpose tier for everyday work from coding to running agents at scale. GPT-6.3 Astra, released on December 11, 2026, is the top tier, which OpenAI describes as its model for the hardest projects. Astra costs four times as much per token: $8 input and $40 output per million tokens, against $2 and $10 for Sol (OpenAI pricing page, December 22, 2026). Above 272,000 input tokens both switch to long-context rates, $16 / $60 for Astra and $4 / $15 for Sol. They share the same 1,050,000-token context window and 128,000-token output limit, and the one listed difference in inputs is audio, which Astra accepts and Sol does not. Astra 6.3 follows GPT-6.2 Astra, which launched alongside Sol in November at the same $8 / $40. Whether Astra's answers are worth four times the price for a given job is the open question, and this page offers no quality or benchmark results to settle it.",
+    "tr": "İki model de OpenAI'ın güncel yelpazesinde, ama farklı basamaklarda. 17 Kasım 2026'da çıkan GPT-6.2 Sol, kodlamadan büyük ölçekte ajan çalıştırmaya kadar gündelik işler için genel amaçlı katman. 11 Aralık 2026'da çıkan GPT-6.3 Astra ise OpenAI'ın en zor işler için tanımladığı en üst katman. Astra token başına dört kat pahalı: milyon girdi tokenı başına 8 $, milyon çıktı tokenı başına 40 $; Sol'de 2 $ ve 10 $ (OpenAI fiyat sayfası, 22 Aralık 2026). 272.000 girdi tokenının üstünde ikisi de uzun bağlam fiyatına geçiyor: Astra'da 16 $ / 60 $, Sol'de 4 $ / 15 $. Bağlam penceresi (1.050.000 token) ve çıktı sınırı (128.000 token) aynı; listelenen tek girdi farkı ses: Astra kabul ediyor, Sol etmiyor. Astra 6.3, Kasım'da Sol ile birlikte aynı 8 $ / 40 $ fiyatla çıkan GPT-6.2 Astra'nın ardılı. Astra'nın yanıtlarının belirli bir iş için dört kat fiyata değip değmediği açık bir soru; bu sayfa bunu çözecek kalite ya da benchmark sonucu sunmuyor."
+  }
+}

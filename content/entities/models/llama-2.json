@@ -1,0 +1,13 @@
+{
+  "id": "llama-2",
+  "slug": "llama-2",
+  "name": "Llama 2",
+  "companyId": "meta",
+  "status": "deprecated",
+  "releaseDate": "2023-07-18",
+  "modalities": ["text"],
+  "summary": {
+    "en": "The Llama generation that Meta made free for research and commercial use on July 18, 2023, with Microsoft as preferred partner and availability on Azure, AWS and Hugging Face. It came in 7B, 13B and 70B sizes, each as a pretrained and a chat-tuned model, with a 4K context length, text in and text out, under a custom licence and acceptable use policy. Llama 3 replaced it in April 2024; the weights are still listed on Meta's Llama pages.",
+    "tr": "Meta'nın 18 Temmuz 2023'te araştırma ve ticari kullanım için ücretsiz yaptığı Llama kuşağı; tercih edilen ortak Microsoft'tu ve model Azure, AWS ve Hugging Face'te sunuldu. 7B, 13B ve 70B boyutlarında, her biri ön eğitimli ve sohbet için ince ayarlı olarak geldi; bağlam uzunluğu 4 bin token, girdi ve çıktı yalnızca metin. Özel bir lisans ve kabul edilebilir kullanım politikasıyla dağıtıldı. Nisan 2024'te yerini Llama 3 aldı; ağırlıklar Meta'nın Llama sayfalarında hâlâ yer alıyor."
+  }
+}

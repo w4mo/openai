@@ -1,0 +1,110 @@
+---
+title: "ChatGPT vs the OpenAI API: two products, two bills"
+description: "ChatGPT is a monthly subscription; the OpenAI API is billed per token. Current plan prices, what each includes, and why a Plus plan does not cover API use."
+lang: en
+translationKey: chatgpt-vs-openai-api
+type: explainer
+publishedAt: 2026-12-22
+updatedAt: 2026-12-22
+companies:
+  - openai
+models:
+  - gpt-6-sol
+  - gpt-6-luna
+  - gpt-6-3-astra
+  - gpt-6-2-sol
+topics:
+  - api-pricing
+  - model-guides
+  - products
+summary:
+  - "ChatGPT is an app sold by subscription: Free, Go at $6, Plus at $20 and Pro from $120 a month per user, plus Business and Enterprise for organisations."
+  - "The OpenAI API is a developer service billed per token, through a separate account; OpenAI says API usage is not included in a ChatGPT subscription."
+  - "Some Pro and Business plans include monthly API credits, but OpenAI's pricing page and help centre give different amounts."
+  - "Both run the same model families: ChatGPT uses GPT-6 Sol and Luna by default, while the API sells GPT-6.2 Sol at $2 / $10 per million tokens."
+sources:
+  - title: "ChatGPT pricing"
+    url: "https://chatgpt.com/pricing"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-22
+  - title: "Managing billing for ChatGPT and the API platform"
+    url: "https://help.openai.com/en/articles/9039756-managing-billing-for-chatgpt-and-the-api-platform"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-22
+  - title: "What is ChatGPT Plus?"
+    url: "https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-22
+  - title: "API credits benefit for eligible ChatGPT subscriptions"
+    url: "https://help.openai.com/en/articles/20001626-api-credits-benefit-for-eligible-chatgpt-subscriptions"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-22
+  - title: "OpenAI API pricing"
+    url: "https://developers.openai.com/api/docs/pricing"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-22
+  - title: "GPT-6 for everyone"
+    url: "https://openai.com/index/gpt-6-for-everyone/"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-22
+  - title: "ChatGPT release notes"
+    url: "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-22
+draft: false
+---
+
+ChatGPT and the OpenAI API are two separate products from the same company, with separate accounts and separate bills. ChatGPT is an app for people, sold as a monthly subscription. The API is a service for developers who build OpenAI's models into their own software, and it is billed by the token. OpenAI's help centre states it plainly: "ChatGPT and the API platform have separate billing systems."
+
+This explainer sets out what each one costs and includes, using OpenAI's own pricing pages and help articles read on 22 December 2026. For OpenAI's wider line-up, see the [OpenAI overview](/openai/).
+
+## ChatGPT plans and prices
+
+OpenAI's ChatGPT pricing page listed these plans:
+
+| Plan | Price | Notes from OpenAI's pages |
+| --- | --- | --- |
+| Free | $0 a month | Default model GPT-6 Luna |
+| Go | $6 a month | "This plan may include ads"; default model GPT-6 Luna |
+| Plus | $20 a month | Default model GPT-6 Sol; GPT-6.3 Astra rolling out |
+| Pro | From $120 a month | Three usage tiers (Pro 100, Pro 200, Pro 500); includes monthly API credits |
+| Business, Standard seat | $20 a month billed annually, $25 billed monthly | 1 to 200 seats per workspace |
+| Business, Premium seat | $100 a month billed annually, $125 billed monthly | More usage than Standard, "no 5-hour limit" |
+| Enterprise | Contact sales | Annual plans |
+
+Paid plans are "priced per user per month". OpenAI's FAQ on the same page says it offers monthly plans for Go, Plus and Business and annual plans for Business and Enterprise. The Business seat prices appear in the page's Business tab; the summary cards show no figure for Business. The Pro card shows only the starting price, not the price of each tier.
+
+The default models come from OpenAI's announcement of 7 October 2026: [GPT-6 Luna](/models/gpt-6-luna/) for Free and Go, and [GPT-6 Sol](/models/gpt-6-sol/) for Plus, Pro, Business and Enterprise. Since 14 December 2026, ChatGPT and Codex share one usage allowance, according to the release notes, which also say that [GPT-6.3 Astra](/models/gpt-6-3-astra/) "rolls out in stages to eligible Plus, Pro, Business, Enterprise, and Edu accounts" from 11 December 2026.
+
+## How the API is billed
+
+The API has no plans in the ChatGPT sense. A developer creates an API organization, adds a payment method or buys prepaid credits, and pays for the tokens each request uses. Prices are per million tokens and differ by model and by direction (input or output). On OpenAI's API pricing page, [GPT-6.2 Sol](/models/gpt-6-2-sol/) costs $2 / $10 per million input / output tokens, GPT-6.3 Astra $8 / $40 and GPT-6 Luna $0.10 / $0.50. Our [pricing table](/pricing/) lists every model.
+
+A worked example shows the scale. One request with 3,000 input tokens and 800 output tokens on GPT-6.2 Sol costs:
+
+3,000 / 1,000,000 × $2 + 800 / 1,000,000 × $10 = $0.006 + $0.008 = $0.014
+
+At that size, $20 of API usage pays for about 1,430 such requests. This is not a like-for-like comparison with a $20 Plus subscription: ChatGPT includes the app, its tools and its usage limits, while API usage includes only the model calls a developer makes. Our guide on [how to read AI API pricing](/blog/how-to-read-ai-api-pricing/) covers cached input, batch and long-context rates.
+
+## The two compared
+
+| | ChatGPT | OpenAI API |
+| --- | --- | --- |
+| Who it is for | People using the ChatGPT app | Developers building their own software |
+| How you pay | Flat monthly or annual fee per user | Per token, per model |
+| Account | ChatGPT account or workspace | API organization |
+| Where you manage billing | ChatGPT settings | API account billing settings |
+| Default model choice | Set by plan (Luna or Sol) | Chosen in each request |
+| API credits | Included only with some Pro and Business plans | Bought or granted per API organization |
+
+## What a subscription does not include
+
+OpenAI is explicit that a subscription does not pay for API use. Its Plus help page says: "API usage is separate and billed independently." The billing article adds that API credits "are associated with an API organization" and "are separate from your ChatGPT subscription and the credit balances used within ChatGPT". OpenAI's API pricing page says the same about images: it "bills image generation API usage separately from your ChatGPT subscription."
+
+The one overlap is an API credit benefit on some plans, and here OpenAI's own pages disagree. The ChatGPT pricing page lists $120 with Pro 100, $200 with Pro 200 and $600 with Pro 500 in monthly API credits, and for Business $20 per Standard seat and $120 per Premium seat, pooled up to $600 per workspace. The help article on the benefit lists $100, $200 and $500 for the three Pro tiers, and $20 per Standard seat and $100 per Premium seat capped at $500 for Business. Both pages say unused credits expire at the end of the billing cycle. The help article adds that Plus, Go, Free, Enterprise and Edu plans are not eligible and that the credits do not raise ChatGPT usage limits. Until OpenAI aligns the two pages, the credit amount shown in your own billing settings is the one that applies.
+
+## Which one you need
+
+If you want to chat, write or analyse files in an app, a ChatGPT plan is the product. If you want to call a model from code, for example to add a chat feature to your own website or process documents automatically, you need an API account, even if you already pay for ChatGPT. A company can use both, but it will receive two bills.
+
+Model Ledger is independent and not affiliated with OpenAI. Accounts and billing for both products are handled on OpenAI's own sites. Our explainer of [OpenAI's current API models](/blog/openai-current-api-models-explained/) covers the API line-up in more detail.

@@ -1,0 +1,142 @@
+---
+title: "Claude Code nedir? Fiyatı, planlar ve sürüm geçmişi"
+description: "Claude Code nedir: Anthropic'in terminal, IDE, masaüstü ve tarayıcıdaki kodlama ajanı. Claude planlarında ya da token başına fiyatı ve sürüm geçmişi."
+lang: tr
+translationKey: claude-code
+type: explainer
+publishedAt: 2026-12-23
+updatedAt: 2026-12-23
+companies:
+  - anthropic
+models:
+  - claude-opus-5-6
+  - claude-sonnet-5-6
+  - claude-haiku-5-5
+  - claude-opus-5-5
+  - claude-3-7-sonnet
+topics:
+  - products
+summary:
+  - "Claude Code, Anthropic'in ajan tabanlı kodlama aracı: terminalden, IDE eklentilerinden, masaüstü uygulamasından ve tarayıcıdan kod tabanını okuyor, dosya düzenliyor ve komut çalıştırıyor."
+  - "Aylık 20 dolarlık Pro'dan başlayarak tüm ücretli Claude planlarına dahil ve planın kullanım sınırlarını paylaşıyor; Console veya bir bulut sağlayıcı üzerinden token başına faturalanıyor."
+  - "Anthropic'in belgelerine göre kurumsal kullanımda ortalama maliyet, aktif gün başına geliştirici başı yaklaşık 13 dolar, ayda geliştirici başı 150 dolar ile 250 dolar."
+  - "Claude Code 24 Şubat 2025'te araştırma önizlemesi olarak çıktı, 22 Mayıs 2025'te genel kullanıma açıldı; bulut oturumları 23 Eylül 2026'da önizlemeden çıktı."
+sources:
+  - title: "Claude Code overview"
+    url: "https://code.claude.com/docs/en/overview"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-23
+  - title: "Manage costs effectively"
+    url: "https://code.claude.com/docs/en/costs"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-23
+  - title: "Authentication"
+    url: "https://code.claude.com/docs/en/authentication"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-23
+  - title: "Model configuration"
+    url: "https://code.claude.com/docs/en/model-config"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-23
+  - title: "Plans & pricing"
+    url: "https://claude.com/pricing"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-23
+  - title: "Pricing"
+    url: "https://platform.claude.com/docs/en/about-claude/pricing"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-23
+  - title: "Claude 3.7 Sonnet and Claude Code"
+    url: "https://www.anthropic.com/news/claude-3-7-sonnet"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-23
+  - title: "Introducing Claude 4"
+    url: "https://www.anthropic.com/news/claude-4"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-23
+  - title: "Claude Code and new admin controls for business plans"
+    url: "https://www.anthropic.com/news/claude-code-on-team-and-enterprise"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-23
+  - title: "Enabling Claude Code to work more autonomously"
+    url: "https://www.anthropic.com/news/enabling-claude-code-to-work-more-autonomously"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-23
+  - title: "Claude Code on the web"
+    url: "https://claude.com/blog/claude-code-on-the-web"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-23
+  - title: "Claude Code cloud sessions are now generally available"
+    url: "https://claude.com/changelog/claude-code-cloud-sessions-generally-available"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-23
+  - title: "The experimental advisor in Claude Code turns off in January"
+    url: "https://claude.com/changelog/claude-code-advisor-turns-off-by-default"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-23
+draft: false
+---
+
+Claude Code, Anthropic'in ajan tabanlı (agentic) kodlama aracıdır. Belgeleri onu kod tabanınızı okuyan, dosyaları düzenleyen, komut çalıştıran ve geliştirme araçlarınızla bütünleşen bir araç olarak tanımlıyor; terminalde, IDE eklentilerinde, bir masaüstü uygulamasında ve tarayıcıda çalışıyor. Aylık 20 dolarlık Pro'dan başlayarak tüm ücretli Claude planlarına dahil; ayrıca bir Anthropic Console hesabı ya da bir bulut sağlayıcı üzerinden token başına faturalanabiliyor. Anthropic aracı 24 Şubat 2025'te araştırma önizlemesi olarak yayımladı ve 22 Mayıs 2025'te genel kullanıma açtı.
+
+Bu yazı, aracın ne yaptığını, nasıl ödendiğini, ne kadar tuttuğunu ve sürüm geçmişini, 23 Aralık 2026'da okunan Anthropic belgelerine, fiyat sayfasına ve duyurularına dayanarak anlatıyor. Şirketin kendisi için [Anthropic sayfamıza](/tr/anthropic/) bakabilirsiniz.
+
+## Claude Code ne yapar
+
+Claude Code, tek tek satır önermek yerine bir proje üzerinde ajan olarak çalışıyor. Anthropic'in belgeleri test yazıp çalıştırma, lint hatalarını düzeltme, birleştirme çakışmalarını çözme, birden fazla dosyaya yayılan özellikler geliştirme ve commit, dal (branch) ile pull request oluşturma gibi görevleri sayıyor. Her oturumun başında proje talimatlarını içeren bir `CLAUDE.md` dosyasını okuyor, Model Context Protocol (MCP) üzerinden dış araçlara bağlanıyor ve kendi eylemlerinden önce ya da sonra hook'lar aracılığıyla kabuk komutları çalıştırabiliyor. Bir görevin parçaları üzerinde paralel çalışan alt ajanlar da başlatabiliyor.
+
+Belgeler, hepsi aynı motora bağlı şu kullanım yüzeylerini sayıyor:
+
+- macOS, Linux ve Windows'ta tek satırlık bir betikle ya da Homebrew ve WinGet ile kurulan komut satırı aracı;
+- VS Code ve Cursor için bir eklenti ile JetBrains IDE'leri için bir eklenti;
+- içindeki Code sekmesiyle Claude masaüstü uygulaması;
+- claude.ai/code adresinde tarayıcıda ve Claude mobil uygulamasında bulut oturumları.
+
+Eylül 2025'e kadar Claude Code SDK adını taşıyan Claude Agent SDK, geliştiricilere kendi ajanlarını kurmaları için aynı araçları veriyor.
+
+## Claude Code nasıl ücretlendirilir
+
+Dört giriş yolu var ve her biri farklı faturalanıyor. Anthropic'in belgelerine göre çoğu yüzey bir Claude aboneliği ya da Anthropic Console hesabı gerektiriyor; terminal aracı ile VS Code ve JetBrains eklentileri üçüncü taraf sağlayıcıları da destekliyor.
+
+| Giriş yolu | Kullanım nasıl ödeniyor | 23 Aralık 2026 itibarıyla varsayılan model |
+| --- | --- | --- |
+| Pro, Max veya Ultra planı | Sabit aylık ücret; Claude Code planın kullanım sınırlarını paylaşıyor, istenirse API ücretleriyle kullanım kredisi | Claude Opus 5.6 |
+| Team veya Enterprise planı | Koltuk başına: Team'de standart koltuk yıllık ödemede aylık 20 $, premium koltuk (5 kat kullanım) 100 $ (aylık ödemede 25 $ / 125 $) ve fiyat sayfası Claude Code'u ikisi için de listeliyor; Enterprise'da kullanım ayrıca API ücretleriyle faturalanıyor | Team'de Opus 5.6, Enterprise'da Opus 5.5 |
+| Claude Console (API) | Token başına, API kuruluşuna faturalanıyor | Claude Opus 5.6 |
+| Amazon Bedrock, Google Cloud'un Agent Platform'u, Microsoft Foundry | Token başına, bulut hesabına faturalanıyor | Agent Platform'da ve Bedrock'ta Opus 5.6 (bazı bölgelerde daha eski bir Opus), Foundry'de Sonnet 5.6 |
+
+Abonelikte fiyat sayfasının SSS bölümü, Claude Code'un tüm ücretli planlara dahil olduğunu ve planın geri kalanıyla aynı kullanım sınırlarını paylaştığını söylüyor; yani terminaldeki iş ve sohbetler aynı havuzdan düşüyor. Free plan Claude Code'u içermiyor. Plan fiyatları Pro için aylık 20 dolar (yıllık ödemede aylık 17 dolar), Max için 100 dolar, Ultra için 200 dolar; her planın neler içerdiğini [Claude planları karşılaştırmamızda](/tr/blog/claude-pro-max-fiyatlari-planlar/) bulabilirsiniz. Aynı SSS, yoğun kodlama oturumlarında kullanıcının bir Console hesabı üzerinden kullandıkça öde API kredilerine geçebileceğini de ekliyor.
+
+Console'da kullanım kuruluşa token başına faturalanıyor ve Claude Code kendine ait bir "Claude Code" çalışma alanı oluşturuyor; bu alandaki trafik kuruluşun API hız sınırlarına sayılıyor. Bulut sağlayıcılarda Claude Code bulut hesabına token başına faturalanıyor ve Anthropic'in analiz panoları bu kullanımı kapsamıyor.
+
+## Token başına maliyet
+
+API üzerinden Claude Code, diğer tüm isteklerle aynı ücretleri ödüyor. Anthropic'in fiyat sayfasına göre [Claude Opus 5.6](/tr/models/claude-opus-5-6/) milyon girdi tokeni başına 4 dolar, milyon çıktı tokeni başına 20 dolar; [Claude Sonnet 5.6](/tr/models/claude-sonnet-5-6/) 2 dolar ve 10 dolar; [Claude Haiku 5.5](/tr/models/claude-haiku-5-5/) ise 100.000 tokena kadar istemlerde 0,10 dolar ve 0,50 dolar. Belgeler, genişletilmiş düşünmenin varsayılan olarak açık olduğunu ve düşünme tokenlarının çıktı tokeni olarak faturalandığını belirtiyor.
+
+Hesaplanmış bir örnek: Opus 5.6'da 200.000 girdi tokeni gönderip 20.000 çıktı tokeni alan bir görevin maliyeti
+
+200.000 / 1.000.000 × 4 $ + 20.000 / 1.000.000 × 20 $ = 0,80 $ + 0,40 $ = 1,20 $
+
+ve bu, istem önbelleği indirimi uygulanmadan önceki tutar. Claude Code tekrarlanan içeriği otomatik olarak önbelleğe alıyor; Opus 5.6'da önbellekten okuma milyon token başına 0,20 dolar, dolayısıyla uzun bir konuşmanın tekrarlanan kısmı bu düşük ücretle faturalanıyor.
+
+Anthropic kendi ortalamalarını da veriyor: kurumsal kullanımlarda ortalama maliyet, aktif gün başına geliştirici başı yaklaşık 13 dolar ve ayda geliştirici başı 150 dolar ile 250 dolar; kullanıcıların %90'ında maliyet aktif gün başına 30 doların altında kalıyor. Şirket, bir referans değer belirlemek için küçük bir pilot grupla başlamayı öneriyor. Güncel modellerin token başına fiyatları [yapay zekâ model fiyatları tablomuzda](/tr/pricing/), önbellekli girdinin nasıl okunacağı ise [yapay zekâ API fiyatları nasıl okunur rehberimizde](/tr/blog/yapay-zeka-api-fiyatlari-nasil-okunur/).
+
+## Sürüm geçmişi
+
+| Tarih | Gelişme |
+| --- | --- |
+| 24 Şubat 2025 | [Claude 3.7 Sonnet](/tr/models/claude-3-7-sonnet/) ile birlikte, ajan tabanlı kodlama için bir komut satırı aracı olarak sınırlı araştırma önizlemesi |
+| 22 Mayıs 2025 | Claude 4 ile birlikte genel kullanıma açıldı; VS Code ve JetBrains için beta eklentiler, GitHub Actions ile arka plan görevleri, Claude Code SDK ve beta olarak GitHub'da Claude Code |
+| 20 Ağustos 2025 | Team ve Enterprise müşterileri Claude Code içeren premium koltuklar alabiliyor |
+| 29 Eylül 2025 | Beta olarak yerel VS Code eklentisi, terminal arayüzünün 2.0 sürümü, /rewind komutuyla kontrol noktaları; SDK'nın adı Claude Agent SDK oldu |
+| 20 Ekim 2025 | Claude Code on the web, Pro ve Max kullanıcıları için araştırma önizlemesi olarak çıktı; iOS uygulamasında erken önizleme |
+| 23 Eylül 2026 | Eski adıyla Claude Code on the web olan bulut oturumları genel kullanıma açıldı; Pro abonelerine 100 dolar, Max abonelerine 250 dolar tek seferlik kredi |
+| 21 Aralık 2026 | Anthropic, deneysel advisor özelliğinin Claude Code Anthropic'in kendi API'si ve uygulamaları üzerinden kullanıldığında 5 Ocak 2027'de kapanacağını duyurdu |
+
+Değişiklik kaydına göre bulut oturumu kredilerinin 7 Ekim 2026'ya kadar talep edilmesi gerekiyordu ve krediler 4 Kasım 2026'da sona erdi. Tablo yalnızca Anthropic'in kendi sayfalarında tarih verdiği gelişmeleri içeriyor; daha küçük sürümler belgelerde yalnızca sürüm numarası olarak geçtiği için dışarıda bırakıldı.
+
+## Hangi modellerle çalışır
+
+Claude Code tek bir modele bağlı değil. `opus`, `sonnet` ve `haiku` takma adları Anthropic API'de Opus 5.6, Sonnet 5.6 ve Haiku 5.5'e karşılık geliyor; Bedrock, Agent Platform ve Foundry ise `haiku` adını Haiku 4.5'e yönlendiriyor. `fable` takma adı Fable 5.2'yi seçiyor ve belgeler hiçbir plan ya da sağlayıcıda varsayılan modelin bir Fable modeli olmadığını belirtiyor. Oturum sırasında `/model` komutuyla modeller arasında geçiş yapılabiliyor. Katmanlar arasındaki farklar [Claude Opus, Sonnet, Haiku, Fable ve Mythos rehberimizde](/tr/blog/claude-opus-sonnet-haiku-fable-mythos-farki/), modellerin tarihçesi ise [tüm Claude sürümleri listemizde](/tr/blog/claude-modelleri-tum-surumler/).
+
+Model Ledger bağımsızdır ve Anthropic ile bağlantılı değildir. Claude Code için hesaplar, planlar ve faturalama Anthropic'in kendi sitelerinde yürütülüyor.

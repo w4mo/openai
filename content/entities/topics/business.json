@@ -1,0 +1,11 @@
+{
+  "slug": "business",
+  "name": {
+    "en": "Companies and funding",
+    "tr": "Şirketler ve finansman"
+  },
+  "description": {
+    "en": "Ownership, funding rounds, partnerships and legal disputes of AI labs, from primary sources.",
+    "tr": "Yapay zekâ şirketlerinin sahiplik yapısı, yatırım turları, ortaklıkları ve hukuki süreçleri; birincil kaynaklardan."
+  }
+}

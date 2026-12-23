@@ -1,0 +1,14 @@
+{
+  "inspectionResult": {
+    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=sc-domain%3Aopenai.com.tr",
+    "indexStatusResult": {
+      "verdict": "PASS",
+      "coverageState": "Submitted and indexed",
+      "robotsTxtState": "ALLOWED",
+      "indexingState": "INDEXING_ALLOWED",
+      "lastCrawlTime": "2026-12-18T04:21:09Z",
+      "pageFetchState": "SUCCESSFUL",
+      "googleCanonical": "https://openai.com.tr/"
+    }
+  }
+}

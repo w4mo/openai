@@ -1,0 +1,11 @@
+{
+  "slug": "history",
+  "name": {
+    "en": "History",
+    "tr": "Tarihçe"
+  },
+  "description": {
+    "en": "Timelines of AI labs and models: releases, price changes and retirements, with sources.",
+    "tr": "Yapay zekâ şirketlerinin ve modellerinin zaman çizelgeleri: çıkışlar, fiyat değişiklikleri ve kullanımdan kaldırmalar, kaynaklarıyla."
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "id": "gpt-4o",
+  "slug": "gpt-4o",
+  "name": "GPT-4o",
+  "companyId": "openai",
+  "status": "deprecated",
+  "replacedBy": {
+    "modelId": "gpt-6-luna",
+    "sourceUrl": "https://developers.openai.com/api/docs/deprecations#upcoming-deprecations"
+  },
+  "releaseDate": "2024-05-13",
+  "retirementDate": "2027-01-14",
+  "contextWindowTokens": 128000,
+  "modalities": [
+    "text",
+    "image"
+  ],
+  "pricing": {
+    "inputPerMTok": 2.5,
+    "outputPerMTok": 10,
+    "currency": "USD",
+    "asOf": "2026-12-22",
+    "sourceUrl": "https://developers.openai.com/api/docs/pricing"
+  },
+  "priceHistory": [
+    {
+      "date": "2024-05-13",
+      "inputPerMTok": 5,
+      "outputPerMTok": 15,
+      "sourceUrl": "https://openai.com/index/hello-gpt-4o/"
+    },
+    {
+      "date": "2024-08-06",
+      "inputPerMTok": 2.5,
+      "outputPerMTok": 10,
+      "sourceUrl": "https://openai.com/index/introducing-structured-outputs-in-the-api/"
+    }
+  ],
+  "summary": {
+    "en": "OpenAI's \"omni\" model, released on 13 May 2024 at half the API price of GPT-4 Turbo ($5 input, $15 output per million tokens). The August 2024 snapshot dropped that to $2.50 and $10. It has a 128,000-token context and takes text and images. GPT-4o is deprecated: OpenAI will shut it down on 14 January 2027 and names GPT-6 Luna as the replacement.",
+    "tr": "OpenAI'ın \"omni\" modeli; 13 Mayıs 2024'te GPT-4 Turbo'nun yarı API fiyatıyla (milyon token başına 5 dolar girdi, 15 dolar çıktı) çıktı. Ağustos 2024 sürümü bu fiyatı 2,50 ve 10 dolara indirdi. 128.000 token bağlamı var, metin ve görsel alıyor. Kullanımdan kaldırılma sürecinde: OpenAI modeli 14 Ocak 2027'de kapatacak ve yerine GPT-6 Luna'yı öneriyor."
+  }
+}

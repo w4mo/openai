@@ -1,0 +1,13 @@
+{
+  "id": "llama-4-maverick",
+  "slug": "llama-4-maverick",
+  "name": "Llama 4 Maverick",
+  "companyId": "meta",
+  "status": "deprecated",
+  "releaseDate": "2025-04-05",
+  "modalities": ["text", "image"],
+  "summary": {
+    "en": "The larger of the two Llama 4 models Meta released on April 5, 2025, and with Scout the last Llama-branded release: a natively multimodal mixture-of-experts with 17 billion active and 400 billion total parameters across 128 routed experts. Its weights can be downloaded from llama.com and Hugging Face under the Llama 4 licence. The planned Llama 4 Behemoth was not released, and Meta's new models since April 2026 are the Muse family, so no first-party API price is recorded here.",
+    "tr": "Meta'nın 5 Nisan 2025'te yayımladığı iki Llama 4 modelinin büyüğü ve Scout ile birlikte Llama adını taşıyan son sürüm: 128 yönlendirilen uzmana dağılmış, 17 milyar etkin ve 400 milyar toplam parametreli, doğuştan çok kipli bir uzmanlar karışımı (MoE) modeli. Ağırlıkları llama.com ve Hugging Face'ten Llama 4 lisansıyla indirilebiliyor. Planlanan Llama 4 Behemoth yayımlanmadı; Meta'nın Nisan 2026'dan beri çıkardığı yeni modeller Muse ailesinden, bu yüzden burada birinci taraf API fiyatı yok."
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "id": "kimi-k2-5",
+  "slug": "kimi-k2-5",
+  "name": "Kimi K2.5",
+  "companyId": "moonshot",
+  "status": "retired",
+  "releaseDate": "2026-01-27",
+  "contextWindowTokens": 262144,
+  "modalities": [
+    "text",
+    "image",
+    "video"
+  ],
+  "priceHistory": [
+    {
+      "date": "2026-02-25",
+      "inputPerMTok": 0.6,
+      "outputPerMTok": 3,
+      "sourceUrl": "https://platform.moonshot.ai/docs/pricing/chat"
+    }
+  ],
+  "summary": {
+    "en": "Kimi K2.5 was released on January 27, 2026 and added image and video input to Moonshot AI's open-weight K2 family (1 trillion total, 32 billion active parameters), with a 262,144 token context window. Its API price was $0.60 per million input tokens and $3 per million output tokens. Moonshot closed it to new users in July 2026 and retired it in August 2026, when calls began returning a 404 error.",
+    "tr": "Kimi K2.5, 27 Ocak 2026'da yayımlandı ve Moonshot AI'nin ağırlıkları açık K2 ailesine (1 trilyon toplam, 32 milyar etkin parametre) görsel ve video girdisi ekledi; bağlam penceresi 262.144 token idi. API fiyatı milyon girdi token için 0,60 $, milyon çıktı token için 3 $ idi. Moonshot modeli Temmuz 2026'da yeni kullanıcılara kapattı ve Ağustos 2026'da emekliye ayırdı; bu tarihten sonra çağrılar 404 hatası döndürmeye başladı."
+  }
+}

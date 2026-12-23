@@ -1,0 +1,12 @@
+{
+  "id": "deepseek-v4-pro-vs-kimi-k3-1-pro",
+  "kind": "models",
+  "items": [
+    "deepseek-v4-pro",
+    "kimi-k3-1-pro"
+  ],
+  "intro": {
+    "en": "Both are large open-weight models from Chinese labs, served through their makers' own APIs, and they differ most on price and input types. DeepSeek-V4-Pro costs $1.32 input and $3.96 output per million tokens in peak hours and half that off-peak; Moonshot charges $2 / $10 for K3.1 Pro at any hour (December 22, 2026), so on output Kimi is about 2.5 times as expensive even against DeepSeek's peak rate. V4-Pro reads only text, whereas K3.1 Pro reads text, images and video. The context windows are effectively equal, 1,000,000 tokens for V4-Pro and 1,048,576 for Kimi. V4-Pro was released in preview on April 24, 2026 as a 1.6-trillion-parameter mixture-of-experts with 49 billion active; K3.1 Pro came out on October 24, 2026 as a post-trained version of Kimi K3, which Moonshot describes as 3T-class. Each company has a cheaper model as well: DeepSeek-V4.1-Flash at $0.30 / $1.20, and Kimi K3.2 Flash, announced on December 22 at the same price but not yet callable. Which of the two writes better code or answers is outside this page's scope.",
+    "tr": "İkisi de Çinli laboratuvarların büyük, açık ağırlıklı ve kendi API'leri üzerinden sunulan modelleri; en çok fiyatta ve girdi türlerinde ayrışıyorlar. DeepSeek-V4-Pro yoğun saatlerde milyon girdi tokenı başına 1,32 $, milyon çıktı tokenı başına 3,96 $, diğer saatlerde bunun yarısı; Moonshot ise K3.1 Pro için saat fark etmeksizin 2 $ / 10 $ alıyor (22 Aralık 2026); yani çıktıda Kimi, DeepSeek'in yoğun saat fiyatına göre bile yaklaşık 2,5 kat pahalı. V4-Pro yalnızca metin okuyor; K3.1 Pro ise metin, görsel ve video okuyor. Bağlam pencereleri fiilen eşit: V4-Pro'da 1.000.000, Kimi'de 1.048.576 token. V4-Pro, 24 Nisan 2026'da 1,6 trilyon parametreli, 49 milyarı etkin bir uzmanlar karışımı olarak önizlemede çıktı; K3.1 Pro ise 24 Ekim 2026'da, Moonshot'ın 3T sınıfı olarak tanımladığı Kimi K3'ün sonradan eğitilmiş sürümü olarak geldi. İki şirketin daha ucuz birer modeli de var: 0,30 $ / 1,20 $'lık DeepSeek-V4.1-Flash ve 22 Aralık'ta aynı fiyatla duyurulan ama henüz çağrılamayan Kimi K3.2 Flash. Hangisinin daha iyi kod ya da yanıt yazdığı bu sayfanın kapsamı dışında."
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "id": "gemini-3-8-flash-vs-gemini-4-carbon",
+  "kind": "models",
+  "items": [
+    "gemini-4-carbon",
+    "gemini-3-8-flash"
+  ],
+  "intro": {
+    "en": "Gemini 3.8 Flash and Gemini 4 Carbon come from two generations of Google's Gemini line, and both are current. Flash has been generally available since September 2, 2026 for long-running software engineering, agents and enterprise workflows. Carbon, out since November 10, 2026, sits at the top of the Gemini 4 generation as Google's strongest reasoning tier. Today Carbon costs a little over five times as much: $4 / $20 per million input / output tokens against Flash's $0.75 / $3.75. That ratio is about to shrink. Flash's price is introductory and ends on December 31, 2026, after which Google lists $1.50 / $7.50, while Carbon already left its own $2 / $10 launch price on December 1 (prices checked December 22, 2026). On inputs and window size the two are identical. Each also absorbed an older model's traffic: Flash has answered requests sent to Gemini 2.5 Pro since December 1, and Carbon took over Gemini 4 Argon's on December 15. Neither speed nor answer quality is measured on this page.",
+    "tr": "Gemini 3.8 Flash ve Gemini 4 Carbon, Google'ın Gemini serisinin iki ayrı neslinden geliyor ve ikisi de güncel. Flash, uzun soluklu yazılım mühendisliği, ajanlar ve kurumsal iş akışları için 2 Eylül 2026'dan beri genel kullanımda. 10 Kasım 2026'dan beri sunulan Carbon ise Gemini 4 neslinin en üstünde, Google'ın en güçlü akıl yürütme katmanı olarak duruyor. Bugün Carbon beş kattan biraz fazla pahalı: milyon girdi / çıktı tokenı başına 4 $ / 20 $, Flash'ta 0,75 $ / 3,75 $. Bu oran yakında küçülecek. Flash'ın fiyatı bir tanıtım fiyatı ve 31 Aralık 2026'da bitiyor; sonrasında Google 1,50 $ / 7,50 $ listeliyor. Carbon ise 2 $ / 10 $'lık lansman fiyatını 1 Aralık'ta geride bıraktı (fiyatlar 22 Aralık 2026'da kontrol edildi). Girdi türlerinde ve pencere boyutunda ikisi aynı. Her biri eski bir modelin trafiğini de devraldı: Flash 1 Aralık'tan beri Gemini 2.5 Pro'ya gönderilen istekleri yanıtlıyor, Carbon da 15 Aralık'ta Gemini 4 Argon'un isteklerini üstlendi. Bu sayfada ne hız ne de yanıt kalitesi ölçülüyor."
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "id": "gemini-helium",
+  "slug": "gemini-helium",
+  "name": "Gemini Helium",
+  "aliases": ["gemini-helium"],
+  "companyId": "google",
+  "status": "current",
+  "releaseDate": "2026-12-18",
+  "contextWindowTokens": 1048576,
+  "modalities": ["text", "image", "audio", "video"],
+  "pricing": {
+    "inputPerMTok": 1.5,
+    "outputPerMTok": 7.5,
+    "currency": "USD",
+    "asOf": "2026-12-22",
+    "sourceUrl": "https://aistudio.google.com/docs/pricing"
+  },
+  "summary": {
+    "en": "Google's newest high-volume Gemini model, released on December 18, 2026 as the successor to Gemini 4 Hydrogen. It is built for parallel subagents and everyday tasks, has a 1,048,576-token context window with a 64K-token default output per request and five thinking levels. It costs $1.50 / $7.50 per million input / output tokens and is free of charge on the free tier.",
+    "tr": "Google'ın yüksek hacimli işler için en yeni Gemini modeli; Gemini 4 Hydrogen'in halefi olarak 18 Aralık 2026'da yayımlandı. Paralel alt ajanlar ve günlük işler için tasarlandı; 1.048.576 tokenlık bağlam penceresi, istek başına varsayılan 64K token çıktı ve beş düşünme seviyesi var. Milyon girdi / çıktı tokenı başına 1,50 $ / 7,50 $; ücretsiz katmanda ücret alınmıyor."
+  }
+}

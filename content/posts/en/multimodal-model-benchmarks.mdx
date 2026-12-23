@@ -1,0 +1,258 @@
+---
+title: "Best multimodal model? Vision, video and audio results compared"
+seoTitle: "Multimodal model benchmarks: vision, video, audio"
+description: "Published vision, video and audio results for GPT-6.3 Astra, Gemini 4, Claude Opus 5.6 and others: MMMU-Pro, VIALS, MKA, Chartography, Video-MME, audio."
+lang: en
+translationKey: multimodal-model-benchmarks
+type: benchmark
+publishedAt: 2026-12-23
+updatedAt: 2026-12-23
+companies:
+  - openai
+  - google
+  - anthropic
+  - meta
+  - moonshot
+  - alibaba
+  - xai
+  - mistral
+models:
+  - gpt-6-3-astra
+  - gpt-6-2-astra
+  - gpt-6-astra
+  - gpt-6-1-terra
+  - gpt-6-luna
+  - gemini-4-carbon
+  - gemini-4-argon
+  - gemini-4-neon
+  - gemini-4-hydrogen
+  - gemini-helium
+  - gemini-3-8-flash
+  - gemini-3-5-flash-lite
+  - claude-opus-5-6
+  - claude-opus-5-5
+  - claude-sonnet-5-6
+  - claude-sonnet-5-5
+  - claude-fable-5-2
+  - claude-fable-5-1
+  - claude-haiku-5-5
+  - claude-haiku-4-5
+  - muse-wonder
+  - kimi-k3-1-pro
+  - qwen3-8-max
+  - qwen4-max
+  - grok-4-7
+  - mistral-5-flash
+  - mistral-large-4
+topics:
+  - comparisons
+  - model-guides
+  - methodology
+summary:
+  - "On Artificial Analysis's MMMU-Pro runs, GPT-6.2 Astra, Gemini 4 Carbon and GPT-6.3 Astra score 88.5% to 89.5%; Claude Opus 5.6 and Gemini 4 Neon have no MMMU-Pro result there."
+  - "On the newer agentic image tests VIALS-AA v2 and MKA, the top six models from OpenAI, Google and Anthropic sit within five points of each other."
+  - "Video and audio results come mostly from vendors: Google reports Video-MME v2 for Gemini Helium, OpenAI reports LVBench for GPT-6.3 Astra; Anthropic's models take no video or audio."
+  - "Artificial Analysis's Big Bench Audio scores for voice models reach 97% to 99% at high settings and fall by up to about 25 points at minimal settings."
+sources:
+  - title: "MMMU-Pro Benchmark"
+    url: "https://artificialanalysis.ai/evaluations/mmmu-pro"
+    publisher: "Artificial Analysis"
+    retrievedAt: 2026-12-23
+  - title: "Gemini 3.5 Flash-Lite: Intelligence, Performance & Price Analysis"
+    url: "https://artificialanalysis.ai/models/gemini-3-5-flash-lite"
+    publisher: "Artificial Analysis"
+    retrievedAt: 2026-12-23
+  - title: "VIALS-AA v2 Benchmark"
+    url: "https://artificialanalysis.ai/evaluations/vials-aa"
+    publisher: "Artificial Analysis"
+    retrievedAt: 2026-12-23
+  - title: "Multimodal Knowledge Agent (MKA) Benchmark"
+    url: "https://artificialanalysis.ai/evaluations/mka"
+    publisher: "Artificial Analysis"
+    retrievedAt: 2026-12-23
+  - title: "Speech to Speech Models and Providers Analysis"
+    url: "https://artificialanalysis.ai/speech-to-speech"
+    publisher: "Artificial Analysis"
+    retrievedAt: 2026-12-23
+  - title: "Gemini 4 Carbon - Model Card"
+    url: "https://deepmind.google/models/model-cards/gemini-4-carbon/"
+    publisher: "Google DeepMind"
+    retrievedAt: 2026-12-23
+  - title: "Gemini Helium - Model Card"
+    url: "https://deepmind.google/models/model-cards/gemini-helium/"
+    publisher: "Google DeepMind"
+    retrievedAt: 2026-12-23
+  - title: "Introducing Claude Haiku 5.5"
+    url: "https://www.anthropic.com/news/claude-haiku-5-5"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-23
+  - title: "Introducing Claude Opus 5.6 and Claude Sonnet 5.6"
+    url: "https://www.anthropic.com/news/claude-opus-5-6"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-23
+  - title: "Introducing GPT-6.3 Astra"
+    url: "https://openai.com/index/introducing-gpt-6-3-astra/"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+  - title: "GPT-6.3 Astra System Card"
+    url: "https://deploymentsafety.openai.com/gpt-6-3-astra"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+  - title: "Muse Wonder - Meta Model API"
+    url: "https://dev.meta.ai/docs/muse-wonder"
+    publisher: "Meta"
+    retrievedAt: 2026-12-23
+  - title: "Kimi K3.1 Pro Tech Blog: Advancing Open Intelligence"
+    url: "https://www.kimi.com/en/blog/kimi-k3-1-pro"
+    publisher: "Moonshot AI"
+    retrievedAt: 2026-12-23
+  - title: "Explore Qwen3, Wan2.6 & Latest Models on Model Studio"
+    url: "https://www.alibabacloud.com/help/en/model-studio/newly-released-models"
+    publisher: "Alibaba Cloud"
+    retrievedAt: 2026-12-23
+  - title: "Grok models & pricing"
+    url: "https://docs.grok.com/developers/models"
+    publisher: "SpaceX Super Intelligence"
+    retrievedAt: 2026-12-23
+  - title: "Mistral 5. Nano and Flash"
+    url: "https://mistral.ai/news/mistral-5/"
+    publisher: "Mistral AI"
+    retrievedAt: 2026-12-23
+  - title: "Vision Arena leaderboard"
+    url: "https://arena.ai/leaderboard/vision"
+    publisher: "Arena (formerly LMArena)"
+    retrievedAt: 2026-12-23
+draft: false
+---
+
+There is no single best multimodal model on the published evidence; the answer depends on whether the input is a still image, a video or a recording. On image reasoning, Artificial Analysis's independent MMMU-Pro runs put GPT-6.2 Astra, Gemini 4 Carbon and GPT-6.3 Astra within one point of each other, between 88.5% and 89.5%. On newer agentic image tests, Gemini 4 Neon, GPT-6.3 Astra and Anthropic's Claude models trade the lead. For video and audio, most numbers come from the vendors themselves, and Anthropic's models do not take those inputs at all.
+
+This article collects those results. Which models accept which inputs is covered in our [multimodal LLM list](/blog/multimodal-llm-list/); here the question is how well they do with them.
+
+## Which inputs the compared models take
+
+<ModalityMatrix models="gpt-6-3-astra,gemini-4-carbon,muse-wonder,qwen4-max,kimi-k3-1-pro,claude-opus-5-6,grok-4-7,gpt-6-luna" caption="Input types each model accepts through its vendor's API, from our model records as of 23 December 2026." />
+
+The input list decides which benchmarks a model can sit at all. [GPT-6.3 Astra](/models/gpt-6-3-astra/) is the first OpenAI model in our records that takes audio, and OpenAI's launch post says it "can process sound directly as tokens, much as it does text and images". Google's Gemini models take all four inputs, and Meta's documentation lists text, image, video, audio and PDF for Muse Wonder. Alibaba Cloud describes Qwen4-Max as integrating image and video understanding, xAI's model page lists text and image input for Grok 4.7, and Mistral AI presents Mistral 5 as working across text and images. [Claude Opus 5.6](/models/claude-opus-5-6/) and the other Claude models take text and images only, so they appear in the image charts below and nowhere else.
+
+## Image reasoning: MMMU-Pro
+
+MMMU-Pro is a harder version of MMMU, a set of multimodal questions across 30 academic disciplines. Its authors removed questions that text-only models could answer, raised the number of answer options from four to ten and added a setting where the question itself is embedded in a screenshot or photo. Artificial Analysis runs it independently; the scores below are from its evaluation page on 23 December 2026, with the reasoning setting it tested, except the Gemini 3.5 Flash-Lite score, which is shown only on that model's page at Artificial Analysis, at the high setting. Artificial Analysis labels the Claude entry "Max, Default Fallback".
+
+| Model (setting) | MMMU-Pro |
+| --- | ---: |
+| GPT-6.2 Astra (max) | 89.5% |
+| Gemini 4 Carbon (medium) | 89.2% |
+| GPT-6.3 Astra (max) | 88.5% |
+| Claude Opus 5.5 (max) | 87.7% |
+| Gemini 3.8 Flash (high) | 85.6% |
+| GPT-6.1 Terra (max) | 84.7% |
+| Kimi K3.1 Pro (max) | 83.9% |
+| Muse Wonder (high) | 83.8% |
+| Qwen3.8-Max (0902) | 82.8% |
+| Mistral 5 Flash (max) | 81.7% |
+| GPT-6 Luna (max) | 79.7% |
+| Gemini 3.5 Flash-Lite (high) | 79.0% |
+
+The spread is narrow: twelve models from seven labs sit between 79.0% and 89.5%, and the three with the lowest list prices, GPT-6 Luna, Mistral 5 Flash and Gemini 3.5 Flash-Lite, score within 11 points of the top score. The page has no MMMU-Pro result for Claude Opus 5.6, Claude Sonnet 5.6, Gemini 4 Neon, Gemini Helium or Grok 4.7, so those models are left out rather than estimated.
+
+## Agentic image work: VIALS and MKA
+
+Two newer Artificial Analysis tests ask more of a model than picking an answer. VIALS-AA v2, Artificial Analysis's implementation of Handshake AI's benchmark, tests whether a model can interpret scientific images and answer questions about the evidence in them. MKA, its implementation of Google DeepMind's Multimodal Knowledge Agent benchmark, has an agent read visually dense project files such as architectural drawings, engineering schematics and clinical scans and produce a professional's deliverable; the score shown is its Climb WSR metric.
+
+<BarChart caption="VIALS-AA v2 score (grey) and MKA Climb WSR (black) in percent, measured by Artificial Analysis at each model's listed reasoning setting, 23 December 2026." unit="percent" source="https://artificialanalysis.ai/evaluations/vials-aa https://artificialanalysis.ai/evaluations/mka">
+
+| Model (setting) | VIALS-AA v2 | MKA |
+| --- | ---: | ---: |
+| Gemini 4 Neon (xhigh) | 71.1% | 56.5% |
+| GPT-6.3 Astra (max) | 70.1% | 55.8% |
+| Claude Fable 5.2 (max) | 69.2% | 56.6% |
+| Claude Sonnet 5.6 (max) | 69.2% | 53.5% |
+| Claude Opus 5.6 (max) | 67.8% | 57.5% |
+| Gemini 4 Carbon (high) | 66.4% | 54.3% |
+| GPT-6.1 Terra (max) | 63.0% | 43.8% |
+| Muse Wonder (max) | 58.3% | 47.5% |
+| Claude Haiku 5.5 (max) | 50.7% | 41.0% |
+| Kimi K3.1 Pro (max) | 44.5% | 43.9% |
+| Grok 4.7 (xhigh) | 38.9% | 40.1% |
+| GPT-6 Luna (max) | 27.0% | 36.8% |
+| Mistral Large 4 (high) | 21.8% | 35.1% |
+
+</BarChart>
+
+On these two tests the order changes with the test. Gemini 4 Neon has the highest VIALS score and Claude Opus 5.6 the highest MKA score, and the first six models are within 4.7 points on VIALS and 4.0 on MKA. Below them the gaps widen: GPT-6 Luna, which scores 79.7% on MMMU-Pro, scores 27.0% on VIALS. Artificial Analysis labels the Claude runs "Max, Default Fallback" rather than plain max. The pairwise pages for [Claude Opus 5.6 vs GPT-6.3 Astra](/compare/claude-opus-5-6-vs-gpt-6-3-astra/) and [Claude Opus 5.6 vs Gemini 4 Carbon](/compare/claude-opus-5-6-vs-gemini-4-carbon/) put the specifications side by side.
+
+## Charts and documents: vendor results
+
+Chartography, a chart-reading test, appears in both Google's and Anthropic's tables. These are the vendors' own figures, and the two companies report it for different models:
+
+<BarChart caption="Chartography score in percent as reported by Google (Gemini 4 Carbon model card) and Anthropic (Claude Haiku 5.5 launch post, no tools); Google's card does not state the setting, so the two sets may not be comparable." unit="percent" source="https://deepmind.google/models/model-cards/gemini-4-carbon/ https://www.anthropic.com/news/claude-haiku-5-5">
+
+| Model (reported by) | Chartography |
+| --- | ---: |
+| Gemini 4 Carbon (Google) | 72.5% |
+| Gemini 4 Argon (Google) | 71.6% |
+| GPT-6 Astra (Google) | 71.0% |
+| Claude Opus 5.5 (Google) | 66.3% |
+| Claude Sonnet 5.5 (Anthropic) | 61.6% |
+| Claude Haiku 5.5 (Anthropic) | 46.4% |
+| Claude Fable 5.1 (Google) | 46.2% |
+| GPT-6 Luna (Anthropic) | 29.1% |
+| Claude Haiku 4.5 (Anthropic) | 6.4% |
+
+</BarChart>
+
+Google's card dates its results to October 2026, before GPT-6.3 Astra and Claude Opus 5.6 were released. Anthropic's Opus 5.6 post reports a different visual test, BenchCAD 2.1 with tools: 91.4% for Opus 5.6, 83.5% for Claude Fable 5.2 and 65.3% for Opus 5.5, with no score for other labs' models. Moonshot AI's Kimi K3.1 Pro post reports a BenchCAD result with tools of 92.7% for its model and 96.2% for Claude Opus 5.5, without a version number. Kimi's post says it used 1,000-case subsets scored as Voxel IoU and took the Opus 5.5 figure from Anthropic's system card, so the figures should not be read side by side with Anthropic's BenchCAD 2.1 table.
+
+## Video: Google's and OpenAI's own figures
+
+No independent evaluator we could reach publishes video-understanding scores for these models. Google's Gemini Helium model card reports Video-MME v2, a video question-answering benchmark, as a group score:
+
+<BarChart caption="Video-MME v2 group score in percent as reported by Google in the Gemini Helium model card, December 2026; the card does not state how the other vendors' models were run." unit="percent" source="https://deepmind.google/models/model-cards/gemini-helium/">
+
+| Model (Google's figures) | Video-MME v2 |
+| --- | ---: |
+| Gemini Helium | 64.6% |
+| Gemini 4 Hydrogen | 64.1% |
+| GPT-6.1 Terra | 56.7% |
+| Claude Sonnet 5.5 | 49.0% |
+
+</BarChart>
+
+The card does not say how video was given to the Claude model, which does not accept video through Anthropic's API. OpenAI's GPT-6.3 Astra post reports LVBench, which tests questions about hour-long videos, only against its own predecessor:
+
+| Model (OpenAI's figures) | LVBench accuracy | Estimated cost per answer |
+| --- | ---: | ---: |
+| GPT-6.2 Astra | 89.5% | $5.11 |
+| GPT-6.3 Astra, with perception | 90.6% | $0.26 |
+
+OpenAI says GPT-6.3 Astra can encode video frames together, which uses fewer tokens than processing each frame individually and makes video analysis less expensive. The post gives no audio benchmark score; its audio evidence is customer quotes, and the system card's audio section covers safety tests. Our [Gemini 4 Carbon vs GPT-6.3 Astra](/compare/gemini-4-carbon-vs-gpt-6-3-astra/) page compares the two labs' flagships on price and context.
+
+## Audio: voice models on Big Bench Audio
+
+Spoken-question reasoning is measured mainly on voice models, which are separate products from the text models above. Artificial Analysis's Big Bench Audio has 1,000 spoken questions adapted from Big Bench Hard. The top voice models of several labs score between 97% and 99%, among them Grok Voice 3.0 (98.5%), Muse Realtime Voice (98.4%), Gemini 4 Live at high reasoning (97.9%) and GPT-Live-1.2 on Astra at high (97.4%). The reasoning setting matters more than the lab:
+
+<BarChart caption="Big Bench Audio score in percent at the lowest (grey) and highest (black) reasoning setting Artificial Analysis lists for three voice models, 23 December 2026." unit="percent" source="https://artificialanalysis.ai/speech-to-speech">
+
+| Voice model | Minimal setting | High setting |
+| --- | ---: | ---: |
+| GPT-Realtime-2.1 (OpenAI) | 86.8% | 95.8% |
+| GPT-Realtime-2 (OpenAI) | 71.8% | 96.6% |
+| Gemini 3.1 Flash Live (Google) | 71.3% | 96.6% |
+
+</BarChart>
+
+## Human preference: the vision arena
+
+Arena, formerly LMArena, ranks models by head-to-head votes on image prompts, which its page says measure preference rather than objective accuracy. In data dated 21 December 2026, the fifteen models shown run from Claude Fable 5 (High) at 1,309 to Muse Spark 1.3 (Max) at 1,290, a spread of 19 points, and the page gives an estimated rank range of 1 to 7 for the leader. GPT-6.3 Astra, Gemini 4 Carbon and Claude Opus 5.6 were not among the fifteen shown. Our article on the [LMArena leaderboard in 2026](/blog/lmarena-leaderboard-2026/) explains how the arena scores are built.
+
+## What the results say, and what they do not
+
+On the measured dimensions, GPT-6.2 Astra has the highest MMMU-Pro score on Artificial Analysis's page, Gemini 4 Neon the highest VIALS-AA v2 score and Claude Opus 5.6 the highest MKA score, each by about a point or less. Gemini 4 Carbon leads Google's Chartography table, and Gemini Helium Google's Video-MME v2 table. These are leads on single tests, not a ranking of the models for every multimodal job.
+
+- Video and audio comparisons rest on vendor tables, each run by the company whose model comes first.
+- Settings differ across charts: Gemini 4 Carbon was tested at medium on MMMU-Pro and at high on MKA.
+- Benchmarks such as MMMU-Pro are public and can end up in training data; our article on [AI benchmark claims](/blog/ai-benchmark-claims-criticism/) covers that and other limits.
+- Prices are not part of these scores. For what each of these models costs, see our [pricing table](/pricing/) and the [OpenAI](/openai/), [Google](/google/) and [Anthropic](/anthropic/) company pages.
+
+The same flagships on text tests are compared in [GPT vs Claude vs Gemini vs Grok](/blog/gpt-vs-claude-vs-gemini-vs-grok/), and the cheaper tiers in [small AI models benchmarked](/blog/small-ai-models-benchmarks/).

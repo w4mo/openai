@@ -1,0 +1,14 @@
+{
+  "id": "llama-3-1-405b",
+  "slug": "llama-3-1-405b",
+  "name": "Llama 3.1 405B",
+  "companyId": "meta",
+  "status": "deprecated",
+  "releaseDate": "2024-07-23",
+  "contextWindowTokens": 128000,
+  "modalities": ["text"],
+  "summary": {
+    "en": "The largest Llama 3.1 model, released by Meta on July 23, 2024 together with upgraded 8B and 70B versions. It is a 405-billion-parameter text model with a 128K-token context window and support for eight languages, and the Llama 3.1 licence was changed to let developers use its outputs to improve other models. The weights are downloadable from Meta and Hugging Face and run on many partner clouds. Llama 4 followed in April 2025.",
+    "tr": "Meta'nın 23 Temmuz 2024'te güncellenmiş 8B ve 70B sürümleriyle birlikte yayımladığı en büyük Llama 3.1 modeli. 405 milyar parametreli, 128 bin tokenlık bağlam penceresine sahip ve sekiz dili destekleyen bir metin modeli; Llama 3.1 lisansı, geliştiricilerin bu modelin çıktılarını başka modelleri geliştirmek için kullanabileceği şekilde değiştirildi. Ağırlıklar Meta'dan ve Hugging Face'ten indirilebiliyor, pek çok iş ortağı bulutunda çalışıyor. Nisan 2025'te Llama 4 geldi."
+  }
+}

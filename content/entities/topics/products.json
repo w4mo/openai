@@ -1,0 +1,11 @@
+{
+  "slug": "products",
+  "name": {
+    "en": "Products and plans",
+    "tr": "Ürünler ve planlar"
+  },
+  "description": {
+    "en": "Consumer and developer products built on the models: apps, subscription plans and tools.",
+    "tr": "Modellerin üzerine kurulan tüketici ve geliştirici ürünleri: uygulamalar, abonelik planları ve araçlar."
+  }
+}

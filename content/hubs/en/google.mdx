@@ -1,0 +1,86 @@
+---
+lang: en
+company: google
+updatedAt: 2026-12-23
+description: "Google DeepMind and the Gemini API in brief: the current Gemini 4 and 3.x models, their prices per million tokens, how billing works and recent changes."
+summary:
+  - "Google DeepMind develops the Gemini models; developers use them through the Gemini API in Google AI Studio."
+  - "Gemini 4 Carbon, which Google's pages call Gemini Carbon, costs $4 / $20 per million input / output tokens and has no free tier."
+  - "Gemini 3.8 Flash and 3.6 Flash cost $0.75 / $3.75 until December 31, 2026 and $1.50 / $7.50 from January 1, 2027."
+  - "Model Ledger tracks 21 Gemini API models, from Gemini 1.0 Pro of December 2023 to Gemini Helium, released on December 18, 2026."
+sources:
+  - title: "About Google DeepMind"
+    url: "https://deepmind.google/about/"
+    publisher: "Google DeepMind"
+    retrievedAt: 2026-12-22
+  - title: "Gemini models"
+    url: "https://aistudio.google.com/docs/models"
+    publisher: "Google"
+    retrievedAt: 2026-12-22
+  - title: "Gemini Developer API pricing"
+    url: "https://aistudio.google.com/docs/pricing"
+    publisher: "Google"
+    retrievedAt: 2026-12-22
+  - title: "Gemini API changelog"
+    url: "https://aistudio.google.com/docs/changelog"
+    publisher: "Google"
+    retrievedAt: 2026-12-22
+  - title: "Gemini API deprecations"
+    url: "https://aistudio.google.com/docs/deprecations"
+    publisher: "Google"
+    retrievedAt: 2026-12-22
+  - title: "The latest AI news we announced in November 2026"
+    url: "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/"
+    publisher: "Google"
+    retrievedAt: 2026-12-22
+  - title: "Available regions for Google AI Studio and Gemini API"
+    url: "https://aistudio.google.com/docs/available-regions"
+    publisher: "Google"
+    retrievedAt: 2026-12-22
+  - title: "Google AI plans"
+    url: "https://gemini.google/subscriptions/"
+    publisher: "Google"
+    retrievedAt: 2026-12-22
+draft: false
+---
+
+Google DeepMind is Google's AI lab and the developer of the Gemini models. Its About page gives its mission as "to build AI responsibly to benefit humanity." Developers reach the models through the Gemini API and Google AI Studio. This overview covers the current API models, prices and recent changes from Google's own pages, retrieved on December 22, 2026; how the lab got here, from DeepMind's founding in 2010 to Gemini 4, is in our [Google DeepMind history](/blog/google-deepmind-history/).
+
+## What Google offers
+
+Google offers Gemini in two ways: the Gemini app for consumers, with paid Google AI plans, and the Gemini API for developers, which runs through Google AI Studio. The subscriptions page lists the Google AI Plus, Google AI Pro and Google AI Ultra plans, plus Team and Enterprise plans for organisations; when it was retrieved for this overview it showed the consumer plans priced in Turkish lira, so prices depend on the country you view it from. Our guide to [Gemini plans](/blog/gemini-plans-ai-pro-ultra-prices/) compares them, [Google AI Studio vs Vertex AI](/blog/google-ai-studio-vs-vertex-ai/) explains the two ways into the API, and the [Gemini API free tier](/blog/gemini-api-free-tier-limits/) sets out what is free and the limits.
+
+## Current Gemini API models
+
+Google's models page leads with the Gemini 4 generation, which uses element names instead of Pro and Flash. Each Gemini 4 model has a one-million-token context window:
+
+| Model (API ID) | How Google describes it | Input / output per 1M tokens |
+| --- | --- | --- |
+| Gemini Carbon (`gemini-4-carbon`) | "Our strongest reasoning model for complex software engineering, multimodal knowledge work, science, and cybersecurity defense." | $4 / $20 |
+| Gemini Neon (`gemini-4-neon`) | "Frontier-level intelligence with fast task completion" | $3 / $15 |
+| Gemini Hydrogen (`gemini-4-hydrogen`) | Built for speed and efficiency in everyday coding and agentic work, according to Google's November 2026 recap | $1.50 / $7.50 |
+| Gemini Helium (`gemini-helium`) | Intelligence "with speed and efficiency for high-volume workloads" | $1.50 / $7.50 |
+
+Helium, released on December 18, 2026, is the successor to Hydrogen; both remain on the price list. Below Gemini 4, Google still sells the 3.x models: [Gemini 3.8 Flash](/models/gemini-3-8-flash/) and Gemini 3.6 Flash, Gemini 3.5 Flash-Lite and Gemini 2.5 Flash-Lite, the cheapest at $0.10 / $0.40, and Gemini 3.1 Pro and 3 Flash in preview. [Gemini 3.1 Flash-Lite](/models/gemini-3-1-flash-lite/) is still sold at $0.25 / $1.50 but is deprecated: Google lists May 7, 2027 as its shutdown date and Gemini 3.5 Flash-Lite as the replacement. Each model has its own page, reached from the [models index](/models/): this site tracks 21 Gemini API models, from Gemini 1.0 Pro of December 2023 to Helium, of which 10 are current, 3 deprecated and 8 retired. Which of them suits which job is covered in [which Gemini model to use](/blog/which-gemini-model-to-use/), and how the generations differ in [Gemini 2.5 vs Gemini 3 vs Gemini 4](/blog/gemini-2-5-vs-gemini-3-vs-gemini-4/); Google's open-weight models are a separate family, covered in [Gemma models](/blog/gemma-models-history-licence/). Their release dates and what became of each are set out in our [Gemini history and versions timeline](/blog/gemini-versions-history/).
+
+## How API pricing works
+
+Google lists Gemini API prices "per 1M tokens in USD" on the paid tier. The Batch API is described as a "50% cost reduction." Some models also have a free tier in Google AI Studio; the pricing page says "Gemini Carbon is not available on the Free tier," while Gemini Helium is listed as free of charge on the free tier. Several recent models launched at introductory prices: [Gemini 4 Carbon](/models/gemini-4-carbon/) cost $2 / $10 until November 30, 2026, and Gemini 3.8 Flash and 3.6 Flash keep their $0.75 / $3.75 rate only until December 31, 2026; the pricing page lists $1.50 / $7.50 starting January 1, 2027. Google has also announced that "starting January 12, 2027, cache writes on all Gemini 4 models cost 1.25x your service tier's base input rate." Every dated change since 2024 is in our [Gemini API price history](/blog/gemini-api-pricing-history/), and the [pricing table](/pricing/) puts Google's tracked rates next to OpenAI's and Anthropic's. Critics' view of introductory prices that later double is set out in [the criticism of promotional API pricing](/blog/ai-promotional-pricing-criticism/).
+
+## Recent changes
+
+The Gemini API changelog lists these model changes, newest first:
+
+- **December 18, 2026:** Gemini Helium was released on the free and paid tiers as the successor to Gemini 4 Hydrogen.
+- **December 15, 2026:** `gemini-4-argon` was deprecated; existing projects are routed to Gemini 4 Carbon and new projects cannot select it.
+- **December 11, 2026:** the change to cache-write pricing from January 12, 2027 was announced.
+- **December 1, 2026:** the introductory prices for Gemini 4 Carbon and Argon ended, and requests to Gemini 2.5 Pro and 2.5 Flash began to be routed to Gemini 3.8 Flash and Gemini 3.5 Flash-Lite.
+- **November 18, 2026:** Gemini Neon was released.
+- **November 12, 2026:** Gemini Hydrogen was released.
+- **November 10, 2026:** Gemini Carbon was released.
+
+Shutdown dates already published for 2027, including Gemini 3.1 Flash-Lite's, are collected in [AI models retiring in 2027](/blog/ai-models-retiring-2027/).
+
+## Access and this site
+
+Google's list of countries and territories where the Gemini API and Google AI Studio are available includes Türkiye. Model Ledger is independent and not affiliated with Google; accounts and billing are handled in Google AI Studio and Google's own services.

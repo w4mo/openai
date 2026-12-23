@@ -1,0 +1,27 @@
+{
+  "id": "gpt-6-sol",
+  "slug": "gpt-6-sol",
+  "name": "GPT-6 Sol",
+  "aliases": [
+    "gpt-6-sol"
+  ],
+  "companyId": "openai",
+  "status": "current",
+  "releaseDate": "2026-09-22",
+  "contextWindowTokens": 1050000,
+  "modalities": [
+    "text",
+    "image"
+  ],
+  "pricing": {
+    "inputPerMTok": 2,
+    "outputPerMTok": 10,
+    "currency": "USD",
+    "asOf": "2026-12-22",
+    "sourceUrl": "https://developers.openai.com/api/docs/models/gpt-6-sol"
+  },
+  "summary": {
+    "en": "Lower-cost alternative to GPT-6 Astra, released with GPT-6 Luna on 22 September 2026 in the API, Codex and ChatGPT. It costs $2 per million input and $10 per million output tokens, half of GPT-5.6 Sol's promotional rate at the time, and has a 1.05-million-token context. A week later GPT-6.1 Sol arrived at the same price with cheaper cached input.",
+    "tr": "GPT-6 Astra'nın daha düşük maliyetli alternatifi; 22 Eylül 2026'da GPT-6 Luna ile birlikte API, Codex ve ChatGPT'de çıktı. Fiyatı milyon token başına 2 dolar girdi ve 10 dolar çıktı, yani o sırada GPT-5.6 Sol'un kampanya fiyatının yarısı; bağlamı 1,05 milyon token. Bir hafta sonra aynı fiyatla ve daha ucuz önbellekli girdiyle GPT-6.1 Sol geldi."
+  }
+}

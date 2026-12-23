@@ -1,0 +1,22 @@
+{
+  "id": "deepseek-v4-1-flash",
+  "slug": "deepseek-v4-1-flash",
+  "name": "DeepSeek-V4.1-Flash",
+  "aliases": ["DeepSeek V4.1 Flash", "deepseek-flash"],
+  "companyId": "deepseek",
+  "status": "current",
+  "releaseDate": "2026-09-10",
+  "contextWindowTokens": 1000000,
+  "modalities": ["text", "image"],
+  "pricing": {
+    "inputPerMTok": 0.3,
+    "outputPerMTok": 1.2,
+    "currency": "USD",
+    "asOf": "2026-12-22",
+    "sourceUrl": "https://api-docs.deepseek.com/quick_start/pricing"
+  },
+  "summary": {
+    "en": "DeepSeek-V4.1-Flash is DeepSeek's default API model, called as deepseek-flash, released on September 10, 2026 with native image understanding, a 1M-token context window and up to 384K output tokens. DeepSeek's release note calls it a 552B-parameter MoE; the model card adds 196B of Engram memory, and the weight files hold about 763B parameters. It replaced V4-Flash. The current snapshot is V4.1-Flash-1214 (December 14, 2026), whose note gives no size. Peak-hour pricing is $0.30 / $1.20 per million input / output tokens, half that off-peak.",
+    "tr": "DeepSeek-V4.1-Flash, deepseek-flash adıyla çağrılan varsayılan DeepSeek API modeli; 10 Eylül 2026'da yerleşik görsel anlama, 1 milyon tokenlık bağlam ve 384K tokene kadar çıktıyla çıktı. Sürüm notu onu 552 milyar parametreli bir MoE olarak tanımlıyor; model kartı 196 milyarlık Engram belleği ekliyor, ağırlık dosyaları yaklaşık 763 milyar parametre içeriyor. V4-Flash'ın yerini aldı. Güncel sürüm V4.1-Flash-1214 (14 Aralık 2026); notu boyut vermiyor. Yoğun saat fiyatı milyon girdi / çıktı tokeni için 0,30 / 1,20 dolar, sakin saatlerde yarısı."
+  }
+}

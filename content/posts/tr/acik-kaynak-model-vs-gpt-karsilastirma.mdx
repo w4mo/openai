@@ -1,0 +1,220 @@
+---
+title: "Açık kaynak model vs GPT, Claude ve Gemini: benchmark karşılaştırma"
+seoTitle: "Açık kaynak model vs GPT: benchmark karşılaştırma"
+description: "Kimi K3.1 Pro, DeepSeek V4.1 Flash ve Mistral 5; GPT-6.3 Astra, Claude Opus 5.6 ve Gemini 4 Neon karşısında: bağımsız endeksler, kodlama ve fiyat."
+lang: tr
+translationKey: open-source-llm-vs-gpt-benchmarks
+type: benchmark
+publishedAt: 2026-12-23
+updatedAt: 2026-12-23
+companies:
+  - moonshot
+  - deepseek
+  - mistral
+  - meta
+  - openai
+  - anthropic
+  - google
+models:
+  - kimi-k3-1-pro
+  - deepseek-v4-1-flash
+  - deepseek-v4-pro
+  - mistral-5-flash
+  - mistral-5-nano
+  - mistral-large-4
+  - muse-spark-open
+  - llama-4-maverick
+  - gpt-6-3-astra
+  - claude-opus-5-6
+  - claude-fable-5-2
+  - gemini-4-neon
+topics:
+  - open-models
+  - comparisons
+summary:
+  - "Artificial Analysis Intelligence Index v5.1'de en yüksek açık ağırlıklı puan 43 (Kimi K3.1 Pro); kapalı amiral gemileri 59 ile 65 arasında."
+  - "Epoch AI'ın yetenek endeksi aynı sırayı gösteriyor: Kimi K3.1 Pro 161,1, GPT-6.3 Astra 174,8."
+  - "Kodlama ajanlarında DeepSeek V4.1 Flash, Artificial Analysis endeksinde görev başına 0,43 $ ile 49,0 alıyor; Claude Opus 5.6 10,92 $ ile 59,8."
+  - "Okuduğumuz bağımsız değerlendiricilerin hiçbirinde güncel bir Llama endeks puanı yok; Epoch'un en yeni Llama satırı Nisan 2025 tarihli Llama 4 Maverick."
+sources:
+  - title: "LLM Leaderboard - Comparison of AI models from OpenAI, Anthropic, Google, Meta & others"
+    url: "https://artificialanalysis.ai/leaderboards/models"
+    publisher: "Artificial Analysis"
+    retrievedAt: 2026-12-23
+  - title: "Comparison of Open Source AI Models across Intelligence, Performance, Price, Context Window, and more"
+    url: "https://artificialanalysis.ai/models/open-source"
+    publisher: "Artificial Analysis"
+    retrievedAt: 2026-12-23
+  - title: "Intelligence Benchmarking"
+    url: "https://artificialanalysis.ai/methodology/intelligence-benchmarking"
+    publisher: "Artificial Analysis"
+    retrievedAt: 2026-12-23
+  - title: "AI Coding Agent Benchmarks & Leaderboard"
+    url: "https://artificialanalysis.ai/agents/coding-agents"
+    publisher: "Artificial Analysis"
+    retrievedAt: 2026-12-23
+  - title: "Epoch Capabilities Index"
+    url: "https://epoch.ai/eci"
+    publisher: "Epoch AI"
+    retrievedAt: 2026-12-23
+  - title: "ECI scores (CSV)"
+    url: "https://epoch.ai/data/eci_scores.csv"
+    publisher: "Epoch AI"
+    retrievedAt: 2026-12-23
+  - title: "ECI documentation – Overview"
+    url: "https://epoch.ai/data/eci-documentation"
+    publisher: "Epoch AI"
+    retrievedAt: 2026-12-23
+  - title: "Mistral 5. Nano and Flash"
+    url: "https://mistral.ai/news/mistral-5/"
+    publisher: "Mistral AI"
+    retrievedAt: 2026-12-23
+  - title: "Muse Spark Open - Meta Model API"
+    url: "https://dev.meta.ai/docs/muse-spark-open"
+    publisher: "Meta"
+    retrievedAt: 2026-12-23
+  - title: "DeepSeek-V4.1-Flash-1214: More Autonomy, Less Effort"
+    url: "https://api-docs.deepseek.com/news/news261214/"
+    publisher: "DeepSeek"
+    retrievedAt: 2026-12-23
+  - title: "Models & Pricing"
+    url: "https://api-docs.deepseek.com/quick_start/pricing"
+    publisher: "DeepSeek"
+    retrievedAt: 2026-12-23
+  - title: "Model pricing"
+    url: "https://platform.kimi.ai/docs/pricing/chat"
+    publisher: "Moonshot AI"
+    retrievedAt: 2026-12-23
+  - title: "Pricing"
+    url: "https://docs.mistral.ai/inference/pricing"
+    publisher: "Mistral AI"
+    retrievedAt: 2026-12-23
+  - title: "Pricing"
+    url: "https://developers.openai.com/api/docs/pricing"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+  - title: "Pricing"
+    url: "https://platform.claude.com/docs/en/about-claude/pricing"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-23
+  - title: "Gemini Developer API pricing"
+    url: "https://aistudio.google.com/docs/pricing"
+    publisher: "Google"
+    retrievedAt: 2026-12-23
+---
+
+Açık ağırlıklı modeller, Aralık 2026'da okuyabildiğimiz her bağımsız endekste kapalı amiral gemilerinin gerisinde, ama token başına çok daha ucuz. [Artificial Analysis Intelligence Index v5.1](https://artificialanalysis.ai/leaderboards/models)'de en yüksek açık ağırlıklı puan 43 ve Moonshot AI'ın Kimi K3.1 Pro'suna ait; GPT-6.3 Astra 61, Claude Opus 5.6 65 alıyor. Epoch AI'ın yetenek endeksi de puanladığı modelleri aynı sırayla diziyor. Fark kodlama ajanlarında daralıyor: DeepSeek V4.1 Flash, en yüksek puanlı kapalı modelin 11 puan yakınına, görev başına maliyetin yaklaşık yirmi beşte biriyle geliyor.
+
+Bu sayfa yalnızca ölçülmüş sonuçları karşılaştırıyor. Hangi laboratuvarların ağırlık yayımladığı ve hangi lisansla, [2026'da açık ağırlıklı modeller rehberimizde](/tr/blog/acik-kaynak-yapay-zeka-modelleri-2026/); DeepSeek, Qwen ve Kimi'ye ülke açısından bakış ise [Çin ve ABD yapay zekâ modelleri karşılaştırmasında](/tr/blog/cin-ve-abd-yapay-zeka-modelleri-karsilastirma/).
+
+## Burada hangi modeller açık ağırlıklı sayılıyor
+
+Artificial Analysis'in tanımını kullanıyoruz: ağırlıkları indirilebilen model açık kaynak, yani açık ağırlıklı sayılıyor. Artificial Analysis açık kaynak sayfasında en yüksek puanlı açık modeller olarak Kimi K3.1 Pro (max) ve DeepSeek V4.1 Flash 1214'ü (max), ardından Mistral 5 Flash'ı (max) gösteriyor. Epoch AI'ın veri dosyası da her modelin erişim türünü işaretliyor: [DeepSeek V4.1 Flash](/tr/models/deepseek-v4-1-flash/) ve DeepSeek V4 Pro için "Open weights (unrestricted)", yani kısıtsız; [Kimi K3.1 Pro](/tr/models/kimi-k3-1-pro/), Mistral 5 önizlemeleri, Mistral Large 4 ve Meta'nın Muse Spark Open'ı için "Open weights (restricted use)", yani kullanım kısıtlı. Mistral AI, Mistral 5'i kendi deyişiyle "Mistral Ecosystem Open-Weight 5 license (a modified MIT license)" altında yayımlıyor.
+
+Kapalı tarafta bağımsız puanı olan üç amiral gemisi var: [OpenAI](/tr/openai/)'ın [GPT-6.3 Astra](/tr/models/gpt-6-3-astra/)'sı, [Anthropic](/tr/anthropic/)'in [Claude Opus 5.6](/tr/models/claude-opus-5-6/)'sı ve [Google](/tr/google/)'ın [Gemini 4 Neon](/tr/models/gemini-4-neon/)'u.
+
+## Genel endeks: Artificial Analysis
+
+Artificial Analysis Intelligence Index v5.1, dört eşit kategoride (bilgi işi, kodlama, bilim, genel bilgi) dokuz değerlendirmenin ağırlıklı ortalaması. Artificial Analysis her modeli aynı koşullarda kendisi çalıştırıyor ve her efor ayarını ayrı raporluyor. Grafik, 23 Aralık 2026 itibarıyla her modelin en yüksek puanlı ayarını kullanıyor.
+
+<BarChart caption="Her modelin en yüksek puanlı efor ayarında Artificial Analysis Intelligence Index v5.1 puanı, 23 Aralık 2026'da erişildiği haliyle. Açık ağırlıklı modeller ve kapalı amiral gemileri." unit="score" source="https://artificialanalysis.ai/leaderboards/models">
+
+| Model (efor) | Endeks puanı |
+| --- | ---: |
+| Claude Opus 5.6 (max, kapalı) | 65 |
+| GPT-6.3 Astra (max, kapalı) | 61 |
+| Gemini 4 Neon (xhigh, kapalı) | 59 |
+| Kimi K3.1 Pro (max, açık) | 43 |
+| DeepSeek V4.1 Flash 1214 (max, açık) | 38 |
+| Mistral 5 Flash (max, açık) | 37 |
+| Mistral 5 Nano (max, açık) | 33 |
+| Mistral Large 4 (high, açık) | 24 |
+
+</BarChart>
+
+[Artificial Analysis sıralamasına](https://artificialanalysis.ai/leaderboards/models) göre bu ölçekte en yüksek puanlı açık model, en yüksek puanlı kapalı modelin 22 puan gerisinde. İki model eksik: Artificial Analysis, DeepSeek V4 Pro 0813 ve Muse Spark Open için hız ve fiyat verisi gösteriyor ama v5.1 endeks puanı vermiyor.
+
+Üretici rakamları endeks değiştiği için farklı olabiliyor. Mistral AI'ın lansman yazısı Mistral 5 Flash için "a score of 40.4 on the AA Intelligence Index" (Türkçesi: AA Intelligence Index'te 40,4 puan) ifadesini kullanıyor; yazıdaki grafiğin etiketi Intelligence Index v5.0.2. Güncel sürüm v5.1 bir bilim değerlendirmesini değiştirdi, iki değerlendirmeyi güncelledi ve Mistral 5 Flash'ı 37'de gösteriyor. İki rakam da yanlış değil; farklı test setlerini ölçüyorlar.
+
+## İkinci bir endeks: Epoch AI
+
+Epoch AI'ın Capabilities Index'i (ECI) 50'den fazla benchmark'ın puanlarını tek bir ölçekte birleştiriyor; daha zor benchmark'larda daha iyi olan modeller daha yüksek puan alıyor. DeepSeek V4 Pro, Muse Spark Open ve eski sürümler dahil daha fazla açık modeli kapsıyor. 21 Aralık'ta çıkan Claude Opus 5.6'nın henüz ECI puanı yok, bu yüzden grafikte Anthropic'ten Claude Fable 5.2 yer alıyor.
+
+<BarChart caption="Epoch AI'ın yayımladığı veri dosyasından Epoch Capabilities Index puanı, 23 Aralık 2026'da alındı. DeepSeek V4.1 Flash satırı 1017 sürümü." unit="score" source="https://epoch.ai/eci https://epoch.ai/data/eci_scores.csv">
+
+| Model | ECI |
+| --- | ---: |
+| GPT-6.3 Astra (kapalı) | 174,8 |
+| Claude Fable 5.2 (kapalı) | 172,1 |
+| Gemini 4 Neon (kapalı) | 170,9 |
+| Kimi K3.1 Pro (açık) | 161,1 |
+| Mistral 5 Flash Preview (açık) | 160,2 |
+| DeepSeek V4.1 Flash 1017 (açık) | 158,8 |
+| Mistral 5 Nano Preview (açık) | 157,2 |
+| DeepSeek V4 Pro 0813 (açık) | 155,7 |
+| Muse Spark Open (açık) | 155,2 |
+| Mistral Large 4 (açık) | 153,9 |
+| gpt-oss-120b (açık) | 139,7 |
+| Llama 4 Maverick (açık) | 132,3 |
+
+</BarChart>
+
+[Epoch'un ölçeğinde](https://epoch.ai/eci) en yüksek puanlı açık model Kimi K3.1 Pro, GPT-6.3 Astra'nın 13,7 puan altında. Epoch her puan için bir güven aralığı yayımlıyor ve komşu açık modellerin aralıkları örtüşüyor; yani Kimi K3.1 Pro, Mistral 5 Flash ve DeepSeek V4.1 Flash arasındaki sıra bu endeksle kesinleşmiyor. Mistral iki Mistral 5 modelini de önizleme sürümü olarak tanımlıyor; Epoch satırlarını "Preview" diye etiketliyor, Artificial Analysis ise bu etiketi kullanmıyor.
+
+### Llama ne durumda
+
+İki endekste de güncel bir Llama modeli yok. Epoch'un en yeni Llama satırı, Nisan 2025'te çıkan [Llama 4 Maverick](/tr/models/llama-4-maverick/): 132,3 puanla OpenAI'ın kendi açık ağırlıklı modeli gpt-oss-120b'nin (139,7) altında; o model için [gpt-oss açıklamamıza](/tr/blog/gpt-oss-nedir-acik-agirlikli-model/) bakabilirsiniz. Artificial Analysis, Llama 4 Maverick ve Llama 4 Scout'u sağlayıcı hız ve fiyatlarıyla listeliyor ama v5.1 endeks puanı vermiyor. Meta'nın daha yeni açık ağırlıklı modeli [Muse Spark Open](/tr/models/muse-spark-open/); [Meta'nın belgeleri](https://dev.meta.ai/docs/muse-spark-open) onu Muse Spark'ın açık ağırlıklı sürümü olarak, toplam 816B ve etkin 42B parametreyle tanımlıyor. Epoch'un puanı 155,2. Llama çevresindeki lisans tartışması [Llama lisans yazımızda](/tr/blog/llama-acik-kaynak-mi-lisans-elestirisi/).
+
+## Kodlama ajanları: farkın en dar olduğu yer
+
+Artificial Analysis modelleri kodlama ajanlarının içinde de çalıştırıyor: FrontierCode-AA 2.0, Terminal-Bench 4.1 ve SWE-Atlas-QnA-AA, Coding Agent Index v2.1'de eşit ağırlıklı üç benchmark. Her model kendi üreticisinin kodlama ajanının (Claude Code, Codex, Antigravity CLI, DeepSeek'in DSH'si, Kimi Code CLI ya da Mistral Vibe) içinde, o ajanın abone kullanıcıya varsayılan olarak verdiği eforla çalışıyor; yani satırlar yalnızca modelde değil, test ortamında da farklı.
+
+<BarChart caption="Artificial Analysis Coding Agent Index v2.1 puanı; her model kendi üreticisinin kodlama ajanının içinde, ajanın varsayılan eforunda. 23 Aralık 2026'da alındı." unit="score" source="https://artificialanalysis.ai/agents/coding-agents">
+
+| Ajan ve model | Endeks puanı |
+| --- | ---: |
+| Claude Code, Claude Opus 5.6 (max) | 59,8 |
+| Antigravity CLI, Gemini 4 Neon (xhigh) | 58,8 |
+| Codex, GPT-6.3 Astra (max) | 55,3 |
+| DSH, DeepSeek V4.1 Flash 1214 (max) | 49,0 |
+| Kimi Code CLI, Kimi K3.1 Pro (max) | 48,6 |
+| Mistral Vibe, Mistral 5 Flash (max) | 43,1 |
+| Mistral Vibe, Mistral 5 Nano (max) | 31,3 |
+
+</BarChart>
+
+Burada DeepSeek V4.1 Flash, Claude Opus 5.6'nın 10,8 puan gerisinde. Bileşenler farklı: Kimi K3.1 Pro'nun Terminal-Bench 4.1 sonucu (%67,2), Claude Code'daki Opus 5.6'nın %68,7'sine yakın, ama FrontierCode-AA 2.0 puanı %22,0'a karşı %53,2.
+
+Artificial Analysis, güncel token fiyatlarıyla ve önbellek indirimleri dahil, bir görevin ortalama API maliyetini de veriyor.
+
+<BarChart caption="Bir Coding Agent Index görevinin token başına ödemeli ortalama API maliyeti, ABD doları; yukarıdaki grafikle aynı çalıştırmalar, 23 Aralık 2026'da erişildiği haliyle." unit="usd" sort="asc" source="https://artificialanalysis.ai/agents/coding-agents">
+
+| Ajan ve model | Görev başına maliyet |
+| --- | ---: |
+| Mistral Vibe, Mistral 5 Nano | 0,35 $ |
+| DSH, DeepSeek V4.1 Flash 1214 | 0,43 $ |
+| Mistral Vibe, Mistral 5 Flash | 0,67 $ |
+| Kimi Code CLI, Kimi K3.1 Pro | 2,94 $ |
+| Codex, GPT-6.3 Astra | 6,20 $ |
+| Antigravity CLI, Gemini 4 Neon | 6,86 $ |
+| Claude Code, Claude Opus 5.6 | 10,92 $ |
+
+</BarChart>
+
+Bir Opus 5.6 görevi, bir DeepSeek V4.1 Flash görevinin yaklaşık 25 katına mal oluyor (10,92 $ ÷ 0,43 $). Bu modellerin tüm kodlama araçları içindeki yeri, [kodlama benchmark'larını karşılaştıran yazımızda](/tr/blog/kodlama-icin-en-iyi-yapay-zeka/).
+
+## Barındırılan sürümlerin fiyatları
+
+Açık ağırlıklar kendi donanımınızda çalıştırılabiliyor, ama çoğu geliştirici bunları API olarak satın alıyor. Aşağıdaki fiyatlar her laboratuvarın kendi API'sindeki 22 Aralık 2026 tarifeleri; diğer sağlayıcılar kendi fiyatlarını belirliyor. DeepSeek rakamları yoğun saat fiyatı, yoğun olmayan saatlerde yarıya iniyor.
+
+<PriceBars models="claude-opus-5-6,gpt-6-3-astra,gemini-4-neon,kimi-k3-1-pro,deepseek-v4-pro,deepseek-v4-1-flash,mistral-large-4,mistral-5-flash,mistral-5-nano" caption="Her laboratuvarın kendi API'sinde milyon token başına girdi ve çıktı fiyatı, 22 Aralık 2026; DeepSeek yoğun saat fiyatıyla." />
+
+DeepSeek V4.1 Flash'ın fiyatı milyon girdi tokeni için 0,30 $, milyon çıktı tokeni için 1,20 $; Claude Opus 5.6 4 $ ve 20 $, GPT-6.3 Astra 8 $ ve 40 $. 2 $ ve 10 $ ile Kimi K3.1 Pro, buradaki diğer açık modellerden çok kapalı orta segment gibi fiyatlanıyor. [Fiyat-performans karşılaştırmamız](/tr/blog/yapay-zeka-fiyat-performans/) bu fiyatları endeks puanlarıyla ilişkilendiriyor; [fiyat tablomuz](/tr/pricing/) her modeli listeliyor.
+
+## Rakamlar neyi gösteriyor, neyi göstermiyor
+
+Genel endekslerde kapalı amiral gemileri önde: Artificial Analysis'te Claude Opus 5.6, Epoch'ta API erişimi olan modeller arasında GPT-6.3 Astra (Epoch'un dosyasında sınırlı erişimli GPT-Ada da 177,4 ile yer alıyor). Açık modeller arasında iki genel endekste de Kimi K3.1 Pro önde; yukarıdaki grafikteki açık modeller içinde en yüksek kodlama ajanı puanı DeepSeek V4.1 Flash'ın. DeepSeek'in kendisi de en yeni Flash modelinin daha büyük açık modellerle yarıştığını, ama "a gap remains with leading proprietary models" (Türkçesi: önde gelen kapalı modellerle arada hâlâ fark var) diye yazıyor.
+
+Rakamlar, açık bir modelin sizin donanımınızda nasıl çalıştığını göstermiyor; orada niceleme ve sunum tercihleri sonucu değiştirebiliyor, Artificial Analysis ise her modeli temsili bir API üzerinden ölçüyor. Endekslerin test etmediği işleri de kapsamıyorlar ve Mistral örneğinde görüldüğü gibi her endeks sürümüyle değişiyorlar. Tek bir puanın neden bağlam gerektirdiğini [benchmark iddiaları ve eleştirileri](/tr/blog/yapay-zeka-benchmark-iddialari-elestirisi/) yazımız anlatıyor. İki modelli görünümler için [Claude Opus 5.5 vs Kimi K3.1 Pro](/tr/compare/claude-opus-5-5-vs-kimi-k3-1-pro/) ve [GPT-6 Luna vs Mistral Large 4](/tr/compare/gpt-6-luna-vs-mistral-large-4/) sayfalarına bakın.
+
+Açık modellerin hızı [hız karşılaştırmamızda](/tr/blog/en-hizli-yapay-zeka-modeli/), insan değerlendiricilerdeki yerleri ise [LMArena sıralaması](/tr/blog/lmarena-chatbot-arena-siralamasi/) yazısında karşılaştırılıyor.

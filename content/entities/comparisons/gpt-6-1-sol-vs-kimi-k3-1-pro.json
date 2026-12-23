@@ -1,0 +1,12 @@
+{
+  "id": "gpt-6-1-sol-vs-kimi-k3-1-pro",
+  "kind": "models",
+  "items": [
+    "gpt-6-1-sol",
+    "kimi-k3-1-pro"
+  ],
+  "intro": {
+    "en": "On paper these two cost the same. Moonshot's pricing page shows $2 per million input tokens and $10 per million output tokens for kimi-k3.1-pro, the same as GPT-6.1 Sol (both read on December 22, 2026). Kimi K3.1 Pro, released on October 24, 2026, opened Moonshot AI's K3.1 series as its flagship; OpenAI released GPT-6.1 Sol on September 29, 2026 for complex coding and professional work. Cached input differs: $0.20 per million on Kimi and $0.10 on Sol. Both have a context window of about a million tokens (1,048,576 for Kimi, 1,050,000 for Sol) and accept text and images; Kimi K3.1 Pro also accepts video. Moonshot also sells a highspeed K3.1 Pro variant at $4 / $20 and set November 4, 2026 as the target date for publishing the model's weights. On OpenAI's side, GPT-6.2 Sol has since followed 6.1 Sol at the same rates. Matching prices say nothing about how many tokens each model uses or how good its answers are, and this page tests neither.",
+    "tr": "Kâğıt üzerinde bu iki modelin fiyatı aynı. Moonshot'ın fiyat sayfası kimi-k3.1-pro için milyon girdi tokenı başına 2 $, milyon çıktı tokenı başına 10 $ gösteriyor; GPT-6.1 Sol'ün fiyatı da aynı (ikisi de 22 Aralık 2026'da okundu). 24 Ekim 2026'da çıkan Kimi K3.1 Pro, Moonshot AI'ın K3.1 serisini amiral gemisi olarak açtı; OpenAI ise GPT-6.1 Sol'ü 29 Eylül 2026'da karmaşık kodlama ve profesyonel işler için yayımladı. Önbellekten okunan girdi farklı: Kimi'de milyon token başına 0,20 $, Sol'de 0,10 $. İkisinin de bağlam penceresi yaklaşık 1 milyon token (Kimi 1.048.576, Sol 1.050.000) ve ikisi de metin ile görsel kabul ediyor; Kimi K3.1 Pro ayrıca video da kabul ediyor. Moonshot ayrıca 4 $ / 20 $'lık hızlı bir K3.1 Pro sürümü satıyor ve modelin ağırlıklarını yayımlamak için 4 Kasım 2026'yı hedef tarih olarak belirlemişti. OpenAI tarafında 6.1 Sol'ün ardından aynı fiyatla GPT-6.2 Sol geldi. Eşit fiyatlar, modellerin kaç token harcadığını ya da yanıtlarının ne kadar iyi olduğunu söylemez; bu sayfa ikisini de test etmiyor."
+  }
+}

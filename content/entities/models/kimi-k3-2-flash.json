@@ -1,0 +1,25 @@
+{
+  "id": "kimi-k3-2-flash",
+  "slug": "kimi-k3-2-flash",
+  "name": "Kimi K3.2 Flash",
+  "companyId": "moonshot",
+  "status": "announced",
+  "releaseDate": "2026-12-22",
+  "contextWindowTokens": 1048576,
+  "modalities": [
+    "text",
+    "image",
+    "video"
+  ],
+  "pricing": {
+    "inputPerMTok": 0.3,
+    "outputPerMTok": 1.2,
+    "currency": "USD",
+    "asOf": "2026-12-22",
+    "sourceUrl": "https://platform.kimi.ai/docs/pricing/chat"
+  },
+  "summary": {
+    "en": "Kimi K3.2 Flash is the low-cost model Moonshot AI announced on December 22, 2026. Its listed API price is $0.30 per million input tokens and $1.20 per million output tokens, with a 1,048,576 token context window and image and video input. On launch day the quickstart says it is not yet available on the Kimi API Platform and asks developers to contact sales, so it is recorded here as announced.",
+    "tr": "Kimi K3.2 Flash, Moonshot AI'nin 22 Aralık 2026'da duyurduğu düşük maliyetli model. Listelenen API fiyatı milyon girdi token için 0,30 $, milyon çıktı token için 1,20 $; bağlam penceresi 1.048.576 token ve görsel ile video girdisi alıyor. Duyuru günü hızlı başlangıç sayfası modelin Kimi API Platformu'nda henüz kullanılamadığını ve satış ekibiyle iletişime geçilmesini belirtiyor, bu yüzden burada duyurulmuş olarak kaydedildi."
+  }
+}

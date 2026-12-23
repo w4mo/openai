@@ -1,0 +1,34 @@
+{
+  "id": "mistral-large-2",
+  "slug": "mistral-large-2",
+  "name": "Mistral Large 2",
+  "aliases": ["mistral-large-2407"],
+  "companyId": "mistral",
+  "status": "retired",
+  "replacedBy": {
+    "modelId": "mistral-large-3",
+    "sourceUrl": "https://docs.mistral.ai/getting-started/models/models_overview/"
+  },
+  "releaseDate": "2024-07-24",
+  "retirementDate": "2025-03-30",
+  "contextWindowTokens": 128000,
+  "modalities": ["text"],
+  "priceHistory": [
+    {
+      "date": "2024-07-24",
+      "inputPerMTok": 3,
+      "outputPerMTok": 9,
+      "sourceUrl": "https://mistral.ai/news/september-24-release"
+    },
+    {
+      "date": "2024-09-17",
+      "inputPerMTok": 2,
+      "outputPerMTok": 6,
+      "sourceUrl": "https://mistral.ai/news/september-24-release"
+    }
+  ],
+  "summary": {
+    "en": "A 123-billion-parameter text model released on July 24, 2024 as mistral-large-2407, with a 128K-token context window. Its weights were published under the Mistral Research License, so commercial self-hosting needed a separate licence. The API price fell from $3 / $9 to $2 / $6 per million input / output tokens on September 17, 2024. Mistral's docs list its API version as retired on March 30, 2025, with Mistral Large 3 as the replacement; Large 3 is itself set to retire on April 30, 2027, in favour of Mistral Large 4.",
+    "tr": "24 Temmuz 2024'te mistral-large-2407 adıyla yayımlanan, 123 milyar parametreli ve 128 bin tokenlık bağlam penceresine sahip bir metin modeli. Ağırlıkları Mistral Research License ile yayımlandığı için ticari amaçla kendi sunucunda çalıştırmak ayrı lisans gerektiriyordu. API fiyatı 17 Eylül 2024'te milyon girdi / çıktı tokeni başına 3 / 9 dolardan 2 / 6 dolara indi. Mistral'in belgeleri bu API sürümünü 30 Mart 2025'te kullanımdan kaldırılmış ve yerine Mistral Large 3'ü gösteriyor; Large 3 de 30 Nisan 2027'de yerini Mistral Large 4'e bırakacak."
+  }
+}

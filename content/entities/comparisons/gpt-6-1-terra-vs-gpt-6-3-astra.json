@@ -1,0 +1,12 @@
+{
+  "id": "gpt-6-1-terra-vs-gpt-6-3-astra",
+  "kind": "models",
+  "items": [
+    "gpt-6-3-astra",
+    "gpt-6-1-terra"
+  ],
+  "intro": {
+    "en": "GPT-6.1 Terra and GPT-6.3 Astra sit on different rungs of OpenAI's current API line-up, eight times apart in price. Terra, released on October 26, 2026, is the faster and more efficient model that OpenAI aims at visual reasoning, computer use and natural writing; it costs $1 per million input tokens and $5 per million output tokens. Astra, released on December 11, 2026, is the flagship OpenAI describes as its model for the hardest projects, at $8 / $40 (both prices as of December 22, 2026), rising to $16 / $60 once a request passes 272,000 input tokens. The two share a 1,050,000-token context window. Astra accepts audio on top of the text and images that both read. Between them OpenAI also sells GPT-6.2 Sol at $2 / $10, which has its own page against Astra. An eightfold price gap is easy to read off a table; whether Astra's output is worth it for a given workload can only be settled by testing, which this page does not do.",
+    "tr": "GPT-6.1 Terra ve GPT-6.3 Astra, OpenAI'ın güncel API yelpazesinde farklı basamaklarda duruyor ve fiyatları arasında sekiz kat var. 26 Ekim 2026'da çıkan Terra, OpenAI'ın görsel akıl yürütme, bilgisayar kullanımı ve doğal yazım için hedeflediği daha hızlı ve verimli model; milyon girdi tokenı başına 1 $, milyon çıktı tokenı başına 5 $. 11 Aralık 2026'da çıkan Astra ise OpenAI'ın en zor projeler için tanımladığı amiral gemisi; fiyatı 8 $ / 40 $ (iki fiyat da 22 Aralık 2026 itibarıyla), bir istek 272.000 girdi tokenını aştığında 16 $ / 60 $'a çıkıyor. İkisinin bağlam penceresi de 1.050.000 token. Astra, ikisinin de okuduğu metin ve görselin yanında ses de kabul ediyor. OpenAI ikisinin arasında 2 $ / 10 $'lık GPT-6.2 Sol'ü de satıyor; Sol ile Astra'nın ayrı bir karşılaştırma sayfası var. Sekiz katlık fiyat farkı tablodan kolayca okunur; Astra'nın çıktısının belirli bir iş için buna değip değmediği ise ancak testle anlaşılır ve bu sayfa test yapmıyor."
+  }
+}

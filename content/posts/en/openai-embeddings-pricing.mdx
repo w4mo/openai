@@ -1,0 +1,142 @@
+---
+title: "OpenAI embeddings pricing: text-embedding-3 small vs large"
+description: "What OpenAI's embedding models cost in December 2026, how to estimate a job, how dimensions affect storage, and how the price fell from $200 to $0.02."
+lang: en
+translationKey: openai-embeddings-pricing
+type: guide
+publishedAt: 2026-12-23
+updatedAt: 2026-12-23
+companies:
+  - openai
+topics:
+  - api-pricing
+  - products
+  - concepts
+summary:
+  - "text-embedding-3-small costs $0.02 and text-embedding-3-large $0.13 per million input tokens; the older text-embedding-ada-002 costs $0.10."
+  - "Embedding 10,000 documents of 800 tokens each (8 million tokens) costs $0.16 with the small model and $1.04 with the large one."
+  - "Both v3 models accept up to 8,192 input tokens and return 1,536 or 3,072 numbers by default, which the dimensions parameter can shorten."
+  - "The cheapest OpenAI embedding price has fallen from $200 per million tokens for the first Davinci embeddings to $0.02 since January 2024."
+sources:
+  - title: "Pricing"
+    url: "https://developers.openai.com/api/docs/pricing"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+  - title: "Vector embeddings"
+    url: "https://developers.openai.com/api/docs/guides/embeddings"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+  - title: "text-embedding-3-small"
+    url: "https://developers.openai.com/api/docs/models/text-embedding-3-small"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+  - title: "text-embedding-3-large"
+    url: "https://developers.openai.com/api/docs/models/text-embedding-3-large"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+  - title: "text-embedding-ada-002"
+    url: "https://developers.openai.com/api/docs/models/text-embedding-ada-002"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+  - title: "New embedding models and API updates"
+    url: "https://openai.com/index/new-embedding-models-and-api-updates/"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+  - title: "New and improved embedding model"
+    url: "https://openai.com/index/new-and-improved-embedding-model/"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+  - title: "Function calling and other API updates"
+    url: "https://openai.com/index/function-calling-and-other-api-updates/"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+  - title: "Introducing text and code embeddings"
+    url: "https://openai.com/index/introducing-text-and-code-embeddings/"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+  - title: "Deprecations"
+    url: "https://developers.openai.com/api/docs/deprecations"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+  - title: "Batch API"
+    url: "https://developers.openai.com/api/docs/guides/batch"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+  - title: "Updates"
+    url: "https://developers.openai.com/api/docs/changelog"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+draft: false
+---
+
+OpenAI sells three embedding models through its API, and all three are priced on input tokens only. On OpenAI's pricing page read on 23 December 2026, text-embedding-3-small costs $0.02 per million tokens, text-embedding-3-large $0.13 and the older text-embedding-ada-002 costs $0.10. There is no output charge, because an embedding model returns a list of numbers rather than generated text.
+
+This guide covers what each model costs, how to estimate the bill for a real job, what the vector size means for storage, and how the price got here. For OpenAI's text models and their prices, see the [OpenAI overview](/openai/) and our [pricing table](/pricing/).
+
+## What an embedding is, briefly
+
+An embedding turns a piece of text into a fixed-length list of numbers. OpenAI's guide says embeddings "measure the relatedness of text strings" and lists search, clustering, recommendations, anomaly detection and classification as typical uses. Texts with similar meaning get vectors that sit close together, so a search system can compare a query's vector with stored document vectors instead of matching keywords. The model reads the text once and you store the result; you pay again only when you embed new or changed text.
+
+## Current prices and specifications
+
+| Model | Price per million input tokens | Default dimensions | Pages per dollar (OpenAI's estimate) | MTEB average (OpenAI's figure) |
+| --- | --- | --- | --- | --- |
+| text-embedding-3-small | $0.02 | 1,536 | 62,500 | 62.3% |
+| text-embedding-3-large | $0.13 | 3,072 | 9,615 | 64.6% |
+| text-embedding-ada-002 | $0.10 | 1,536 | 12,500 | 61.0% |
+
+All three accept up to 8,192 input tokens per text. Prices are from the pricing page and model pages; dimensions, the input limit, pages per dollar and benchmark scores are from OpenAI's embeddings guide, which assumes about 800 tokens per page. MTEB is a public English benchmark; OpenAI also reported a multilingual benchmark, MIRACL, where it measured ada-002 at 31.4%, 3-small at 44.0% and 3-large at 54.9% when the v3 models launched. These are OpenAI's own measurements.
+
+The guide adds that the v3 models "lack knowledge of events that occurred after September 2021". OpenAI says this matters less for embeddings than for text generation, but it can affect edge cases such as new product names.
+
+## How to estimate a job
+
+The cost is the number of tokens you embed times the rate. A worked example: a knowledge base of 10,000 documents averaging 800 tokens each is 8 million tokens.
+
+| Model | Calculation | Cost to embed once |
+| --- | --- | --- |
+| text-embedding-3-small | 8 × $0.02 | $0.16 |
+| text-embedding-ada-002 | 8 × $0.10 | $0.80 |
+| text-embedding-3-large | 8 × $0.13 | $1.04 |
+
+Each search query also has to be embedded, but queries are short: a million 20-token queries is 20 million tokens, or $0.40 on the small model. Our guide on [how to read AI API pricing](/blog/how-to-read-ai-api-pricing/) explains how tokens are counted.
+
+Two levers lower the bill further. OpenAI's Batch API guide promises "50% lower costs" for asynchronous jobs with a 24-hour completion window and lists `/v1/embeddings` among supported endpoints; embedding support was added on 29 April 2024 according to the changelog. The pricing page does not print a separate batch rate for embedding models, so half the standard rate ($0.01 for 3-small) is our calculation from the guide, not a published figure. Our comparison of [batch discounts and prompt caching by vendor](/blog/batch-api-discount-prompt-caching-pricing/) covers the text models.
+
+## Dimensions and storage
+
+The token price is often the smaller cost. Vectors have to be stored and searched, and their size depends on the number of dimensions. Stored as 32-bit floating-point numbers (4 bytes each, a common choice in vector databases), one 1,536-dimension vector takes 6,144 bytes and one 3,072-dimension vector 12,288 bytes. For the 10,000-document example that is about 61 MB with 3-small and 123 MB with 3-large, before any index overhead.
+
+The v3 models accept a `dimensions` parameter that shortens the vector. OpenAI states that on MTEB, a text-embedding-3-large embedding cut to 256 dimensions still scores higher than a full 1,536-dimension ada-002 embedding. At 256 dimensions the same 10,000 documents need about 10 MB. The guide says shortening through the parameter is the suggested approach; if you cut vectors yourself afterwards, you have to normalise them again.
+
+## Rate limits
+
+Each model page lists the same limits for all three embedding models, by usage tier:
+
+| Tier | Requests per minute | Tokens per minute | Batch queue limit |
+| --- | --- | --- | --- |
+| Free | 100 (2,000 per day) | 40,000 | Not listed |
+| Build | 5,000 | 1,000,000 | 20,000,000 |
+| Launch | 10,000 | 5,000,000 | 500,000,000 |
+| Grow | 10,000 | 10,000,000 | 4,000,000,000 |
+
+At the Build tier's 1 million tokens per minute, the 8-million-token example above takes at least eight minutes through the standard endpoint.
+
+## How the price fell
+
+| Date | Change | Price per million tokens |
+| --- | --- | --- |
+| 25 January 2022 | Embeddings endpoint launched with first-generation models descended from GPT-3 | $4 (Ada) to $200 (Davinci), historical prices on OpenAI's deprecations page |
+| 15 December 2022 | text-embedding-ada-002 replaces five models; input limit rises from 2,048 to 8,192 tokens | OpenAI says 99.8% lower than the Davinci models |
+| 13 June 2023 | ada-002 price cut by 75% | $0.10 |
+| 6 July 2023 | First-generation embedding models deprecated, shutdown 4 January 2024 | Not applicable |
+| 25 January 2024 | text-embedding-3-small and text-embedding-3-large released, with the dimensions parameter | $0.02 and $0.13 |
+| 29 April 2024 | Batch API support for embedding models | 50% batch discount per the Batch guide |
+
+The June 2023 cut to $0.0001 per 1,000 tokens implies that ada-002 launched at $0.0004 per 1,000 tokens, or $0.40 per million; OpenAI's December 2022 post gives the 99.8% figure rather than a price. OpenAI said in January 2024 that it was not deprecating ada-002, and the deprecations page read today lists no shutdown date for any of the three current embedding models. Prices have not changed since January 2024, while OpenAI's text model prices have moved many times, as our [OpenAI API pricing history](/blog/openai-api-pricing-history/) shows.
+
+## Which model to pick
+
+For most new search and retrieval work, OpenAI recommends the v3 models over ada-002, and 3-small costs a fifth of ada-002's price with a higher score on both of OpenAI's benchmarks. 3-large costs 6.5 times as much as 3-small; whether its higher benchmark score is worth that depends on your own retrieval tests, and its shortened vectors can offset the storage cost. 
+
+Model Ledger is independent and not affiliated with OpenAI. Prices here are list prices on 23 December 2026 and can change; the pricing page is the authority.

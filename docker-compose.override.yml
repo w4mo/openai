@@ -1,0 +1,8 @@
+# Local only: `docker compose up --build` merges this file automatically and
+# publishes the site on the loopback interface. Coolify deploys with an explicit
+# `-f docker-compose.yml`, which does not load override files; publishing a host
+# port there would bypass its proxy.
+services:
+  web:
+    ports:
+      - "127.0.0.1:${WEB_PORT:-8090}:8080"

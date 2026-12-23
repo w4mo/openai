@@ -1,0 +1,22 @@
+{
+  "id": "qwen4-max",
+  "slug": "qwen4-max",
+  "name": "Qwen4-Max",
+  "aliases": ["Qwen 4 Max", "qwen4-max"],
+  "companyId": "alibaba",
+  "status": "current",
+  "releaseDate": "2026-11-16",
+  "contextWindowTokens": 1000000,
+  "modalities": ["text", "image", "video"],
+  "pricing": {
+    "inputPerMTok": 1.5,
+    "outputPerMTok": 4.5,
+    "currency": "USD",
+    "asOf": "2026-12-22",
+    "sourceUrl": "https://www.alibabacloud.com/help/en/model-studio/model-pricing"
+  },
+  "summary": {
+    "en": "Qwen4-Max is Alibaba Cloud's current flagship Qwen model, a mixture-of-experts model released in Model Studio's international region on November 16, 2026, after a preview from November 11. It combines text generation, image and video understanding and deep thinking, with a 1M-token context window and up to 262,144 tokens of thinking plus output. Model Studio recommends it for tasks with the highest reasoning demands. In the international region it costs $1.50 per million input tokens and $4.50 per million output tokens, less than the Qwen3.8-Max it replaced at the top of the line-up.",
+    "tr": "Qwen4-Max, Alibaba Cloud'un güncel amiral gemisi Qwen modeli; 11 Kasım'da başlayan önizlemenin ardından 16 Kasım 2026'da Model Studio'nun uluslararası bölgesinde yayımlanan bir uzman karışımı modeli. Metin üretimi, görsel ve video anlama ve derin düşünmeyi bir araya getiriyor; 1 milyon tokenlık bağlam penceresi ve düşünme ile çıktı toplamında 262.144 tokene kadar üretim sunuyor. Model Studio onu akıl yürütme gereksinimi en yüksek işler için öneriyor. Uluslararası bölgede milyon girdi tokeni 1,50 dolar, milyon çıktı tokeni 4,50 dolar; yerini aldığı Qwen3.8-Max'ten ucuz."
+  }
+}

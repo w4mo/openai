@@ -1,0 +1,21 @@
+{
+  "id": "phi-4-reasoning",
+  "slug": "phi-4-reasoning",
+  "name": "Phi-4-reasoning",
+  "companyId": "microsoft",
+  "status": "current",
+  "releaseDate": "2025-04-30",
+  "contextWindowTokens": 32768,
+  "modalities": ["text"],
+  "pricing": {
+    "inputPerMTok": 0.125,
+    "outputPerMTok": 0.5,
+    "currency": "USD",
+    "asOf": "2026-12-22",
+    "sourceUrl": "https://azure.microsoft.com/en-us/pricing/details/ai-foundry-models/microsoft/"
+  },
+  "summary": {
+    "en": "A 14-billion-parameter open-weight reasoning model that Microsoft released on April 30, 2025, made by fine-tuning Phi-4 on reasoning demonstrations from OpenAI's o3-mini. It is text-only with a 32,768-token limit and costs the same as Phi-4 in Microsoft Foundry: $0.125 per million input tokens and $0.50 per million output tokens. Phi-4-reasoning-plus, launched the same day, adds reinforcement learning. Microsoft's Foundry retirement schedule lists it for retirement on January 17, 2027 and names a Foundry Managed Compute deployment as the replacement.",
+    "tr": "Microsoft'un 30 Nisan 2025'te yayımladığı 14 milyar parametreli, ağırlıkları açık bir akıl yürütme modeli; Phi-4'ün OpenAI o3-mini'nin akıl yürütme örnekleriyle ince ayarlanmasıyla elde edildi. Yalnızca metinle çalışıyor, sınırı 32.768 token ve Microsoft Foundry'de Phi-4 ile aynı fiyattan, milyon girdi tokeni için 0,125 dolar, milyon çıktı tokeni için 0,50 dolardan sunuluyor. Aynı gün çıkan Phi-4-reasoning-plus buna pekiştirmeli öğrenme ekliyor. Microsoft'un Foundry takvimi modeli 17 Ocak 2027'de kaldırılacak olarak listeliyor ve yerine Foundry Managed Compute dağıtımını gösteriyor."
+  }
+}

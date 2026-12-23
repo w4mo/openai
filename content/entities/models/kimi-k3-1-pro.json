@@ -1,0 +1,21 @@
+{
+  "id": "kimi-k3-1-pro",
+  "slug": "kimi-k3-1-pro",
+  "name": "Kimi K3.1 Pro",
+  "companyId": "moonshot",
+  "status": "current",
+  "releaseDate": "2026-10-24",
+  "contextWindowTokens": 1048576,
+  "modalities": ["text", "image", "video"],
+  "pricing": {
+    "inputPerMTok": 2,
+    "outputPerMTok": 10,
+    "currency": "USD",
+    "asOf": "2026-12-22",
+    "sourceUrl": "https://platform.kimi.ai/docs/pricing/chat"
+  },
+  "summary": {
+    "en": "The first model of Moonshot AI's K3.1 series, released on October 24, 2026 and described by Moonshot as its most capable 3T-class open-weight model to date. It is a post-trained version of Kimi K3 with native visual understanding, text, image and video input, and a context window of 1,048,576 tokens. The API price is $2 per million input tokens and $10 per million output tokens, below Kimi K3's $3 / $15; a faster highspeed variant is priced separately.",
+    "tr": "Moonshot AI'nin K3.1 serisinin ilk modeli; 24 Ekim 2026'da yayımlandı ve Moonshot onu bugüne kadarki en yetenekli 3T sınıfı açık ağırlıklı modeli olarak tanımlıyor. Kimi K3'ün ek eğitimle geliştirilmiş bir sürümü; yerleşik görsel anlama, metin, görsel ve video girdisi ve 1.048.576 tokenlık bağlam penceresi sunuyor. API fiyatı milyon girdi token için 2 $, milyon çıktı token için 10 $; Kimi K3'ün 3 $ / 15 $ fiyatının altında. Daha hızlı highspeed sürümü ayrı fiyatlandırılıyor."
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "id": "claude-mythos-5-2",
+  "slug": "claude-mythos-5-2",
+  "name": "Claude Mythos 5.2",
+  "companyId": "anthropic",
+  "status": "current",
+  "releaseDate": "2026-11-09",
+  "contextWindowTokens": 1000000,
+  "modalities": [
+    "text",
+    "image"
+  ],
+  "pricing": {
+    "inputPerMTok": 8,
+    "outputPerMTok": 40,
+    "currency": "USD",
+    "asOf": "2026-12-22",
+    "sourceUrl": "https://platform.claude.com/docs/en/about-claude/pricing"
+  },
+  "summary": {
+    "en": "Claude Mythos 5.2 launched on November 9, 2026 alongside Claude Fable 5.2 and shares its specifications and $8 / $40 per million token pricing. The difference is access: Anthropic offers Mythos 5.2 only to organizations verified through its verification programs, such as the Cyber Verification Program, so most developers use Fable 5.2 instead. It follows Claude Mythos 5.1 and Claude Mythos 5.",
+    "tr": "Claude Mythos 5.2, 9 Kasım 2026'da Claude Fable 5.2 ile birlikte çıktı; teknik özellikleri ve milyon token başına 8 $ / 40 $ fiyatı Fable 5.2 ile aynı. Fark erişimde: Anthropic bu modeli yalnızca Cyber Verification Program gibi doğrulama programlarından geçmiş kuruluşlara açıyor, bu yüzden çoğu geliştirici Fable 5.2'yi kullanıyor. Claude Mythos 5.1 ve Claude Mythos 5'in devamı."
+  }
+}

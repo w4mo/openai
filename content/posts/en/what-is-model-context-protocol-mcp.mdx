@@ -1,0 +1,179 @@
+---
+title: "What is MCP? The Model Context Protocol and who supports it"
+description: "MCP is an open standard for connecting AI apps to tools and data. Anthropic released it in 2024; what OpenAI, Google, Microsoft, Mistral and xAI support today."
+lang: en
+translationKey: what-is-model-context-protocol-mcp
+type: explainer
+publishedAt: 2026-12-23
+updatedAt: 2026-12-23
+companies:
+  - anthropic
+  - openai
+  - google
+  - microsoft
+  - mistral
+  - xai
+  - deepseek
+topics:
+  - concepts
+  - history
+summary:
+  - "The Model Context Protocol (MCP) is an open standard for connecting AI applications to external tools and data. Anthropic open-sourced it on 25 November 2024."
+  - "On 9 December 2025 Anthropic donated MCP to the Agentic AI Foundation, a directed fund under the Linux Foundation co-founded with Block and OpenAI."
+  - "OpenAI, Google, Microsoft, Mistral AI and xAI all document MCP support in their own products; DeepSeek's tool-calling guide does not mention it."
+  - "The specification is versioned by date. The current revision, dated 28 July 2026, removed the session handshake and made the protocol stateless."
+sources:
+  - title: "Introducing the Model Context Protocol"
+    url: "https://www.anthropic.com/news/model-context-protocol"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-23
+  - title: "Donating the Model Context Protocol and establishing the Agentic AI Foundation"
+    url: "https://www.anthropic.com/news/donating-the-model-context-protocol-and-establishing-of-the-agentic-ai-foundation"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-23
+  - title: "MCP connector"
+    url: "https://platform.claude.com/docs/en/agents-and-tools/mcp-connector"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-23
+  - title: "What is the Model Context Protocol (MCP)?"
+    url: "https://modelcontextprotocol.io/docs/getting-started/intro"
+    publisher: "Model Context Protocol"
+    retrievedAt: 2026-12-23
+  - title: "Architecture overview"
+    url: "https://modelcontextprotocol.io/docs/learn/architecture"
+    publisher: "Model Context Protocol"
+    retrievedAt: 2026-12-23
+  - title: "Versioning"
+    url: "https://modelcontextprotocol.io/specification/versioning"
+    publisher: "Model Context Protocol"
+    retrievedAt: 2026-12-23
+  - title: "Key Changes"
+    url: "https://modelcontextprotocol.io/specification/2025-03-26/changelog"
+    publisher: "Model Context Protocol"
+    retrievedAt: 2026-12-23
+  - title: "Key Changes"
+    url: "https://modelcontextprotocol.io/specification/2025-06-18/changelog"
+    publisher: "Model Context Protocol"
+    retrievedAt: 2026-12-23
+  - title: "Key Changes"
+    url: "https://modelcontextprotocol.io/specification/2025-11-25/changelog"
+    publisher: "Model Context Protocol"
+    retrievedAt: 2026-12-23
+  - title: "Key Changes"
+    url: "https://modelcontextprotocol.io/specification/2026-07-28/changelog"
+    publisher: "Model Context Protocol"
+    retrievedAt: 2026-12-23
+  - title: "New tools and features in the Responses API"
+    url: "https://openai.com/index/new-tools-and-features-in-the-responses-api/"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+  - title: "Introducing apps in ChatGPT and the new Apps SDK"
+    url: "https://openai.com/index/introducing-apps-in-chatgpt/"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+  - title: "OpenAI co-founds the Agentic AI Foundation under the Linux Foundation"
+    url: "https://openai.com/index/agentic-ai-foundation/"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+  - title: "MCP servers"
+    url: "https://developers.openai.com/api/docs/guides/tools-connectors-mcp"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+  - title: "Announcing Model Context Protocol (MCP) support for Google services"
+    url: "https://cloud.google.com/blog/products/ai-machine-learning/announcing-official-mcp-support-for-google-services"
+    publisher: "Google Cloud"
+    retrievedAt: 2026-12-23
+  - title: "Function calling with the Gemini API"
+    url: "https://aistudio.google.com/docs/function-calling"
+    publisher: "Google"
+    retrievedAt: 2026-12-23
+  - title: "Microsoft Build 2025: The age of AI agents and building the open agentic web"
+    url: "https://blogs.microsoft.com/blog/2025/05/19/microsoft-build-2025-the-age-of-ai-agents-and-building-the-open-agentic-web/"
+    publisher: "Microsoft"
+    retrievedAt: 2026-12-23
+  - title: "Advancing Windows for AI development: New platform capabilities and tools introduced at Build 2025"
+    url: "https://blogs.windows.com/windowsdeveloper/2025/05/19/advancing-windows-for-ai-development-new-platform-capabilities-and-tools-introduced-at-build-2025/"
+    publisher: "Microsoft"
+    retrievedAt: 2026-12-23
+  - title: "Le Chat. Custom MCP connectors. Memories."
+    url: "https://mistral.ai/news/le-chat-mcp-connectors-memories/"
+    publisher: "Mistral AI"
+    retrievedAt: 2026-12-23
+  - title: "Connectors and MCP"
+    url: "https://docs.mistral.ai/studio/agents/reference/connectors-and-mcp"
+    publisher: "Mistral AI"
+    retrievedAt: 2026-12-23
+  - title: "Remote MCP tools"
+    url: "https://docs.grok.com/developers/tools/remote-mcp"
+    publisher: "SpaceX Super Intelligence"
+    retrievedAt: 2026-12-23
+  - title: "API Pricing"
+    url: "https://docs.grok.com/developers/pricing"
+    publisher: "SpaceX Super Intelligence"
+    retrievedAt: 2026-12-23
+  - title: "Tool Calls"
+    url: "https://api-docs.deepseek.com/guides/tool_calls/"
+    publisher: "DeepSeek"
+    retrievedAt: 2026-12-23
+  - title: "Vibe gets to work."
+    url: "https://mistral.ai/news/vibe-agent/"
+    publisher: "Mistral AI"
+    retrievedAt: 2026-12-23
+draft: false
+---
+
+The Model Context Protocol (MCP) is an open standard for connecting AI applications to the systems where data and tools live. Anthropic released it as open source on 25 November 2024, describing it as "an open standard that enables developers to build secure, two-way connections between their data sources and AI-powered tools." A developer writes an MCP server once, for a database, a ticketing system or a file store, and any application that speaks MCP can use it. On 9 December 2025 Anthropic donated the protocol to the Agentic AI Foundation, a fund under the Linux Foundation that it co-founded with Block and OpenAI.
+
+The project's own site compares MCP to "a USB-C port for AI applications". This explainer covers how it works, how the specification has changed, and what each lab we track says about supporting it, using only the labs' own documents and announcements.
+
+## How MCP works
+
+MCP builds on function calling, which we explain in [what is function calling](/blog/what-is-function-calling-tool-use/). Function calling lets one model ask one application to run a function. MCP standardises how those functions, and other context, are offered, so the work of connecting a service is not repeated for every application.
+
+The specification names three roles. An MCP host is the AI application, such as a chat app or a code editor. For each server it connects to, the host creates an MCP client, which keeps a dedicated connection. An MCP server is the program that provides the context. Servers can expose three core primitives:
+
+- Tools: functions the application can call, such as a database query or an API call.
+- Resources: data that gives the model context, such as file contents or records.
+- Prompts: reusable templates for interactions with the model.
+
+A server can run locally, typically over the STDIO transport and serving one client, or remotely over Streamable HTTP, serving many clients. Most API vendors connect only to remote servers, as the table further down shows. MCP itself does not cover how an application uses the model: the architecture page says it "focuses solely on the protocol for context exchange".
+
+## The specification, revision by revision
+
+MCP versions are dates. The versioning page says each identifier marks "the last date backwards incompatible changes were made", and that compatible updates do not change it. Five revisions are published:
+
+| Revision | Remote transport | Main changes listed in the changelog |
+| --- | --- | --- |
+| 5 November 2024 | HTTP+SSE | First published specification (the revision date precedes Anthropic's 25 November 2024 announcement) |
+| 26 March 2025 | Streamable HTTP replaced HTTP+SSE | OAuth 2.1 authorization framework; tool annotations such as read-only or destructive |
+| 18 June 2025 | Streamable HTTP | Structured tool output; elicitation, letting servers ask the user for more information; JSON-RPC batching removed |
+| 25 November 2025 | Streamable HTTP | Experimental tasks for long-running requests; icons; URL-mode elicitation; tool calling inside sampling |
+| 28 July 2026 | Streamable HTTP without protocol-level sessions | Stateless protocol: the initialize handshake removed; new `server/discover` call; Roots, Sampling and Logging deprecated |
+
+The versioning page names 28 July 2026 as the current revision. The 28 July 2026 changes matter for anyone running servers: each request now carries its own protocol version and client capabilities, and servers that need state across calls must pass explicit handles as tool arguments.
+
+## Who supports MCP: the vendors' own statements
+
+Anthropic's December 2025 announcement said MCP had been adopted by "ChatGPT, Cursor, Gemini, Microsoft Copilot, Visual Studio Code, and other popular AI products". The table below records what each lab says in its own documentation or announcements. A blank status means the lab's page did not give one.
+
+| Lab | Where MCP is supported | Earliest dated statement we found | Status and limits stated by the lab |
+| --- | --- | --- | --- |
+| Anthropic | Creator; Claude Desktop and Claude connectors; MCP connector in the Messages API | 25 November 2024: launch, with local server support in Claude Desktop | API connector in beta (`mcp-client-2026-11-21`); only tool calls supported; remote HTTP servers only |
+| Microsoft | GitHub, Copilot Studio, Dynamics 365, Azure AI Foundry, Semantic Kernel, Windows 11 | 19 May 2025: "broad first-party support" announced at Build | Windows support announced for "a private developer preview with select partners in the coming months" |
+| OpenAI | Remote MCP servers in the Responses API; apps in ChatGPT | 21 May 2025: Responses API support for "all remote Model Context Protocol (MCP) servers" | Streamable HTTP or HTTP/SSE; approval requested before data is shared, by default |
+| Mistral AI | Custom MCP connectors in Le Chat (renamed Vibe on 28 May 2026); remote MCP servers for agents in Studio | 2 September 2025: "connect to any remote MCP server of choice" | Le Chat connector directory in beta at launch |
+| Google | Managed MCP servers for Google and Google Cloud services; remote MCP in the Gemini API's Interactions API | 11 December 2025: "fully-managed, remote MCP servers" | Gemini API: Streamable HTTP only, SSE servers not supported |
+| xAI | Remote MCP tools in the Grok API | Undated docs page, read 23 December 2026 | "Only Streaming HTTP and SSE transports are supported" |
+| DeepSeek | No mention found | None | Its Tool Calls guide does not mention MCP |
+
+OpenAI's involvement goes beyond the API. Its October 2025 Apps SDK, which powers apps inside ChatGPT, "builds on the Model Context Protocol", and OpenAI's own Agentic AI Foundation post says it has been an early adopter and core contributor, using MCP as the foundation for connectors and apps in ChatGPT. The [OpenAI hub](/openai/) and our explainer on [ChatGPT versus the OpenAI API](/blog/chatgpt-vs-openai-api/) cover how those two products differ. Microsoft's Build post also said Microsoft and GitHub had joined the MCP Steering Committee.
+
+The table does not measure quality or completeness of each implementation. Support ranges from a full client in a desktop app to a single API option that only calls tools.
+
+## What MCP costs
+
+MCP is a protocol, so there is no licence fee. Vendors charge for what the model does with it. OpenAI's MCP guide says "you only pay for tokens used when importing tool definitions or making tool calls" and that no additional fees apply per tool call. xAI's pricing page lists remote MCP tools as token-based, while its own hosted web search costs $5 per 1,000 calls. Tool definitions from a server are read by the model as input, so a server with many tools adds input tokens to every request; Anthropic's December 2025 post presented its tool search feature as a way to handle "thousands of tools efficiently". Token prices for each model are in our [pricing table](/pricing/).
+
+## Governance
+
+MCP began as an Anthropic project; our [Anthropic history timeline](/blog/anthropic-history-timeline/) covers the company's history from its 2021 founding. Since December 2025 it has sat in the Agentic AI Foundation alongside Block's goose and OpenAI's AGENTS.md. Anthropic's announcement named Google, Microsoft, Amazon Web Services, Cloudflare and Bloomberg as supporters of the foundation and said MCP's governance model "will remain unchanged". The [Google hub](/google/) and [Microsoft hub](/microsoft/) list the models of two of those supporters.

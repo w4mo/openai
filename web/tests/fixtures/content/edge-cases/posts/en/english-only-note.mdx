@@ -1,0 +1,33 @@
+---
+title: "A note that exists only in English"
+description: "Fixture post with no Turkish translation. The language switcher must fall back to the Turkish home page and never link to a missing page."
+lang: en
+translationKey: english-only-note
+type: analysis
+publishedAt: 2026-12-18
+updatedAt: 2026-12-18
+companies:
+  - openai
+models:
+  - orbit-2
+topics:
+  - pricing-notes
+summary:
+  - "This post has no Turkish version."
+  - "Its switcher link must go to the Turkish home page."
+sources:
+  - title: "OpenAI pricing"
+    url: "https://openai.com/api/pricing"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-18
+  - title: "OpenAI models"
+    url: "https://openai.com/api/models"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-18
+---
+
+This fixture post exists only in English. There is no file with the same translation key in the Turkish folder.
+
+## What the test checks
+
+The switcher on this page must point to the Turkish home page, and the Turkish tree must not contain a page for this post.

@@ -1,0 +1,172 @@
+---
+title: "Function calling nedir? LLM API'lerinde araç kullanımı (tool use)"
+seoTitle: "Function calling nedir? LLM'lerde araç kullanımı"
+description: "Function calling (araç kullanımı), modelin kodunuzdan bir fonksiyon çalıştırmasını istemesidir. OpenAI, Anthropic, Google ve diğerlerinde adı ve maliyeti."
+lang: tr
+translationKey: what-is-function-calling-tool-use
+type: explainer
+publishedAt: 2026-12-23
+updatedAt: 2026-12-23
+companies:
+  - openai
+  - anthropic
+  - google
+  - deepseek
+  - mistral
+  - xai
+models:
+  - claude-opus-5-6
+  - claude-haiku-4-5
+topics:
+  - concepts
+  - model-guides
+  - api-pricing
+summary:
+  - "Function calling (Anthropic'in deyişiyle tool use), modelin bir fonksiyonu çalıştırmak için yapılandırılmış bir istek döndürmesidir; kodunuz çalıştırır ve sonucu geri gönderir."
+  - "OpenAI function calling'i API'sine 13 Haziran 2023'te ekledi; Anthropic araç kullanımını 30 Mayıs 2024'te genel kullanıma açtı; DeepSeek 25 Temmuz 2024'te ekledi."
+  - "Araç tanımları girdi tokenı olarak faturalanır. Anthropic ayrıca Claude Opus 5.6'da 285 tokenlık gizli bir araç kullanımı sistem istemi ekliyor."
+  - "Web araması gibi barındırılan araçlar çağrı başına ek ücretli: OpenAI ve Anthropic'te 1.000 çağrı için 10 dolar, xAI'da 5 dolar, Google'da ücretsiz aylık kotadan sonra 14 dolar."
+sources:
+  - title: "Function calling"
+    url: "https://developers.openai.com/api/docs/guides/function-calling"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+  - title: "Using tools"
+    url: "https://developers.openai.com/api/docs/guides/tools"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+  - title: "OpenAI API pricing"
+    url: "https://developers.openai.com/api/docs/pricing"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+  - title: "Function calling and other API updates"
+    url: "https://openai.com/index/function-calling-and-other-api-updates/"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+  - title: "Tool use with Claude"
+    url: "https://platform.claude.com/docs/en/agents-and-tools/tool-use/overview"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-23
+  - title: "Web search tool"
+    url: "https://platform.claude.com/docs/en/agents-and-tools/tool-use/web-search-tool"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-23
+  - title: "Introducing Claude 2.1"
+    url: "https://www.anthropic.com/news/claude-2-1"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-23
+  - title: "Claude can now use tools"
+    url: "https://claude.com/resources/articles/tool-use-ga"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-23
+  - title: "Function calling with the Gemini API"
+    url: "https://aistudio.google.com/docs/function-calling"
+    publisher: "Google"
+    retrievedAt: 2026-12-23
+  - title: "Gemini API pricing"
+    url: "https://aistudio.google.com/docs/pricing"
+    publisher: "Google"
+    retrievedAt: 2026-12-23
+  - title: "It's time for developers and enterprises to build with Gemini Pro"
+    url: "https://blog.google/technology/ai/gemini-api-developers-cloud/"
+    publisher: "Google"
+    retrievedAt: 2026-12-23
+  - title: "Tool Calls"
+    url: "https://api-docs.deepseek.com/guides/tool_calls/"
+    publisher: "DeepSeek"
+    retrievedAt: 2026-12-23
+  - title: "Thinking Mode"
+    url: "https://api-docs.deepseek.com/guides/thinking_mode/"
+    publisher: "DeepSeek"
+    retrievedAt: 2026-12-23
+  - title: "DeepSeek API Upgrade"
+    url: "https://api-docs.deepseek.com/news/news0725"
+    publisher: "DeepSeek"
+    retrievedAt: 2026-12-23
+  - title: "Function Calling"
+    url: "https://docs.mistral.ai/capabilities/function_calling/"
+    publisher: "Mistral AI"
+    retrievedAt: 2026-12-23
+  - title: "Tools overview"
+    url: "https://docs.grok.com/developers/tools/overview"
+    publisher: "SpaceX Super Intelligence"
+    retrievedAt: 2026-12-23
+  - title: "API Pricing"
+    url: "https://docs.grok.com/developers/pricing"
+    publisher: "SpaceX Super Intelligence"
+    retrievedAt: 2026-12-23
+draft: false
+---
+
+Function calling, bir dil modelinin bir yazılım parçasının çalıştırılmasını istemesini sağlayan özelliktir. Modele bir ya da birkaç fonksiyonu adı, açıklaması ve argümanlarının şemasıyla tanıtırsınız. Bir istek bunlardan birini gerektirdiğinde model kendisi hiçbir şey çalıştırmaz: `get_weather` ve `{"location": "Paris"}` gibi yapılandırılmış bir çağrı döndürür, uygulamanız bunu çalıştırır ve model yanıtını tamamlayabilsin diye sonucu geri gönderirsiniz. Anthropic belgeleri özelliğe tool use (araç kullanımı) diyor ve bunun function calling olarak da bilindiğini belirtiyor.
+
+Bu yazı, gidiş dönüşün nasıl işlediğini, takip ettiğimiz laboratuvarların özelliğe ne ad verdiğini ve faturaya ne eklediğini anlatıyor. Araçları pek çok uygulamanın kullanabileceği biçimde paketleyen açık standart Model Context Protocol'ün ayrı bir açıklayıcısı var: [MCP nedir](/tr/blog/mcp-nedir-model-context-protocol/).
+
+## Bir araç çağrısı nasıl işler
+
+Bu yazı için belgelerini okuduğumuz her laboratuvarda adımlar aynı:
+
+1. İsteğiniz kullanıcının mesajını ve araç tanımlarının listesini içerir. Her tanım bir JSON şemasıdır; Anthropic bu alana `input_schema` diyor.
+2. Model bir araca gerek olup olmadığına karar verir. Gerekiyorsa yanıt, nihai cevap yerine ya da ondan önce argümanlarıyla bir araç çağrısı içerir. Anthropic API'sinde yanıt `stop_reason: "tool_use"` ile durur.
+3. Kodunuz fonksiyonu çalıştırır, örneğin bir veritabanı sorgusu yapar, ve sonucu konuşmaya ekler.
+4. Konuşmayı geri gönderirsiniz. Model sonucu okur ve cevabı yazar ya da başka bir araç ister.
+
+Model yalnızca çağrıyı önerdiği için gerçekte neyin çalışacağının kontrolü uygulamada kalır. Modelin bir sonraki adımı seçtiği bu döngünün defalarca tekrarlanması, sağlayıcıların ajan (agent) olarak tanımladığı şeydir.
+
+Çoğu API seçimi yönlendirmeye de izin verir. Varsayılan ayarda model kendisi karar verir; diğer ayarlar bir aracı çağırmaya, adı verilen tek bir aracı çağırmaya zorlar ya da o tur için araçları yasaklar. Birçok sağlayıcı, argümanların şemanıza tam uymasını sağlayan katı bir seçenek sunuyor: OpenAI, `strict` değerini `true` yapmanın fonksiyon çağrılarının şemaya güvenilir biçimde uymasını sağladığını söylüyor; Anthropic de aynı `strict: true` bayrağını belgeliyor.
+
+## Her laboratuvar özelliğe ne diyor
+
+Özelliğin birkaç adı var ve bu, bir sağlayıcının belgelerinde arama yaparken önemli. Tablo, her sağlayıcının 23 Aralık 2026'da okunan kendi sayfa başlığını ve ifadesini kullanıyor.
+
+| Sağlayıcı | Belgelerdeki adı | Belgelerin tanımı (özetle) | Listelenen araç seçimi ayarları | Şemaya uyumu zorlama |
+| --- | --- | --- | --- | --- |
+| OpenAI | Function calling (tool calling olarak da) | Modellerin harici sistemlerle bağlantı kurma yolu | Auto (varsayılan), Required, Forced Function, Allowed tools | `strict: true` |
+| Anthropic | Tool use | Claude'un sizin ya da Anthropic'in tanımladığı fonksiyonları çağırması | auto (varsayılan), any, tool, none | `strict: true` |
+| Google | Function calling | Modelleri harici araçlara ve API'lere bağlama | auto (varsayılan), any, none, validated | `validated` modu |
+| DeepSeek | Tool Calls | Modelin yeteneklerini artırmak için harici araçları çağırması | `none` araçları kapatır; diğer değerler sayfada listelenmemiş | `strict`, `/beta` uç noktasında beta |
+| Mistral AI | Function calling, Tool Calling şemsiyesi altında | Modellerin harici yerel araçlara bağlanması | auto (varsayılan), any, none | sayfada listelenmemiş |
+| xAI | Function calling | Modelin çağırabileceği, sizin tanımladığınız özel fonksiyonlar | genel bakış sayfasında listelenmemiş | genel bakış sayfasında listelenmemiş |
+
+Bu sayfaların hepsinde iki ayrım öne çıkıyor. Anthropic, uygulamanızda çalışan istemci araçlarını (client tools), Anthropic'in altyapısında çalışan web araması, web getirme ve kod çalıştırma gibi sunucu araçlarından (server tools) ayırıyor. xAI de sunucusunun çalıştırdığı yerleşik araçlarla sizin kodunuzun çalıştırdığı fonksiyonlar arasında aynı çizgiyi çiziyor. OpenAI barındırdığı araçlara built-in tools diyor; araçlar sayfası bunlar arasında web aramasını, dosya aramasını, shell'i, bilgisayar kullanımını, görsel üretimini, araç aramasını ve uzak MCP sunucularını sayıyor.
+
+[OpenAI sayfamız](/tr/openai/) ve [Anthropic sayfamız](/tr/anthropic/) bu özelliklerin geçerli olduğu modelleri listeliyor. Model desteği araca göre değişiyor: OpenAI'ın araçlar sayfası örneğin araç aramasının yalnızca `gpt-5.4` ve sonraki modellerde çalıştığını söylüyor.
+
+## Her laboratuvar ne zaman ekledi
+
+Function calling, takip ettiğimiz API'lere yaklaşık bir yıl içinde geldi:
+
+| Tarih | Sağlayıcı | Ne oldu |
+| --- | --- | --- |
+| 13 Haziran 2023 | OpenAI | Function calling, yeni `gpt-4` ve `gpt-3.5-turbo` sürümleriyle birlikte duyurularak Chat Completions API'ye eklendi |
+| 21 Kasım 2023 | Anthropic | Claude 2.1, beta olarak araç kullanımıyla çıktı; Anthropic özelliğin erken geliştirme aşamasında olduğunu söyledi |
+| 13 Aralık 2023 | Google | Gemini Pro için Gemini API, listelenen özellikleri arasında function calling ile açıldı |
+| 30 Mayıs 2024 | Anthropic | Araç kullanımı Claude 3 ailesi için kendi API'sinde, Amazon Bedrock'ta ve Vertex AI'da genel kullanıma açıldı |
+| 25 Temmuz 2024 | DeepSeek | Function calling, `deepseek-chat` ve `deepseek-coder` için `/chat/completions` uç noktasına eklendi |
+
+Mistral AI'ın ve xAI'ın kendi sitelerinde function calling için tarihli bir duyuru bulamadık; bu yüzden tahmini bir tarih vermek yerine zaman çizelgesine almadık.
+
+## Araç kullanımı nasıl faturalanır
+
+Kendi fonksiyonlarınız için ayrı bir ücret yok. Token başına ödersiniz ve araçlar üç yerde token ekler:
+
+- Tanımlar. OpenAI'ın rehberi fonksiyon tanımlarının modelin bağlam sınırından düştüğünü ve girdi tokenı olarak faturalandığını söylüyor. Uzun bir araç listesi her istekle gönderilir; sağlayıcıların artık tanımları yalnızca gerektiğinde yükleyen araç araması sunmasının bir nedeni bu.
+- Çağrılar ve sonuçlar. `tool_use` ve `tool_result` blokları konuşmanın parçasıdır ve diğer girdi ve çıktılar gibi faturalanır.
+- Gizli bir sistem istemi. Anthropic, araçlar olduğunda bir araç kullanımı sistem istemi ekliyor ve boyutunu model başına yayımlıyor. [Claude Opus 5.6](/tr/models/claude-opus-5-6/) için 285 token; [Claude Haiku 4.5](/tr/models/claude-haiku-4-5/) için varsayılan ayarda 496, bir araç çağrısı zorlandığında 588 token.
+
+Her token modelin normal oranından ücretlendirilir; bu oranlar [fiyat tablomuzda](/tr/pricing/), hesap yöntemi ise [yapay zekâ API fiyatları nasıl okunur](/tr/blog/yapay-zeka-api-fiyatlari-nasil-okunur/) rehberimizde. Aynı tanımlar her turda tekrarlandığı için istem önbelleği için doğal bir aday; bu konu [toplu işlem ve önbellek indirimleri](/tr/blog/batch-api-indirimi-onbellek-fiyatlari/) rehberimizde.
+
+Barındırılan araçlar farklı: onları sağlayıcı çalıştırır ve tokenların üstüne kullanım başına ücret alır. Aşağıdaki dört sağlayıcının hepsinin çağrı başına fiyatladığı araç web araması:
+
+| Sağlayıcı | Barındırılan web araması fiyatı | Arama sonuçlarının faturadaki yeri |
+| --- | --- | --- |
+| OpenAI | 1.000 çağrı için 10 $ | Arama içeriği tokenları model oranından faturalanır |
+| Anthropic | 1.000 arama için 10 $ | Sonuçlar girdi tokenı sayılır; hata veren aramalar faturalanmaz |
+| xAI | 1.000 çağrı için 5 $ | Token kullanımı ve araç çağrısı üzerinden faturalanır |
+| Google | Ayda 5.000 ücretsiz istekten sonra 1.000 istek için 14 $ | Ücretsiz kota Gemini 3 ve sonraki modeller arasında paylaşılır; günlük üst sınır 1.500 istek |
+
+Diğer barındırılan araçların kendi oranları var. OpenAI dosya araması için 1.000 araç çağrısı başına 2,50 dolar ve ilk ücretsiz GB'tan sonra GB başına günlük 0,10 dolar depolama ücreti alıyor; xAI koleksiyon araması için 1.000 çağrı başına 2,50 dolar, kod çalıştırma için 1.000 çağrı başına 5 dolar alıyor.
+
+## Neden önemli
+
+Function calling, bir modelin metin yazmaktan eylem yapmaya geçmesinin yolu: bir takvimi okumak, bir veritabanını sorgulamak ya da bir destek kaydı açmak. Maliyetlerin sessizce büyüyebildiği yer de burası, çünkü tanımlar ve sonuçlar her turda yeniden gönderiliyor. Sağlayıcıları karşılaştırırken kendi sayfalarında üç şeye bakın: kullandıkları ad, istediğiniz modelde şemaya uyumu zorlamanın mümkün olup olmadığı ve ihtiyaç duyduğunuz araçların çağrı başına fiyatlanan barındırılmış araçlar mı yoksa kendi kodunuza mı bırakıldığı.

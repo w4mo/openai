@@ -1,0 +1,78 @@
+---
+lang: en
+company: mistral
+updatedAt: 2026-12-23
+description: "Mistral AI in brief: its open-weight models from Mistral 7B to Mistral Large 4 and Mistral 5, current API prices per million tokens and recent retirements."
+summary:
+  - "Mistral AI is a French company that publishes most of its models as open weights and also sells access to them through the Mistral API."
+  - "Mistral Large 4 is the current flagship at $0.70 / $2.10 per million input / output tokens; Mistral 5 Flash and Nano are cheaper previews."
+  - "Mistral Large 3 and Mistral Medium 3.5 were deprecated on October 31, 2026, and their API endpoints are scheduled to close on April 30, 2027."
+  - "Model Ledger is independent and not affiliated with Mistral AI."
+sources:
+  - title: "Mistral AI models overview"
+    url: "https://docs.mistral.ai/getting-started/models/models_overview/"
+    publisher: "Mistral AI"
+    retrievedAt: 2026-12-22
+  - title: "Mistral API pricing"
+    url: "https://docs.mistral.ai/inference/pricing"
+    publisher: "Mistral AI"
+    retrievedAt: 2026-12-22
+  - title: "Mistral 5. Nano and Flash"
+    url: "https://mistral.ai/news/mistral-5/"
+    publisher: "Mistral AI"
+    retrievedAt: 2026-12-22
+  - title: "Mistral Large 4"
+    url: "https://mistral.ai/news/mistral-large-4/"
+    publisher: "Mistral AI"
+    retrievedAt: 2026-12-22
+  - title: "Mistral Small 4"
+    url: "https://mistral.ai/news/mistral-small-4"
+    publisher: "Mistral AI"
+    retrievedAt: 2026-12-22
+  - title: "Introducing Mistral 3"
+    url: "https://mistral.ai/news/mistral-3"
+    publisher: "Mistral AI"
+    retrievedAt: 2026-12-22
+  - title: "Announcing Mistral 7B"
+    url: "https://mistral.ai/news/announcing-mistral-7b"
+    publisher: "Mistral AI"
+    retrievedAt: 2026-12-22
+  - title: "September 2024 release: price update"
+    url: "https://mistral.ai/news/september-24-release"
+    publisher: "Mistral AI"
+    retrievedAt: 2026-12-22
+draft: false
+---
+
+Mistral AI is a French AI company that releases most of its language models with open weights and sells hosted access to them through its own API. This overview covers its model families, current API prices and recent deprecations, using Mistral AI's own documentation and announcements as retrieved on December 22, 2026.
+
+## Who Mistral AI is
+
+Mistral AI's first release was Mistral 7B on September 27, 2023, a 7.3-billion-parameter model published under the Apache 2.0 licence, which the announcement said "can be used without restrictions." Mixtral 8x7B, its first mixture-of-experts model, followed in December 2023. Since then the company has kept two tracks side by side: downloadable weights on Hugging Face, and a paid API with its Le Chat assistant on top. Unlike [OpenAI](/openai/), whose GPT models are API-only, Mistral AI's current flagship can also be run on your own hardware.
+
+## Model families
+
+The models overview groups Mistral AI's own models into general-purpose models, reasoning (Magistral), compact models (Ministral 3), audio (Voxtral), OCR, embeddings and moderation. The general-purpose line we track:
+
+- **Mistral Large 4**: public preview on October 6, 2026, open weights later that month. About 1 trillion total and 52 billion active parameters, text and image input, 1M-token context.
+- **Mistral 5 Flash** and **Mistral 5 Nano**: public previews from December 17, 2026, pretrained jointly with NVIDIA, both with a 1M-token context and up to 256K output tokens.
+- **Mistral Small 4**: released on March 16, 2026 under Apache 2.0 with a 256K-token context.
+
+Older generations are retired on the API: Mistral Large 2 on March 30, 2025, the first Mistral Large on June 16, 2025, and the open-mixtral-8x7b endpoint on March 30, 2025. The [models index](/models/) lists each one with its dates. Our [Mistral AI model history](/blog/mistral-ai-models-history/) covers each release from Mistral 7B to Mistral 5. We track nine Mistral AI models: five current, one deprecated (Mistral Large 3) and three retired. The company's backers are covered in [Mistral AI funding](/blog/mistral-ai-company-funding/), and its consumer assistant in [Le Chat by Mistral](/blog/le-chat-mistral-plans-prices/).
+
+## How API pricing works
+
+Mistral AI publishes API prices in US dollars per million tokens, with a euro option on the same page. Current rates for the models above:
+
+| Model | Input / output per 1M tokens | Licence of the weights |
+| --- | --- | --- |
+| Mistral Large 4 | $0.70 / $2.10 | Mistral Ecosystem Open-Weight |
+| Mistral 5 Flash | $0.21 / $0.60 | Mistral Ecosystem Open-Weight |
+| Mistral Small 4 | $0.15 / $0.60 | Apache 2.0 |
+| Mistral 5 Nano | $0.105 / $0.30 | Mistral Ecosystem Open-Weight |
+
+The Mistral Ecosystem Open-Weight licence is described by Mistral AI as a modified MIT licence; hosted model services need a separate commercial agreement. Prices have mostly moved down: on September 17, 2024 Mistral Large 2 went from $3 / $9 to $2 / $6, and Mistral Large 3 launched at $0.50 / $1.50 in December 2025. Our [pricing table](/pricing/) sets these rates next to OpenAI's.
+
+## Recent deprecations
+
+The deprecation table in Mistral AI's docs shows that Mistral Large 3, Mistral Medium 3.5 and several Voxtral audio models were deprecated on October 31, 2026, with retirement on April 30, 2027. Codestral 25.08 was deprecated on November 30, 2026 and retires on December 31, 2026. Mistral AI's API also hosts third-party open-weight models such as GLM 5.3 and DeepSeek V4.1 Flash, which are not covered here.

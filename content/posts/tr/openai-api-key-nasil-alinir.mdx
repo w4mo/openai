@@ -1,0 +1,111 @@
+---
+title: "OpenAI API key nasıl alınır, başlamak ne kadar tutar"
+description: "OpenAI API key alma, Aralık 2026'da OpenAI belgelerine göre: telefon doğrulaması, proje anahtarları, 5 $ asgari kredi alımı ve kullanım katmanları."
+lang: tr
+translationKey: openai-api-key
+type: guide
+publishedAt: 2026-12-23
+updatedAt: 2026-12-23
+companies:
+  - openai
+models:
+  - gpt-6-luna
+  - gpt-6-2-sol
+topics:
+  - products
+  - api-pricing
+summary:
+  - "OpenAI API key, API platformunun API anahtarları sayfasında oluşturuluyor; ilk anahtar için SMS ile, Türkiye dahil bazı ülkelerde WhatsApp ile telefon doğrulaması gerekiyor."
+  - "OpenAI gizli anahtarın tamamını yalnızca oluşturulduğu anda gösteriyor; kaybolan anahtarın yerine yenisi oluşturulmalı."
+  - "Yeni API hesapları ön ödemeli: asgari kredi alımı 5 $, varsayılan tutar 10 $ ve satın alınan kredilerin süresi bir yılda doluyor."
+  - "ChatGPT aboneliği API kullanımını karşılamıyor; API kullanımı anahtarın ait olduğu organizasyona faturalanıyor."
+sources:
+  - title: "API credits for ChatGPT subscribers"
+    url: "https://developers.openai.com/api/docs/guides/chatgpt-api-credits"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+  - title: "Developer quickstart"
+    url: "https://developers.openai.com/api/docs/quickstart"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+  - title: "Where do I find my OpenAI API Key?"
+    url: "https://help.openai.com/en/articles/4936850-where-do-i-find-my-openai-api-key"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+  - title: "What does phone verification look like?"
+    url: "https://help.openai.com/en/articles/8983040-what-does-phone-verification-look-like"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+  - title: "Managing projects in the API platform"
+    url: "https://help.openai.com/en/articles/9186755-managing-projects-in-the-api-platform"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+  - title: "Setting up and managing prepaid API billing"
+    url: "https://help.openai.com/en/articles/8264644-how-can-i-set-up-prepaid-billing"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+  - title: "Rate limits"
+    url: "https://developers.openai.com/api/docs/guides/rate-limits"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+  - title: "Supported countries and territories"
+    url: "https://developers.openai.com/api/docs/supported-countries"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+  - title: "OpenAI API pricing"
+    url: "https://developers.openai.com/api/docs/pricing"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+draft: false
+---
+
+OpenAI API key almak için OpenAI'ın API platformuna giriş yapıp bir cep telefonu numarasını doğruluyor, ardından API anahtarları sayfasında ya da bir proje içinde gizli anahtar oluşturuyorsunuz. Anahtarı kullanmak ilk istekten itibaren ücretli: yeni API hesapları ön ödemeli ve OpenAI'ın yardım merkezi asgari kredi alımını 5 $ olarak veriyor. Bu rehber, OpenAI'ın 23 Aralık 2026'da okunan kendi belgelerini adım adım izliyor ve ardından ilk birkaç doların neye yettiğini gösteriyor.
+
+API, ChatGPT'den ayrı bir ürün; hesabı da faturası da ayrı. OpenAI'ın hızlı başlangıç belgesi, API kullanımının ChatGPT'den ayrı olarak anahtarın bağlı olduğu API organizasyonuna faturalandığını söylüyor. Bu ayrım [ChatGPT ve OpenAI API farkı](/tr/blog/chatgpt-openai-api-farki/) yazısında, şirketin kendisi [OpenAI genel bakış sayfasında](/tr/openai/) anlatılıyor.
+
+## Adım adım anahtar alma
+
+| Adım | Nerede | OpenAI belgeleri ne diyor |
+| --- | --- | --- |
+| 1. Ülkenizi kontrol edin | Desteklenen ülkeler listesi | Listedeki ülke ve bölgelerin dışından erişim hesabın engellenmesine veya askıya alınmasına yol açabilir; Türkiye listede |
+| 2. Telefon numarası doğrulayın | API platformu, yalnızca ilk anahtar | İlk API anahtarını oluşturmak için zorunlu, sonraki anahtarlar için değil |
+| 3. Anahtarı oluşturun | API anahtarları sayfası veya bir projenin API Keys ayarları | Create new secret key seçeneği kullanılıyor; her projenin kendi anahtarları var |
+| 4. Saklayın | Kendi bilgisayarınız | Gizli anahtarın tamamı yalnızca oluşturulduğu anda gösteriliyor |
+| 5. Ortam değişkenine aktarın | Terminal | Hızlı başlangıç belgesi OPENAI_API_KEY adlı ortam değişkenini kullanıyor; her OpenAI SDK'sı bunu otomatik okuyor |
+| 6. Kredi ekleyin | Organizasyonun fatura özeti | Asgari alım 5 $, varsayılan 10 $ |
+
+Telefon doğrulaması SMS ile, bazı ülkelerde de WhatsApp ile yapılıyor. OpenAI'ın WhatsApp ile doğrulama yapılabilen ülkeler listesinde Hindistan, Endonezya, Mısır ve Pakistan gibi ülkelerle birlikte Türkiye de var. Sabit hatlar, VoIP numaraları, Google Voice numaraları ve özel ücretli numaralar kabul edilmiyor; kodlar e-posta veya sesli arama ile gönderilemiyor.
+
+Anahtarlar projelere ait. Her organizasyonun silinemeyen bir Default projesi var ve bir proje içinde oluşturulan anahtar o projeyle ve kaynaklarıyla sınırlı. Anahtarı oluştururken izinlerini kısıtlayabilirsiniz; örneğin dosya yükleme veya silme izni vermeden yalnızca okuma izni tanıyabilirsiniz. Seçenek projenizde varsa, anahtarın kendisine ABD doları cinsinden aylık kesin harcama sınırı da koyabilirsiniz; sınır uygulanmaya başladığında o anahtarla yapılan istekler `api_key_spend_limit_exceeded` koduyla başarısız oluyor. OpenAI uygulamanın zaman alabileceği, bu yüzden harcamanın belirlenen sınırı aşabileceği uyarısını yapıyor.
+
+## Başlamak ne kadar tutar
+
+| Kalem | Tutar | Kaynak |
+| --- | --- | --- |
+| Asgari ilk kredi alımı | 5 $ | Ön ödemeli faturalama yardım makalesi |
+| Varsayılan ilk alım | 10 $ | Ön ödemeli faturalama yardım makalesi |
+| Asgari otomatik yükleme | 5 $ | Ön ödemeli faturalama yardım makalesi |
+| Kredi geçerlilik süresi | Bir yıl (13 Kasım 2026'dan sonra Japonya'da alınan krediler için 180 gün) | Ön ödemeli faturalama yardım makalesi |
+| Aylık kullanım sınırı, Free katmanı | 100 $ | Rate limit kılavuzu |
+| 5 $ alımdan sonra aylık kullanım sınırı (Build katmanı) | 500 $ | Rate limit kılavuzu |
+
+Kurulum sırasında OpenAI otomatik yüklemeyi varsayılan olarak açık getiriyor; otomatik kredi alımı istemiyorsanız onaylamadan önce kapatın. Satın alınan krediler; yasa, sözleşme veya onaylanmış bir istisna dışında iade edilmiyor. Bakiye bittiğinde istekler `credit_balance_exhausted` koduyla faturalama hatası döndürüyor. OpenAI ayrıca erişimin hemen durmayabileceğini, bu aradaki kullanımın eksi bakiye olarak görünüp bir sonraki alımdan düşüldüğünü ve ön ödemeli bakiyenin anlık bir harcama kesicisi olarak görülmemesi gerektiğini belirtiyor.
+
+Katmanlar yalnızca harcamayı değil hızı da etkiliyor. İlk 5 $'lık kredi alımı organizasyonu Build katmanına, sonraki alımlar Launch ve Grow katmanlarına taşıyor. Tablonun tamamı [OpenAI rate limit ve kullanım katmanları](/tr/blog/openai-rate-limit-kullanim-katmanlari/) rehberimizde.
+
+## 5 $ neye yetiyor
+
+Fiyatlar milyon token başına ve modele göre değişiyor. OpenAI'ın fiyat sayfasında, amiral tablosundaki dört GPT-6 modelinin en düşük fiyatlısı olan [GPT-6 Luna](/tr/models/gpt-6-luna/) milyon girdi tokenı başına 0,10 $, milyon çıktı tokenı başına 0,50 $; [GPT-6.2 Sol](/tr/models/gpt-6-2-sol/) ise 2 $ / 10 $. 1.000 girdi ve 500 çıktı tokenlı tek bir istek düşünelim:
+
+| Model | Bir isteğin maliyeti | 5 $ ile istek sayısı |
+| --- | --- | --- |
+| GPT-6 Luna | 0,0001 $ + 0,00025 $ = 0,00035 $ | Yaklaşık 14.285 |
+| GPT-6.2 Sol | 0,002 $ + 0,005 $ = 0,007 $ | Yaklaşık 714 |
+
+Bunlar standart liste fiyatları. Önbelleğe alınmış girdi, Batch API ve diğer seçenekler fiyatı değiştiriyor; ayrıntılar [yapay zeka API fiyatları nasıl okunur](/tr/blog/yapay-zeka-api-fiyatlari-nasil-okunur/) rehberinde, tüm güncel modellerin fiyatları da [fiyat tablomuzda](/tr/pricing/).
+
+## Sık karşılaşılan sorunlar
+
+ChatGPT aboneliği API'yi finanse etmiyor. İstisna, uygun Pro ve Business planlarında abonenin sahibi olduğu ve bağladığı API organizasyonuna ayda 500 $'a kadar API kredisi veren avantaj; OpenAI'ın hızlı başlangıç belgesi uygun abonelere kredi almadan önce bu kredileri talep etmelerini ve tahsisi kontrol etmelerini söylüyor. Bir anahtar çalışmayı bırakırsa önce hata koduna bakın: faturalama hatası, harcama sınırı ve rate limit hatasının her biri HTTP 429 döndürüyor ama farklı çözümler gerektiriyor. Anahtarı kaybederseniz API anahtarları sayfasından silip yenisini oluşturun; OpenAI silinen bir anahtara dayanan uygulamaların çalışmayı bırakabileceğini belirtiyor, bu yüzden önce onları güncelleyin.
+
+Model Ledger bağımsızdır ve OpenAI ile bağlantılı değildir. Anahtarları yalnızca OpenAI'ın kendi platformunda oluşturun ve kimseyle paylaşmayın.

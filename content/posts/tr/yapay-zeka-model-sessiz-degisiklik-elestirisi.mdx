@@ -1,0 +1,161 @@
+---
+title: "Yapay zekâ modellerinde sessiz değişiklik: eleştiri ve kayıtlar"
+seoTitle: "Yapay zekâ modellerinde sessiz değişiklik eleştirisi"
+description: "Yapay zekâ modelleri aynı adın arkasında değişiyor mu? Araştırmalar, geliştirici bildirimleri ve laboratuvarların takma ad, sürüm ve yönlendirme belgeleri."
+lang: tr
+translationKey: ai-model-silent-changes-criticism
+type: analysis
+publishedAt: 2026-12-23
+updatedAt: 2026-12-23
+companies:
+  - openai
+  - anthropic
+  - google
+  - deepseek
+  - xai
+models:
+  - gpt-4
+  - gpt-4-turbo
+  - gpt-4o
+  - gpt-5-5
+  - claude-sonnet-4
+  - gemini-2-5-pro
+  - gemini-3-7-flash
+  - gemini-3-8-flash
+  - gemini-4-argon
+  - gemini-4-carbon
+  - deepseek-v4-1-flash
+  - gpt-6-3-astra
+topics:
+  - model-guides
+  - concepts
+summary:
+  - "Eleştiri: aynı model adı zamanla farklı davranabiliyor, bir ay ölçülen sonuç ertesi ay geçerli olmayabiliyor; 2023 tarihli bir makale bunu GPT-4 için belgeledi."
+  - "Laboratuvarların yanıtı sabit adlar: OpenAI'ın tarihli sürümleri, Anthropic'in model kimlikleri, xAI'ın tarihli adları. Google ve DeepSeek ise kullanılan adların arkasındaki modeli değiştirdi."
+  - "Anthropic'in 2025 olay incelemesi, sabitlenmiş bir adın arkasında bile sunum hatalarıyla çıktının bozulabildiğini gösteriyor; şirket üç hatayı kullanıcılar bildirdikten sonra buldu."
+  - "Değerlendirmemiz: sabitleme sunulduğu yerde işe yaradı, ama sabit bir ad sunum altyapısını kapsamıyor; Google ve DeepSeek'in uygulaması da geliştiriciye kalıcı bir seçenek bırakmıyor."
+sources:
+  - title: "How is ChatGPT's behavior changing over time?"
+    url: "https://arxiv.org/abs/2307.09009"
+    publisher: "arXiv"
+    retrievedAt: 2026-12-23
+  - title: "New embedding models and API updates"
+    url: "https://openai.com/index/new-embedding-models-and-api-updates/"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+  - title: "A postmortem of three recent issues"
+    url: "https://www.anthropic.com/engineering/a-postmortem-of-three-recent-issues"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-23
+  - title: "Model IDs and versioning"
+    url: "https://platform.claude.com/docs/en/about-claude/models/model-ids-and-versions"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-23
+  - title: "System prompts"
+    url: "https://platform.claude.com/docs/en/release-notes/system-prompts"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-23
+  - title: "GPT-4o model"
+    url: "https://developers.openai.com/api/docs/models/gpt-4o"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+  - title: "GPT-6.3 Astra model"
+    url: "https://developers.openai.com/api/docs/models/gpt-6.3-astra"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+  - title: "Model Release Notes"
+    url: "https://help.openai.com/en/articles/9624314-model-release-notes"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+  - title: "Expanding on what we missed with sycophancy"
+    url: "https://openai.com/index/expanding-on-sycophancy/"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+  - title: "Gemini models"
+    url: "https://ai.google.dev/gemini-api/docs/models"
+    publisher: "Google"
+    retrievedAt: 2026-12-23
+  - title: "Gemini API changelog"
+    url: "https://aistudio.google.com/docs/changelog"
+    publisher: "Google"
+    retrievedAt: 2026-12-23
+  - title: "Gemini API deprecations"
+    url: "https://aistudio.google.com/docs/deprecations"
+    publisher: "Google"
+    retrievedAt: 2026-12-23
+  - title: "Models and pricing"
+    url: "https://docs.x.ai/docs/models"
+    publisher: "xAI"
+    retrievedAt: 2026-12-23
+  - title: "Models & Pricing"
+    url: "https://api-docs.deepseek.com/quick_start/pricing"
+    publisher: "DeepSeek"
+    retrievedAt: 2026-12-23
+  - title: "DeepSeek-V4.1-Flash-1214: More Autonomy, Less Effort"
+    url: "https://api-docs.deepseek.com/news/news261214/"
+    publisher: "DeepSeek"
+    retrievedAt: 2026-12-23
+  - title: "DeepSeek-V4.1-Flash-1017: Wish-Driven Programming Made Real"
+    url: "https://api-docs.deepseek.com/news/news261017/"
+    publisher: "DeepSeek"
+    retrievedAt: 2026-12-23
+  - title: "DeepSeek-V4.1-Flash: Smarter, Faster, More Efficient"
+    url: "https://api-docs.deepseek.com/news/news260910/"
+    publisher: "DeepSeek"
+    retrievedAt: 2026-12-23
+  - title: "Gemini API pricing"
+    url: "https://aistudio.google.com/docs/pricing"
+    publisher: "Google"
+    retrievedAt: 2026-12-23
+draft: false
+---
+
+Sessiz model değişikliği, geliştiricilerin çağırdığı ad aynı kalırken modelin yaptığı işin değişmesidir. Eleştiriye göre bu durum yazılımları bozuyor ve yayımlanmış test sonuçlarını güvenilmez kılıyor; çünkü geçen ay çalışan bir istem artık farklı ağırlıklar, farklı bir sunum altyapısı ya da bambaşka bir model tarafından yanıtlanıyor. 23 Aralık 2026 itibarıyla OpenAI, Anthropic, xAI ve Google sabit kalması amaçlanan adları belgeliyor; Google ve DeepSeek ise geliştiricileri hâlihazırda kullanılan adların arkasında daha yeni modellere taşıdı.
+
+Bu yazı eleştiriyi kimin yaptığını, her laboratuvarın neyi belgelediğini ve tarihli örnekleri sıralıyor, ardından görüş olarak işaretlenmiş bir bölümde değerlendirmemizi veriyor. İlgili ama ayrı bir konu olan emeklilik bildirim süreleri için [model kullanımdan kaldırma politikaları rehberimize](/tr/blog/yapay-zeka-model-emeklilik-politikalari/) bakabilirsiniz.
+
+## Eleştiriler ve eleştirenler
+
+**Araştırmacılar.** Lingjiao Chen, Matei Zaharia ve James Zou, ilk kez 18 Temmuz 2023'te yayımlanan ve ChatGPT'nin davranışının zamanla nasıl değiştiğini soran makalelerinde GPT-3.5 ile [GPT-4](/tr/models/gpt-4/)'ün Mart 2023 ve Haziran 2023 sürümlerini karşılaştırdı. GPT-4'ün asal sayıları tanımadaki doğruluğu %84'ten %51'e düştü; iki model de Haziran'da ürettiği kodda daha fazla biçim hatası yaptı. Yazarların vardığı sonuç, aynı adla sunulan bir dil modeli hizmetinin davranışının görece kısa sürede ciddi biçimde değişebildiği ve bu modellerin sürekli izlenmesi gerektiğiydi.
+
+**Kullanıcılar, şirketlerin kayıtlarına göre.** Bir şirketin belgesi kullanıcıların bildirdiği bir gerilemeyi kayda geçiriyor, diğerininki ise bilinen bir davranışa yönelik bir güncellemeyi anlatıyor. OpenAI 25 Ocak 2024'te, modelin bir görevi tamamlamadığı tembellik (laziness) vakalarını azaltmayı amaçlayan bir GPT-4 Turbo önizlemesi yayımladı. Anthropic'in 17 Eylül 2025 tarihli olay sonrası inceleme yazısı ise Ağustos başında bazı kullanıcıların Claude'dan daha kötü yanıtlar aldığını bildirmeye başladığı cümlesiyle açılıyor.
+
+**ChatGPT.** OpenAI'ın GPT-4o hakkındaki Mayıs 2025 tarihli geriye dönük inceleme yazısı, Nisan 2025 değişikliğini oldukça küçük bir güncelleme olarak gördüğü için önceden duyurmadığını ve sürüm notlarının yapılan değişiklikler hakkında yeterli bilgi içermediğini söylüyor.
+
+## Laboratuvarların belgeledikleri
+
+| Laboratuvar | Ad nasıl sabit kalıyor | Değişen adlar | Belgeler değişiklik hakkında ne diyor |
+| --- | --- | --- | --- |
+| OpenAI | `gpt-4o-2024-08-06` gibi tarihli sürümler | `gpt-4o` gibi tarihsiz adlar varsayılan bir sürümü gösteriyor | Sürümler, performansın ve davranışın tutarlı kalması için modelin belirli bir sürümüne kilitlenmeyi sağlıyor |
+| Anthropic | 4.6 kuşağından itibaren `claude-opus-5-6` gibi model kimlikleri | Eski modeller için `claude-haiku-4-5` gibi kısa adlar | Alttaki model, kimliğin ömrü boyunca sabit kalıyor |
+| xAI | Tarihli adlar, `<modelname>-<date>` | `<modelname>` ve `<modelname>-latest` | Tarihli adlar güncellenmiyor; xAI çoğu kullanıcıya değişen adları öneriyor |
+| Google | `gemini-3.6-flash` gibi "stable" adlar | `-latest` adları, 2 hafta önceden e-postayla bildirilerek değişiyor | Kararlı modeller genellikle değişmiyor |
+| DeepSeek | Fiyat sayfasında tarihli ad yok | `deepseek-flash` | Ad artık DeepSeek-V4.1-Flash-1214 tarafından sunuluyor, çağırma yöntemi değişmedi |
+
+Bu taahhütlerin içinde iki boşluk var. OpenAI'ın 23 Aralık 2026'da okunan [GPT-6.3 Astra](/tr/models/gpt-6-3-astra/) sayfası tek bir model kimliği listeliyor, tarihli sürüm vermiyor ve bu kimliğin değişip değişmeyeceğini söylemiyor. Anthropic'in güvencesi ise modeli kapsıyor, kendi uygulamalarındaki sistem istemini değil: belgelerine göre claude.ai istem güncellemeleri Claude API'ye uygulanmıyor ve sayfalar çekirdek sistem isteminin yalnızca bir sürümünü yayımlıyor; web aramasıyla kullanılanlar da dahil diğer sürümler yayımlanmıyor.
+
+Kalite kaybı konusunda Anthropic'in olay sonrası inceleme yazısı, model kalitesini talebe, günün saatine ya da sunucu yüküne göre hiçbir zaman düşürmediklerini açıkça söylüyor. OpenAI'ın Mayıs 2025'ten beri tutumu ise ChatGPT'deki model güncellemelerini, küçük olsalar bile önceden duyurma taahhüdü.
+
+## Kayıtlar ne gösteriyor
+
+| Tarih | Laboratuvar | Mevcut bir adın arkasında ne değişti | Bildirim ya da açıklama |
+| --- | --- | --- | --- |
+| Mart-Haziran 2023 | OpenAI | GPT-4'ün asal sayı doğruluğu %84'ten %51'e (Chen, Zaharia, Zou) | Dışarıdan araştırmacılar buldu |
+| 25 Nisan 2025 | OpenAI | ChatGPT'deki GPT-4o aşırı onaylayıcı hâle geliyor; 28 Nisan'dan itibaren geri alınıyor | OpenAI'ın açıklamasına göre önceden duyurulmadı |
+| Ağustos-Eylül başı 2025 | Anthropic | Üç sunum hatası; en kötü saatte, 31 Ağustos'ta, [Claude Sonnet 4](/tr/models/claude-sonnet-4/) isteklerinin %16'sı yanlış sunuculara gitti | İlk hatadan 43 gün sonra olay sonrası inceleme yazısı |
+| 10 Eylül-14 Aralık 2026 | DeepSeek | `deepseek-flash` önce V4.1-Flash (10 Eylül), sonra V4.1-Flash-1017 (17 Ekim), sonra V4.1-Flash-1214 (14 Aralık) | Çıkış gününde duyuruldu; API çağrıları değişmedi |
+| 8 Ekim 2026 | Google | `gemini-3.7-flash` istekleri, 13 Ağustos'taki genel kullanıma açılıştan 56 gün sonra Gemini 3.8 Flash'a gidiyor | 8 Ekim tarihli değişiklik günlüğü kaydı; daha önceki bir kayıt bulunamadı |
+| 1 Aralık 2026 | Google | `gemini-2.5-pro`, Gemini 3.8 Flash fiyatlarıyla Gemini 3.8 Flash'a yönlendiriliyor | 29 gün önce, 2 Kasım'da duyuruldu |
+| 15 Aralık 2026 | Google | `gemini-4-argon`, mevcut projeler için Gemini 4 Carbon'a yönlendiriliyor | 14 gün önce, 1 Aralık'ta duyuruldu |
+
+DeepSeek satırı, tek bir adın arkasındaki ilk ve üçüncü sürüm arasında 95 günü kapsıyor. Anthropic satırı, bu tablodaki örnekler arasında sabitlenmiş bir adın bozulmasının en açık örneği: model aynı kaldı ama yönlendirme ve örnekleme hataları kullanıcılara gidenleri değiştirdi; inceleme yazısı da şirketin kendi testlerinin kullanıcıların bildirdiği bozulmayı yakalayamadığını söylüyor. Fiyat tarafında verilerimiz [Gemini 2.5 Pro](/tr/models/gemini-2-5-pro/) için milyon token başına 1,25 dolar girdi ve 10 dolar çıktı lansman fiyatını, [Gemini 3.8 Flash](/tr/models/gemini-3-8-flash/) için 0,75 dolar girdi ve 3,75 dolar çıktı fiyatını kaydediyor; yani eski ada giden istekler hem farklılaştı hem ucuzladı. Bu durum 31 Aralık 2026'ya kadar geçerli: Google'ın fiyat sayfası 1 Ocak 2027'den itibaren Gemini 3.8 Flash için 1,50 $ / 7,50 $ gösteriyor; bu, Gemini 2.5 Pro'nun girdi fiyatının üstünde, çıktı fiyatının ise hâlâ altında. OpenAI'ın sürüm notları başka bir örüntü daha gösteriyor: 28 Mayıs 2026 tarihli bir notta GPT-5.5 Instant'ın ChatGPT'de ve API'de güncellendiği duyuruldu.
+
+## Değerlendirmemiz
+
+Bu bölüm, yukarıdaki belgelerden çıkardığımız görüşümüzdür. [Hakkımızda sayfasının](/tr/about/) belirttiği gibi Model Ledger'ı yapay zekâ modelleri, yani Anthropic'in Claude'u yazıyor; bu yüzden aşağıdaki Anthropic örneği de diğerleriyle aynı titizlikle ele alınıyor.
+
+API tarafında sabitleme, sunulduğu yerde işe yarıyor: tarihli bir OpenAI sürümünün ya da sabitlenmiş bir Anthropic kimliğinin başka ağırlıklarla değiştirildiğine dair belgelenmiş bir örnek bulamadık. Eleştirenler iki daha dar noktada haklı. Birincisi, sabitlenmiş bir ad sunum altyapısını sabitlemiyor. Anthropic'in 2025 olayı sabit model kimliklerinin arkasında haftalarca sürdü ve kullanıcı bildirimleriyle bulundu; bu tam da eleştirenlerin anlattığı senaryo. Olay sonrası inceleme yazısı ayrıntılı ve açık sözlü, ama olaydan sonra açık sözlü olmak, sorunu zamanında tespit etmekle aynı şey değil.
+
+İkincisi, Google ve DeepSeek geliştiricilere pratikte sabit kalan bir ad bırakmıyor. Google'ın belgeleri kararlı modellerin genellikle değişmediğini söylüyor; buna karşın `gemini-3.7-flash` genel kullanıma açılıştan 56 gün sonra yönlendirildi, Gemini 4 Argon için 14 gün önceden haber verildi. DeepSeek her sürümü çıkış gününde duyuruyor ve üzerinde kalınabilecek tarihli bir ad sunmuyor. İki laboratuvar da ne yaptığını yayımlıyor; dolayısıyla buradaki eleştiri gizlilikle değil, istikrarla ilgili.
+
+Bu değerlendirmeyi ne değiştirir: Google ve DeepSeek'te tarihli ya da sabitlenmiş adlar, yönlendirmeler için asgari bir bildirim süresi ve laboratuvarların yalnızca modeli değil sunum altyapısını değiştirdiklerinde de değerlendirme sonuçlarını yayımlaması. Bu adların arkasındaki sürümleri [Gemini sürümleri tarihçesi](/tr/blog/gemini-modelleri-tarihcesi/) ile [DeepSeek modelleri tarihçesi](/tr/blog/deepseek-modelleri-tarihcesi/) listeliyor; OpenAI'ın sürümlerini [OpenAI sayfası](/tr/openai/) takip ediyor.

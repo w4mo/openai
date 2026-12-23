@@ -1,0 +1,179 @@
+---
+title: "AI model deprecation: how each lab retires its models"
+description: "How much notice OpenAI, Anthropic, Google, Microsoft, Mistral AI and other labs give before shutting a model down, and what happens to requests afterwards."
+lang: en
+translationKey: ai-model-deprecation-policies
+type: guide
+publishedAt: 2026-12-22
+updatedAt: 2026-12-23
+companies:
+  - openai
+  - anthropic
+  - google
+  - microsoft
+  - mistral
+  - alibaba
+  - deepseek
+  - xai
+  - moonshot
+  - meta
+models:
+  - gpt-4o
+  - gpt-4o-mini
+  - gpt-4-1
+  - gpt-4-1-mini
+  - gpt-5
+  - gpt-5-1
+  - gpt-6-luna
+  - claude-opus-4-5
+  - claude-opus-5-6
+  - claude-sonnet-4-5
+  - claude-opus-4-1
+  - claude-opus-4
+  - claude-sonnet-4
+  - claude-3-opus
+  - gemini-2-5-pro
+  - gemini-2-0-flash
+  - gemini-3-8-flash
+  - gemini-4-argon
+  - gemini-4-carbon
+  - mistral-large-3
+  - grok-4-3
+topics:
+  - model-guides
+  - methodology
+summary:
+  - "Published minimum notice for a generally available model ranges from 60 days (Anthropic, Microsoft) to 3 months (Alibaba Cloud) and 6 months (OpenAI, Mistral AI)."
+  - "Google, xAI, DeepSeek, Moonshot AI and Meta publish no fixed notice period on the pages read; Google calls its listed dates the earliest possible."
+  - "After the date, requests either fail with an error or are rerouted to a newer model and billed at that model's price, depending on the lab."
+  - "OpenAI's GPT-4o got 92 days' notice in October 2026, shorter than the six months its page states for generally available models."
+sources:
+  - title: "OpenAI API deprecations"
+    url: "https://developers.openai.com/api/docs/deprecations"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-22
+  - title: "Claude model deprecations"
+    url: "https://platform.claude.com/docs/en/about-claude/model-deprecations"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-22
+  - title: "Gemini API deprecations"
+    url: "https://aistudio.google.com/docs/deprecations"
+    publisher: "Google"
+    retrievedAt: 2026-12-22
+  - title: "Gemini API changelog"
+    url: "https://aistudio.google.com/docs/changelog"
+    publisher: "Google"
+    retrievedAt: 2026-12-22
+  - title: "Foundry Models lifecycle and support policy"
+    url: "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirements"
+    publisher: "Microsoft"
+    retrievedAt: 2026-12-22
+  - title: "Mistral AI model lifecycle"
+    url: "https://docs.mistral.ai/inference/model-lifecycle"
+    publisher: "Mistral AI"
+    retrievedAt: 2026-12-22
+  - title: "Mistral AI models overview"
+    url: "https://docs.mistral.ai/getting-started/models/models_overview/"
+    publisher: "Mistral AI"
+    retrievedAt: 2026-12-22
+  - title: "Model Studio model deprecation"
+    url: "https://www.alibabacloud.com/help/en/model-studio/model-depreciation"
+    publisher: "Alibaba Cloud"
+    retrievedAt: 2026-12-22
+  - title: "DeepSeek V4 preview release"
+    url: "https://api-docs.deepseek.com/news/news260424"
+    publisher: "DeepSeek"
+    retrievedAt: 2026-12-22
+  - title: "May 15 model retirement"
+    url: "https://docs.grok.com/developers/migration/may-15-retirement"
+    publisher: "SpaceX Super Intelligence"
+    retrievedAt: 2026-12-22
+  - title: "Kimi API pricing"
+    url: "https://platform.kimi.ai/docs/pricing/chat"
+    publisher: "Moonshot AI"
+    retrievedAt: 2026-12-22
+  - title: "Meta Model API pricing"
+    url: "https://dev.meta.ai/docs/pricing-rate-limits"
+    publisher: "Meta"
+    retrievedAt: 2026-12-22
+draft: false
+---
+
+When an AI lab retires a model, the model name stops working on its API, usually after a notice period that the lab sets itself. That period is published by some labs and not by others: on 22 December 2026, the minimum notice for a generally available model was 60 days at Anthropic and Microsoft, 3 months at Alibaba Cloud and 6 months at OpenAI and Mistral AI, while Google, xAI, DeepSeek, Moonshot AI and Meta gave no fixed figure on the pages we read.
+
+This guide compares those rules from each lab's own deprecation page, then checks how much notice was actually given for recent retirements. For the dates on which specific OpenAI models stop working, see the [OpenAI overview](/openai/).
+
+## The words labs use
+
+Most labs describe the same three steps with slightly different words:
+
+- **Deprecated:** the lab has announced a retirement date and names a replacement. The model still works. OpenAI's page puts it as "You can still use it until its shutdown date."
+- **Retired or shut down:** the model no longer answers. Anthropic's page says "Requests to retired models fail."
+- **Legacy:** an earlier stage at Anthropic and Microsoft (optional at Microsoft), meaning newer models exist and the old one will stop receiving updates.
+
+Microsoft adds a twist: on Azure, a deprecated model can still be deployed by existing customers but not by new ones, and its Models API reports a retired model with the status `Deprecated`, a point its documentation spells out because the two words are easy to confuse.
+
+## Published policies compared
+
+| Lab | Minimum notice, generally available models | Preview or other models | What happens to requests afterwards |
+| --- | --- | --- | --- |
+| OpenAI | At least 6 months | 3 months for specialised variants and image models; preview models as little as 2 weeks | "No longer accepts requests through the standard API" |
+| Anthropic | At least 60 days for publicly released models | Not stated separately | Requests fail; the Claude API returns 404 `not_found_error` |
+| Microsoft (Foundry) | 60 days, after a minimum life of 6 or 12 months | Preview models: 15 days | All inference returns `410 Gone`; standard deployments can be upgraded automatically |
+| Mistral AI | 6 months | Labs, preview and third-party models: 1 month | Error 400 `invalid_model`, or routed to the replacement at its price |
+| Alibaba Cloud | At least 3 months; new purchases stop 30 days after notice | Preview models: 14 days | Pay-as-you-go calls fail |
+| Google (Gemini API) | No fixed period; listed dates are "earliest possible" | Not stated separately | Some endpoints are shut down, others rerouted to a newer model |
+| xAI, DeepSeek, Moonshot AI, Meta | No general policy on the pages read | Not stated | Varies by announcement |
+
+OpenAI and Microsoft both reserve the right to move faster. OpenAI's notice periods apply "unless safety or compliance concerns require a faster timeline", and Microsoft can invoke "an emergency retirement with shortened notice" for compliance or security issues.
+
+Anthropic goes further in one direction: for each active model its deprecation page lists a date before which it will not be retired. [Claude Opus 5.6](/models/claude-opus-5-6/), released on 21 December 2026, is listed as not to be retired before 21 December 2027, one year after release. Anthropic also says it has committed to long-term preservation of model weights. Microsoft makes a similar up-front promise on Azure: every GA model gets a retirement date at launch, at least 6 or 12 months out.
+
+## Notice actually given
+
+The table below measures the gap between the announcement and the retirement date for recent cases, using the dates on each lab's own deprecation page or changelog.
+
+| Lab | Models | Announced | Retirement | Days of notice |
+| --- | --- | --- | --- | --- |
+| OpenAI | GPT-3.5 Turbo, GPT-4, o1, o4-mini and others | 22 April 2026 | 23 October 2026 | 184 |
+| OpenAI | GPT-5, GPT-5 mini, GPT-5 nano, o3 | 11 June 2026 | 11 December 2026 | 183 |
+| OpenAI | GPT-5.1, GPT-5.4 nano | 1 October 2026 | 1 April 2027 | 182 |
+| OpenAI | GPT-4o, GPT-4o mini, GPT-4.1, GPT-4.1 mini | 14 October 2026 | 14 January 2027 | 92 |
+| Anthropic | Claude Opus 3 | 30 June 2025 | 5 January 2026 | 189 |
+| Anthropic | Claude Opus 4, Claude Sonnet 4 | 14 April 2026 | 15 June 2026 | 62 |
+| Anthropic | Claude Sonnet 4.5 | 30 September 2026 | 30 November 2026 | 61 |
+| Anthropic | Claude Opus 4.5 | 23 November 2026 | 22 January 2027 | 60 |
+| Google | Gemini 2.0 Flash and Flash-Lite | 18 February 2026 | 1 June 2026 | 103 |
+| Google | Gemini 2.5 Pro and 2.5 Flash (rerouted) | 2 November 2026 | 1 December 2026 | 29 |
+| DeepSeek | deepseek-chat, deepseek-reasoner | 24 April 2026 | 24 July 2026 | 91 |
+| Mistral AI | Mistral Large 3 | 31 October 2026 | 30 April 2027 | 181 |
+
+Two results stand out. OpenAI's notice for [GPT-4o](/models/gpt-4o/) and GPT-4.1 was 92 days, about half the six months its page lists for generally available models; the deprecation entry gives no reason. Google gave 29 days before rerouting [Gemini 2.5 Pro](/models/gemini-2-5-pro/), which fits its policy of not promising a fixed period.
+
+## Shutdown or reroute
+
+Labs differ in what a retired model name does.
+
+**Hard shutdown.** OpenAI, Anthropic, Alibaba Cloud and Microsoft return errors. Anthropic's Messages API answers with a 404 error, Microsoft with `410 Gone`. Code that still calls the old name breaks on the day.
+
+**Automatic reroute.** Google, xAI and Mistral AI often send the request to a newer model instead. From 1 December 2026, requests to `gemini-2.5-pro` go to [Gemini 3.8 Flash](/models/gemini-3-8-flash/) and are billed at its rates; from 15 December 2026, requests to [Gemini 4 Argon](/models/gemini-4-argon/) from existing projects go to Gemini 4 Carbon at Carbon rates, a change Google announced 14 days earlier, on 1 December. xAI retired eight models on 15 May 2026 and redirected most of them to [Grok 4.3](/models/grok-4-3/), billed at Grok 4.3's $1.25 / $2.50 per million input / output tokens. Mistral AI's lifecycle page says a retired model either fails with error 400 or goes to its replacement, "and you're billed at the replacement's price".
+
+A reroute keeps code running, but the answers come from a different model at a different price. A program written for one model's behaviour may need changes either way.
+
+**Partial removal.** Microsoft's automatic upgrades apply only to Global Standard, Data Zone Standard and Standard deployments; provisioned deployments must be migrated by hand. Microsoft also auto-upgrades the May 2024 version of GPT-4o to GPT-5.1 when it retires on 14 January 2027, while OpenAI recommends GPT-6 Luna as the replacement on its own API. Our [Azure OpenAI vs OpenAI API comparison](/blog/azure-openai-vs-openai-api/) covers this difference.
+
+## Labs without a published policy
+
+- **xAI** published a migration page for its 15 May 2026 retirement listing the models and where they are redirected, but no general notice period.
+- **DeepSeek** announced on 24 April 2026 that `deepseek-chat` and `deepseek-reasoner` would be fully retired and inaccessible after 15:59 UTC on 24 July 2026, three months later.
+- **Moonshot AI** closed its K2 series to newly registered users on 31 October 2026 and says it plans "to retire all K2 series models by the end of December 2026", without a day.
+- **Meta** removed two Muse Spark contributor variants from its Model API on 16 December 2026; its pricing page says requests to them fail.
+
+## What to do before a retirement date
+
+1. Check the deprecation page of the platform you actually use. Anthropic notes that Amazon Bedrock and Google-managed Google Cloud set their own retirement schedules for Claude, and Microsoft sets its own dates for OpenAI models.
+2. Watch for email: OpenAI, Anthropic and Microsoft all say they notify affected customers by email.
+3. Test the replacement early. Anthropic, Microsoft and Mistral AI all advise migrating before the date rather than relying on a redirect.
+4. Check the replacement's price. A reroute at Google, xAI or Mistral AI bills you at the new model's rate; our [pricing table](/pricing/) and the [models index](/models/), which records retirement dates for every model we track, show the figures side by side.
+
+The dates these policies produce are listed in [OpenAI's model shutdown dates](/blog/openai-model-deprecations-shutdown-dates/), [Claude's deprecation and retirement dates](/blog/claude-model-deprecations-retirement-dates/) and [every AI model retiring in 2027](/blog/ai-models-retiring-2027/); whether the notice periods are long enough is discussed in [the criticism of retirement notice periods](/blog/ai-model-retirement-notice-criticism/).

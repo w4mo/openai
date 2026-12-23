@@ -1,0 +1,150 @@
+---
+title: "OpenAI ses modelleri: Whisper, TTS, Realtime fiyatları"
+description: "OpenAI ses modellerinin Aralık 2026 fiyatları: dakika başına GPT-Live, token başına Realtime, transkripsiyon ücreti ve Whisper ile TTS'in kapanış tarihleri."
+lang: tr
+translationKey: openai-voice-models
+type: explainer
+publishedAt: 2026-12-23
+updatedAt: 2026-12-23
+companies:
+  - openai
+models:
+  - gpt-6-3-astra
+  - gpt-5-5
+topics:
+  - api-pricing
+  - products
+  - history
+summary:
+  - "OpenAI'ın en yeni ses modeli GPT-Live-1.2, aktif ses için dakikada 0,05 $, videoyla 0,07 $, beklemede 0,02 $ tutuyor ve saniye bazında faturalanıyor."
+  - "Realtime modelleri token başına faturalanıyor: gpt-realtime-2.1 milyon ses girdi / çıktı tokenı başına 32 $ / 64 $, mini sürümü 10 $ / 20 $."
+  - "Transkripsiyon dakikada 0,0045 $ (gpt-transcribe) ile 0,017 $ (gpt-live-transcribe) arasında; whisper-1 hâlâ 0,006 $ ama 26 Şubat 2027'de kapanıyor."
+  - "tts-1, tts-1-hd ve gpt-4o-mini-tts 6 Ocak 2027'de kapanıyor; OpenAI yerine gpt-realtime-2.1-mini modelini öneriyor."
+sources:
+  - title: "Pricing"
+    url: "https://developers.openai.com/api/docs/pricing"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+  - title: "Deprecations"
+    url: "https://developers.openai.com/api/docs/deprecations"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+  - title: "Updates"
+    url: "https://developers.openai.com/api/docs/changelog"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+  - title: "Introducing Whisper"
+    url: "https://openai.com/index/whisper/"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+  - title: "Introducing ChatGPT and Whisper APIs (archived 2 March 2023)"
+    url: "https://web.archive.org/web/20230302224815/https://openai.com/blog/introducing-chatgpt-and-whisper-apis"
+    publisher: "OpenAI via Internet Archive"
+    retrievedAt: 2026-12-23
+  - title: "New models and developer products announced at DevDay"
+    url: "https://openai.com/index/new-models-and-developer-products-announced-at-devday/"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+  - title: "Introducing the Realtime API"
+    url: "https://openai.com/index/introducing-the-realtime-api/"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+  - title: "OpenAI o1 and new tools for developers"
+    url: "https://openai.com/index/o1-and-new-tools-for-developers/"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+  - title: "Introducing next-generation audio models in the API"
+    url: "https://openai.com/index/introducing-our-next-generation-audio-models/"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+  - title: "Introducing gpt-realtime and Realtime API updates for production voice agents"
+    url: "https://openai.com/index/introducing-gpt-realtime/"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+  - title: "DevDay 2025"
+    url: "https://openai.com/devday/2025/"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+  - title: "Introducing GPT-Live"
+    url: "https://openai.com/index/introducing-gpt-live/"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+draft: false
+---
+
+OpenAI'ın ses modelleri iki farklı yöntemle fiyatlanıyor. En yenisi olan GPT-Live dakika başına faturalanıyor: OpenAI'ın 23 Aralık 2026'da okunan API fiyat sayfasına göre gpt-live-1.2 ile her aktif ses dakikası 0,05 $. Realtime modelleri ise token başına faturalanıyor; gpt-realtime-2.1 için milyon ses girdi tokenı 32 $, milyon ses çıktı tokenı 64 $. Transkripsiyon dakika başına ücretlendiriliyor ve 0,0045 $'dan başlıyor. Whisper ve eski metinden sese (TTS) modelleri hâlâ listede, ancak 2027'nin ilk aylarında kapanacaklar.
+
+Bu yazı her konuşma modelinin güncel fiyatını, 2022'deki Whisper'dan bu yana ürün yelpazesinin nasıl değiştiğini ve kapanan modellerin yerine neyin geldiğini anlatıyor. OpenAI'ın metin modelleri için [OpenAI genel bakış sayfamıza](/tr/openai/) ve [OpenAI'ın güncel API modelleri yazımıza](/tr/blog/openai-guncel-api-modelleri-aciklandi/) bakabilirsiniz.
+
+## Dört tür ses modeli
+
+OpenAI'ın ses modelleri yaptıkları işe göre ayrılıyor:
+
+- **GPT-Live** sesli bir sohbeti baştan sona yürütüyor. OpenAI onu "full-duplex", yani aynı anda dinleyip konuşabilen bir mimari olarak tanımlıyor; zor soruları arka planda bir metin modeline devrediyor. ChatGPT'deki lansmanında bu model [GPT-5.5](/tr/models/gpt-5-5/) idi.
+- **GPT-Realtime**, Realtime API'nin arkasındaki konuşmadan konuşmaya model ailesi. Akıl yürüten, araç çağıran ve sesle yanıt veren sesli ajanlar kurmak için kullanılıyor.
+- **Transkripsiyon modelleri** kaydedilmiş ya da akış halindeki konuşmayı metne çeviriyor: gpt-transcribe, gpt-live-transcribe ve eski whisper-1 ile gpt-4o-transcribe ailesi.
+- **Metinden sese modelleri** (tts-1, tts-1-hd, gpt-4o-mini-tts) `/v1/audio/speech` uç noktası üzerinden metni sesli okuyor. Üçü de kullanımdan kaldırılma sürecinde.
+
+Beşinci bir yol da bir metin modelinde ses anlama. [GPT-6.3 Astra](/tr/models/gpt-6-3-astra/) ses girdisini normal girdi fiyatı olan milyon token başına 8 $ ile kabul ediyor; fiyat sayfasına göre OpenAI saniyede 20, dakikada 1.200 girdi tokenı faturalıyor. Bu da çıktı hariç dakika başına yaklaşık 0,0096 $ ediyor.
+
+## Güncel fiyatlar
+
+Tüm rakamlar OpenAI'ın 23 Aralık 2026 tarihli fiyat sayfasından, ABD doları cinsinden. Token fiyatları milyon token başına.
+
+| Model | İşlev | Faturalama birimi | Fiyat | Durum |
+| --- | --- | --- | --- | --- |
+| gpt-live-1.2 | Sesli sohbet | Dakika başına, saniye bazında | Aktif ses 0,05 $; videoyla 0,07 $; bekleme 0,02 $ | Güncel |
+| gpt-realtime-2.1 | Konuşmadan konuşmaya | Token başına | Ses 32 $ / 64 $; metin 4 $ / 24 $; önbellekli girdi 0,40 $ | Güncel |
+| gpt-realtime-2.1-mini | Konuşmadan konuşmaya | Token başına | Ses 10 $ / 20 $; metin 0,60 $ / 2,40 $; önbellekli girdi ses 0,30 $, metin 0,06 $ | Güncel |
+| gpt-realtime-translate | Canlı çeviri | Dakika başına | 0,034 $ | Güncel |
+| gpt-live-transcribe | Akış transkripsiyonu | Dakika başına | 0,017 $ | Güncel |
+| gpt-transcribe | Dosya transkripsiyonu | Dakika başına | 0,0045 $ | Güncel |
+| gpt-audio-1.5 | Chat Completions'ta ses | Token başına | Ses 32 $ / 64 $; metin 2,50 $ / 10 $ | Güncel |
+| whisper-1 | Dosya transkripsiyonu | Dakika başına | 0,006 $ | 26 Şubat 2027'de kapanıyor |
+| gpt-4o-mini-transcribe | Dosya transkripsiyonu | Dakika başına | 0,003 $ | 26 Şubat 2027'de kapanıyor |
+| tts-1 | Metinden sese | Milyon karakter başına | 15 $ | 6 Ocak 2027'de kapanıyor |
+| tts-1-hd | Metinden sese | Milyon karakter başına | 30 $ | 6 Ocak 2027'de kapanıyor |
+| gpt-4o-mini-tts | Metinden sese | Token başına | Metin girdisi 0,60 $; ses çıktısı 12 $ | 6 Ocak 2027'de kapanıyor |
+
+GPT-Live rakamları yalnızca ses oturumunu kapsıyor. OpenAI'ın sayfasına göre 0,07 $'lık video ücretinin 0,05 $'ı ses, 0,02 $'ı video için; arka plandaki model ve araç ücretleri ayrıca ekleniyor. Bu durumda bir saatlik aktif GPT-Live sesi, ses katmanı için 3,00 $ tutuyor; buna devredilen metin modelinin kullanımı ekleniyor.
+
+Transkripsiyonda dakika başına fiyatlar karşılaştırmayı kolaylaştırıyor. Bir saatlik kayıt gpt-transcribe ile 0,27 $, whisper-1 ile 0,36 $, dosyalar yerine düşük gecikmeli akış için tasarlanan gpt-live-transcribe ile 1,02 $ tutuyor.
+
+## Ürün yelpazesi nasıl gelişti
+
+| Tarih | Gelişme | O tarihteki fiyat (* işaretli satırlar bugünkü fiyat sayfasından; duyuru notu fiyat vermiyor) |
+| --- | --- | --- |
+| 21 Eylül 2022 | Whisper açık kaynaklı konuşma tanıma modeli olarak yayımlandı | Ücretsiz indirme |
+| 1 Mart 2023 | Whisper large-v2, API'de whisper-1 adıyla sunuldu | Dakikada 0,006 $ |
+| 6 Kasım 2023 | DevDay'de tts-1 ve tts-1-hd ile metinden sese API'si, altı hazır ses | 1.000 karakter başına 0,015 $'dan başlayan |
+| 1 Ekim 2024 | gpt-4o-realtime-preview ile Realtime API herkese açık beta | Ses milyon token başına 100 $ / 200 $, dakikada yaklaşık 0,06 $ / 0,24 $ |
+| 17 Aralık 2024 | Realtime ses fiyatı %60 düşürüldü; GPT-4o mini Realtime API'ye eklendi | Ses 40 $ / 80 $; mini 10 $ / 20 $ |
+| 20 Mart 2025 | gpt-4o-transcribe, gpt-4o-mini-transcribe ve gpt-4o-mini-tts yayımlandı | Güncel liste fiyatları yukarıdaki tabloda |
+| 28 Ağustos 2025 | Realtime API gpt-realtime ile genel kullanıma açıldı | Ses 32 $ / 64 $, gpt-4o-realtime-preview'dan %20 düşük |
+| 6 Ekim 2025 | DevDay'de gpt-realtime-mini yayımlandı | Büyük modelden %70 daha ucuz olarak tanıtıldı |
+| 7 Mayıs 2026 | GPT-Realtime-2, GPT-Realtime-Translate ve GPT-Realtime-Whisper yayımlandı | GPT-Realtime-2 için ses 32 $ / 64 $* |
+| 12 Mayıs 2026 | Realtime API beta arayüzü kaldırıldı | Fiyat değişikliği yok |
+| 6 Temmuz 2026 | GPT-Realtime-2.1 ve GPT-Realtime-2.1 mini yayımlandı | Ses 32 $ / 64 $ ve 10 $ / 20 $* |
+| 8 Temmuz 2026 | GPT-Live-1 ve GPT-Live-1 mini, ChatGPT Voice'ta kullanıma girdi | Lansmanda yalnızca ChatGPT'de |
+| 28 Temmuz 2026 | gpt-transcribe ve gpt-live-transcribe yayımlandı | Dakikada 0,0045 $ ve 0,017 $* |
+| 10 Eylül 2026 | GPT-Live-1 API'de genel kullanıma açıldı | Dakikada 0,05 $, saniye bazında |
+| 18 Aralık 2026 | GPT-Live-1.2 canlı video girdisi ekledi | Videoyla dakikada 0,07 $ |
+
+Realtime ses girdisi fiyatı Ekim 2024 ile Ağustos 2025 arasında milyon token başına 100 $'dan 32 $'a indi. Bugünkü fiyat sayfası GPT-Realtime-2 ve 2.1'i aynı 32 $ / 64 $ ses fiyatıyla listeliyor; o tarihten beri eklenen düşük fiyatlar mini modellerden ve dakika başına ücretlendirilen ürünlerden geliyor.
+
+## Neler kapanıyor, OpenAI yerine ne öneriyor
+
+OpenAI'ın kullanımdan kaldırma sayfası, kapanış tarihi olan dört grup ses modeli listeliyor:
+
+- **Metinden sese, 6 Ocak 2027.** tts-1, tts-1-hd ve gpt-4o-mini-tts; önerilen yerine geçen model gpt-realtime-2.1-mini (duyuru 1 Ekim 2026). Sayfa bu modelin `/v1/audio/speech` üzerinde çalışmadığını ve üretilen konuşmanın metinle kelimesi kelimesine örtüşmeyebileceğini belirtiyor. Bir metnin birebir okunmasına ihtiyaç duyan geliştiriciler için doğrudan bir karşılık yok.
+- **Eski Realtime ve ses modelleri, 20 Ocak 2027.** gpt-realtime, gpt-4o-realtime, gpt-realtime-mini ile gpt-audio ve gpt-4o ses modelleri; yerlerine gpt-realtime-2.1, gpt-realtime-2.1-mini veya gpt-audio-1.5.
+- **Transkripsiyon, 26 Şubat 2027.** whisper-1, gpt-4o-transcribe, gpt-4o-mini-transcribe ve gpt-4o-transcribe-diarize; yerlerine gpt-live-transcribe veya gpt-transcribe.
+- **1 Haziran 2027.** gpt-realtime-2 (yerine gpt-realtime-2.1) ve gpt-live-1 (yerine gpt-live-1.1).
+
+Aynı sayfadaki metin modelleri için [OpenAI modellerinin kapanış tarihleri](/tr/blog/openai-model-kapanis-tarihleri/) yazımıza bakabilirsiniz.
+
+## Hangi fiyat sizin için geçerli
+
+Asıl fark faturalama biriminde. Bir transkripsiyon işinin maliyeti ses dakikası başına sabit. Bir Realtime oturumunun maliyeti ise iki tarafın ürettiği ses ve metin tokenlarına bağlı; uzun yanıtlar kısa yanıtlardan pahalı. GPT-Live ikisinin arasında duruyor: dakika başına sabit bir ses ücreti ve devrettiği modelin token maliyeti. Metin modellerinin fiyatları [fiyat tablomuzda](/tr/pricing/).
+
+Model Ledger bağımsızdır ve OpenAI ile bağlantılı değildir. Buradaki fiyatlar OpenAI'ın 23 Aralık 2026'daki liste fiyatlarıdır ve değişebilir; geçerli olan OpenAI'ın fiyat sayfasıdır.

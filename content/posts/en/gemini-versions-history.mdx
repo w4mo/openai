@@ -1,0 +1,160 @@
+---
+title: "Gemini versions and history: from Bard to Gemini 4"
+description: "Every Gemini generation with dates: Bard in 2023, Gemini 1.0 to 3.8, the Gemini 4 element models and Helium, and which API models still run today."
+lang: en
+translationKey: gemini-versions-history
+type: timeline
+publishedAt: 2026-12-22
+updatedAt: 2026-12-23
+companies:
+  - google
+models:
+  - gemini-1-0-pro
+  - gemini-1-5-pro
+  - gemini-1-5-flash
+  - gemini-2-0-flash
+  - gemini-2-5-pro
+  - gemini-2-5-flash
+  - gemini-2-5-flash-lite
+  - gemini-3-pro
+  - gemini-3-flash
+  - gemini-3-1-pro
+  - gemini-3-1-flash-lite
+  - gemini-3-5-flash
+  - gemini-3-6-flash
+  - gemini-3-5-flash-lite
+  - gemini-3-7-flash
+  - gemini-3-8-flash
+  - gemini-4-argon
+  - gemini-4-carbon
+  - gemini-4-hydrogen
+  - gemini-4-neon
+  - gemini-helium
+topics:
+  - history
+  - model-guides
+summary:
+  - "Google announced Bard on 6 February 2023, launched Gemini 1.0 on 6 December 2023 and renamed Bard to Gemini on 8 February 2024."
+  - "The Gemini API has gone through 1.0, 1.5, 2.0, 2.5, 3.x and Gemini 4 models; 21 API models are tracked here, 11 of them still selectable."
+  - "Gemini 4 uses element names: Argon, Carbon, Hydrogen and Neon, followed on 18 December 2026 by Gemini Helium."
+  - "Old Gemini models are increasingly routed to newer ones instead of being switched off, so an old model ID can keep working."
+sources:
+  - title: "Bard: an important next step on our AI journey"
+    url: "https://blog.google/technology/ai/bard-google-ai-search-updates/"
+    publisher: "Google"
+    retrievedAt: 2026-12-22
+  - title: "Introducing Gemini: our largest and most capable AI model"
+    url: "https://blog.google/technology/ai/google-gemini-ai/"
+    publisher: "Google"
+    retrievedAt: 2026-12-22
+  - title: "Bard becomes Gemini: Try Ultra 1.0 and a new mobile app today"
+    url: "https://blog.google/products/gemini/bard-gemini-advanced-app/"
+    publisher: "Google"
+    retrievedAt: 2026-12-22
+  - title: "Our next-generation model: Gemini 1.5"
+    url: "https://blog.google/technology/ai/google-gemini-next-generation-model-february-2024/"
+    publisher: "Google"
+    retrievedAt: 2026-12-22
+  - title: "Introducing Gemini 2.0: our new AI model for the agentic era"
+    url: "https://blog.google/technology/google-deepmind/google-gemini-ai-update-december-2024/"
+    publisher: "Google"
+    retrievedAt: 2026-12-22
+  - title: "Gemini 2.5: Our most intelligent AI model"
+    url: "https://blog.google/technology/google-deepmind/gemini-model-thinking-updates-march-2025/"
+    publisher: "Google"
+    retrievedAt: 2026-12-22
+  - title: "A new era of intelligence with Gemini 3"
+    url: "https://blog.google/products-and-platforms/products/gemini/gemini-3/"
+    publisher: "Google"
+    retrievedAt: 2026-12-22
+  - title: "Introducing Gemini 4 Neon"
+    url: "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/"
+    publisher: "Google"
+    retrievedAt: 2026-12-22
+  - title: "Gemini API changelog"
+    url: "https://aistudio.google.com/docs/changelog"
+    publisher: "Google"
+    retrievedAt: 2026-12-22
+  - title: "Gemini API deprecations"
+    url: "https://aistudio.google.com/docs/deprecations"
+    publisher: "Google"
+    retrievedAt: 2026-12-22
+  - title: "Gemini models"
+    url: "https://aistudio.google.com/docs/models"
+    publisher: "Google"
+    retrievedAt: 2026-12-22
+  - title: "Google AI subscriptions"
+    url: "https://gemini.google/subscriptions/"
+    publisher: "Google"
+    retrievedAt: 2026-12-22
+draft: false
+---
+
+Gemini is Google's family of AI models and the name of its chat assistant. The history runs from Bard, announced on 6 February 2023, through Gemini 1.0 in December 2023 and the 1.5, 2.0, 2.5 and 3.x generations, to the Gemini 4 models released between October and December 2026. This timeline puts every version in order with dates from Google's own blog posts, the Gemini API changelog and its deprecations page, all read on 22 December 2026.
+
+Two histories run side by side. One is the consumer product, which started as Bard and became the Gemini app. The other is the Gemini API for developers, where model IDs are released, priced, deprecated and retired. Most of the dates below belong to the API, because that is where Google publishes exact dates for each version.
+
+## From Bard to the Gemini app
+
+- **6 February 2023:** Google announces Bard, "an experimental conversational AI service", running on a lightweight version of its LaMDA model and open first to trusted testers.
+- **6 December 2023:** Google introduces Gemini 1.0 in three sizes: Ultra for highly complex tasks, Pro for a wide range of tasks and Nano for on-device tasks. Bard switches to a fine-tuned Gemini Pro in English in more than 170 countries and territories.
+- **13 December 2023:** Gemini Pro becomes available to developers through the Gemini API in Google AI Studio and Vertex AI.
+- **8 February 2024:** Bard is renamed Gemini. Gemini Advanced, running Ultra 1.0, is offered in the Google One AI Premium plan at $19.99 a month, and a Gemini app arrives on Android.
+
+From that point the assistant and the models share one name. The consumer plans are now called Google AI Plus, Pro and Ultra; see the [Google DeepMind overview](/google/) for what they include.
+
+## Every Gemini API model, in order
+
+The table lists the 21 Gemini text models tracked on this site, by the date each became available in the API (general availability, or the first preview where a model never left preview). The status column is what Google's models and deprecations pages showed on 22 December 2026.
+
+| Model | In the API since | Status on 22 December 2026 |
+| --- | --- | --- |
+| Gemini 1.0 Pro | 13 December 2023 | Shut down on 18 February 2025 |
+| Gemini 1.5 Pro | 23 May 2024 | Shut down on 29 September 2025 |
+| Gemini 1.5 Flash | 23 May 2024 | Shut down on 29 September 2025 |
+| Gemini 2.0 Flash | 5 February 2025 | Shut down on 1 June 2026 |
+| Gemini 2.5 Pro | 17 June 2025 | Requests routed to Gemini 3.8 Flash since 1 December 2026 |
+| Gemini 2.5 Flash | 17 June 2025 | Requests routed to Gemini 3.5 Flash-Lite since 1 December 2026 |
+| Gemini 2.5 Flash-Lite | 22 July 2025 | Active, limited to projects that used 2.5 models before |
+| Gemini 3 Pro | 18 November 2025 (preview) | Shut down on 9 March 2026, ID points to Gemini 3.1 Pro |
+| Gemini 3 Flash | 17 December 2025 (preview) | Still in preview |
+| Gemini 3.1 Pro | 19 February 2026 (preview) | Still in preview |
+| Gemini 3.1 Flash-Lite | 7 May 2026 | Deprecated, shutdown on 7 May 2027; replacement Gemini 3.5 Flash-Lite |
+| Gemini 3.5 Flash | 19 May 2026 | Deprecated, routed to Gemini 3.6 Flash since 8 October 2026 |
+| Gemini 3.6 Flash | 21 July 2026 | Active |
+| Gemini 3.5 Flash-Lite | 21 July 2026 | Active |
+| Gemini 3.7 Flash | 13 August 2026 | Deprecated, routed to Gemini 3.8 Flash since 8 October 2026 |
+| Gemini 3.8 Flash | 2 September 2026 | Active |
+| Gemini 4 Argon | 13 October 2026 | Deprecated, routed to Gemini 4 Carbon since 15 December 2026 |
+| Gemini 4 Carbon | 10 November 2026 | Active |
+| Gemini 4 Hydrogen | 12 November 2026 | Active |
+| Gemini 4 Neon | 18 November 2026 | Active |
+| Gemini Helium | 18 December 2026 | Active, successor to Gemini 4 Hydrogen |
+
+The 1.5 models appeared in preview earlier: 1.5 Pro on 9 April 2024 and 1.5 Flash on 10 May 2024. The table uses their general availability date of 23 May 2024. Gemini 1.0 Ultra and Gemini 2.0 Pro are left out because Google's API pages give no general availability date or price for them; 2.0 Pro only appeared as an experimental model.
+
+## What each generation changed
+
+**Gemini 1.5 (February 2024).** Google described 1.5 Pro on 15 February 2024 as a mixture-of-experts model with a 128,000-token standard context window and up to 1 million tokens for early testers. The 2-million-token window opened to all developers on 27 June 2024.
+
+**Gemini 2.0 (December 2024).** Announced on 11 December 2024 as Google's model "for the agentic era", 2.0 Flash added native tool use such as Google Search and code execution. Google claimed it outperformed 1.5 Pro on key benchmarks at twice the speed.
+
+**Gemini 2.5 (March 2025).** Google introduced 2.5 Pro on 25 March 2025 as a "thinking model" that reasons before it answers, with a 1-million-token window. The stable 2.5 Pro and 2.5 Flash followed on 17 June 2025.
+
+**Gemini 3 (November 2025).** Gemini 3 Pro arrived in preview on 18 November 2025 in the Gemini app, in AI Mode in Search for Google AI Pro and Ultra subscribers, and in the Gemini API. It never left preview: Google shut it down on 9 March 2026 and pointed its ID at 3.1 Pro.
+
+**Gemini 3.5 to 3.8 (May to September 2026).** In 2026 Google shipped Flash models every few weeks: 3.5 Flash in May, 3.6 Flash and 3.5 Flash-Lite in July, 3.7 Flash in August and 3.8 Flash in September. On 8 October 2026 it folded 3.5 Flash into 3.6 Flash and 3.7 Flash into 3.8 Flash, leaving two active Flash models.
+
+**Gemini 4 (October to December 2026).** The fourth generation dropped size names such as Pro and Flash for chemical elements. Argon came first on 13 October 2026, then [Gemini 4 Carbon](/models/gemini-4-carbon/) on 10 November, Hydrogen on 12 November and Neon on 18 November. Google's Neon announcement describes Carbon as the model for the hardest long-horizon projects and Hydrogen for fast everyday execution, with Neon in between at a lower cost per task than Carbon. None of the pages read for this article explains the element names. On 18 December 2026 it released Gemini Helium as the successor to Hydrogen, with the model ID `gemini-helium` and no generation number in it.
+
+## How Google retires Gemini models
+
+Early Gemini models were simply switched off: requests to Gemini 1.0 Pro, 1.5 Pro and 1.5 Flash stopped working on their shutdown dates. Since 2026 Google has more often routed an old model ID to a newer model, so existing code keeps running but is answered by a different model and billed at its rates. That happened to Gemini 3.5 Flash and 3.7 Flash in October, to 2.5 Pro and 2.5 Flash on 1 December, and to Gemini 4 Argon on 15 December 2026. The deprecations page notes that its shutdown dates are the earliest possible dates.
+
+Because of this routing, a model ID that still works is not proof that the model behind it is unchanged. The prices that went with each step are set out in our [Gemini API price history](/blog/gemini-api-pricing-history/), and current rates for every tracked model are in the [pricing table](/pricing/).
+
+## What this timeline leaves out
+
+Google also releases image, video, music, speech and embedding models under the Gemini, Imagen, Veo and Lyria names, and open Gemma models; these are not part of this list. Benchmark figures in Google's launch posts, such as the LMArena ranking claimed for Gemini 3 Pro, are Google's own claims and were not checked for this article. Individual model pages, linked from the [models index](/models/), carry each model's context window and price.
+
+To pick among the current Gemini models, see [which Gemini model to use](/blog/which-gemini-model-to-use/), and for the generations side by side, [Gemini 2.5 vs Gemini 3 vs Gemini 4](/blog/gemini-2-5-vs-gemini-3-vs-gemini-4/); the same histories for other labs are [every GPT model in order](/blog/gpt-models-list-in-order/) and [every Claude version](/blog/claude-versions-model-history/).

@@ -1,0 +1,16 @@
+{
+  "id": "google-vs-openai",
+  "kind": "companies",
+  "items": [
+    "openai",
+    "google"
+  ],
+  "title": {
+    "en": "OpenAI vs Google: GPT and Gemini API models compared",
+    "tr": "OpenAI ile Google: GPT ve Gemini API modelleri"
+  },
+  "intro": {
+    "en": "OpenAI sells its GPT models through the OpenAI API; Google DeepMind's Gemini models are sold through the Gemini API in Google AI Studio. At the top, GPT-6.3 Astra costs $8 / $40 per million input / output tokens, while Gemini 4 Carbon has cost $4 / $20 since its introductory price ended on November 30, 2026. One step down, GPT-6.2 Sol at $2 / $10 sits next to Gemini 4 Neon at $3 / $15, and at the low end GPT-6 Luna at $0.10 / $0.50 compares with Gemini 3.5 Flash-Lite at $0.30 / $2.50 (all prices December 22, 2026). Context windows are close: 1,050,000 tokens on current GPT-6 models, 1,048,576 on Gemini 4. The clearest spec difference is input. Gemini models take text, images, audio and video, while GPT models take text and images, with audio added on GPT-6.3 Astra. Google also keeps a free API tier on some models, such as Gemini Helium. The tables list each company's tracked API models; they do not measure answer quality, and the ChatGPT and Gemini apps are not compared here.",
+    "tr": "OpenAI, GPT modellerini OpenAI API üzerinden satıyor; Google DeepMind'ın Gemini modelleri ise Google AI Studio'daki Gemini API ile sunuluyor. En üstte GPT-6.3 Astra milyon girdi / çıktı tokenı başına 8 $ / 40 $; Gemini 4 Carbon ise tanıtım fiyatı 30 Kasım 2026'da bittiğinden beri 4 $ / 20 $. Bir basamak aşağıda 2 $ / 10 $'lık GPT-6.2 Sol'ün karşısında 3 $ / 15 $'lık Gemini 4 Neon var; en alt katmanda 0,10 $ / 0,50 $'lık GPT-6 Luna, 0,30 $ / 2,50 $'lık Gemini 3.5 Flash-Lite ile kıyaslanabilir (tüm fiyatlar 22 Aralık 2026 itibarıyla). Bağlam pencereleri yakın: güncel GPT-6 modellerinde 1.050.000, Gemini 4'te 1.048.576 token. Teknik açıdan en belirgin fark girdi türlerinde. Gemini modelleri metin, görsel, ses ve video alırken GPT modelleri metin ve görsel alıyor; GPT-6.3 Astra bunlara ses ekliyor. Google bazı modellerde, örneğin Gemini Helium'da, ücretsiz API katmanı da sunuyor. Tablolar iki şirketin takip ettiğimiz API modellerini listeler; yanıt kalitesini ölçmez, ChatGPT ve Gemini uygulamalarını da karşılaştırmaz."
+  }
+}

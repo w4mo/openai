@@ -1,0 +1,16 @@
+{
+  "id": "anthropic-vs-meta",
+  "kind": "companies",
+  "items": [
+    "anthropic",
+    "meta"
+  ],
+  "title": {
+    "en": "Anthropic vs Meta: Claude and Muse API models compared",
+    "tr": "Anthropic ile Meta: Claude ve Muse API modelleri"
+  },
+  "intro": {
+    "en": "Meta came to per-token API sales after years of publishing its models as downloads, from Llama 2 in 2023 to Llama 4 in 2025. Today the Muse models of Meta Superintelligence Labs are sold through the Meta Model API, while Anthropic sells Claude through its own API and cloud platforms. The current tiers line up closely in places. Muse Wonder, Meta's most expensive API model, costs $4 / $20 per million input / output tokens, exactly the price of Claude Opus 5.6. Muse Spark 1.3 at $1.25 / $4.25 sits below Claude Sonnet 5.6 at $2 / $10, and Muse Ember 1.1 at $0.07 / $0.35 sits below Claude Haiku 5.5 at $0.10 / $0.50 (all December 22, 2026). Above all of them is Claude Fable 5.2 at $8 / $40, which has no Muse counterpart. On inputs Meta lists more: audio and video join text and images on its Muse API models, whose windows hold 1,048,576 tokens, while current Claude models stop at text and images and hold 1,000,000. Open weights have not disappeared from Meta's side either; Muse Spark Open came out that way in October 2026. Llama rows carry no price, and no model on either side is rated for quality.",
+    "tr": "Meta, 2023'teki Llama 2'den 2025'teki Llama 4'e kadar modellerini yıllarca indirilebilir ağırlıklar olarak yayımladıktan sonra token başına API satışına geçti. Bugün Meta Superintelligence Labs'in Muse modelleri Meta Model API üzerinden satılıyor; Anthropic ise Claude'u kendi API'si ve bulut platformları üzerinden satıyor. Güncel katmanlar bazı yerlerde birebir örtüşüyor. Meta'nın en pahalı API modeli Muse Wonder milyon girdi / çıktı tokenı başına 4 $ / 20 $, yani tam olarak Claude Opus 5.6'nın fiyatında. 1,25 $ / 4,25 $'lık Muse Spark 1.3, 2 $ / 10 $'lık Claude Sonnet 5.6'nın; 0,07 $ / 0,35 $'lık Muse Ember 1.1 de 0,10 $ / 0,50 $'lık Claude Haiku 5.5'in altında (tümü 22 Aralık 2026). Hepsinin üstünde, Muse tarafında karşılığı olmayan 8 $ / 40 $'lık Claude Fable 5.2 var. Girdi listesi Meta'da daha uzun: Muse API modellerinde metin ve görsele ses ve video ekleniyor, pencereleri 1.048.576 token; güncel Claude modelleri ise metin ve görselde kalıyor, pencereleri 1.000.000 token. Açık ağırlıklar Meta tarafında da tamamen bitmedi; Muse Spark Open Ekim 2026'da bu şekilde çıktı. Llama satırlarında fiyat yok ve iki taraftaki hiçbir model kaliteye göre puanlanmıyor."
+  }
+}

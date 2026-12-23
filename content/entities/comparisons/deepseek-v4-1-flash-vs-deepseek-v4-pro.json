@@ -1,0 +1,12 @@
+{
+  "id": "deepseek-v4-1-flash-vs-deepseek-v4-pro",
+  "kind": "models",
+  "items": [
+    "deepseek-v4-pro",
+    "deepseek-v4-1-flash"
+  ],
+  "intro": {
+    "en": "These are the only two models on DeepSeek's API today. DeepSeek-V4-Pro is the larger, a 1.6-trillion-parameter mixture-of-experts model with 49 billion active, released in preview on April 24, 2026 and generally available as V4-Pro-0813 since August. DeepSeek-V4.1-Flash, released on September 10, 2026 and called as deepseek-flash, is the newer one and the API's default model; DeepSeek's release note describes it as a 552B-parameter mixture-of-experts. Pro is the dearer of the two by a factor of 4.4 on input and 3.3 on output: at peak hours it lists $1.32 / $3.96 per million input / output tokens against Flash's $0.30 / $1.20, and off-peak each drops to half (December 22, 2026). Each has a 1M-token context window, but only Flash reads images; Pro is text only. Flash can write up to 384K tokens per response. DeepSeek had planned to route V4-Pro requests to V4.1-Flash in September 2026, then kept serving Pro after user feedback. Nothing here says which of the two gives better answers.",
+    "tr": "Bunlar bugün DeepSeek API'sindeki yalnızca iki model. DeepSeek-V4-Pro daha büyük olanı: 1,6 trilyon parametreli, 49 milyarı etkin bir uzmanlar karışımı modeli; 24 Nisan 2026'da önizlemede çıktı ve Ağustos'tan beri V4-Pro-0813 adıyla genel kullanımda. 10 Eylül 2026'da çıkan ve deepseek-flash adıyla çağrılan DeepSeek-V4.1-Flash ise daha yeni olanı ve API'nin varsayılan modeli; DeepSeek'in sürüm notu onu 552 milyar parametreli bir uzmanlar karışımı olarak tanımlıyor. İkisinden pahalı olanı Pro; girdide 4,4, çıktıda 3,3 kat: yoğun saatlerde milyon girdi / çıktı tokenı başına 1,32 $ / 3,96 $ listeliyor, Flash ise 0,30 $ / 1,20 $; yoğun olmayan saatlerde ikisi de yarıya iniyor (22 Aralık 2026). İkisinin de bağlam penceresi 1 milyon token, ama yalnızca Flash görsel okuyor; Pro yalnızca metinle çalışıyor. Flash yanıt başına 384 bin tokena kadar yazabiliyor. DeepSeek, Eylül 2026'da V4-Pro isteklerini V4.1-Flash'a yönlendirmeyi planlamıştı; kullanıcı geri bildirimlerinden sonra Pro'yu sunmaya devam etti. Burada ikisinden hangisinin daha iyi yanıt verdiğine dair bir şey söylenmiyor."
+  }
+}

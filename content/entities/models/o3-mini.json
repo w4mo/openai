@@ -1,0 +1,29 @@
+{
+  "id": "o3-mini",
+  "slug": "o3-mini",
+  "name": "o3-mini",
+  "companyId": "openai",
+  "status": "retired",
+  "replacedBy": {
+    "modelId": "gpt-5-6-sol",
+    "sourceUrl": "https://developers.openai.com/api/docs/deprecations#past-deprecations"
+  },
+  "releaseDate": "2025-01-31",
+  "retirementDate": "2026-10-23",
+  "contextWindowTokens": 200000,
+  "modalities": [
+    "text"
+  ],
+  "priceHistory": [
+    {
+      "date": "2025-01-31",
+      "inputPerMTok": 1.1,
+      "outputPerMTok": 4.4,
+      "sourceUrl": "https://developers.openai.com/api/docs/models/o3-mini"
+    }
+  ],
+  "summary": {
+    "en": "Small reasoning model released on 31 January 2025 with low, medium and high reasoning effort settings and support for function calling and Structured Outputs. It took text only, had a 200,000-token context and cost $1.10 per million input and $4.40 per million output tokens. o4-mini followed in April 2025, and OpenAI shut o3-mini down on 23 October 2026. OpenAI's deprecations page lists GPT-5.6 Sol as the replacement.",
+    "tr": "31 Ocak 2025'te düşük, orta ve yüksek akıl yürütme ayarlarıyla, fonksiyon çağırma ve Structured Outputs desteğiyle çıkan küçük akıl yürütme modeli. Yalnızca metin alıyordu, bağlamı 200.000 tokendı, fiyatı milyon token başına 1,10 dolar girdi ve 4,40 dolar çıktıydı. Nisan 2025'te o4-mini geldi; OpenAI o3-mini'yi 23 Ekim 2026'da kapattı. OpenAI'ın kullanımdan kaldırma sayfasında gösterilen yeni model: GPT-5.6 Sol."
+  }
+}

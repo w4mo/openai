@@ -1,0 +1,16 @@
+{
+  "id": "meta-vs-mistral",
+  "kind": "companies",
+  "items": [
+    "meta",
+    "mistral"
+  ],
+  "title": {
+    "en": "Meta vs Mistral AI: Muse, Llama and Mistral models",
+    "tr": "Meta ile Mistral AI: Muse, Llama ve Mistral modelleri"
+  },
+  "intro": {
+    "en": "Meta and Mistral AI both built their reputations on open weights: Meta with Llama from 2023 to 2025, Mistral with models such as Mistral 7B and Mixtral 8x7B from 2023. Both now also sell per-token API access. Meta's Model API carries three Muse models: Muse Wonder at $4 / $20 per million input / output tokens, Muse Spark 1.3 at $1.25 / $4.25 and Muse Ember 1.1 at $0.07 / $0.35. Mistral's line-up tops out lower, with Mistral Large 4 at $0.70 / $2.10, and includes the Mistral 5 Flash and Nano previews at $0.21 / $0.60 and $0.105 / $0.30 (all December 22, 2026). Ember has the lowest input price on either side, though on output it is undercut by Mistral 5 Nano and by Mistral 7B, still listed at $0.25 / $0.25. Meta's paid models are the broader on input, with audio and video in a 1,048,576-token window, against text and images in 1,000,000 tokens for Mistral's newest. Licences differ as well. Muse Spark Open uses Meta's Muse Model License, Mistral Large 4 and Mistral 5 use the Mistral Ecosystem Open-Weight licence, and Mistral Small 4 is Apache 2.0. The Llama rows are blank on price because Meta never sold Llama per token, and no ranking of the two companies' models is attempted.",
+    "tr": "Meta ve Mistral AI, ikisi de ününü açık ağırlıklarla kazandı: Meta 2023-2025 arasında Llama ile, Mistral ise 2023'ten itibaren Mistral 7B ve Mixtral 8x7B gibi modellerle. İkisi artık token başına API erişimi de satıyor. Meta Model API'de üç Muse modeli var: milyon girdi / çıktı tokenı başına 4 $ / 20 $'lık Muse Wonder, 1,25 $ / 4,25 $'lık Muse Spark 1.3 ve 0,07 $ / 0,35 $'lık Muse Ember 1.1. Mistral'ın yelpazesi daha aşağıda bitiyor: en üstte 0,70 $ / 2,10 $'lık Mistral Large 4; ayrıca 0,21 $ / 0,60 $ ve 0,105 $ / 0,30 $'lık Mistral 5 Flash ve Nano önizlemeleri (tümü 22 Aralık 2026). En düşük girdi fiyatı Ember'da; ancak çıktıda Mistral 5 Nano ve hâlâ 0,25 $ / 0,25 $ ile listelenen Mistral 7B ondan ucuz. Girdide Meta'nın ücretli modelleri daha geniş: 1.048.576 tokenlık pencerede ses ve video da var; Mistral'ın en yeni modelleri ise 1.000.000 tokenda metin ve görselle sınırlı. Lisanslar farklı: Muse Spark Open'da Muse Model License, Mistral Large 4 ve Mistral 5'te Mistral Ecosystem Open-Weight lisansı, Mistral Small 4'te Apache 2.0. Llama satırlarında fiyat boş, çünkü Meta Llama'yı hiç token başına satmadı; iki şirketin modellerini sıralama girişiminde de bulunulmuyor."
+  }
+}

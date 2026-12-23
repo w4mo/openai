@@ -1,0 +1,194 @@
+---
+title: "Claude 3 vs Claude 4 vs Claude 5: three generations compared"
+description: "Claude 3, Claude 4 and Claude 5 side by side: launch prices of every tier, context windows, how long each model lasted and Anthropic's launch benchmarks."
+lang: en
+translationKey: claude-3-vs-claude-4-vs-claude-5
+type: comparison
+publishedAt: 2026-12-23
+updatedAt: 2026-12-23
+companies:
+  - anthropic
+models:
+  - claude-3-opus
+  - claude-3-sonnet
+  - claude-3-haiku
+  - claude-3-7-sonnet
+  - claude-opus-4
+  - claude-sonnet-4
+  - claude-haiku-4-5
+  - claude-opus-4-8
+  - claude-sonnet-4-6
+  - claude-fable-5
+  - claude-sonnet-5
+  - claude-opus-5
+  - claude-haiku-5-5
+topics:
+  - comparisons
+  - history
+  - model-guides
+summary:
+  - "Claude 3 (March 2024) and Claude 4 (May 2025) both launched Opus at $15 / $75 per million tokens; Claude 5 (June to October 2026) cut Opus to $5 / $25 and added Fable at $10 / $50."
+  - "The context window stayed at 200,000 tokens through Claude 3 and Claude 4 and rose to 1 million for every Claude 5 model."
+  - "Anthropic's launch benchmarks changed with each generation, from MMLU and GPQA in 2024 to SWE-bench Verified in 2025 and SWE-Bench Pro and OSWorld in 2026."
+sources:
+  - title: "Introducing the next generation of Claude"
+    url: "https://www.anthropic.com/news/claude-3-family"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-23
+  - title: "Introducing Claude 4"
+    url: "https://www.anthropic.com/news/claude-4"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-23
+  - title: "Introducing Claude Haiku 4.5"
+    url: "https://www.anthropic.com/news/claude-haiku-4-5"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-23
+  - title: "Claude Fable 5 and Claude Mythos 5"
+    url: "https://www.anthropic.com/news/claude-fable-5-mythos-5"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-23
+  - title: "Introducing Claude Sonnet 5"
+    url: "https://www.anthropic.com/news/claude-sonnet-5"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-23
+  - title: "Introducing Claude Opus 5"
+    url: "https://www.anthropic.com/news/claude-opus-5"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-23
+  - title: "Introducing Claude Haiku 5.5"
+    url: "https://www.anthropic.com/news/claude-haiku-5-5"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-23
+  - title: "Claude Platform release notes"
+    url: "https://platform.claude.com/docs/en/release-notes/overview"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-23
+  - title: "Model deprecations"
+    url: "https://platform.claude.com/docs/en/about-claude/model-deprecations"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-23
+  - title: "Pricing"
+    url: "https://platform.claude.com/docs/en/about-claude/pricing"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-23
+  - title: "Models overview"
+    url: "https://platform.claude.com/docs/en/models/overview"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-23
+draft: false
+---
+
+Claude 3, Claude 4 and Claude 5 are Anthropic's three most recent numbered model generations. Claude 3 launched on 4 March 2024 with Opus at $15 / $75 per million input and output tokens, a 200,000-token context window and image input. Claude 4 followed on 22 May 2025 at the same Opus and Sonnet prices and the same window. Claude 5, released between June and October 2026, cut Opus to $5 / $25, put a new top tier, Fable, at $10 / $50, and gave every model a 1 million-token window. This page compares the three on price, context, lifespan and the results Anthropic published at each launch.
+
+All figures come from Anthropic's launch posts, release notes, pricing, models and deprecations pages, opened on 23 December 2026. Benchmark scores are Anthropic's own, under the settings it states. For every Claude version in date order, see our [Claude version history](/blog/claude-versions-model-history/); for what the tier names mean, see [Opus, Sonnet, Haiku, Fable and Mythos explained](/blog/claude-opus-sonnet-haiku-fable-mythos-explained/).
+
+## Which models belong to which generation
+
+| Generation | Models and API release dates | Context window |
+| --- | --- | --- |
+| Claude 3 | Opus 3 and Sonnet 3, 4 March 2024; Haiku 3, 13 March 2024 | 200,000 |
+| Claude 4 | Opus 4 and Sonnet 4, 22 May 2025; Haiku 4.5, 15 October 2025 | 200,000 |
+| Claude 5 | Fable 5, 9 June 2026; Sonnet 5, 30 June 2026; Opus 5, 24 July 2026; Haiku 5.5, 7 October 2026 | 1,000,000 |
+
+Our records hold no Haiku 4 or Haiku 5: the small tier went from Haiku 3 to Haiku 4.5 and then to Haiku 5.5. Claude 3 brought image input, which Anthropic's launch post called a new modality for its enterprise customers, and every model since has kept text and image input with text output. Claude Mythos 5, launched with Fable 5 on the same underlying model, went only to Project Glasswing participants, so it is left out of the comparisons below.
+
+## Launch prices by tier
+
+<BarChart caption="Launch price of each tier in US dollars per million tokens, input (grey) and output (black), as published by Anthropic; Haiku 5.5 for prompts up to 100,000 tokens." unit="usd-per-mtok" sort="none" source="https://www.anthropic.com/news/claude-3-family https://www.anthropic.com/news/claude-4 https://www.anthropic.com/news/claude-haiku-4-5 https://platform.claude.com/docs/en/release-notes/overview https://platform.claude.com/docs/en/about-claude/pricing">
+
+| Model | Input | Output |
+| --- | ---: | ---: |
+| Claude 3 Opus | $15 | $75 |
+| Claude 3 Sonnet | $3 | $15 |
+| Claude 3 Haiku | $0.25 | $1.25 |
+| Claude Opus 4 | $15 | $75 |
+| Claude Sonnet 4 | $3 | $15 |
+| Claude Haiku 4.5 | $1 | $5 |
+| Claude Fable 5 | $10 | $50 |
+| Claude Opus 5 | $5 | $25 |
+| Claude Sonnet 5 | $2 | $10 |
+| Claude Haiku 5.5 | $0.10 | $0.50 |
+
+</BarChart>
+
+The Claude 4 launch post said pricing "remains consistent with previous Opus and Sonnet models". The changes came at the edges. Haiku 4.5 launched at $1 / $5, four times Haiku 3's price. In the Claude 5 generation Opus 5 cost a third of Opus 4 ($15 ÷ $5), at the same $5 / $25 as Claude Opus 4.8 according to the release notes, and Sonnet 5 launched at an introductory $2 / $10 that Anthropic made its standard price on 10 August 2026. Haiku 5.5 costs $0.10 / $0.50 for prompts up to 100,000 tokens and $0.50 / $2.50 above that, the only Claude 5 model whose price depends on prompt length.
+
+Per-token prices understate one change. Anthropic's release notes say Claude Fable 5 uses the tokenizer introduced with Claude Opus 4.7, which produces roughly 30% more tokens for the same text than earlier models, and that Claude Sonnet 5 uses a new tokenizer with approximately 30% more; the Sonnet 5 launch post puts the increase at roughly 1.0 to 1.35 times, depending on the content type. A Claude 5 bill for the same document therefore holds more tokens than a Claude 3 or Claude 4 bill did. Our [Claude API price history](/blog/claude-api-pricing-history/) tracks every change since 2023, and the [pricing table](/pricing/) lists today's rates.
+
+## Context window: 200,000 to 1 million tokens
+
+<ContextScale models="claude-3-opus,claude-opus-4,claude-opus-5" sort="none" caption="Context window in tokens of the Opus model of each generation, in order of release; bar lengths are to scale." />
+
+Claude 3 and Claude 4 launched with 200,000 tokens. Both generations hinted at more: the Claude 3 post said all three models could accept inputs above 1 million tokens and that Anthropic might offer this to select customers, and Anthropic opened a 1 million-token beta for Claude Sonnet 4 on 12 August 2025 and closed it on 30 April 2026. In the Claude 5 generation the larger window became the standard: the release notes give Fable 5, Sonnet 5 and Opus 5 a 1 million-token window and 128,000 output tokens, and the models overview lists the same for Haiku 5.5.
+
+## How long each model lasted
+
+<LifespanBars models="claude-3-opus,claude-3-sonnet,claude-3-haiku,claude-opus-4,claude-sonnet-4,claude-haiku-4-5,claude-fable-5,claude-sonnet-5,claude-opus-5,claude-haiku-5-5" caption="Days from API release to retirement on the Claude API for Claude 3 and Claude 4 models, and to 23 December 2026 for models still available." />
+
+On the dates in our model records, the Claude 3 models lasted between 504 days (Sonnet 3, retired 21 July 2025) and 768 days (Haiku 3, retired 20 April 2026); Opus 3 ran for 672 days until 5 January 2026. Opus 4 and Sonnet 4 were both retired on the Claude API on 15 June 2026, 389 days after launch. Haiku 4.5 is still available after 434 days. Anthropic's deprecations page lists retirement commitments for the Claude 5 models of no sooner than one year after release, for example 24 July 2027 for Opus 5. Our article on [Claude retirement dates](/blog/claude-model-deprecations-retirement-dates/) lists every one.
+
+## What Anthropic published at each launch
+
+Anthropic changed its headline benchmarks with each generation, and each launch compared the new models with different predecessors. The three charts below follow each post's own comparison.
+
+The benchmark table in the Claude 3 post compared the three new models with other labs' models, not with Claude 2. The chart shows its top and bottom tiers:
+
+<BarChart caption="Claude 3 Opus (black) and Claude 3 Haiku (grey) as published by Anthropic on 4 March 2024; MMLU 5-shot, GPQA Diamond, GSM8K and MATH 0-shot chain of thought, HumanEval 0-shot." unit="percent" sort="none" source="https://www.anthropic.com/news/claude-3-family">
+
+| Benchmark | Claude 3 Haiku | Claude 3 Opus |
+| --- | ---: | ---: |
+| MMLU | 75.2% | 86.8% |
+| GPQA Diamond | 33.3% | 50.4% |
+| GSM8K | 88.9% | 95.0% |
+| MATH | 38.9% | 60.1% |
+| HumanEval | 75.9% | 84.9% |
+
+</BarChart>
+
+The Claude 4 post led with SWE-bench Verified and compared Opus 4 and Sonnet 4 with Claude 3.7 Sonnet, the Sonnet they followed:
+
+<BarChart caption="SWE-bench Verified as published by Anthropic on 22 May 2025: standard score (grey) and with parallel test-time compute (black), out of 500 problems." unit="percent" sort="none" source="https://www.anthropic.com/news/claude-4">
+
+| Model | Standard | Parallel test-time compute |
+| --- | ---: | ---: |
+| Claude Sonnet 3.7 | 62.3% | 70.3% |
+| Claude Opus 4 | 72.5% | 79.4% |
+| Claude Sonnet 4 | 72.7% | 80.2% |
+
+</BarChart>
+
+The Claude 4 scores were run without the third "planning tool" that Claude 3.7 Sonnet had used, the post says, so the 3.7 row comes from a different scaffold. The same post gives GPQA Diamond without extended thinking as 74.9% for Opus 4 and 70.0% for Sonnet 4. Next to Claude 3 Opus's 50.4% that suggests a large step, but the settings are not the same, so treat the comparison as rough.
+
+The Claude Fable 5 post compared the new top model with Claude Opus 4.8, the model it moved above:
+
+<BarChart caption="Claude Fable 5 (black) against Claude Opus 4.8 (grey) as published by Anthropic on 9 June 2026; Fable 5 column is the higher of Fable 5 and Mythos 5, which Anthropic says are within 1 to 3 points." unit="percent" sort="none" source="https://www.anthropic.com/news/claude-fable-5-mythos-5">
+
+| Benchmark | Claude Opus 4.8 | Claude Fable 5 |
+| --- | ---: | ---: |
+| SWE-Bench Pro | 69.2% | 80.3% |
+| FrontierCode (Diamond, xhigh) | 13.4% | 29.3% |
+| OSWorld-Verified | 83.4% | 85.0% |
+| AutomationBench | 15.5% | 17.4% |
+| GDP.pdf (no tools) | 22.5% | 29.8% |
+
+</BarChart>
+
+The chart leaves out the rows Anthropic marked with an asterisk, such as Terminal-Bench 2.1, where its safeguards make Fable 5 score closer to Opus 4.8 than the Mythos 5 figure in the table. The Sonnet 5 post compared it with Claude Sonnet 4.6: 63.2% against 58.1% on SWE-bench Pro and 81.2% against 78.5% on OSWorld-Verified. The Opus 5 post showed its results as cost curves across effort settings rather than a table. The Haiku 5.5 post compared it with Haiku 4.5: 72.4% against 15.7% on the offline subset of OSWorld 2.1, and 45.9% against 10.2% on Humanity's Last Exam without tools.
+
+## What changed, generation by generation
+
+| Change | Claude 3 to Claude 4 | Claude 4 to Claude 5 |
+| --- | --- | --- |
+| Opus launch price | $15 / $75 to $15 / $75 | $15 / $75 to $5 / $25 |
+| Sonnet launch price | $3 / $15 to $3 / $15 | $3 / $15 to $2 / $10 |
+| Small tier launch price | $0.25 / $1.25 to $1 / $5 | $1 / $5 to $0.10 / $0.50 |
+| Context window | 200,000 to 200,000 | 200,000 to 1,000,000 |
+| Headline benchmarks | MMLU, GPQA to SWE-bench Verified | SWE-bench Verified to SWE-Bench Pro, OSWorld |
+
+Launch-post scores are the vendor's own and are chosen by the vendor; our article on [AI benchmark claims](/blog/ai-benchmark-claims-criticism/) explains why they deserve caution. For the line-up today, see the [Anthropic overview](/anthropic/), and for head-to-head pages, [Claude Opus 5.6 vs Claude Sonnet 5.6](/compare/claude-opus-5-6-vs-claude-sonnet-5-6/) and [Claude Opus 5.5 vs Claude Opus 5.6](/compare/claude-opus-5-5-vs-claude-opus-5-6/).
+
+## What the numbers do not show
+
+Each generation kept changing after its launch, through Claude 3.5 and 3.7, Claude 4.1 to 4.8 and Claude 5.1 to 5.6, and this page compares only the launch models. Fable 5 was also unavailable for part of its first month: its launch post shows access suspended on 12 June 2026 and restored on 1 July. Nothing here measures speed, reliability or behaviour on a particular task.
+
+The same comparison for two other labs is in [GPT-4 vs GPT-5 vs GPT-6](/blog/gpt-4-vs-gpt-5-vs-gpt-6/) and [Gemini 2.5 vs Gemini 3 vs Gemini 4](/blog/gemini-2-5-vs-gemini-3-vs-gemini-4/), and the choice among today's Claude models in [which Claude model to use](/blog/which-claude-model-to-use/).

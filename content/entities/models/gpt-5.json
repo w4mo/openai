@@ -1,0 +1,30 @@
+{
+  "id": "gpt-5",
+  "slug": "gpt-5",
+  "name": "GPT-5",
+  "companyId": "openai",
+  "status": "retired",
+  "replacedBy": {
+    "modelId": "gpt-6-2-sol",
+    "sourceUrl": "https://developers.openai.com/api/docs/deprecations#past-deprecations"
+  },
+  "releaseDate": "2025-08-07",
+  "retirementDate": "2026-12-11",
+  "contextWindowTokens": 400000,
+  "modalities": [
+    "text",
+    "image"
+  ],
+  "priceHistory": [
+    {
+      "date": "2025-08-07",
+      "inputPerMTok": 1.25,
+      "outputPerMTok": 10,
+      "sourceUrl": "https://openai.com/index/introducing-gpt-5-for-developers/"
+    }
+  ],
+  "summary": {
+    "en": "OpenAI's flagship from 7 August 2025, a reasoning model that OpenAI's docs list as the successor to o3. It had a 400,000-token context (272,000 input) and cost $1.25 per million input and $10 per million output tokens. OpenAI reported 74.9% on SWE-bench Verified. GPT-5.1 and later versions followed, and the API shut GPT-5 down on 11 December 2026, pointing users to GPT-6.2 Sol.",
+    "tr": "OpenAI'ın 7 Ağustos 2025'te çıkan, OpenAI belgelerinde o3'ün halefi olarak geçen, akıl yürüten amiral gemisi modeli. Bağlamı 400.000 token (272.000 girdi), fiyatı milyon token başına 1,25 dolar girdi ve 10 dolar çıktıydı. OpenAI SWE-bench Verified'da yüzde 74,9 bildirdi. Ardından GPT-5.1 ve sonraki sürümler geldi; API'de 11 Aralık 2026'da kapatıldı ve kullanıcılar GPT-6.2 Sol'a yönlendirildi."
+  }
+}

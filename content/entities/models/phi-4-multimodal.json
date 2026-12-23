@@ -1,0 +1,15 @@
+{
+  "id": "phi-4-multimodal",
+  "slug": "phi-4-multimodal",
+  "name": "Phi-4-multimodal",
+  "aliases": ["Phi-4-multimodal-instruct"],
+  "companyId": "microsoft",
+  "status": "current",
+  "releaseDate": "2025-02-26",
+  "contextWindowTokens": 131072,
+  "modalities": ["text", "image", "audio"],
+  "summary": {
+    "en": "Microsoft's first multimodal Phi model, a 5.6-billion-parameter model released on February 26, 2025 that takes speech, images and text in one architecture and answers in text. Microsoft Foundry lists it as Phi-4-multimodal-instruct with a 131,072-token input limit. No per-token price is recorded here because the official page bills its text, image and audio input separately. Microsoft's Foundry retirement schedule lists it for retirement on January 17, 2027 and names a Foundry Managed Compute deployment as the replacement.",
+    "tr": "Microsoft'un ilk çok kipli Phi modeli: 26 Şubat 2025'te yayımlanan 5,6 milyar parametreli bu model konuşmayı, görseli ve metni tek mimaride alıp metinle yanıt veriyor. Microsoft Foundry'de Phi-4-multimodal-instruct adıyla 131.072 token girdi sınırıyla listeleniyor. Resmi sayfa metin, görsel ve ses girdisini ayrı ücretlendirdiği için burada tek bir token fiyatı kaydedilmedi. Microsoft'un Foundry takvimi modeli 17 Ocak 2027'de kaldırılacak olarak listeliyor ve yerine Foundry Managed Compute dağıtımını gösteriyor."
+  }
+}

@@ -1,0 +1,200 @@
+---
+title: "GPT-4 vs GPT-5 vs GPT-6: three generations compared"
+description: "GPT-4, GPT-5 and GPT-6 side by side: launch prices, context windows, inputs, how long each lasted, and the benchmark results OpenAI published at each launch."
+lang: en
+translationKey: gpt-4-vs-gpt-5-vs-gpt-6
+type: comparison
+publishedAt: 2026-12-23
+updatedAt: 2026-12-23
+companies:
+  - openai
+models:
+  - gpt-4
+  - gpt-4-turbo
+  - gpt-4o
+  - gpt-4-1
+  - gpt-5
+  - gpt-5-mini
+  - gpt-5-nano
+  - gpt-5-1
+  - gpt-5-6-sol
+  - gpt-6-astra
+  - gpt-6-sol
+  - gpt-6-luna
+  - gpt-6-3-astra
+topics:
+  - comparisons
+  - history
+  - model-guides
+summary:
+  - "GPT-4 launched in March 2023 at $30 / $60 per million tokens with an 8,192-token window; GPT-5 in August 2025 at $1.25 / $10 with 400,000; GPT-6 Astra in September 2026 at $10 / $50 with 1,050,000."
+  - "GPT-4 took text only in the API at launch; GPT-5 and GPT-6 Astra take text and images, and GPT-6.3 Astra added audio input in December 2026."
+  - "GPT-4 stayed on the API for 1,319 days; GPT-5 for 491. OpenAI benchmarked each launch on a different set of tests, so the scores show each step, not one continuous line."
+sources:
+  - title: "GPT-4"
+    url: "https://openai.com/index/gpt-4-research/"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+  - title: "New models and developer products announced at DevDay"
+    url: "https://openai.com/index/new-models-and-developer-products-announced-at-devday/"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+  - title: "Introducing GPT-5 for developers"
+    url: "https://openai.com/index/introducing-gpt-5-for-developers/"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+  - title: "GPT-6 Astra: A new generation of intelligence"
+    url: "https://openai.com/index/gpt-6-astra/"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+  - title: "OpenAI API changelog"
+    url: "https://developers.openai.com/api/docs/changelog"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+  - title: "Deprecations"
+    url: "https://developers.openai.com/api/docs/deprecations"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+  - title: "GPT-4 model page"
+    url: "https://developers.openai.com/api/docs/models/gpt-4"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+  - title: "GPT-5 model page"
+    url: "https://developers.openai.com/api/docs/models/gpt-5"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+  - title: "GPT-6 Astra model page"
+    url: "https://developers.openai.com/api/docs/models/gpt-6-astra"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+  - title: "GPT-6.3 Astra model page"
+    url: "https://developers.openai.com/api/docs/models/gpt-6.3-astra"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+  - title: "OpenAI API pricing"
+    url: "https://developers.openai.com/api/docs/pricing"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+draft: false
+---
+
+GPT-4, GPT-5 and GPT-6 are the three most recent numbered generations of OpenAI's GPT models. GPT-4 arrived on 14 March 2023 at $30 per million input tokens and $60 per million output tokens, with an 8,192-token context window and text-only input in the API. GPT-5 followed on 7 August 2025 at $1.25 / $10 with 400,000 tokens and image input. GPT-6 Astra, the first GPT-6 model in OpenAI's API changelog, came on 3 September 2026 at $10 / $50 with 1,050,000 tokens. This page sets the three side by side on price, context, inputs, lifespan and the results OpenAI published at each launch.
+
+The numbers come from OpenAI's launch posts, model pages, changelog and deprecations page, all opened on 23 December 2026. Benchmark figures are OpenAI's own, measured under the settings OpenAI states. For every GPT model in order, see our [list of GPT models](/blog/gpt-models-list-in-order/); for the steps inside the GPT-5 line, see [GPT-5 versions compared](/blog/gpt-5-versions-compared/).
+
+## The three generations at a glance
+
+| | GPT-4 | GPT-5 | GPT-6 Astra |
+| --- | --- | --- | --- |
+| API release | 14 March 2023 | 7 August 2025 | 3 September 2026 |
+| Launch price, input / output per 1M tokens | $30 / $60 | $1.25 / $10 | $10 / $50 |
+| Context window (tokens) | 8,192 | 400,000 | 1,050,000 |
+| Maximum output (tokens) | 8,192 | 128,000 | 128,000 |
+| Inputs in the API | text | text, image | text, image |
+| Reasoning effort setting | not offered | minimal to high | low to max |
+| Status on 23 December 2026 | shut down 23 October 2026 | shut down 11 December 2026 | current |
+
+GPT-4's output limit and context come from its model page, which describes the default `gpt-4-0613` snapshot. OpenAI also sold a 32,768-token variant, gpt-4-32k, at twice the price. The effort levels come from the GPT-5 and GPT-6 Astra model pages.
+
+## Launch prices: each tier of each generation
+
+Each generation came as a family. GPT-4 launched as a single model. GPT-5 launched with mini and nano versions on the same day. The GPT-6 family arrived in two steps: Astra on 3 September 2026, then GPT-6 Sol and GPT-6 Luna on 22 September, according to OpenAI's changelog.
+
+<BarChart caption="Launch price of each model in US dollars per million tokens, input (grey) and output (black), as published at launch by OpenAI." unit="usd-per-mtok" sort="none" source="https://openai.com/index/gpt-4-research/ https://openai.com/index/introducing-gpt-5-for-developers/ https://developers.openai.com/api/docs/changelog">
+
+| Model (launch) | Input | Output |
+| --- | ---: | ---: |
+| GPT-4 (March 2023) | $30 | $60 |
+| GPT-5 (August 2025) | $1.25 | $10 |
+| GPT-5 mini (August 2025) | $0.25 | $2 |
+| GPT-5 nano (August 2025) | $0.05 | $0.40 |
+| GPT-6 Astra (September 2026) | $10 | $50 |
+| GPT-6 Sol (September 2026) | $2 | $10 |
+| GPT-6 Luna (September 2026) | $0.10 | $0.50 |
+
+</BarChart>
+
+The arithmetic is simple division of the launch prices. GPT-5's input price was 24 times lower than GPT-4's ($30 ÷ $1.25) and its output price 6 times lower ($60 ÷ $10). GPT-6 Astra moved back up: 8 times GPT-5's input price and 5 times its output price, though still a third of GPT-4's input price. GPT-6 Sol matched GPT-5's output price at $10. None of these seven models changed price after launch in our records. Our [flagship launch price trend](/blog/llm-price-trend-flagship-launch-prices/) puts these numbers among every other lab's, and the [pricing table](/pricing/) lists today's rates.
+
+## Context windows: from 8,192 to 1,050,000 tokens
+
+<ContextScale models="gpt-4,gpt-4-turbo,gpt-5,gpt-6-astra" sort="none" caption="Context window in tokens of GPT-4, GPT-4 Turbo, GPT-5 and GPT-6 Astra, in order of release; bar lengths are to scale." />
+
+The window grew inside the GPT-4 generation before GPT-5 arrived. GPT-4 Turbo, announced at DevDay on 6 November 2023, took 128,000 tokens, which OpenAI described as more than 300 pages of text. GPT-5's 400,000 tokens include output: OpenAI's developer post says GPT-5 models accept at most 272,000 input tokens and emit at most 128,000 reasoning and output tokens. GPT-6 Astra's model page lists a 1,050,000-token window and 128,000 maximum output tokens, so at most 922,000 can be input. In both cases the headline figure is the total, not the prompt limit.
+
+## Inputs: text, then images, then audio
+
+<ModalityMatrix models="gpt-4,gpt-4-turbo,gpt-5,gpt-6-astra,gpt-6-3-astra" caption="Input types each model accepts in the OpenAI API, according to OpenAI's model pages and launch posts." />
+
+At its launch OpenAI said GPT-4's image inputs were "still a research preview and not publicly available". Image input reached the API with GPT-4 Turbo with Vision, also announced at DevDay 2023. Every GPT-5 and GPT-6 model we track takes text and images. GPT-6.3 Astra, released on 11 December 2026, is the only GPT-6 model in our records whose model page lists audio as an input. All of them return text only; images and speech come from separate OpenAI models.
+
+## How long each generation lasted
+
+<LifespanBars models="gpt-4,gpt-4-turbo,gpt-4o,gpt-4-1,gpt-5,gpt-5-1,gpt-6-astra" caption="Days from API release to shutdown for GPT-4, GPT-4 Turbo and GPT-5, and to 23 December 2026 for models still running; GPT-4o, GPT-4.1 and GPT-5.1 have shutdown dates set." />
+
+Counted from the dates in our model records, GPT-4 ran for 1,319 days, from 14 March 2023 to its shutdown on 23 October 2026. GPT-5 ran for 491 days, from 7 August 2025 to 11 December 2026. OpenAI's deprecations page names GPT-6.2 Sol as the replacement for GPT-5 and GPT-5.6 Sol for GPT-4. GPT-6 Astra had been out for 111 days on 23 December 2026, and OpenAI has announced no shutdown for it. Our study of [how long AI models last](/blog/how-long-ai-models-last/) compares these spans with other labs'.
+
+## What OpenAI published at each launch
+
+OpenAI chose different benchmarks at each launch, so no single test runs through all three generations. Each chart below repeats one launch post's own comparison with the model it replaced, under that post's settings.
+
+At GPT-4's launch the comparison was with GPT-3.5, on academic tests run few-shot:
+
+<BarChart caption="GPT-4 (black) against GPT-3.5 (grey), as published by OpenAI on 14 March 2023; MMLU 5-shot, HellaSwag 10-shot, ARC 25-shot, WinoGrande 5-shot, HumanEval 0-shot." unit="percent" sort="none" source="https://openai.com/index/gpt-4-research/">
+
+| Benchmark | GPT-3.5 | GPT-4 |
+| --- | ---: | ---: |
+| MMLU | 70.0% | 86.4% |
+| HellaSwag | 85.5% | 95.3% |
+| AI2 Reasoning Challenge | 85.2% | 96.3% |
+| WinoGrande | 81.6% | 87.5% |
+| HumanEval | 48.1% | 67.0% |
+
+</BarChart>
+
+GPT-5's developer post compared it with earlier OpenAI models, among them GPT-4.1 and o3. The chart takes the GPT-4.1 column; o3 scored 69.1% on SWE-bench Verified and 83.3% on GPQA Diamond in the same table.
+
+<BarChart caption="GPT-5 at high reasoning effort (black) against GPT-4.1 (grey), as published by OpenAI on 7 August 2025; GPQA Diamond and AIME 2025 without tools; SWE-bench Verified on the 477 of 500 problems OpenAI ran." unit="percent" sort="none" source="https://openai.com/index/introducing-gpt-5-for-developers/">
+
+| Benchmark | GPT-4.1 | GPT-5 (high) |
+| --- | ---: | ---: |
+| SWE-bench Verified | 54.6% | 74.9% |
+| Aider polyglot (diff) | 52.9% | 88.0% |
+| GPQA Diamond | 66.3% | 85.7% |
+| AIME 2025 | 46.4% | 94.6% |
+
+</BarChart>
+
+GPT-6 Astra's launch post compared it with GPT-5.6 Sol, the GPT-5 model it followed. OpenAI states that these scores are "the maximum at any effort".
+
+<BarChart caption="GPT-6 Astra (black) against GPT-5.6 Sol (grey), as published by OpenAI in September 2026; best score at any reasoning effort, OSWorld 2.0 offline set with partial score." unit="percent" sort="none" source="https://openai.com/index/gpt-6-astra/">
+
+| Benchmark | GPT-5.6 Sol | GPT-6 Astra |
+| --- | ---: | ---: |
+| GPQA Diamond | 94.6% | 96.0% |
+| Terminal-Bench 4.0 | 37.3% | 57.9% |
+| OSWorld 2.0 | 65.7% | 72.6% |
+| BrowseComp | 90.4% | 91.5% |
+| ARC-AGI-2 | 92.5% | 95.0% |
+
+</BarChart>
+
+GPQA Diamond is the one test that appears in both the GPT-5 and the GPT-6 Astra tables: 85.7% for GPT-5 at high effort and 96.0% for GPT-6 Astra at its best effort. The settings differ, so the gap is indicative only. The GPT-6 Astra table also quotes a third-party figure, the Artificial Analysis Intelligence Index v4.1.1, where OpenAI lists 61.2 for GPT-6 Astra and 60.9 for GPT-5.6 Sol.
+
+## What changed, generation by generation
+
+| Change | GPT-4 to GPT-5 | GPT-5 to GPT-6 Astra |
+| --- | --- | --- |
+| Input price at launch | $30 to $1.25 | $1.25 to $10 |
+| Output price at launch | $60 to $10 | $10 to $50 |
+| Context window | 8,192 to 400,000 | 400,000 to 1,050,000 |
+| Inputs | text to text and image | unchanged until audio in GPT-6.3 Astra |
+| Benchmarks OpenAI led with | exams and MMLU to SWE-bench Verified | SWE-bench Verified to Terminal-Bench and ARC-AGI |
+
+The benchmarks OpenAI led with moved from school-style exams to software engineering and then to long agent tasks. That shift says as much about what OpenAI wanted to show as about the models, and scores from launch posts are the vendor's own; our article on [AI benchmark claims](/blog/ai-benchmark-claims-criticism/) covers why such figures deserve caution. For the current line-up as a whole, see the [OpenAI overview](/openai/), and for head-to-head pages, [GPT-4 vs GPT-4o](/compare/gpt-4-vs-gpt-4o/), [GPT-4o vs GPT-5](/compare/gpt-4o-vs-gpt-5/) and [GPT-5.6 Sol vs GPT-6.2 Sol](/compare/gpt-5-6-sol-vs-gpt-6-2-sol/).
+
+## What the numbers do not show
+
+The tables compare launch versions. Each generation changed after launch: GPT-4 gained a 128,000-token window through GPT-4 Turbo, GPT-5 was followed by GPT-5.1 to GPT-5.6, and GPT-6 Astra by GPT-6.1, 6.2 and 6.3. Prices are per token, and a reasoning model can spend many more tokens on the same task than GPT-4 did, so a lower token price does not always mean a lower bill. No figure here measures speed, reliability or how the models behave on a particular workload.
+
+The same comparison for two other labs is in [Claude 3 vs Claude 4 vs Claude 5](/blog/claude-3-vs-claude-4-vs-claude-5/) and [Gemini 2.5 vs Gemini 3 vs Gemini 4](/blog/gemini-2-5-vs-gemini-3-vs-gemini-4/), and the choice among today's GPT models in [which GPT model to use](/blog/which-gpt-model-to-use/).

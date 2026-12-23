@@ -1,0 +1,126 @@
+---
+title: "OpenAI ve Anthropic: güncel API model yelpazeleri karşılaştırması"
+seoTitle: "OpenAI ve Anthropic API karşılaştırması"
+description: "OpenAI'ın GPT-6 katmanları ile Anthropic'in Claude 5 modellerinin kaynaklı karşılaştırması: fiyat, bağlam penceresi, modalite ve yayın tarihleri (Aralık 2026)."
+lang: tr
+translationKey: openai-vs-anthropic-api-lineups-compared
+type: comparison
+publishedAt: 2026-12-22
+updatedAt: 2026-12-22
+companies:
+  - openai
+  - anthropic
+models:
+  - gpt-6-3-astra
+  - gpt-6-2-sol
+  - gpt-6-1-terra
+  - gpt-6-luna
+  - claude-opus-5-6
+  - claude-sonnet-5-6
+  - claude-fable-5-2
+  - claude-haiku-5-5
+topics:
+  - comparisons
+  - api-pricing
+summary:
+  - "İki laboratuvar da milyon token başına fiyat yayımlıyor; üst ve orta katmanları aynı oranlara denk geliyor: 8 $ / 40 $ ve 2 $ / 10 $."
+  - "Anthropic'in aralarında 4 $ / 20 $'lık bir katmanı (Opus 5.6) var; OpenAI'ın en yakın basamağı aşağıdaki 1 $ / 5 $ (Terra)."
+  - "Bağlam pencereleri yakın: OpenAI için yaklaşık 1,05 milyon, Anthropic için 1 milyon token; karşılaştırılan her model 128 bin tokena kadar çıktı üretebiliyor."
+  - "Karşılaştırma yalnızca yayımlanmış özellik ve fiyatlara dayanır; kalite veya kıyaslama sonucu içermez."
+sources:
+  - title: "OpenAI API models"
+    url: "https://developers.openai.com/api/docs/models"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-22
+  - title: "OpenAI API pricing"
+    url: "https://developers.openai.com/api/docs/pricing"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-22
+  - title: "OpenAI API changelog"
+    url: "https://developers.openai.com/api/docs/changelog"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-22
+  - title: "Claude models overview"
+    url: "https://platform.claude.com/docs/en/models/overview"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-22
+  - title: "Claude Opus 5.6 model page"
+    url: "https://platform.claude.com/docs/en/models/opus-5-6/overview"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-22
+  - title: "Claude Sonnet 5.6 model page"
+    url: "https://platform.claude.com/docs/en/models/sonnet-5-6/overview"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-22
+  - title: "Claude API pricing"
+    url: "https://platform.claude.com/docs/en/about-claude/pricing"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-22
+draft: false
+---
+
+OpenAI ve Anthropic güncel API modellerini aynı birimle, milyon token başına dolarla fiyatlıyor; aralıklarının üst ve orta kısmında yayımlanan oranlar aynı: üst katman için 8 $ / 40 $, ana akım katman için 2 $ / 10 $. Farklar basamak sayısında, önbellek ve bağlam kurallarında ve yayın zamanlamasında ortaya çıkıyor.
+
+Tüm veriler iki sağlayıcının kendi fiyat, model ve değişiklik günlüğü sayfalarından, 22 Aralık 2026 tarihinde alındı. Fiyatlar, ABD doları cinsinden milyon token başına standart katman girdi / çıktı fiyatıdır. Bu yazı, sağlayıcıların yayımladığı özellikleri karşılaştırır. Kalite hakkında iddiada bulunmaz; çünkü kullanılan sayfaların hiçbiri alıntılayabileceğimiz birincil bir kıyaslama sonucu sunmuyor.
+
+## Model yelpazeleri
+
+OpenAI'ın modeller sayfası dört amiral gemisi katmanı listeliyor. Anthropic'in genel bakış sayfası dört güncel model (Fable, Opus, Sonnet ve Haiku) ile erişimi sınırlı bir Mythos hattı listeliyor; erişim doğrulama gerektirdiği için bu yazı Mythos'u dışarıda bırakıyor.
+
+| Sağlayıcı | Model | Milyon token başına girdi / çıktı | Bağlam penceresi | Yayın tarihi |
+| --- | --- | --- | --- | --- |
+| OpenAI | [GPT-6.3 Astra](/tr/models/gpt-6-3-astra/) | 8 $ / 40 $ | 1,05 milyon | 11 Ara 2026 |
+| Anthropic | [Claude Fable 5.2](/tr/models/claude-fable-5-2/) | 8 $ / 40 $ | 1 milyon | 9 Kas 2026 |
+| Anthropic | [Claude Opus 5.6](/tr/models/claude-opus-5-6/) | 4 $ / 20 $ | 1 milyon | 21 Ara 2026 |
+| OpenAI | [GPT-6.2 Sol](/tr/models/gpt-6-2-sol/) | 2 $ / 10 $ | 1,05 milyon | 17 Kas 2026 |
+| Anthropic | [Claude Sonnet 5.6](/tr/models/claude-sonnet-5-6/) | 2 $ / 10 $ | 1 milyon | 21 Ara 2026 |
+| OpenAI | [GPT-6.1 Terra](/tr/models/gpt-6-1-terra/) | 1 $ / 5 $ | 1,05 milyon | 26 Eki 2026 |
+| OpenAI | [GPT-6 Luna](/tr/models/gpt-6-luna/) | 0,10 $ / 0,50 $ | 1,05 milyon | 22 Eyl 2026 |
+| Anthropic | [Claude Haiku 5.5](/tr/models/claude-haiku-5-5/) | 0,10 $ / 0,50 $ | 1 milyon | 7 Eki 2026 |
+
+Sekiz modelin hepsi istek başına en fazla 128 bin token çıktı üretebiliyor. Haiku 5.5 fiyatı 100.000 tokena kadar olan istemler için geçerli. Satırlar yeteneğe göre değil fiyata göre sıralı. Modelleri bir fiyat noktasında yan yana koymak, ne ödediğinizi gösterir; o noktada hangi modelin daha iyi iş çıkardığını göstermez.
+
+## Her sağlayıcıya göre katmanlar ne için
+
+OpenAI, Astra'yı en zor projeler için amiral gemisi, Sol'ü günlük işler ve ajanlar için başvurulan model, Terra'yı görsel akıl yürütme ve bilgisayar kullanımı için hızlı bir model, Luna'yı yüksek hacimli işler için en verimli modeli olarak tanımlıyor.
+
+Anthropic, Fable 5.2'yi zorlu akıl yürütme ve uzun soluklu ajan işleri için, Opus 5.6'yı uzun süren ajan tabanlı kodlama ve bilgi işi için, Sonnet 5.6'yı hız ve zekânın en iyi birleşimi olarak, Haiku 5.5'i ise sınıflandırma, bilgi çıkarma ve yönlendirme gibi yüksek hacimli, gecikmeye duyarlı işler için tanımlıyor. Anthropic ayrıca çoğu iş yükü için Opus 5.6 ile başlanmasını öneriyor; bu da 4 $ / 20 $ katmanını, üst katmanın bir basamak altında, varsayılan yapıyor.
+
+## Bağlam pencereleri ve modaliteler
+
+| | OpenAI (dört katman) | Anthropic (dört model) |
+| --- | --- | --- |
+| Bağlam penceresi | 1,05 milyon token | 1 milyon token |
+| En yüksek çıktı | 128 bin token | 128 bin token |
+| Girdi | Metin ve görsel; Astra sayfasında ses de listeli | Metin ve görsel |
+| Çıktı | Metin | Metin |
+| Bilgi kesim tarihi | 18 Mayıs ve 1 Haziran 2026 | Ekim 2026 (Opus, Sonnet), Haziran 2026 (Fable, Haiku) |
+
+Anthropic'in genel bakışı, tüm güncel modellerin metin ve görsel girdiyi ve metin çıktısını desteklediğini belirtiyor. OpenAI'ın GPT-6.2 Sol sayfası ses ve videoyu desteklenmeyen olarak listeliyor; Astra'nın sayfası ise ses girdisini listeliyor. Kullanılan sayfaların hiçbiri bu modeller için video girdisi listelemiyor.
+
+## Başlık oranının ötesindeki fiyat kuralları
+
+| Kural | OpenAI | Anthropic |
+| --- | --- | --- |
+| Önbellekli veya önbellekten okunan girdi | Astra'da 0,40 $, Sol'de 0,10 $ (girdinin yüzde 5'i) | Opus 5.6'da 0,20 $, Sonnet 5.6'da 0,10 $ (girdinin yüzde 5'i) |
+| Toplu işlem indirimi | Standart oranın yarısı (Astra sayfasında belirtilmiş) | Girdi ve çıktıda yüzde 50 indirim |
+| Uzun bağlam ek ücreti | Astra: 272.000 girdi tokenının üstünde tüm istek için 16 $ / 60 $ | Fable 5.2, Opus 5.6 ve Sonnet 5.6'da yok; Haiku 5.5, 100.000 girdi tokenının üstünde 0,50 $ / 2,50 $ |
+
+Dolayısıyla eşleşen iki fiyat noktasında önbellek ve toplu işlem kuralları oransal olarak aynıdır. 3.000 girdi ve 800 çıktı tokenlık bir istek, iki sağlayıcının 8 $ / 40 $ katmanında 0,056 $, 2 $ / 10 $ katmanında 0,014 $ tutar. İkisi çok uzun istemlerde ayrışıyor: Anthropic'in fiyat sayfasına göre 900 bin tokenlık bir istek, 9 bin tokenlık bir istekle aynı token başı fiyattan faturalanıyor; OpenAI'ın uzun bağlam oranları ise burada karşılaştırılan dört katmanının hepsinde 272.000 girdi tokenının üstünde devreye giriyor. Eşikleri [uzun bağlam fiyatlandırması](/tr/blog/uzun-baglam-fiyatlandirmasi/) yazımız karşılaştırıyor.
+
+## Farklar
+
+- **Basamak sayısı.** Anthropic'in, OpenAI'ın dört amiral gemisi arasında listelemediği bir 4 $ / 20 $ basamağı var. OpenAI'ın ana akım ve verimli katmanları arasında 1 $ / 5 $ basamağı (Terra) var.
+- **Yayın zamanlaması.** Opus 5.6 ve Sonnet 5.6, bu yazının veri alma tarihinden bir gün önce, 21 Aralık 2026'da yayımlandı. OpenAI'ın en yenisi Astra, değişiklik günlüğünde 11 Aralık tarihli.
+- **Kapanış taahhütleri.** Anthropic, güncel modelleri için en erken kapanış tarihleri yayımlıyor; örneğin Opus 5.6 ve Sonnet 5.6 için 21 Aralık 2027. Burada kullanılan OpenAI model ve fiyat sayfaları güncel modeller için böyle bir tarih belirtmiyor, bu yüzden bu yazı bir kıyas yapmıyor.
+- **En alt katman.** Luna'nın 0,10 $ / 0,50 $ fiyatı, Haiku 5.5'in 100.000 tokena kadar olan istemlerdeki fiyatıyla aynı. 100.000 tokenın üzerindeki istemlerde Haiku 5.5 0,50 $ / 2,50 $ tutuyor. Luna ise 272.000 girdi tokenına kadar standart fiyatında kalıyor; bunun üstündeki uzun bağlam fiyatı 0,20 $ / 0,75 $.
+
+## Dört katmanın ötesi
+
+Tablo her laboratuvarın katman başına en yeni modelini kapsıyor, ama iki şirket de daha fazlasını satıyor. 22 Aralık 2026 itibarıyla kayıtlarımızda, hâlâ satışta olan GPT-5.x modelleri dahil 15 güncel OpenAI modeli ve Claude Mythos 5.2 ile önceki Opus ve Sonnet sürümleri dahil 16 güncel Anthropic modeli var. [OpenAI genel bakışı](/tr/openai/) ve [Anthropic genel bakışı](/tr/anthropic/) bunları listeliyor; [OpenAI'ın güncel API modelleri](/tr/blog/openai-guncel-api-modelleri-aciklandi/) ve [Opus, Sonnet, Haiku, Fable ve Mythos farkı](/tr/blog/claude-opus-sonnet-haiku-fable-mythos-farki/) yazılarımız her katmanın ne için olduğunu anlatıyor; [Anthropic ile OpenAI karşılaştırması](/tr/compare/anthropic-vs-openai/) ise iki şirketi yan yana koyuyor.
+
+## Bu karşılaştırmanın sınırları
+
+Bu yazı yalnızca yayımlanan fiyatları ve özellikleri karşılaştırıyor. Her iki laboratuvarda da model yelpazeleri sık değişir; güncel durum için bağlantılı sayfalara ve [fiyat tablomuza](/tr/pricing/) bakın.
+
+On laboratuvarın yan yana karşılaştırması [yapay zekâ şirketleri karşılaştırması](/tr/blog/yapay-zeka-sirketleri-karsilastirma-2026/) yazısında, OpenAI, Anthropic ve Google'ın orta fiyatlı katmanları ise [GPT Sol, Claude Sonnet ve Gemini Flash karşılaştırmasında](/tr/blog/gpt-sol-claude-sonnet-gemini-flash-karsilastirma/).

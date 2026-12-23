@@ -1,0 +1,18 @@
+{
+  "id": "acme-one",
+  "slug": "acme-one",
+  "name": "Acme One",
+  "companyId": "acme",
+  "status": "current",
+  "releaseDate": "2026-06-10",
+  "contextWindowTokens": 200000,
+  "modalities": ["text", "audio"],
+  "pricing": {
+    "inputPerMTok": 1.5,
+    "outputPerMTok": 6,
+    "currency": "USD",
+    "asOf": "2026-11-20",
+    "sourceUrl": "https://www.acme-ai.dev/pricing"
+  },
+  "summary": { "en": "Fixture model of Acme AI with every field recorded.", "tr": "Acme AI'ın tüm alanları kayıtlı test modeli." }
+}

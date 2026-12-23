@@ -1,0 +1,12 @@
+{
+  "id": "claude-opus-5-6-vs-gemini-4-carbon",
+  "kind": "models",
+  "items": [
+    "claude-opus-5-6",
+    "gemini-4-carbon"
+  ],
+  "intro": {
+    "en": "Claude Opus 5.6 and Gemini 4 Carbon have the same list price, $4 per million input tokens and $20 per million output tokens, but Carbon has only charged that since December 1, 2026, when its introductory $2 / $10 ended (prices December 22, 2026). Carbon reached the Gemini API on November 10, 2026 at the head of the Gemini 4 range; Anthropic released Opus 5.6 on December 21 and suggests it as the starting point for most workloads. Neither price list adds a surcharge for long prompts. Where they part is input types and answer length. Google's model accepts audio, video and documents on top of text and images, and its 1,048,576-token window has to hold the answer too, which is capped at 65,536 tokens by default. Anthropic's takes text and images only, in 1,000,000 tokens of context, and allows answers up to 128,000 tokens long. Since December 15 Carbon has also answered calls addressed to the retired Gemini 4 Argon. Equal rates do not mean equal invoices, since a model that thinks longer writes more billable tokens; that, like answer quality, is outside what this page measures.",
+    "tr": "Claude Opus 5.6 ve Gemini 4 Carbon'un liste fiyatı aynı: milyon girdi tokenı başına 4 $, milyon çıktı tokenı başına 20 $. Ancak Carbon bu fiyatı, 2 $ / 10 $'lık tanıtım fiyatının bittiği 1 Aralık 2026'dan beri uyguluyor (fiyatlar 22 Aralık 2026). Carbon, Gemini 4 serisinin en üstünde 10 Kasım 2026'da Gemini API'ye geldi; Anthropic de Opus 5.6'yı 21 Aralık'ta çıkardı ve çoğu iş için başlangıç noktası olarak öneriyor. İki fiyat listesi de uzun istemler için ek ücret eklemiyor. Yollar girdi türlerinde ve yanıt uzunluğunda ayrılıyor. Google'ın modeli metin ve görselin üstüne ses, video ve belge de kabul ediyor; 1.048.576 tokenlık penceresi yanıtı da taşımak zorunda ve yanıt varsayılan olarak 65.536 tokenla sınırlı. Anthropic'in modeli yalnızca metin ve görsel alıyor, 1.000.000 tokenlık bağlamı var ve 128.000 tokena kadar yanıta izin veriyor. Carbon, 15 Aralık'tan beri kullanımdan kaldırılan Gemini 4 Argon'a yapılan çağrıları da yanıtlıyor. Eşit fiyat eşit fatura demek değil, çünkü daha uzun düşünen bir model daha çok faturalanan token yazar; bu da yanıt kalitesi gibi bu sayfanın ölçtüğü şeylerin dışında."
+  }
+}

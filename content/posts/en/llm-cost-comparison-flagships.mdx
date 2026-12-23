@@ -1,0 +1,168 @@
+---
+title: "LLM cost comparison: three workloads on ten flagship models"
+seoTitle: "LLM cost comparison: 3 workloads on 10 flagships"
+description: "What a support bot, a summarisation job and a coding agent cost on each lab's flagship AI model, with token counts and the arithmetic shown, December 2026."
+lang: en
+translationKey: llm-cost-comparison-flagships
+type: comparison
+publishedAt: 2026-12-23
+updatedAt: 2026-12-23
+companies:
+  - openai
+  - anthropic
+  - google
+  - meta
+  - moonshot
+  - microsoft
+  - xai
+  - alibaba
+  - deepseek
+  - mistral
+models:
+  - gpt-6-3-astra
+  - claude-fable-5-2
+  - gemini-4-carbon
+  - muse-wonder
+  - kimi-k3-1-pro
+  - mai-thinking-1
+  - grok-4-7
+  - qwen4-max
+  - deepseek-v4-pro
+  - mistral-large-4
+topics:
+  - api-pricing
+  - comparisons
+summary:
+  - "A support chatbot of 10,000 conversations costs $280 on GPT-6.3 Astra or Claude Fable 5.2 and $20.30 on Mistral Large 4, at standard prices on 23 December 2026."
+  - "Across three workloads, the most expensive of ten flagship models costs 12 to 16 times as much as the cheapest."
+  - "The order changes with the mix: on an output-heavy coding workload Grok 4.7 costs $88, less than Kimi K3.1 Pro's $120, while on summarisation the two are $4 apart."
+  - "Price per token says nothing about quality, speed or how many tokens each model needs for the same task."
+sources:
+  - title: "Pricing"
+    url: "https://developers.openai.com/api/docs/pricing"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+  - title: "Pricing"
+    url: "https://platform.claude.com/docs/en/about-claude/pricing"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-23
+  - title: "Gemini Developer API pricing"
+    url: "https://aistudio.google.com/docs/pricing"
+    publisher: "Google"
+    retrievedAt: 2026-12-23
+  - title: "Pricing and rate limits"
+    url: "https://dev.meta.ai/docs/pricing-rate-limits"
+    publisher: "Meta"
+    retrievedAt: 2026-12-23
+  - title: "Model Inference Pricing"
+    url: "https://platform.kimi.ai/docs/pricing/chat"
+    publisher: "Moonshot AI"
+    retrievedAt: 2026-12-23
+  - title: "Foundry Models Pricing"
+    url: "https://azure.microsoft.com/en-us/pricing/details/ai-foundry-models/microsoft/"
+    publisher: "Microsoft"
+    retrievedAt: 2026-12-23
+  - title: "Building a hill-climbing machine: Launching seven new MAI models"
+    url: "https://microsoft.ai/news/building-a-hillclimbing-machine-launching-seven-new-mai-models/"
+    publisher: "Microsoft"
+    retrievedAt: 2026-12-23
+  - title: "API Pricing"
+    url: "https://docs.grok.com/docs/pricing"
+    publisher: "SpaceX Super Intelligence"
+    retrievedAt: 2026-12-23
+  - title: "Introducing Grok 4.7"
+    url: "https://spacexsi.com/news/grok-4-7"
+    publisher: "SpaceX Super Intelligence"
+    retrievedAt: 2026-12-23
+  - title: "Alibaba Cloud Model Studio model prices"
+    url: "https://www.alibabacloud.com/help/en/model-studio/model-pricing"
+    publisher: "Alibaba Cloud"
+    retrievedAt: 2026-12-23
+  - title: "Models & Pricing"
+    url: "https://api-docs.deepseek.com/quick_start/pricing"
+    publisher: "DeepSeek"
+    retrievedAt: 2026-12-23
+  - title: "Pricing"
+    url: "https://docs.mistral.ai/inference/pricing"
+    publisher: "Mistral AI"
+    retrievedAt: 2026-12-23
+  - title: "Deploy and use MAI-Thinking-1 in Microsoft Foundry"
+    url: "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/how-to/use-foundry-models-mai-thinking"
+    publisher: "Microsoft Learn"
+    retrievedAt: 2026-12-23
+draft: false
+---
+
+Running the same job on the flagship model of each of the ten AI labs we track costs anywhere from about $20 to $480, depending on the model and the job. A customer-support chatbot handling 10,000 conversations costs $280 on OpenAI's GPT-6.3 Astra or Anthropic's Claude Fable 5.2, $140 on Google's Gemini 4 Carbon and $20.30 on Mistral Large 4. The tables below price three defined workloads on ten flagships at their standard list prices on 23 December 2026, and show how each figure is calculated, so you can redo the sums for your own numbers.
+
+This is a different exercise from our ranking of the [cheapest LLM APIs](/blog/cheapest-llm-api-december-2026/), which puts all 66 priced models through one workload. Here the models are fixed, one per lab, and the workload varies, because the mix of input and output tokens changes which model is cheaper.
+
+## The three workloads
+
+Each workload is a month's volume for a plausible application. Token counts are per request; totals are in millions of tokens (M).
+
+| Workload | Requests | Tokens sent per request | Tokens generated per request | Total sent | Total generated |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| A. Support chatbot | 10,000 conversations | 2,000 | 300 | 20M | 3M |
+| B. Document summaries | 1,000 documents | 50,000 | 1,000 | 50M | 1M |
+| C. Coding agent | 1,000 tasks | 20,000 | 8,000 | 20M | 8M |
+
+Workload B is almost all reading, C has the largest share of generated text. No request exceeds 50,000 tokens, which keeps every model below the prompt-size thresholds where some labs raise prices; our explainer on [long-context pricing](/blog/long-context-pricing-surcharges/) lists those thresholds.
+
+## Which models count as flagships
+
+We took the newest current model of the top line each lab sells through its API: OpenAI's Astra, Anthropic's Fable, Google's Gemini 4 Carbon, Meta's Muse Wonder, Moonshot AI's K3.1 Pro, Microsoft's MAI-Thinking-1, xAI's Grok 4.7, Alibaba Cloud's Qwen Max line, DeepSeek's Pro line and Mistral AI's Large line. This is not always the lab's most expensive model: at $10 / $50, Claude Fable 5 and 5.1 cost more than Claude Fable 5.2, and GPT-6 Astra costs more than GPT-6.3 Astra. Anthropic's pricing page also lists Claude Mythos models at the same rates as the matching Fable versions; we use Fable as Anthropic's top line. Google calls Gemini 4 Carbon its "most capable reasoning model", xAI calls Grok 4.7 its "most capable model for coding and knowledge work" and Microsoft calls MAI-Thinking-1 its "flagship reasoning model".
+
+## What each workload costs
+
+Prices are standard per-million-token rates in US dollars; for Qwen4-Max it is Alibaba's International-region price. Costs are for the whole workload.
+
+| Model | Lab | Price per 1M (sent / generated) | A. Support chatbot | B. Document summaries | C. Coding agent |
+| --- | --- | --- | ---: | ---: | ---: |
+| [Claude Fable 5.2](/models/claude-fable-5-2/) | Anthropic | $8 / $40 | $280.00 | $440.00 | $480.00 |
+| [GPT-6.3 Astra](/models/gpt-6-3-astra/) | OpenAI | $8 / $40 | $280.00 | $440.00 | $480.00 |
+| [Gemini 4 Carbon](/models/gemini-4-carbon/) | Google DeepMind | $4 / $20 | $140.00 | $220.00 | $240.00 |
+| [Muse Wonder](/models/muse-wonder/) | Meta | $4 / $20 | $140.00 | $220.00 | $240.00 |
+| [Kimi K3.1 Pro](/models/kimi-k3-1-pro/) | Moonshot AI | $2 / $10 | $70.00 | $110.00 | $120.00 |
+| [MAI-Thinking-1](/models/mai-thinking-1/) | Microsoft | $2 / $8 | $64.00 | $108.00 | $104.00 |
+| [Grok 4.7](/models/grok-4-7/) | xAI | $2 / $6 | $58.00 | $106.00 | $88.00 |
+| [Qwen4-Max](/models/qwen4-max/) | Alibaba Cloud | $1.50 / $4.50 | $43.50 | $79.50 | $66.00 |
+| [DeepSeek-V4-Pro](/models/deepseek-v4-pro/) | DeepSeek | $1.32 / $3.96 | $38.28 | $69.96 | $58.08 |
+| [Mistral Large 4](/models/mistral-large-4/) | Mistral AI | $0.70 / $2.10 | $20.30 | $37.10 | $30.80 |
+
+The arithmetic is the same for every row: millions of tokens sent times the input price, plus millions of tokens generated times the output price. For GPT-6.3 Astra, workload A is 20 × $8 + 3 × $40 = $160 + $120 = $280; workload B is 50 × $8 + 1 × $40 = $440; workload C is 20 × $8 + 8 × $40 = $480.
+
+The gap between the most and least expensive flagship is 13.8 times for the chatbot, 11.9 times for summaries and 15.6 times for the coding agent. It is widest on the output-heavy workload because the labs with the cheapest flagships also charge the smallest premium for output; our analysis of the [output-to-input price ratio](/blog/llm-output-vs-input-price/) shows that Grok 4.7, Qwen4-Max, DeepSeek-V4-Pro and Mistral Large 4 charge three times the input price for output, against five times for the four most expensive models here.
+
+That is also why the order moves. On the coding agent, Grok 4.7 costs $88 and Kimi K3.1 Pro $120. On document summaries, which generate little text, Grok 4.7 ($106), MAI-Thinking-1 ($108) and Kimi K3.1 Pro ($110) are within $4 of each other.
+
+## The same results per million tokens
+
+Dividing each total by the workload's total tokens gives an effective price per million tokens, which is what a mixed workload really pays.
+
+| Model | A. Support chatbot, per 1M tokens | B. Document summaries, per 1M tokens | C. Coding agent, per 1M tokens |
+| --- | ---: | ---: | ---: |
+| [Claude Fable 5.2](/models/claude-fable-5-2/) | $12.17 | $8.63 | $17.14 |
+| [GPT-6.3 Astra](/models/gpt-6-3-astra/) | $12.17 | $8.63 | $17.14 |
+| [Gemini 4 Carbon](/models/gemini-4-carbon/) | $6.09 | $4.31 | $8.57 |
+| [Muse Wonder](/models/muse-wonder/) | $6.09 | $4.31 | $8.57 |
+| [Kimi K3.1 Pro](/models/kimi-k3-1-pro/) | $3.04 | $2.16 | $4.29 |
+| [MAI-Thinking-1](/models/mai-thinking-1/) | $2.78 | $2.12 | $3.71 |
+| [Grok 4.7](/models/grok-4-7/) | $2.52 | $2.08 | $3.14 |
+| [Qwen4-Max](/models/qwen4-max/) | $1.89 | $1.56 | $2.36 |
+| [DeepSeek-V4-Pro](/models/deepseek-v4-pro/) | $1.66 | $1.37 | $2.07 |
+| [Mistral Large 4](/models/mistral-large-4/) | $0.88 | $0.73 | $1.10 |
+
+For GPT-6.3 Astra, the chatbot's 23 million tokens cost $280, or $12.17 per million: one million tokens of that mix costs about one and a half times the model's input price, not the $8 input price alone.
+
+## What changes the bill
+
+- Discounts. Batch processing and cached input lower these figures at most labs. Kimi's pricing page, for example, bills batch jobs on Kimi K3.1 Pro at 60 percent of the standard price. See our guide to [Batch API discounts and prompt caching](/blog/batch-api-discount-prompt-caching-pricing/).
+- Time of day. DeepSeek's prices here are its peak-hour rates; its pricing page charges less outside those hours.
+- Preview status. MAI-Thinking-1 is listed as a preview in Microsoft Foundry.
+- Hidden tokens. On reasoning models, thinking tokens are billed as output, so a coding task can generate more billed tokens than the visible answer.
+- Tokenizers. The same text is a different number of tokens on different models.
+
+None of these figures says anything about how well each model does the job. The [pricing table](/pricing/) has current prices for every model, and the [OpenAI overview](/openai/) and [Anthropic overview](/anthropic/) explain how the two most expensive lines fit their makers' ranges.
+
+What caching and batch discounts change in these figures is worked out in [the effective cost of LLM APIs](/blog/llm-effective-cost-caching-batch/).

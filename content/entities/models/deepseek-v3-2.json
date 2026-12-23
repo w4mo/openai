@@ -1,0 +1,23 @@
+{
+  "id": "deepseek-v3-2",
+  "slug": "deepseek-v3-2",
+  "name": "DeepSeek-V3.2",
+  "aliases": ["DeepSeek V3.2"],
+  "companyId": "deepseek",
+  "status": "retired",
+  "releaseDate": "2025-12-01",
+  "contextWindowTokens": 128000,
+  "modalities": ["text"],
+  "priceHistory": [
+    {
+      "date": "2025-12-01",
+      "inputPerMTok": 0.28,
+      "outputPerMTok": 0.42,
+      "sourceUrl": "https://api-docs.deepseek.com/quick_start/pricing"
+    }
+  ],
+  "summary": {
+    "en": "DeepSeek-V3.2 is the official successor to DeepSeek-V3.2-Exp, released on December 1, 2025 for both deepseek-chat (non-thinking) and deepseek-reasoner (thinking), with a 128K context window. DeepSeek says it was its first model to use thinking inside tool calls. It kept the price set with V3.2-Exp in September 2025: $0.28 per million input tokens and $0.42 per million output tokens. A reasoning-only variant, V3.2-Speciale, ran on a temporary endpoint until December 15, 2025. DeepSeek-V4-Flash replaced V3.2 on April 24, 2026.",
+    "tr": "DeepSeek-V3.2, DeepSeek-V3.2-Exp'in resmi halefidir; 1 Aralık 2025'te deepseek-chat (düşünmesiz) ve deepseek-reasoner (düşünmeli) adları için 128K bağlam penceresiyle yayımlandı. DeepSeek'e göre araç çağrıları sırasında düşünmeyi kullanan ilk modeliydi. Eylül 2025'te V3.2-Exp ile belirlenen fiyatı korudu: milyon girdi tokeni 0,28 dolar, milyon çıktı tokeni 0,42 dolar. Yalnızca akıl yürütme yapan V3.2-Speciale sürümü 15 Aralık 2025'e kadar geçici bir uç noktada sunuldu. 24 Nisan 2026'da yerini DeepSeek-V4-Flash aldı."
+  }
+}

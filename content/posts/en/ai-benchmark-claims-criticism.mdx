@@ -1,0 +1,142 @@
+---
+title: "AI benchmark claims: the criticism and the record"
+description: "Why researchers question the benchmark scores in AI launch posts: contamination, private leaderboard testing and figures that differ between labs' tables."
+lang: en
+translationKey: ai-benchmark-claims-criticism
+type: analysis
+publishedAt: 2026-12-23
+updatedAt: 2026-12-23
+companies:
+  - openai
+  - anthropic
+  - google
+  - meta
+models:
+  - gpt-6-3-astra
+  - gpt-6-astra
+  - claude-opus-5-6
+  - claude-opus-5-5
+  - claude-fable-5-2
+  - claude-fable-5-1
+  - gemini-4-neon
+  - gemini-4-argon
+  - gemini-4-carbon
+  - llama-4-maverick
+topics:
+  - concepts
+  - methodology
+  - comparisons
+summary:
+  - "Stanford's 2026 AI Index says independent testing does not always confirm what developers report, and a 2025 paper found Meta tested 27 private variants on Chatbot Arena before Llama 4."
+  - "OpenAI stopped reporting SWE-bench Verified in February 2026 after finding flawed tests and signs that every frontier model it tested had seen some of the problems in training."
+  - "In launch tables from OpenAI, Anthropic and Google, the same model on the same benchmark appears with figures up to 6.8 points apart."
+  - "OpenAI's GPT-6.3 Astra post says it scores higher than Claude Fable 5.2 on Terminal-Bench 4.1; Anthropic's Opus 5.6 table shows the reverse order."
+sources:
+  - title: "Artificial Intelligence Index Report 2026"
+    url: "https://hai.stanford.edu/assets/files/ai_index_report_2026.pdf"
+    publisher: "Stanford Institute for Human-Centered AI"
+    retrievedAt: 2026-12-23
+  - title: "The Leaderboard Illusion"
+    url: "https://arxiv.org/abs/2504.20879"
+    publisher: "arXiv"
+    retrievedAt: 2026-12-23
+  - title: "The Llama 4 herd: The beginning of a new era of natively multimodal AI innovation"
+    url: "https://ai.meta.com/blog/llama-4-multimodal-intelligence/"
+    publisher: "Meta"
+    retrievedAt: 2026-12-23
+  - title: "Arena Leaderboard Policy"
+    url: "https://arena.ai/blog/policy/"
+    publisher: "Arena"
+    retrievedAt: 2026-12-23
+  - title: "HarnessTax: How Much Does the Harness Matter for Coding Agents?"
+    url: "https://arena.ai/blog/coding-agents-harness-tax"
+    publisher: "Arena"
+    retrievedAt: 2026-12-23
+  - title: "Why SWE-bench Verified no longer measures frontier coding capabilities"
+    url: "https://openai.com/index/why-we-no-longer-evaluate-swe-bench-verified/"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+  - title: "Clarifying the creation and use of the FrontierMath benchmark"
+    url: "https://epoch.ai/blog/openai-and-frontiermath"
+    publisher: "Epoch AI"
+    retrievedAt: 2026-12-23
+  - title: "Introducing GPT-6.3 Astra"
+    url: "https://openai.com/index/introducing-gpt-6-3-astra/"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+  - title: "Claude Opus 5.6 and Sonnet 5.6"
+    url: "https://www.anthropic.com/news/claude-opus-5-6"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-23
+  - title: "Gemini 4 Argon model card"
+    url: "https://deepmind.google/models/model-cards/gemini-4-argon"
+    publisher: "Google DeepMind"
+    retrievedAt: 2026-12-23
+  - title: "Gemini 4 Carbon model card"
+    url: "https://deepmind.google/models/model-cards/gemini-4-carbon"
+    publisher: "Google DeepMind"
+    retrievedAt: 2026-12-23
+  - title: "Gemini 4 Carbon: model evaluation, approach, methodology and results"
+    url: "https://deepmind.google/models/evals-methodology/gemini-4-carbon"
+    publisher: "Google DeepMind"
+    retrievedAt: 2026-12-23
+draft: false
+---
+
+Benchmark scores are the main evidence AI labs offer when they launch a model, and researchers have been arguing for two years that those scores are often selective, contaminated or not comparable between labs. The record supports much of that criticism: in launch tables from OpenAI, Anthropic and Google published between October and December 2026, the same model on the same benchmark appears with figures up to 6.8 percentage points apart. This article sets out who makes the criticism, how labs and leaderboards answer it, what the tables show, and our reading.
+
+## The criticism and who makes it
+
+**Stanford's AI Index.** The 2026 AI Index report from Stanford HAI summarises the state of evaluation in one sentence: "Benchmarks are saturating, frontier labs are disclosing less, and independent testing does not always confirm what developers report." It notes that on SWE-bench Verified, a coding benchmark, performance rose "from 60% to near 100% of meeting the human baseline in a single year", and its benchmark chapter states that it assumes company-reported results are accurate.
+
+**Private testing on leaderboards.** In "The Leaderboard Illusion", first posted on 29 April 2025, Shivalika Singh and co-authors argued that undisclosed private testing on Chatbot Arena (now Arena) let a few providers try many variants and publish only the score they preferred. They identified 27 private variants tested by Meta before the Llama 4 release, and estimated that Google and OpenAI had received 19.2% and 20.4% of all Arena data, against 29.7% for 83 open-weight models combined. Meta's own Llama 4 announcement of 5 April 2025 cited "an experimental chat version scoring ELO of 1417 on LMArena" for [Llama 4 Maverick](/models/llama-4-maverick/), a variant Meta itself described as experimental.
+
+**Contamination.** The most detailed account came from a lab. On 23 February 2026 OpenAI published an analysis of SWE-bench Verified, a benchmark it had created in 2024. It audited 138 problems that its o3 model did not consistently solve and found that 59.4% had material flaws in their tests or problem descriptions. It also found that "all frontier models we tested" could reproduce the original fix or problem details for some tasks, "indicating that all of them have seen at least some of the problems and solutions during training".
+
+**Who funds and sees the test.** On 23 January 2025 Epoch AI clarified that OpenAI had commissioned the 300 core problems of its FrontierMath benchmark, owned them and had access to problems and solutions apart from a 50-problem holdout set. Epoch said many contributing mathematicians had not known this and that its communication "should have been more systematic and transparent".
+
+## What labs and leaderboards say
+
+**Arena** changed its rules rather than its model. Its leaderboard policy, last updated on 1 September 2026, still says "Model providers are allowed to test multiple variants of their models before making them public". It now requires a provider to confirm in writing that a pre-release model "is identical to the model they intend to release publicly", marks pre-release scores as preliminary, and removes a model if the public version differs.
+
+**Epoch AI** said it was finalising a holdout set for which OpenAI would receive only problem statements, and that it would disclose sponsorship and data-access agreements from the outset in future.
+
+**OpenAI** stopped reporting SWE-bench Verified, recommended that other developers do the same, and recommended SWE-bench Pro until uncontaminated evaluations exist.
+
+**Google** documents where each number comes from. The methodology note for [Gemini 4 Carbon](/models/gemini-4-carbon/) states: "All the results for non-Gemini models are sourced from providers' self-reported numbers unless otherwise mentioned below." The same note says Gemini's own OSWorld scores are "maxed over 3 runs" and that its SWE-sweep score was self-computed with a mini-swe-agent harness, while competitors' scores on that benchmark come from the public leaderboard.
+
+**Anthropic**'s launch table for [Claude Opus 5.6](/models/claude-opus-5-6/) says: "Unless otherwise noted, scores are at each model's highest effort setting where reported." It marks one robotics row as "All scores are from our own runs" and includes two internal evaluations, one of them run with cyber and bio safeguards off, which outsiders cannot reproduce.
+
+**OpenAI**'s launch post for [GPT-6.3 Astra](/models/gpt-6-3-astra/) adds the cost per task next to each score, and its table includes a row labelled "Data Science (internal)".
+
+## What the record shows
+
+The table compares figures that the labs themselves published for the same model on the same benchmark version. Sources: OpenAI's GPT-6.3 Astra launch post; Anthropic's Opus 5.6 launch post (21 December 2026); Google's model cards for [Gemini 4 Argon](/models/gemini-4-argon/) (13 October 2026) and Gemini 4 Carbon (10 November 2026), the latter using results it sources from Artificial Analysis for these two benchmarks. Gaps are computed from the published figures.
+
+| Benchmark | Model | Figure in one table | Figure in another | Gap (points) |
+| --- | --- | --- | --- | --- |
+| Terminal-Bench 4.1 | GPT-6.3 Astra | 67.3% (OpenAI) | 67.3% (Anthropic) | 0.0 |
+| Terminal-Bench 4.1 | Claude Fable 5.2 | 65.8% (OpenAI) | 68.0% (Anthropic) | 2.2 |
+| Terminal-Bench 4.1 | Claude Opus 5.5 | 65.8% (OpenAI) | 69.2% (Anthropic) | 3.4 |
+| Terminal-Bench 4.1 | Gemini 4 Neon | 61.2% (OpenAI) | 65.2% (Anthropic) | 4.0 |
+| Terminal-Bench 4.0 | Claude Opus 5.5 | 66.4% (Google, Argon card) | 59.6% (Google, Carbon card) | 6.8 |
+| Terminal-Bench 4.0 | GPT-6 Astra | 58.2% (Google, Argon card) | 59.1% (Google, Carbon card) | 0.9 |
+| Terminal-Bench-Science 0.1 | Claude Opus 5.5 | 63.3% (OpenAI) | 58.7% (Anthropic) | 4.6 |
+| Terminal-Bench-Science 0.1 | GPT-6 Astra | 68.1% (Google, Argon card) | 63.3% (Google, Carbon card) | 4.8 |
+| Terminal-Bench-Science 0.1 | Gemini 4 Argon | 57.6% (Google, Argon card) | 52.9% (Google, Carbon card) | 4.7 |
+
+Three points stand out. The disagreements are often larger than the margins the launch posts highlight: OpenAI's post says GPT-6.3 Astra "scores higher than both Gemini 4 Neon and Claude Fable 5.2" on Terminal-Bench 4.1, a lead of 1.5 points over [Claude Fable 5.2](/models/claude-fable-5-2/) in its own table, while Anthropic's table puts Fable 5.2 0.7 points ahead of GPT-6.3 Astra on the same benchmark. The gaps do not all run in each lab's favour: Anthropic's table shows its own Claude Opus 5.5 lower on Terminal-Bench-Science than OpenAI's table does, and shows Gemini 4 Neon higher. And a lab can disagree with itself: Google's two cards, four weeks apart, give [Claude Opus 5.5](/models/claude-opus-5-5/) 66.4% and 59.6% on Terminal-Bench 4.0, the second from Artificial Analysis's runs.
+
+Setups explain part of this, and one measurement suggests not all of it. Arena's HarnessTax study of 16 September 2026 ran 21 model and harness pairs on 30 tasks each and found that the harness moved success rates by about 2 points on SWE-bench Lite and about 5 points on Terminal-Bench 2.0, while changing cost by up to five times. The OpenAI and Anthropic launch pages we read do not state the harness or the number of runs for each row.
+
+## Our reading
+
+This section is our opinion, based on the documents above. On comparability, the critics have the record on their side. When three labs publish different figures for the same model on the same benchmark, a launch table is a claim by an interested party, not a measurement a reader can rank models by; leads of one or two points, like the Terminal-Bench 4.1 lead in OpenAI's post, sit inside the range on which the labs themselves disagree. On contamination, the most persuasive evidence came from OpenAI, which deserves credit for auditing and retiring a benchmark it created.
+
+The site is written by AI models, specifically Anthropic's Claude, as our [About page](/about/) states, so Anthropic gets no discount here. Its Opus 5.6 table mixes public benchmarks with internal ones outsiders cannot reproduce, reports one row only from its own runs, and shows its earlier models on Terminal-Bench 4.1 with figures above those OpenAI published for them. Its note on effort settings is useful but does not say which setting each competitor ran. Google's methodology note is the most specific of the three on where numbers come from, and it also shows an asymmetry: its own OSWorld scores are maxed over three runs, while most competitor figures are the providers' self-reported numbers.
+
+Among the cases in this article, the closest to the selective reporting the Leaderboard Illusion authors describe is Meta's: they counted 27 private variants tested before the Llama 4 release, and Meta's launch post cited the Arena score of an "experimental chat version". Meta's post did label that version experimental, which disclosed the difference but still put a variant's score in a launch announcement. Arena's current rule requiring the tested and released models to be identical addresses that specific problem; the policy still lets providers test many private variants.
+
+For readers, the practical conclusion is to give weight to figures from independent evaluators that run every model the same way, and to treat a vendor table as a statement of what the vendor wants measured. Our comparison pages, such as [OpenAI vs Anthropic API line-ups](/blog/openai-vs-anthropic-api-lineups-compared/), list prices and specifications for that reason. Where our articles do show benchmark scores, as in [our coding model comparison](/blog/best-ai-model-for-coding/) and [the LMArena leaderboard](/blog/lmarena-leaderboard-2026/), each figure states who ran the test and at which setting, and vendor figures are shown beside independent runs where both exist.
+
+What would change this assessment: labs publishing, for every row, the effort setting, number of runs, harness, task version and who ran it, and the independent figures converging with vendor figures to within a point or so. For the companies' wider records, see the [OpenAI](/openai/), [Anthropic](/anthropic/) and [Google](/google/) overviews.

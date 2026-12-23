@@ -1,0 +1,84 @@
+---
+lang: tr
+company: google
+updatedAt: 2026-12-23
+description: "Google DeepMind ve Gemini API kısaca: güncel Gemini 4 ve 3.x modelleri, milyon token başına fiyatları, faturalandırmanın işleyişi ve son değişiklikler."
+summary:
+  - "Google DeepMind, Gemini modellerini geliştiriyor; geliştiriciler bu modellere Google AI Studio'daki Gemini API ile erişiyor."
+  - "Google'ın sayfalarında Gemini Carbon diye geçen Gemini 4 Carbon, milyon girdi / çıktı tokenı başına 4 $ / 20 $; ücretsiz katmanı yok."
+  - "Gemini 3.8 Flash ve 3.6 Flash, 31 Aralık 2026'ya kadar 0,75 $ / 3,75 $; 1 Ocak 2027'de başlayan ücret 1,50 $ / 7,50 $."
+  - "Model Ledger, Aralık 2023'teki Gemini 1.0 Pro'dan 18 Aralık 2026'da çıkan Gemini Helium'a kadar 21 Gemini API modelini takip ediyor."
+sources:
+  - title: "About Google DeepMind"
+    url: "https://deepmind.google/about/"
+    publisher: "Google DeepMind"
+    retrievedAt: 2026-12-22
+  - title: "Gemini models"
+    url: "https://aistudio.google.com/docs/models"
+    publisher: "Google"
+    retrievedAt: 2026-12-22
+  - title: "Gemini Developer API pricing"
+    url: "https://aistudio.google.com/docs/pricing"
+    publisher: "Google"
+    retrievedAt: 2026-12-22
+  - title: "Gemini API changelog"
+    url: "https://aistudio.google.com/docs/changelog"
+    publisher: "Google"
+    retrievedAt: 2026-12-22
+  - title: "Gemini API deprecations"
+    url: "https://aistudio.google.com/docs/deprecations"
+    publisher: "Google"
+    retrievedAt: 2026-12-22
+  - title: "The latest AI news we announced in November 2026"
+    url: "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/"
+    publisher: "Google"
+    retrievedAt: 2026-12-22
+  - title: "Available regions for Google AI Studio and Gemini API"
+    url: "https://aistudio.google.com/docs/available-regions"
+    publisher: "Google"
+    retrievedAt: 2026-12-22
+  - title: "Google AI plans"
+    url: "https://gemini.google/subscriptions/"
+    publisher: "Google"
+    retrievedAt: 2026-12-22
+draft: false
+---
+
+Google DeepMind, Google'ın yapay zekâ laboratuvarı ve Gemini modellerinin geliştiricisidir. Hakkında sayfasında misyonunu "yapay zekâyı insanlığın yararına, sorumlu biçimde geliştirmek" olarak açıklıyor. Geliştiriciler modellere Gemini API ve Google AI Studio üzerinden erişiyor. Bu sayfa güncel API modellerini, fiyatları ve son değişiklikleri Google'ın 22 Aralık 2026'da okunan kendi sayfalarına dayanarak özetliyor; laboratuvarın 2010'daki kuruluşundan Gemini 4'e uzanan geçmişi [Google DeepMind tarihçesi](/tr/blog/google-deepmind-nedir-tarihcesi/) yazımızda.
+
+## Google neler sunuyor?
+
+Google, Gemini'yi iki biçimde sunuyor: tüketiciler için ücretli Google AI planları olan Gemini uygulaması ve geliştiriciler için Google AI Studio üzerinden çalışan Gemini API. Abonelik sayfası Google AI Plus, Google AI Pro ve Google AI Ultra planlarını, kurumlar için de Team ve Enterprise planlarını listeliyor. Bu sayfa için okunduğunda Türkiye'deki aylık fiyatlar Türk lirası olarak gösteriliyordu: Google AI Plus 199,99 TL, Google AI Pro 869,99 TL, Google AI Ultra ise 4.749,99 TL'den başlıyordu. API ücretleri ise bunlardan ayrı ve dolar cinsinden. Planları [Gemini planları ve fiyatları](/tr/blog/gemini-ai-pro-ultra-fiyatlari/) yazımız karşılaştırıyor; API'ye giden iki yolu [Google AI Studio ile Vertex AI farkı](/tr/blog/google-ai-studio-vertex-ai-farki/), neyin ücretsiz olduğunu ve sınırları ise [Gemini API ücretsiz mi](/tr/blog/gemini-api-ucretsiz-mi-limitler/) yazısı anlatıyor.
+
+## Güncel Gemini API modelleri
+
+Google'ın modeller sayfası, Pro ve Flash yerine element adları kullanan Gemini 4 kuşağıyla başlıyor. Her Gemini 4 modelinin bağlam penceresi bir milyon token:
+
+| Model (API kimliği) | Google'ın tanımı | Milyon token başına girdi / çıktı |
+| --- | --- | --- |
+| Gemini Carbon (`gemini-4-carbon`) | "Karmaşık yazılım mühendisliği, çok kipli bilgi işi, bilim ve siber güvenlik savunması için en güçlü akıl yürütme modelimiz." | 4 $ / 20 $ |
+| Gemini Neon (`gemini-4-neon`) | "Hızlı iş tamamlama ile öncü düzeyde zekâ" | 3 $ / 15 $ |
+| Gemini Hydrogen (`gemini-4-hydrogen`) | Google'ın Kasım 2026 özetine göre günlük kodlama ve ajan işlerinde hız ve verimlilik için | 1,50 $ / 7,50 $ |
+| Gemini Helium (`gemini-helium`) | Yüksek hacimli işler için "hız ve verimlilikle" zekâ | 1,50 $ / 7,50 $ |
+
+18 Aralık 2026'da çıkan Helium, Hydrogen'ın halefi; ikisi de fiyat listesinde duruyor. Gemini 4'ün altında Google 3.x modellerini satmayı sürdürüyor: [Gemini 3.8 Flash](/tr/models/gemini-3-8-flash/) ve Gemini 3.6 Flash, Gemini 3.5 Flash-Lite ile en ucuzu olan 0,10 $ / 0,40 $'lık Gemini 2.5 Flash-Lite ve önizlemedeki Gemini 3.1 Pro ile 3 Flash. [Gemini 3.1 Flash-Lite](/tr/models/gemini-3-1-flash-lite/) hâlâ 0,25 $ / 1,50 $ fiyatla satılıyor ama kullanımdan kaldırıldı: Google kapanış tarihi olarak 7 Mayıs 2027'yi, yerine geçecek model olarak Gemini 3.5 Flash-Lite'ı gösteriyor. Her modelin kendi sayfası [modeller sayfasından](/tr/models/) açılıyor: bu site, Aralık 2023'teki Gemini 1.0 Pro'dan Helium'a kadar 21 Gemini API modelini takip ediyor; bunların 10'u güncel, 3'ü kullanımdan kaldırıldı, 8'i kapatıldı. Hangisinin hangi işe uyduğu [hangi Gemini modeli](/tr/blog/hangi-gemini-modeli/) yazısında, nesillerin farkları [Gemini 2.5, Gemini 3 ve Gemini 4 karşılaştırmasında](/tr/blog/gemini-2-5-gemini-3-gemini-4-karsilastirma/) anlatılıyor; Google'ın açık ağırlıklı modelleri ayrı bir aile ve [Gemma modelleri](/tr/blog/gemma-modelleri-nedir-tarihcesi/) yazısında ele alınıyor. Yayın tarihleri ve her birinin akıbeti [Gemini modelleri tarihçesi](/tr/blog/gemini-modelleri-tarihcesi/) yazımızda yer alıyor.
+
+## API fiyatlandırması nasıl işler?
+
+Google, Gemini API fiyatlarını ücretli katmanda milyon token başına ABD doları olarak listeliyor. Batch API "yüzde 50 maliyet indirimi" olarak tanımlanıyor. Bazı modellerin Google AI Studio'da ücretsiz katmanı da var: fiyat sayfasına göre Gemini Carbon ücretsiz katmanda kullanılamıyor, Gemini Helium ise ücretsiz katmanda ücretsiz olarak listeleniyor. Son modellerin birkaçı tanıtım fiyatıyla çıktı: [Gemini 4 Carbon](/tr/models/gemini-4-carbon/) 30 Kasım 2026'ya kadar 2 $ / 10 $ idi; Gemini 3.8 Flash ve 3.6 Flash ise 0,75 $ / 3,75 $ ücretini yalnızca 31 Aralık 2026'ya kadar koruyor, fiyat sayfası 1 Ocak 2027'de başlayan 1,50 $ / 7,50 $ ücretini gösteriyor. Google ayrıca 12 Ocak 2027'den itibaren tüm Gemini 4 modellerinde önbelleğe yazmanın hizmet katmanının temel girdi ücretinin 1,25 katı olacağını duyurdu. 2024'ten bu yana tarihli tüm değişiklikler [Gemini API fiyat geçmişi](/tr/blog/gemini-api-fiyat-gecmisi/) yazımızda; Google'ın takip ettiğimiz fiyatlarını OpenAI ve Anthropic ile yan yana görmek için [fiyat tablosuna](/tr/pricing/) bakabilirsiniz.
+
+## Son değişiklikler
+
+Gemini API değişiklik günlüğündeki model değişiklikleri, en yenisi önce:
+
+- **18 Aralık 2026:** Gemini Helium, Gemini 4 Hydrogen'ın halefi olarak ücretsiz ve ücretli katmanlarda yayımlandı.
+- **15 Aralık 2026:** `gemini-4-argon` kullanımdan kaldırıldı; mevcut projeler Gemini 4 Carbon'a yönlendiriliyor, yeni projeler ise modeli seçemiyor.
+- **11 Aralık 2026:** 12 Ocak 2027'de başlayacak önbellek yazma fiyatı değişikliği duyuruldu.
+- **1 Aralık 2026:** Gemini 4 Carbon ve Argon'un tanıtım fiyatları sona erdi; Gemini 2.5 Pro ve 2.5 Flash istekleri Gemini 3.8 Flash ve Gemini 3.5 Flash-Lite'a yönlendirilmeye başladı.
+- **18 Kasım 2026:** Gemini Neon yayımlandı.
+- **12 Kasım 2026:** Gemini Hydrogen yayımlandı.
+- **10 Kasım 2026:** Gemini Carbon yayımlandı.
+
+## Erişim ve bu site
+
+Gemini API ve Google AI Studio'nun sunulduğu ülke ve bölgeler listesinde Türkiye yer alıyor. Model Ledger bağımsızdır ve Google ile bağlantılı değildir; hesap ve fatura işlemleri Google AI Studio ve Google'ın kendi hizmetleri üzerinden yürütülüyor.

@@ -1,0 +1,16 @@
+{
+  "id": "anthropic-vs-mistral",
+  "kind": "companies",
+  "items": [
+    "anthropic",
+    "mistral"
+  ],
+  "title": {
+    "en": "Anthropic vs Mistral AI: Claude and Mistral API prices",
+    "tr": "Anthropic ile Mistral AI: Claude ve Mistral fiyatları"
+  },
+  "intro": {
+    "en": "The two companies sell on different terms. Mistral AI, the French lab whose first release was Mistral 7B in September 2023, publishes most of its models with open weights and charges per token for them on the Mistral API, whereas Anthropic's Claude models are reached through the Claude API and partner clouds. At list price they overlap only at the bottom. Mistral's largest model, Mistral Large 4, costs $0.70 per million input tokens and $2.10 per million output tokens, about a third of Claude Sonnet 5.6's $2 / $10 on input and a fifth on output. At the small end the Mistral 5 Nano preview at $0.105 / $0.30 and Claude Haiku 5.5 at $0.10 / $0.50 for prompts up to 100,000 tokens are close (all December 22, 2026). Claude Opus 5.6 at $4 / $20 and Claude Fable 5.2 at $8 / $40 have nothing above them on Mistral's side. Context is 1,000,000 tokens on Large 4, the Mistral 5 previews and current Claude models except Haiku 4.5, while Mistral Small 4 has 256,000. Apart from Mistral 7B, current models on both sides read text and images. The Mistral 5 models are still previews. Prices and specifications are compared here, not model quality.",
+    "tr": "İki şirket farklı koşullarla satış yapıyor. İlk modeli Eylül 2023'teki Mistral 7B olan Fransız laboratuvarı Mistral AI, modellerinin çoğunu açık ağırlıklı yayımlıyor ve Mistral API'de bunlar için token başına ücret alıyor; Anthropic'in Claude modellerine ise Claude API ve iş ortağı bulutlar üzerinden erişiliyor. Liste fiyatında yalnızca alt uçta kesişiyorlar. Mistral'ın en büyük modeli Mistral Large 4, milyon girdi tokenı başına 0,70 $, milyon çıktı tokenı başına 2,10 $; bu, 2 $ / 10 $'lık Claude Sonnet 5.6'nın girdide yaklaşık üçte biri, çıktıda beşte biri. Alt uçta 0,105 $ / 0,30 $'lık Mistral 5 Nano önizlemesi ile 100.000 tokena kadar istemlerde 0,10 $ / 0,50 $'lık Claude Haiku 5.5 birbirine yakın (tümü 22 Aralık 2026). 4 $ / 20 $'lık Claude Opus 5.6 ve 8 $ / 40 $'lık Claude Fable 5.2'nin Mistral tarafında üstünde bir karşılığı yok. Bağlam Large 4'te, Mistral 5 önizlemelerinde ve Haiku 4.5 dışındaki güncel Claude modellerinde 1.000.000 token; Mistral Small 4'te 256.000. Mistral 7B dışında iki taraftaki güncel modeller metin ve görsel okuyor. Mistral 5 modelleri hâlâ önizlemede. Burada fiyat ve özellikler karşılaştırılıyor, model kalitesi değil."
+  }
+}

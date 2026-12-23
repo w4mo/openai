@@ -1,0 +1,16 @@
+{
+  "id": "anthropic-vs-google",
+  "kind": "companies",
+  "items": [
+    "anthropic",
+    "google"
+  ],
+  "title": {
+    "en": "Anthropic vs Google: Claude and Gemini API models compared",
+    "tr": "Anthropic ile Google: Claude ve Gemini API modelleri"
+  },
+  "intro": {
+    "en": "Anthropic sells the Claude models through the Claude API and several cloud platforms, including Google's own Vertex AI; Google DeepMind's Gemini models are sold through the Gemini API. Price tiers line up only in part. Claude Fable 5.2 has no Gemini counterpart at its $8 / $40 per million input / output tokens, while Claude Opus 5.6 and Gemini 4 Carbon both cost $4 / $20, Carbon's rate since December 1, 2026. In the middle, Claude Sonnet 5.6 at $2 / $10 sits below Gemini 4 Neon at $3 / $15. At the low end, Claude Haiku 5.5 costs $0.10 / $0.50 for prompts up to 100,000 tokens, against $0.30 / $2.50 for Gemini 3.5 Flash-Lite, Google's current Flash-Lite model (all prices December 22, 2026). Both offer about a million tokens of context: 1,000,000 on current Claude models except Haiku 4.5 (200,000), 1,048,576 on Gemini 4. Gemini models accept audio and video as well as text and images; Claude models take text and images. Google keeps a free API tier on some models, such as Gemini Helium, while Anthropic has none and asks for a $5 minimum credit purchase. Quality and benchmark results are not part of this comparison.",
+    "tr": "Anthropic, Claude modellerini Claude API ve aralarında Google'ın kendi Vertex AI'ının da bulunduğu bulut platformları üzerinden satıyor; Google DeepMind'ın Gemini modelleri ise Gemini API ile sunuluyor. Fiyat katmanları yalnızca kısmen örtüşüyor. Milyon girdi / çıktı tokenı başına 8 $ / 40 $'lık Claude Fable 5.2'nin Gemini'de karşılığı yok; Claude Opus 5.6 ile Gemini 4 Carbon ise aynı fiyatta, 4 $ / 20 $ (Carbon için 1 Aralık 2026'dan beri geçerli). Ortada 2 $ / 10 $'lık Claude Sonnet 5.6, 3 $ / 15 $'lık Gemini 4 Neon'un altında kalıyor. En altta Claude Haiku 5.5, 100.000 tokena kadar istemlerde 0,10 $ / 0,50 $; Google'ın güncel Flash-Lite modeli Gemini 3.5 Flash-Lite ise 0,30 $ / 2,50 $ (tüm fiyatlar 22 Aralık 2026). İki tarafta da bağlam yaklaşık 1 milyon token: Haiku 4.5 (200.000) dışındaki güncel Claude modellerinde 1.000.000, Gemini 4'te 1.048.576. Gemini modelleri metin ve görselin yanında ses ve video da alıyor; Claude modelleri metin ve görsel alıyor. Google bazı modellerde, örneğin Gemini Helium'da, ücretsiz API katmanı sunuyor; Anthropic'te böyle bir katman yok ve en az 5 $'lık kredi alımı gerekiyor. Kalite ve benchmark sonuçları bu karşılaştırmaya dahil değil."
+  }
+}

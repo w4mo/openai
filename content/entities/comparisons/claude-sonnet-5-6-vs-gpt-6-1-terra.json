@@ -1,0 +1,12 @@
+{
+  "id": "claude-sonnet-5-6-vs-gpt-6-1-terra",
+  "kind": "models",
+  "items": [
+    "gpt-6-1-terra",
+    "claude-sonnet-5-6"
+  ],
+  "intro": {
+    "en": "GPT-6.1 Terra is a tier below OpenAI's Sol, and its price is half that of Claude Sonnet 5.6: $1 per million input tokens and $5 per million output tokens, against Sonnet's $2 / $10 (both December 22, 2026). They are often weighed against each other because both are pitched at everyday professional work rather than the hardest tasks. Terra, out since October 26, 2026, is OpenAI's pick for visual reasoning, computer use and natural writing; Sonnet 5.6, out since December 21, is Anthropic's for coding, agents and enterprise jobs with a clear scope. On the spec sheet they are close. Terra reads text and images in a 1,050,000-token window, Sonnet reads the same inputs in 1,000,000 tokens at a single rate throughout, and both write text. Each has a sibling worth checking. On OpenAI's side GPT-6.2 Sol matches Sonnet's price exactly, and on Anthropic's side Claude Haiku 5.5 costs $0.10 / $0.50 for prompts up to 100,000 tokens. Half the token price halves the bill only if both models spend a similar number of tokens on the task, which is not tested here.",
+    "tr": "GPT-6.1 Terra, OpenAI'da Sol'ün bir basamak altında ve fiyatı Claude Sonnet 5.6'nın yarısı: milyon girdi tokenı başına 1 $, milyon çıktı tokenı başına 5 $; Sonnet'te 2 $ / 10 $ (ikisi de 22 Aralık 2026). İkisi sık sık tartılıyor, çünkü ikisi de en zor işler yerine gündelik profesyonel işler için konumlanıyor. 26 Ekim 2026'dan beri sunulan Terra, OpenAI'ın görsel akıl yürütme, bilgisayar kullanımı ve doğal yazım için seçeneği; 21 Aralık'tan beri sunulan Sonnet 5.6 ise Anthropic'in kodlama, ajanlar ve kapsamı belli kurumsal işler için seçeneği. Özellik tablosunda birbirlerine yakınlar. Terra metin ve görseli 1.050.000 tokenlık pencerede okuyor; Sonnet aynı girdileri, baştan sona tek fiyatla 1.000.000 tokenda okuyor; ikisi de metin yazıyor. Her birinin bakmaya değer bir kardeşi var. OpenAI tarafında GPT-6.2 Sol, Sonnet ile birebir aynı fiyatta; Anthropic tarafında ise Claude Haiku 5.5, 100.000 tokena kadar istemlerde 0,10 $ / 0,50 $. Yarı token fiyatı faturayı ancak iki model iş için benzer sayıda token harcarsa yarıya indirir; bu da burada test edilmiyor."
+  }
+}

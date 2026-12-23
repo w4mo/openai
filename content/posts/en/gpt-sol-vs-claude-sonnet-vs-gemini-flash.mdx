@@ -1,0 +1,215 @@
+---
+title: "GPT-6.2 Sol vs Claude Sonnet 5.6 vs Gemini Flash compared"
+description: "Mid-priced models from OpenAI, Anthropic and Google compared: list prices, independent index scores, measured cost per task and where vendor figures differ."
+lang: en
+translationKey: gpt-sol-vs-claude-sonnet-vs-gemini-flash
+type: comparison
+publishedAt: 2026-12-23
+updatedAt: 2026-12-23
+companies:
+  - openai
+  - anthropic
+  - google
+  - moonshot
+models:
+  - gpt-6-2-sol
+  - claude-sonnet-5-6
+  - gemini-3-8-flash
+  - gemini-helium
+  - gemini-4-hydrogen
+  - gpt-6-1-terra
+  - kimi-k3-1-pro
+  - claude-sonnet-5-5
+  - gemini-4-neon
+topics:
+  - comparisons
+  - model-guides
+summary:
+  - "GPT-6.2 Sol and Claude Sonnet 5.6 both list at $2 / $10 per million tokens; Gemini 3.8 Flash costs $0.75 / $3.75 until 31 December 2026, and Gemini Helium $1.50 / $7.50."
+  - "On the Artificial Analysis Intelligence Index v5.1 at each model's top setting, Sonnet 5.6 scores 59, Helium 55, Sol 54, Hydrogen 50 and Terra 47; Gemini 3.8 Flash has no v5.1 score."
+  - "Measured cost per index task differs far more than list price: $1.14 for Sol at max effort against $7.89 for Sonnet 5.6 at max effort, at the same token prices."
+  - "Vendor tables and independent runs disagree by up to 5.3 points on Terminal-Bench 4.1; Sonnet 5.6's own figure is 67.9% against 62.6% measured by Artificial Analysis."
+sources:
+  - title: "Pricing | OpenAI API"
+    url: "https://developers.openai.com/api/docs/pricing"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+  - title: "Models overview - Claude Platform Docs"
+    url: "https://platform.claude.com/docs/en/models/overview"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-23
+  - title: "Gemini Developer API pricing - Gemini API | Google AI Studio"
+    url: "https://aistudio.google.com/docs/pricing"
+    publisher: "Google"
+    retrievedAt: 2026-12-23
+  - title: "Model Inference Pricing - Kimi API Platform"
+    url: "https://platform.kimi.ai/docs/pricing/chat"
+    publisher: "Moonshot AI"
+    retrievedAt: 2026-12-23
+  - title: "LLM Leaderboard - Comparison of AI models from OpenAI, Anthropic, Google, Meta & others"
+    url: "https://artificialanalysis.ai/leaderboards/models"
+    publisher: "Artificial Analysis"
+    retrievedAt: 2026-12-23
+  - title: "Intelligence Benchmarking"
+    url: "https://artificialanalysis.ai/methodology/intelligence-benchmarking"
+    publisher: "Artificial Analysis"
+    retrievedAt: 2026-12-23
+  - title: "Gemini 3.8 Flash Models - Intelligence, Performance & Price Comparison"
+    url: "https://artificialanalysis.ai/models/gemini-3-8-flash"
+    publisher: "Artificial Analysis"
+    retrievedAt: 2026-12-23
+  - title: "GPT-6.2 Sol Models - Intelligence, Performance & Price Comparison"
+    url: "https://artificialanalysis.ai/models/gpt-6-2-sol"
+    publisher: "Artificial Analysis"
+    retrievedAt: 2026-12-23
+  - title: "Claude Sonnet 5.6 Models - Intelligence, Performance & Price Comparison"
+    url: "https://artificialanalysis.ai/models/claude-sonnet-5-6"
+    publisher: "Artificial Analysis"
+    retrievedAt: 2026-12-23
+  - title: "Gemini Helium Models - Intelligence, Performance & Price Comparison"
+    url: "https://artificialanalysis.ai/models/gemini-helium"
+    publisher: "Artificial Analysis"
+    retrievedAt: 2026-12-23
+  - title: "Epoch Capabilities Index"
+    url: "https://epoch.ai/eci"
+    publisher: "Epoch AI"
+    retrievedAt: 2026-12-23
+  - title: "ECI scores (CSV)"
+    url: "https://epoch.ai/data/eci_scores.csv"
+    publisher: "Epoch AI"
+    retrievedAt: 2026-12-23
+  - title: "ECI documentation – Overview"
+    url: "https://epoch.ai/data/eci-documentation"
+    publisher: "Epoch AI"
+    retrievedAt: 2026-12-23
+  - title: "Introducing Claude Opus 5.6 and Claude Sonnet 5.6"
+    url: "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-23
+  - title: "Gemini Helium - Model Card"
+    url: "https://deepmind.google/models/model-cards/gemini-helium/"
+    publisher: "Google DeepMind"
+    retrievedAt: 2026-12-23
+  - title: "Gemini 4 Hydrogen - Model Card"
+    url: "https://deepmind.google/models/model-cards/gemini-4-hydrogen/"
+    publisher: "Google DeepMind"
+    retrievedAt: 2026-12-23
+---
+
+GPT-6.2 Sol and Claude Sonnet 5.6 cost the same per token, $2 per million input and $10 per million output tokens, and Gemini 3.8 Flash costs well under half of that until the end of 2026. On Artificial Analysis's independent Intelligence Index v5.1, Sonnet 5.6 scores 59 at its top setting and Sol 54, while Gemini 3.8 Flash has no current score; Google's newer Gemini Helium scores 55. The larger difference is in what a task costs once reasoning tokens are counted: Artificial Analysis measured $1.14 per index task for Sol and $7.89 for Sonnet 5.6, both at maximum effort.
+
+This page compares the mid-priced model of each of the three large US labs, with Google's two newer fast models, OpenAI's cheaper GPT-6.1 Terra and Moonshot AI's Kimi K3.1 Pro (listed at the same $2 / $10) as reference points. For a single pair, see our [Claude Sonnet 5.6 vs GPT-6.2 Sol](/compare/claude-sonnet-5-6-vs-gpt-6-2-sol/) page; for the cheapest tier, our [small models comparison](/blog/small-ai-models-mini-flash-haiku-luna/).
+
+## Prices and inputs
+
+<PriceBars models="gpt-6-2-sol,claude-sonnet-5-6,kimi-k3-1-pro,gemini-helium,gemini-4-hydrogen,gpt-6-1-terra,gemini-3-8-flash" caption="Standard API price per million input and output tokens of seven mid-priced models, as of 22 December 2026." />
+
+Sol, Sonnet 5.6 and Kimi K3.1 Pro share a $2 / $10 list price. Google prices Helium and Gemini 4 Hydrogen at $1.50 / $7.50. Gemini 3.8 Flash costs $0.75 / $3.75, but Google's pricing page says that rate runs through 31 December 2026 and that $1.50 / $7.50 applies from 1 January 2027, which would put it level with Helium. [OpenAI](/openai/) positions GPT-6.1 Terra a step down, at $1 / $5. Our [pricing table](/pricing/) lists the cached, batch and long-context rates these figures leave out.
+
+<ModalityMatrix models="gpt-6-2-sol,claude-sonnet-5-6,gemini-3-8-flash,gemini-helium,kimi-k3-1-pro" />
+
+The Google models accept audio and video directly; Sol and Sonnet 5.6 take text and images; Kimi K3.1 Pro adds video. All seven have context windows of about 1 million tokens, so context size does not separate them.
+
+## Independent scores: one index, five settings
+
+Artificial Analysis runs each model through the nine evaluations of its Intelligence Index v5.1 (knowledge work, coding, science and general knowledge, 25% each) at every reasoning effort the vendor offers. The spread between a model's lowest and highest setting is often wider than the gap between models.
+
+<RangeChart caption="Artificial Analysis Intelligence Index v5.1 score at each model's lowest and highest reasoning setting, as published on 23 December 2026." unit="score" source="https://artificialanalysis.ai/leaderboards/models">
+
+| Model | Lowest setting | Highest setting |
+| --- | ---: | ---: |
+| Claude Sonnet 5.6 | 46 | 59 |
+| Gemini Helium | 21 | 55 |
+| GPT-6.2 Sol | 36 | 54 |
+| Gemini 4 Hydrogen | 22 | 50 |
+| GPT-6.1 Terra | 25 | 47 |
+
+</RangeChart>
+
+The settings are named differently by each vendor. Sonnet 5.6 runs from low (46) to max (59); Artificial Analysis runs Claude models with Anthropic's default safety fallback switched on. Sol runs from low (36) to max (54). Helium has five levels, from minimal (21) to xhigh (55); Hydrogen four, from low (22) to xhigh (50). Terra scores 25 at low and 47 at max; its non-reasoning mode scores 28. Kimi K3.1 Pro has a single published score, 43 at max effort.
+
+Gemini 3.8 Flash is missing from the chart. Artificial Analysis's page for it shows an output speed of 121 tokens per second and a 15.87-second wait for the first answer token at high effort, but no score on the current index; its page data marks the model as superseded by Gemini 4 Hydrogen.
+
+## What a task costs, measured
+
+| Model | List price (in / out) | Index, top setting | Cost per index task | Output speed |
+| --- | --- | ---: | ---: | ---: |
+| Claude Sonnet 5.6 (max) | $2 / $10 | 59 | $7.89 | 169 tok/s |
+| Gemini Helium (xhigh) | $1.50 / $7.50 | 55 | $3.80 | 241 tok/s |
+| GPT-6.2 Sol (max) | $2 / $10 | 54 | $1.14 | 66 tok/s |
+| Gemini 4 Hydrogen (xhigh) | $1.50 / $7.50 | 50 | $3.61 | 223 tok/s |
+| GPT-6.1 Terra (max) | $1 / $5 | 47 | $1.08 | 61 tok/s |
+| Kimi K3.1 Pro (max) | $2 / $10 | 43 | $4.59 | 34 tok/s |
+
+<BarChart caption="Average cost in US dollars to run one Artificial Analysis Intelligence Index v5.1 task at each model's top setting, at list prices, 23 December 2026." unit="usd" source="https://artificialanalysis.ai/leaderboards/models">
+
+| Model | Cost per task |
+| --- | ---: |
+| Claude Sonnet 5.6 | $7.89 |
+| Kimi K3.1 Pro | $4.59 |
+| Gemini Helium | $3.80 |
+| Gemini 4 Hydrogen | $3.61 |
+| GPT-6.2 Sol | $1.14 |
+| GPT-6.1 Terra | $1.08 |
+
+</BarChart>
+
+Artificial Analysis computes cost per task from the token counts each provider's API reports, at current prices. Sol and Sonnet 5.6 have identical token prices, so the sevenfold gap comes from how many tokens each spends at maximum effort. At lower settings the picture changes: Sonnet 5.6 at medium effort scores 49 for $0.74 a task, and Sol at medium scores 48 for $0.47.
+
+A cruder measure uses list prices alone. Blending input and output at three input tokens to one output token, the formula is (3 × input price + output price) ÷ 4. For Sol that is (3 × $2 + $10) ÷ 4 = $4 per million tokens, so its top index score of 54 works out to 13.5 points per blended dollar.
+
+| Model | Blended list price per million tokens | Index points per blended dollar |
+| --- | ---: | ---: |
+| GPT-6.1 Terra | $2.00 | 23.5 |
+| Gemini Helium | $3.00 | 18.3 |
+| Gemini 4 Hydrogen | $3.00 | 16.7 |
+| Claude Sonnet 5.6 | $4.00 | 14.8 |
+| GPT-6.2 Sol | $4.00 | 13.5 |
+| Kimi K3.1 Pro | $4.00 | 10.8 |
+
+The two measures rank the models differently because list price ignores how many reasoning tokens a model uses.
+
+## A second index: Epoch AI
+
+Epoch AI's Capabilities Index combines results from over 50 benchmarks into one scale; it covers some models Artificial Analysis no longer scores, but not the newest. Sonnet 5.6 and Helium have no ECI yet, so the chart includes Sonnet 5.5, the model Sonnet 5.6 replaced at the same price.
+
+<BarChart caption="Epoch Capabilities Index score of six mid-priced models as published by Epoch AI on 23 December 2026; Claude Sonnet 5.6 and Gemini Helium have no score yet." unit="score" source="https://epoch.ai/data/eci_scores.csv">
+
+| Model | ECI |
+| --- | ---: |
+| GPT-6.2 Sol | 169.4 |
+| GPT-6.1 Terra | 167.5 |
+| Claude Sonnet 5.5 | 165.9 |
+| Gemini 4 Hydrogen | 165.6 |
+| Kimi K3.1 Pro | 161.1 |
+| Gemini 3.8 Flash | 158.2 |
+
+</BarChart>
+
+On Epoch's scale GPT-6.2 Sol leads this group, and Gemini 3.8 Flash scores 158.2, below Hydrogen's 165.6. Epoch publishes a confidence interval for each score; for Sol it runs from 166.4 to 172.8, which overlaps Terra's and Sonnet 5.5's.
+
+## Vendor tables against independent runs
+
+Anthropic's launch table for Sonnet 5.6 shows each model at its highest effort where reported. On Terminal-Bench 4.1 it lists Sonnet 5.6 at 67.9%, GPT-6.2 Sol at 61.5% and Gemini Helium at 60.0%; on FrontierCode 2.0, Sonnet 5.6 at 52.1% (xhigh effort), Sol at 43.8% and Helium at 37.0%. Google's Helium model card, a different table with Google's own settings, gives Helium 60.0% on Terminal-Bench 4.1, GPT-6.1 Terra 53.3% and Sonnet 5.5 63.9%.
+
+<BarChart caption="Terminal-Bench 4.1 pass rate in percent: the figure in a vendor launch table or model card (grey; Google's are cheating-adjusted) and Artificial Analysis's own run at the top setting (black)." unit="percent" source="https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6 https://deepmind.google/models/model-cards/gemini-helium/ https://deepmind.google/models/model-cards/gemini-4-hydrogen/ https://artificialanalysis.ai/leaderboards/models">
+
+| Model (vendor source) | Vendor table | Artificial Analysis |
+| --- | ---: | ---: |
+| Claude Sonnet 5.6 (Anthropic table) | 67.9% | 62.6% |
+| GPT-6.2 Sol (Anthropic table) | 61.5% | 60.1% |
+| Gemini Helium (Google card, cheating-adjusted) | 60.0% | 61.6% |
+| Gemini 4 Hydrogen (Google card, cheating-adjusted) | 57.0% | 55.1% |
+| GPT-6.1 Terra (Google card, cheating-adjusted) | 53.3% | 56.6% |
+
+</BarChart>
+
+The vendor column mixes sources: Sonnet 5.6 and Sol come from Anthropic's table, Helium and Terra from Google's Helium card, Hydrogen from its own model card. Google's cards report a cheating-adjusted score, a label Anthropic's table does not use. Google's documents disagree with each other on Hydrogen: its own card says 57.0%, the later Helium card 59.7%. The largest gap is Sonnet 5.6, whose vendor figure is 5.3 points above the independent run. Our article on [AI benchmark claims](/blog/ai-benchmark-claims-criticism/) explains why such figures drift.
+
+## Where each model leads
+
+On the Artificial Analysis and Epoch measurements above, Claude Sonnet 5.6 has the highest Artificial Analysis index score in this group (59) and Anthropic's table shows it ahead on its chosen coding benchmarks. GPT-6.2 Sol has the highest Epoch index score among the models Epoch has rated and one of the two lowest measured costs per index task. Gemini Helium and Hydrogen produced the most output tokens per second in Artificial Analysis's runs, 241 and 223, and take audio and video input. GPT-6.1 Terra has the lowest list price and cost per task of the scored models.
+
+The numbers do not show how any of these models behaves on your own prompts, and index scores at maximum effort describe a setting many users will not pay for. The pair pages for [Sonnet 5.6 vs Gemini 4 Neon](/compare/claude-sonnet-5-6-vs-gemini-4-neon/), [Sonnet 5.6 vs GPT-6.1 Terra](/compare/claude-sonnet-5-6-vs-gpt-6-1-terra/) and [Gemini 3.8 Flash vs GPT-6 Luna](/compare/gemini-3-8-flash-vs-gpt-6-luna/) give each pair's specifications, and the hubs for [Anthropic](/anthropic/) and [Google](/google/) list each lab's full range. Our guide to [which GPT model to use](/blog/which-gpt-model-to-use/) covers the rest of OpenAI's line-up.
+
+The top tiers of the same labs are compared in [GPT vs Claude vs Gemini vs Grok](/blog/gpt-vs-claude-vs-gemini-vs-grok/), and value for money across all labs in [LLM price-performance](/blog/llm-price-performance-best-value/).

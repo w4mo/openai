@@ -1,0 +1,24 @@
+{
+  "id": "claude-haiku-4-5",
+  "slug": "claude-haiku-4-5",
+  "name": "Claude Haiku 4.5",
+  "companyId": "anthropic",
+  "status": "current",
+  "releaseDate": "2025-10-15",
+  "contextWindowTokens": 200000,
+  "modalities": [
+    "text",
+    "image"
+  ],
+  "pricing": {
+    "inputPerMTok": 1,
+    "outputPerMTok": 5,
+    "currency": "USD",
+    "asOf": "2026-12-22",
+    "sourceUrl": "https://platform.claude.com/docs/en/about-claude/pricing"
+  },
+  "summary": {
+    "en": "Claude Haiku 4.5 was launched on October 15, 2025 as Anthropic's fastest Haiku with near-frontier performance, aimed at real-time and high-volume use. It costs $1 per million input tokens and $5 per million output tokens, with a 200K token context window and 64K output tokens. Anthropic recommended it as the replacement for Claude Haiku 3 and Haiku 3.5. It is still active, but Claude Haiku 5.5 is now the current Haiku.",
+    "tr": "Claude Haiku 4.5, 15 Ekim 2025'te Anthropic'in sınıra yakın performans sunan en hızlı Haiku modeli olarak gerçek zamanlı ve yüksek hacimli kullanım için çıktı. Fiyatı milyon girdi token için 1 $, milyon çıktı token için 5 $; 200K token bağlam penceresi ve 64K token çıktı sınırı var. Anthropic onu Claude Haiku 3 ve Haiku 3.5'in yerine önerdi. Hâlâ etkin, ancak güncel Haiku artık Claude Haiku 5.5."
+  }
+}

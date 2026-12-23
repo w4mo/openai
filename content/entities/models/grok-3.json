@@ -1,0 +1,19 @@
+{
+  "id": "grok-3",
+  "slug": "grok-3",
+  "name": "Grok 3",
+  "aliases": ["grok-3"],
+  "companyId": "xai",
+  "status": "retired",
+  "replacedBy": {
+    "modelId": "grok-4-3",
+    "sourceUrl": "https://docs.grok.com/developers/migration/may-15-retirement"
+  },
+  "releaseDate": "2025-02-19",
+  "retirementDate": "2026-05-15",
+  "modalities": ["text"],
+  "summary": {
+    "en": "xAI announced Grok 3 as a beta on February 19, 2025, rolling it out to X Premium subscribers and grok.com with a Think reasoning mode and DeepSearch, alongside a smaller Grok 3 mini. The Grok 3 models became generally available on the xAI API in April 2025. Grok 4 replaced it as the flagship in July 2025, and the grok-3 API model was retired on May 15, 2026; requests to it are now answered by Grok 4.3 without reasoning.",
+    "tr": "xAI, Grok 3'ü 19 Şubat 2025'te beta olarak duyurdu ve daha küçük Grok 3 mini ile birlikte X Premium abonelerine ve grok.com'a açtı; Think akıl yürütme modu ve DeepSearch de geldi. Grok 3 modelleri Nisan 2025'te xAI API'de genel kullanıma açıldı. Temmuz 2025'te amiral gemisi olarak yerini Grok 4 aldı; grok-3 API modeli 15 Mayıs 2026'da emekliye ayrıldı ve ona gelen istekleri artık akıl yürütmesi kapalı Grok 4.3 yanıtlıyor."
+  }
+}

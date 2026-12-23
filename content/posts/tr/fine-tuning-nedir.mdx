@@ -1,0 +1,154 @@
+---
+title: "Fine-tuning nedir? Bugün hangi modeller ince ayarlanabilir"
+description: "Fine-tuning, bir modeli kendi örneklerinizle yeniden eğitmektir. OpenAI self-servis API'sini 15 Aralık 2026'da kapattı; bugün kim, hangi fiyatla sunuyor?"
+lang: tr
+translationKey: what-is-fine-tuning
+type: explainer
+publishedAt: 2026-12-23
+updatedAt: 2026-12-23
+companies:
+  - openai
+  - microsoft
+  - google
+  - anthropic
+  - mistral
+  - alibaba
+models:
+  - gpt-4-1
+  - gpt-4-1-mini
+  - gpt-4-1-nano
+  - gpt-4o
+  - gpt-4o-mini
+  - o4-mini
+  - gemini-3-8-flash
+  - gemini-3-5-flash
+  - gemini-3-5-flash-lite
+  - gemini-3-1-flash-lite
+  - claude-3-haiku
+topics:
+  - concepts
+  - api-pricing
+summary:
+  - "Fine-tuning (ince ayar), mevcut bir modeli kendi örneklerinizle eğitmeye devam ederek her istemde uzun talimat yazmadan bir biçimi, üslubu ya da görevi öğrenmesini sağlar."
+  - "OpenAI self-servis fine-tuning API'sini 15 Aralık 2026'da kapattı; mevcut ince ayarlı modeller temel modelleri kapanana kadar, GPT-4.1 ailesinde 14 Ocak 2027'ye kadar çalışıyor."
+  - "Microsoft Foundry GPT-4.1 modellerini hâlâ milyon eğitim tokeni başına 25 dolara (Global) eğitiyor; Google Cloud Gemini 3.8 Flash'ı milyon başına 10 dolara ayarlıyor."
+  - "Anthropic'in Claude API belgelerinde fine-tuning yer almıyor; Mistral AI ise fine-tuning API'sini kullanımdan kaldırılmış olarak işaretliyor."
+sources:
+  - title: "Deprecations"
+    url: "https://developers.openai.com/api/docs/deprecations"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+  - title: "API changelog"
+    url: "https://developers.openai.com/api/docs/changelog"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+  - title: "API pricing"
+    url: "https://developers.openai.com/api/docs/pricing"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+  - title: "GPT-4.1 model page"
+    url: "https://developers.openai.com/api/docs/models/gpt-4.1"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+  - title: "Training in Microsoft Foundry"
+    url: "https://learn.microsoft.com/en-us/azure/foundry/fine-tuning/overview"
+    publisher: "Microsoft"
+    retrievedAt: 2026-12-23
+  - title: "Azure Retail Prices API: gpt-4.1 fine-tuning training meters"
+    url: "https://prices.azure.com/api/retail/prices?$filter=contains(meterName,'4.1')%20and%20contains(meterName,'FT')"
+    publisher: "Microsoft"
+    retrievedAt: 2026-12-23
+  - title: "Gemini platform pricing"
+    url: "https://docs.cloud.google.com/vertex-ai/generative-ai/pricing"
+    publisher: "Google Cloud"
+    retrievedAt: 2026-12-23
+  - title: "Fine-tuning with the Gemini API"
+    url: "https://aistudio.google.com/docs/model-tuning"
+    publisher: "Google"
+    retrievedAt: 2026-12-23
+  - title: "Fine-tune Claude 3 Haiku in Amazon Bedrock"
+    url: "https://www.anthropic.com/news/fine-tune-claude-3-haiku"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-23
+  - title: "Claude Developer Platform documentation index"
+    url: "https://platform.claude.com/llms.txt"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-23
+  - title: "Model deprecations"
+    url: "https://platform.claude.com/docs/en/about-claude/model-deprecations"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-23
+  - title: "Supported models and Regions for fine-tuning and continued pre-training"
+    url: "https://docs.aws.amazon.com/bedrock/latest/userguide/custom-model-supported.html"
+    publisher: "Amazon Web Services"
+    retrievedAt: 2026-12-23
+  - title: "Fine-tuning (deprecated features)"
+    url: "https://docs.mistral.ai/resources/deprecated/finetuning"
+    publisher: "Mistral AI"
+    retrievedAt: 2026-12-23
+  - title: "Model training and deployment billing"
+    url: "https://www.alibabacloud.com/help/en/model-studio/model-training-and-deployment-billing"
+    publisher: "Alibaba Cloud"
+    retrievedAt: 2026-12-23
+draft: false
+---
+
+Fine-tuning (ince ayar), mevcut bir yapay zekâ modelinin kendi örneklerinizle eğitilmeye devam etmesidir; model böylece bir biçimi, üslubu ya da dar bir görevi öğrenir ve her istemde uzun talimatlara ihtiyaç duymaz. Eğitim için bir kez ödeme yaparsınız, sonra ayarlanmış kopyayı diğer modeller gibi çağırırsınız. 23 Aralık 2026 itibarıyla seçenekler daraldı: OpenAI self-servis fine-tuning API'sini 15 Aralık 2026'da kapattı, Microsoft Foundry ve Google Cloud ise token başına yayımlanmış fiyatlarla ince ayar satmaya devam ediyor.
+
+Bu yazı fine-tuning'in nasıl işlediğini ve faturalandığını, takip ettiğimiz modellerden hangilerinin bugün ayarlanabildiğini anlatıyor. Bilgiyi modele eğitimle yüklemek yerine istek anında ekleyen alternatif için [RAG nedir](/tr/blog/rag-nedir/) yazımıza bakabilirsiniz.
+
+## Fine-tuning nasıl çalışır
+
+Örnek konuşmalardan ya da istem ve yanıt çiftlerinden oluşan bir veri kümesi hazırlar ve yüklersiniz; sağlayıcı, temel modelin bir kopyasını ayarlayan bir eğitim işi çalıştırır. Sonuçta ortaya çıkan modelin kendi model kimliği olur. Sağlayıcılar belgelerinde üç ana yöntem sayıyor:
+
+- Denetimli ince ayar (SFT): model örneklerinizdeki yanıtları üretmeyi öğrenir. Mistral AI'ın belgeleri bunu en yaygın fine-tuning yöntemi olarak tanımlıyor.
+- Tercih ayarı, diğer adıyla doğrudan tercih optimizasyonu (DPO): her örnekte tercih edilen ve reddedilen bir yanıt eşleştirilir. OpenAI bunu 17 Aralık 2024'te ekledi; Microsoft Foundry GPT-4o ve GPT-4.1 için listeliyor.
+- Pekiştirmeli ince ayar (RFT): eğitim sırasında bir değerlendirici modelin yanıtlarını puanlar. OpenAI bunu 7 Mayıs 2025'te başlattı; Foundry ve Google Cloud bazı modeller için listeliyor.
+
+Mistral AI'ın belgeleri ince ayarın olağan gerekçelerini sıralıyor: sabit bir biçim ve üslup, uzmanlaşmış bir alan, büyük bir modeli küçük bir modele damıtmak ve her istekte daha az token harcanması için uzun bir istemin yerini almak. Aynı sayfa, daha hızlı olduğu ve eğitim verisi gerektirmediği için işe istem mühendisliğiyle başlamayı öneriyor.
+
+## Fine-tuning nasıl faturalanır
+
+Fine-tuning'in iki ayrı maliyeti var.
+
+Eğitim, eğitim tokeni başına ücretlendiriliyor. Google Cloud ve Alibaba Cloud eğitim tokenlarını, veri kümenizdeki token sayısının epoch (verinin üzerinden geçiş) sayısıyla çarpımı olarak tanımlıyor; yani üç epoch boyunca eğitilen 2 milyon tokenlık bir veri kümesi 6 milyon token olarak faturalanıyor.
+
+Ayarlanmış modeli kullanmak, temel modeli kullanmaktan pahalı olabiliyor. OpenAI'ın fiyat sayfası, ince ayarlı bir GPT-4.1'i [GPT-4.1 model sayfasındaki](/tr/models/gpt-4-1/) temel model oranlarının yüzde 50 üzerinde listeliyor. Google Cloud, ayarlanmış Gemini 3.1 Flash-Lite, 3.5 Flash ve 3.5 Flash-Lite uç noktalarını global olmayan bölgelerde temel fiyatın 1,5 katından, global bölgede ise temel fiyattan ücretlendiriyor. Mistral AI ayarlanmış her modeli saklamak için ayda 2 dolar alıyor; Alibaba Cloud ise ayarlanmış modelin dağıtımını eğitimden ayrı faturalıyor.
+
+## Bugün hangi modeller ince ayarlanabilir
+
+Fiyatlar, her sağlayıcının sayfasında 23 Aralık 2026'da görünen, milyon eğitim tokeni başına ABD doları cinsinden tutarlardır. Fiyatı 1.000 token başına veren sayfalarda tutarı 1.000 ile çarptık.
+
+| Sağlayıcı | Nerede | Ayar için listelenen modeller | Yayımlanan eğitim fiyatı | Durum |
+| --- | --- | --- | --- | --- |
+| OpenAI | OpenAI API | GPT-4.1, GPT-4.1 mini (ikisi de kullanımdan kaldırılacak olarak işaretli) | 25 $ (GPT-4.1), 5 $ (GPT-4.1 mini) | 15 Aralık 2026'dan beri yeni işlere kapalı |
+| Microsoft | Microsoft Foundry | GPT-4.1, GPT-4.1 mini, GPT-4.1 nano, GPT-4o, GPT-4o mini, o4-mini (RFT), GPT-5 (RFT, davetle), gpt-oss, Llama, Qwen ve Ministral modelleri | 25 $ (GPT-4.1), 5 $ (GPT-4.1 mini), 1,50 $ (GPT-4.1 nano), Global eğitim | Sunuluyor |
+| Google | Google Cloud | Gemini 3.8 Flash, Gemini 3.5 Flash, Gemini 3.5 Flash-Lite, Gemini 3.1 Flash-Lite, ayrıca Gemini 2.5, Gemma, Llama ve Qwen modelleri | 10 $ (3.8 Flash, 3.5 Flash), 3 $ (3.5 Flash-Lite, 3.1 Flash-Lite) | Sunuluyor; Gemini API ve AI Studio'da yok |
+| Alibaba Cloud | Model Studio | Qwen3.8-27B, Qwen3.5-9B ve Qwen3-14B gibi açık Qwen modelleri | 7,50 $, 3 $ ve 1,60 $ (Singapur bölgesi) | Sunuluyor |
+| Mistral AI | Mistral API | Metin, görsel ve sınıflandırıcı ince ayarı | İş başına en az 4 $, model başına ayda 2 $ | Kullanımdan kaldırıldı, artık aktif olarak desteklenmiyor |
+| Anthropic | Amazon Bedrock | Yalnızca Claude 3 Haiku | AWS faturalıyor | Anthropic, Claude 3 Haiku'yu kendi API'sinden 20 Nisan 2026'da kaldırdı |
+
+Tablodan üç nokta çıkıyor. Microsoft, OpenAI'ın kendi kapattığı GPT-4.1 ince ayarını aynı 25 dolar ve 5 dolarlık eğitim fiyatlarıyla satıyor; iki yol arasındaki diğer farkları [Azure OpenAI ile OpenAI API karşılaştırmamız](/tr/blog/azure-openai-nedir-openai-api-farki/) anlatıyor. Google'ın ince ayarı yalnızca Google Cloud'da: Gemini API belgeleri, Gemini 1.5 Flash-001'in Mayıs 2025'te kullanımdan kaldırılmasından sonra Gemini API'de ya da AI Studio'da fine-tuning destekleyen bir modelleri kalmadığını söylüyor. Anthropic'in Claude API için belge dizini ise hiçbir fine-tuning özelliği listelemiyor. AWS'nin desteklenen modeller listesi Claude 3 Haiku'yu ABD Batı (Oregon) bölgesinde hâlâ gösteriyor; yeni işlerin kabul edilip edilmediğini bir Anthropic ya da AWS sayfasında doğrulayamadık.
+
+## OpenAI fine-tuning'i nasıl kapattı
+
+Aşağıdaki tarihler OpenAI'ın API değişiklik günlüğünden ve kullanımdan kaldırma sayfasından alındı; ince ayar hizmetine yapılan başlıca eklemeleri ve hizmeti kapatan adımları kapsıyor.
+
+| Tarih | Olay |
+| --- | --- |
+| 6 Ekim 2023 | Fine-tuning API'sine function calling desteği eklendi |
+| 23 Temmuz 2024 | GPT-4o mini için fine-tuning başladı |
+| 20 Ağustos 2024 | GPT-4o fine-tuning'i tüm API kullanıcılarına genel kullanıma açıldı |
+| 17 Aralık 2024 | Tercih ince ayarı (DPO) başladı |
+| 14 Nisan 2025 | GPT-4.1 ve GPT-4.1 mini denetimli ince ayara açıldı |
+| 7 Mayıs 2025 | Pekiştirmeli ince ayar başladı; GPT-4.1 nano eklendi |
+| 7 Mayıs 2026 | Hiç fine-tuning işi çalıştırmamış kuruluşlar artık yeni iş oluşturamıyor |
+| 2 Temmuz 2026 | Son 60 günde ince ayarlı model üzerinde çıkarım yapmamış kuruluşlar artık eğitim yapamıyor |
+| 15 Aralık 2026 | Self-servis fine-tuning API'si ve panel sekmesi, ilk açıklanan 6 Ocak 2027 tarihinden önce kapandı |
+| 14 Ocak 2027 | GPT-4.1, GPT-4.1 mini, GPT-4o ve GPT-4o mini için planlanan kapanış; ince ayarlı sürümleri de sona eriyor |
+
+15 Aralık'tan bu yana `/v1/fine_tuning` uç noktaları HTTP 410 hatası döndürüyor ve iş geçmişine artık erişilemiyor. OpenAI'ın kullanımdan kaldırma sayfası, ince ayarlı modellerin temel modelleriyle aynı kapanış takvimini izlediğini belirtiyor; yani ayarlanmış bir GPT-4.1, GPT-4.1 kapandığında çalışmayı bırakıyor. [OpenAI model kapanış tarihleri](/tr/blog/openai-model-kapanis-tarihleri/) listemizde OpenAI'ın her temel model için gösterdiği yerine geçen model yer alıyor; güncel model dizisi için [OpenAI genel bakış](/tr/openai/) sayfamıza bakabilirsiniz.
+
+## Fine-tuning mi, başka bir yöntem mi
+
+Sağlayıcıların kendi önerileri önce daha ucuz seçenekleri gösteriyor. Mistral AI istemle başlamayı öneriyor. Değişen bilgiler için geri getirme (retrieval) araçları, belgeleri modele eğitmek yerine istek anında getiriyor. Uzun istemler önbellekle de ucuzlatılabiliyor; bunu [toplu işlem ve istem önbelleği indirimleri](/tr/blog/batch-api-indirimi-onbellek-fiyatlari/) rehberimiz anlatıyor. Kendi donanımında eğitim yapmak isteyen ekipler için açık ağırlıklı modeller seçenek olmaya devam ediyor; [açık ağırlıklı modeller rehberimiz](/tr/blog/acik-kaynak-yapay-zeka-modelleri-2026/) ağırlıkları kimin hangi lisansla yayımladığını listeliyor.

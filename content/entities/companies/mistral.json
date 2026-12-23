@@ -1,0 +1,14 @@
+{
+  "id": "mistral",
+  "slug": "mistral",
+  "name": "Mistral AI",
+  "tagline": {
+    "en": "French AI company that publishes open-weight models and sells access to them through its own API.",
+    "tr": "Açık ağırlıklı modeller yayımlayan ve bunlara kendi API'si üzerinden erişim satan Fransız yapay zekâ şirketi."
+  },
+  "description": {
+    "en": "Mistral AI released its first model, Mistral 7B, under the Apache 2.0 licence in September 2023 and has published most of its models as open weights since then. It sells access to them per token through the Mistral API, next to its Vibe assistant, called Le Chat until 28 May 2026. Its current line-up includes Mistral Large 4, Mistral Small 4 and the Mistral 5 Flash and Nano previews, and the platform also hosts some third-party open-weight models. Model Ledger is independent and not affiliated with Mistral AI.",
+    "tr": "Mistral AI ilk modeli Mistral 7B'yi Eylül 2023'te Apache 2.0 lisansıyla yayımladı ve o günden bu yana modellerinin çoğunu açık ağırlıklı olarak sunuyor. Bu modellere erişimi, 28 Mayıs 2026'ya kadar Le Chat adını taşıyan Vibe asistanının yanında Mistral API üzerinden token başına satıyor. Güncel seride Mistral Large 4, Mistral Small 4 ile Mistral 5 Flash ve Nano önizlemeleri var; platform bazı başka şirketlerin açık ağırlıklı modellerini de barındırıyor. Model Ledger bağımsızdır ve Mistral AI ile bağlantılı değildir."
+  },
+  "website": "https://mistral.ai"
+}

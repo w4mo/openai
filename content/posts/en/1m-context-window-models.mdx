@@ -1,0 +1,297 @@
+---
+title: "1M context window models: who offers it, cost and recall"
+description: "55 current AI models accept 1 million tokens. What a 900,000-token prompt costs on each, and what MRCR, GraphWalks and AA-LCR results show about recall."
+lang: en
+translationKey: 1m-context-window-models
+type: comparison
+publishedAt: 2026-12-23
+updatedAt: 2026-12-23
+companies:
+  - openai
+  - anthropic
+  - google
+  - xai
+  - alibaba
+  - meta
+  - mistral
+  - deepseek
+  - moonshot
+  - microsoft
+models:
+  - gpt-6-3-astra
+  - gpt-6-astra
+  - gpt-6-luna
+  - gpt-6-1-terra
+  - gpt-6-2-sol
+  - gpt-5-4
+  - gpt-5-5
+  - gpt-5-6-sol
+  - gpt-5-6-luna
+  - claude-opus-5-6
+  - claude-opus-5-5
+  - claude-opus-4-6
+  - claude-haiku-5-5
+  - claude-fable-5-2
+  - claude-sonnet-5-5
+  - gemini-4-carbon
+  - gemini-4-neon
+  - gemini-helium
+  - gemini-4-hydrogen
+  - gemini-3-1-pro
+  - gemini-3-8-flash
+  - gemini-2-5-flash-lite
+  - grok-4-3
+  - grok-4-7
+  - qwen3-7-plus
+  - qwen3-8-flash
+  - muse-ember-1-1
+  - muse-wonder
+  - mistral-5-nano
+  - deepseek-v4-1-flash
+  - deepseek-v4-pro
+  - kimi-k3-1-pro
+  - mai-thinking-1
+topics:
+  - comparisons
+  - model-guides
+  - api-pricing
+summary:
+  - "55 of the 68 current models we track accept at least 1 million tokens; Microsoft is the only one of ten labs without one, and xAI's newest Grok models stop at 500,000."
+  - "A 900,000-token prompt with 5,000 output tokens costs from about $0.06 on Muse Ember 1.1 to $14.70 on GPT-6.3 Astra, whose long-context rates apply above 272,000 input tokens."
+  - "OpenAI's own MRCR results at 512K to 1M tokens rose from 36.6% for GPT-5.4 to 96.3% for GPT-6 Astra; Google's model cards put Gemini 4 Carbon at 96.2% on GraphWalks BFS 256K to 1M."
+  - "The independent AA-LCR test from Artificial Analysis stops at about 100,000 tokens, so no independent evaluator we could open measures the full million."
+sources:
+  - title: "OpenAI API pricing"
+    url: "https://developers.openai.com/api/docs/pricing"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+  - title: "GPT-6 Luna model page"
+    url: "https://developers.openai.com/api/docs/models/gpt-6-luna"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+  - title: "Claude API pricing"
+    url: "https://platform.claude.com/docs/en/about-claude/pricing"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-23
+  - title: "Context windows"
+    url: "https://platform.claude.com/docs/en/build-with-claude/context-windows"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-23
+  - title: "Gemini API pricing"
+    url: "https://aistudio.google.com/docs/pricing"
+    publisher: "Google"
+    retrievedAt: 2026-12-23
+  - title: "Grok API pricing"
+    url: "https://docs.grok.com/developers/pricing"
+    publisher: "SpaceX Super Intelligence"
+    retrievedAt: 2026-12-23
+  - title: "Alibaba Cloud Model Studio pricing"
+    url: "https://www.alibabacloud.com/help/en/model-studio/model-pricing"
+    publisher: "Alibaba Cloud"
+    retrievedAt: 2026-12-23
+  - title: "Meta Model API pricing and rate limits"
+    url: "https://dev.meta.ai/docs/pricing-rate-limits"
+    publisher: "Meta"
+    retrievedAt: 2026-12-23
+  - title: "Mistral AI API pricing"
+    url: "https://docs.mistral.ai/inference/pricing"
+    publisher: "Mistral AI"
+    retrievedAt: 2026-12-23
+  - title: "Kimi model inference pricing"
+    url: "https://platform.kimi.ai/docs/pricing/chat"
+    publisher: "Moonshot AI"
+    retrievedAt: 2026-12-23
+  - title: "DeepSeek models and pricing"
+    url: "https://api-docs.deepseek.com/quick_start/pricing"
+    publisher: "DeepSeek"
+    retrievedAt: 2026-12-23
+  - title: "Deploy and use MAI-Thinking-1 in Microsoft Foundry"
+    url: "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/how-to/use-foundry-models-mai-thinking"
+    publisher: "Microsoft"
+    retrievedAt: 2026-12-23
+  - title: "Introducing GPT-4.1 in the API"
+    url: "https://openai.com/index/gpt-4-1/"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+  - title: "Introducing GPT-5.4"
+    url: "https://openai.com/index/introducing-gpt-5-4/"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+  - title: "Introducing GPT-5.5"
+    url: "https://openai.com/index/introducing-gpt-5-5/"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+  - title: "GPT-5.6"
+    url: "https://openai.com/index/gpt-5-6/"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+  - title: "GPT-6 Astra"
+    url: "https://openai.com/index/gpt-6-astra/"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+  - title: "Introducing Claude Opus 4.6"
+    url: "https://www.anthropic.com/news/claude-opus-4-6"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-23
+  - title: "Gemini 4 Carbon model card"
+    url: "https://deepmind.google/models/model-cards/gemini-4-carbon/"
+    publisher: "Google DeepMind"
+    retrievedAt: 2026-12-23
+  - title: "Gemini 4 Neon model card"
+    url: "https://deepmind.google/models/model-cards/gemini-4-neon/"
+    publisher: "Google DeepMind"
+    retrievedAt: 2026-12-23
+  - title: "Gemini Helium model card"
+    url: "https://deepmind.google/models/model-cards/gemini-helium/"
+    publisher: "Google DeepMind"
+    retrievedAt: 2026-12-23
+  - title: "AA-LCR v1.1: Long Context Reasoning Benchmark"
+    url: "https://artificialanalysis.ai/evaluations/artificial-analysis-long-context-reasoning"
+    publisher: "Artificial Analysis"
+    retrievedAt: 2026-12-23
+  - title: "DeepSeek V4 Pro: intelligence, performance and price analysis"
+    url: "https://artificialanalysis.ai/models/deepseek-v4-pro"
+    publisher: "Artificial Analysis"
+    retrievedAt: 2026-12-23
+  - title: "GPT-6 Luna: intelligence, performance and price analysis"
+    url: "https://artificialanalysis.ai/models/gpt-6-luna"
+    publisher: "Artificial Analysis"
+    retrievedAt: 2026-12-23
+draft: false
+---
+
+Fifty-five of the 68 current AI models we track accept a prompt and answer of at least 1 million tokens, and nine of the ten labs we follow sell at least one of them. A 1M context window is now ordinary. What still differs is what a very long prompt costs at each lab and how well each model finds things in it, and on that second point most of the published numbers come from the vendors themselves.
+
+This comparison covers who offers a 1M window, the bill for a defined long prompt on nine models, and the long-context results that OpenAI, Anthropic, Google and the independent evaluator Artificial Analysis publish. Prices were read on each vendor's pricing page on 23 December 2026. For every model's window size see our [context window comparison](/blog/llm-context-window-comparison/), and for what a window includes, [what a context window is](/blog/what-is-a-context-window/).
+
+## Who offers a 1 million token window
+
+Counted with a script from our model records as of 23 December 2026, current models only:
+
+| Lab | Current models | With 1M tokens or more | Window as listed |
+| --- | ---: | ---: | --- |
+| Anthropic | 16 | 15 | 1,000,000 |
+| OpenAI | 15 | 13 | 1,050,000 |
+| Google | 10 | 10 | 1,048,576 |
+| Mistral AI | 5 | 3 | 1,000,000 |
+| xAI | 5 | 2 | 1,000,000 |
+| Alibaba Cloud | 4 | 4 | 1,000,000 |
+| Meta | 4 | 4 | 1,048,576 |
+| DeepSeek | 2 | 2 | 1,000,000 |
+| Moonshot AI | 2 | 2 | 1,048,576 |
+| Microsoft | 5 | 0 | none above 256,000 |
+
+The exceptions are telling. At [OpenAI](/openai/), GPT-5.2 and GPT-5.4 mini stay at 400,000 tokens; at [Anthropic](/anthropic/), Claude Haiku 4.5 has 200,000. xAI's three newest models, Grok 4.5, 4.6 and 4.7, have 500,000, so only the older Grok 4.20 and Grok 4.3 reach a million. Microsoft's largest, MAI-Thinking-1, has what its Foundry page calls "a total token budget of 256K per request". OpenAI's figure is the total: the GPT-6 Luna page lists a 1,050,000-token window and 128,000 maximum output tokens, so at most 922,000 can be input.
+
+<PriceBars models="muse-ember-1-1,gemini-2-5-flash-lite,mistral-5-nano,claude-haiku-5-5,gpt-6-luna,qwen3-8-flash,deepseek-v4-1-flash,grok-4-3,kimi-k3-1-pro" caption="Standard input and output price per million tokens (DeepSeek: peak rate) of the lowest-priced current model with a 1M-token window at each of nine labs, as of 23 December 2026." />
+
+The entry price for a million-token window ranges from Meta's Muse Ember 1.1 to Moonshot AI's Kimi K3.1 Pro; Moonshot's pricing page says every K3 series model has a 1,048,576-token window. These are standard rates, except DeepSeek's, which is its peak-hour rate (DeepSeek charges half off-peak); several of them change once a prompt is long, which the next section quantifies.
+
+## What a long prompt costs
+
+Take one request with 5,000 output tokens and either a 100,000-token or a 900,000-token prompt, no caching, standard tier. The formula is prompt tokens ÷ 1,000,000 × input price + 5,000 ÷ 1,000,000 × output price, using the long-context rate where the vendor's threshold is crossed. For GPT-6.3 Astra the 900,000-token prompt is above OpenAI's 272,000-token threshold, so the whole request moves to $16 / $60: 0.9 × $16 + 0.005 × $60 = $14.70. Qwen3.7-Plus is priced at Alibaba's International-region list price, before the limited-time 20% discount the page shows.
+
+| Model | Long-context rule on the pricing page | 100,000-token prompt | 900,000-token prompt | Ratio |
+| --- | --- | ---: | ---: | ---: |
+| GPT-6.3 Astra | above 272,000 input tokens: $16 / $60 | $1.00 | $14.70 | 14.7 × |
+| GPT-6 Luna | above 272,000 input tokens: $0.20 / $0.75 | $0.0125 | $0.18375 | 14.7 × |
+| Claude Opus 5.6 | one rate across the window | $0.50 | $3.70 | 7.4 × |
+| Claude Haiku 5.5 | over 100,000 tokens: $0.50 / $2.50 | $0.0125 | $0.4625 | 37 × |
+| Gemini 4 Carbon | one rate across the window | $0.50 | $3.70 | 7.4 × |
+| Gemini 3.1 Pro | over 200,000 tokens: $4 / $18 | $0.26 | $3.69 | 14.2 × |
+| Grok 4.3 | 200,000 tokens or more: $2.50 / $5 | $0.1375 | $2.275 | 16.5 × |
+| Qwen3.7-Plus | over 256,000 tokens: $1.20 / $4.80 | $0.048 | $1.104 | 23 × |
+| Muse Ember 1.1 | one rate at any length | $0.00875 | $0.06475 | 7.4 × |
+
+<RangeChart caption="Cost in US dollars of one request with 5,000 output tokens and a 100,000-token or a 900,000-token prompt, standard rates on 23 December 2026, log scale." unit="usd" scale="log" source="https://developers.openai.com/api/docs/pricing https://platform.claude.com/docs/en/about-claude/pricing https://aistudio.google.com/docs/pricing https://docs.grok.com/developers/pricing https://www.alibabacloud.com/help/en/model-studio/model-pricing https://dev.meta.ai/docs/pricing-rate-limits">
+
+| Model | 100,000-token prompt | 900,000-token prompt |
+| --- | ---: | ---: |
+| GPT-6.3 Astra | $1.00 | $14.70 |
+| GPT-6 Luna | $0.0125 | $0.18375 |
+| Claude Opus 5.6 | $0.50 | $3.70 |
+| Claude Haiku 5.5 | $0.0125 | $0.4625 |
+| Gemini 4 Carbon | $0.50 | $3.70 |
+| Gemini 3.1 Pro | $0.26 | $3.69 |
+| Grok 4.3 | $0.1375 | $2.275 |
+| Qwen3.7-Plus | $0.048 | $1.104 |
+| Muse Ember 1.1 | $0.00875 | $0.06475 |
+
+</RangeChart>
+
+Nine times the prompt costs about 7.4 times as much where the rate is flat, because the output stays the same. Where a surcharge applies, the multiple is 14 to 37. Anthropic's page says a 900k-token request on Claude 4.6 and later models other than Haiku 5.5 "is billed at the same per-token rate as a 9k-token request". The thresholds themselves, and their history, are in our explainer on [long-context pricing](/blog/long-context-pricing-surcharges/). Caching changes these numbers for prompts that repeat, but cached tokens still count towards each threshold.
+
+## What vendors publish about long-context recall
+
+Two synthetic tests dominate the launch posts. OpenAI-MRCR, which OpenAI released with GPT-4.1, hides two, four or eight identical requests in a long conversation and asks for the response to a specific one, such as the third poem about tapirs. GraphWalks fills the context with a graph of hexadecimal hashes and asks the model to run a breadth-first search, which OpenAI designed so it "cannot be solved sequentially".
+
+OpenAI has reported the 8-needle version of MRCR above 256,000 tokens for each flagship since GPT-5.4:
+
+<LineChart caption="OpenAI MRCR v2 8-needle accuracy reported by OpenAI at each launch, by release date. GPT-5.4 and GPT-5.5 at xhigh effort; GPT-6 Astra at its maximum across efforts." unit="percent" source="https://openai.com/index/introducing-gpt-5-4/ https://openai.com/index/introducing-gpt-5-5/ https://openai.com/index/gpt-5-6/ https://openai.com/index/gpt-6-astra/">
+
+| Release | 256K to 512K tokens | 512K to 1M tokens |
+| --- | ---: | ---: |
+| 5 March 2026 | 57.5% | 36.6% |
+| 24 April 2026 | 81.5% | 74.0% |
+| 9 July 2026 | 91.5% | 73.8% |
+| 3 September 2026 | 100.0% | 96.3% |
+
+</LineChart>
+
+The rows are GPT-5.4, GPT-5.5, GPT-5.6 Sol and GPT-6 Astra; GPT-5.5 is dated by its API release on 24 April, a day after its launch post. Settings are not identical: OpenAI's GPT-5.4 and GPT-5.5 posts say their evaluations ran at xhigh effort, the GPT-6 Astra post says scores are "the maximum at any effort", and the GPT-5.6 table does not state an effort. The same GPT-5.6 table shows the smallest model falling off: GPT-5.6 Luna scored 41.3% at both lengths, against 72.5% for GPT-5.6 Terra between 512K and 1M tokens.
+
+Anthropic published one comparable figure when it opened the 1M window on [Claude Opus 4.6](/models/claude-opus-4-6/): 76% on the 8-needle 1M variant of MRCR v2, against 18.5% for Claude Sonnet 4.5. That is a single 1M setting rather than OpenAI's 512K to 1M bin, so the two are close but not the same measurement. Anthropic's launch post for Claude Opus 5.6 gives no long-context score.
+
+Google reports GraphWalks rather than MRCR. Each Gemini 4-era model card has a row for GraphWalks BFS between 256K and 1M tokens, scored as F1, with Gemini and competitor models side by side:
+
+<BarChart caption="GraphWalks BFS F1 between 256K and 1M tokens as printed in Google's model cards for Gemini 4 Carbon (October 2026), Gemini 4 Neon (November 2026) and Gemini Helium (December 2026)." unit="percent" source="https://deepmind.google/models/model-cards/gemini-4-carbon/ https://deepmind.google/models/model-cards/gemini-4-neon/ https://deepmind.google/models/model-cards/gemini-helium/">
+
+| Model | GraphWalks BFS 256K to 1M |
+| --- | ---: |
+| Gemini 4 Carbon | 96.2% |
+| Gemini 4 Neon | 95.2% |
+| Gemini Helium | 86.8% |
+| Gemini 4 Argon | 84.2% |
+| GPT-6.2 Sol | 80.1% |
+| Claude Sonnet 5.5 | 77.9% |
+| GPT-6.1 Terra | 76.0% |
+| GPT-6 Astra | 71.8% |
+| Claude Opus 5.5 | 66.8% |
+| Claude Fable 5.1 | 65.0% |
+| Gemini 4 Hydrogen | 58.5% |
+
+</BarChart>
+
+These are Google's published figures, including for OpenAI's and Anthropic's models, and the cards do not say on the page how the competitor numbers were obtained. OpenAI's own GPT-5.6 table uses a different split, "GraphWalks BFS 1mil", and reports 77.1% for GPT-5.6 Sol and 68.1% for Claude Opus 4.8 on it, so numbers from the two vendors' tables should not be placed on one scale. Claude Opus 5.5 appears at 66.8% in both the Carbon and the Neon card.
+
+## What independent testing shows
+
+Artificial Analysis runs its own long-context test, AA-LCR, on 100 questions over document sets of roughly 10,000 to 100,000 tokens. It does not reach the million-token range, and we could not open an independent evaluation that does.
+
+<BarChart caption="AA-LCR v1.1 score from Artificial Analysis, at the effort setting it lists in brackets; documents of about 10,000 to 100,000 tokens, retrieved 23 December 2026." unit="percent" source="https://artificialanalysis.ai/evaluations/artificial-analysis-long-context-reasoning https://artificialanalysis.ai/models/deepseek-v4-pro">
+
+| Model (effort) | AA-LCR v1.1 |
+| --- | ---: |
+| Kimi K3.1 Pro (max) | 86.3% |
+| Claude Opus 5.5 (max) | 84.7% |
+| GPT-5.6 Sol (max) | 84.0% |
+| Gemini 3.8 Flash (medium) | 84.0% |
+| GPT-6 Luna (max) | 83.3% |
+| Claude Fable 5.2 (max) | 83.3% |
+| Claude Haiku 5.5 (max) | 82.7% |
+| GPT-6.1 Terra (max) | 82.7% |
+| Muse Wonder (max) | 80.7% |
+| DeepSeek-V4-Pro (max) | 80.3% |
+| Grok 4.7 (xhigh) | 76.7% |
+
+</BarChart>
+
+The spread among these models is less than 10 points, and every row is at max or xhigh effort except Gemini 3.8 Flash, at medium. As retrieved on 23 December, the AA-LCR page lists no result for GPT-6.3 Astra, Claude Opus 5.6 or Gemini 4 Carbon, and it marks its Claude Opus 5.5 and Gemini 3.8 Flash entries as deprecated. Our [comparison of reasoning effort settings](/blog/reasoning-effort-comparison/) looks at what higher effort costs.
+
+## What the numbers do not show
+
+On the vendor figures, GPT-6 Astra leads OpenAI's MRCR table and Gemini 4 Carbon leads Google's GraphWalks table, each in its maker's own test. On the independent AA-LCR, Kimi K3.1 Pro has the highest score of the models charted; Artificial Analysis's own page lists Kimi K3 at 88.7% and Step 5 Preview at 88.3% above it. None of these is a measure of real documents at a million tokens; MRCR and GraphWalks are synthetic, and AA-LCR stops at about 100,000. Anthropic's documentation states the general caveat: "As token count grows, accuracy and recall degrade, a phenomenon known as context rot." Our article on [benchmark claims and their limits](/blog/ai-benchmark-claims-criticism/) covers why vendor-run results need that caution.
+
+For a direct pairing of two of these models, see [Gemini 4 Carbon vs GPT-6.3 Astra](/compare/gemini-4-carbon-vs-gpt-6-3-astra/) and [Claude Haiku 5.5 vs GPT-6 Luna](/compare/claude-haiku-5-5-vs-gpt-6-luna/); current standard rates for all models are in the [pricing table](/pricing/), and Google's line-up is on the [Google overview](/google/).
+
+What long prompts cost once caching and batch discounts apply is in [the effective cost of LLM APIs](/blog/llm-effective-cost-caching-batch/), and lab-by-lab counts in [AI labs compared](/blog/ai-labs-compared-2026/).

@@ -1,0 +1,27 @@
+{
+  "id": "gemini-3-7-flash",
+  "slug": "gemini-3-7-flash",
+  "name": "Gemini 3.7 Flash",
+  "aliases": ["gemini-3.7-flash"],
+  "companyId": "google",
+  "status": "deprecated",
+  "replacedBy": {
+    "modelId": "gemini-3-8-flash",
+    "sourceUrl": "https://ai.google.dev/gemini-api/docs/deprecations"
+  },
+  "releaseDate": "2026-08-13",
+  "contextWindowTokens": 1048576,
+  "modalities": ["text", "image", "audio", "video"],
+  "priceHistory": [
+    {
+      "date": "2026-08-13",
+      "inputPerMTok": 0.75,
+      "outputPerMTok": 3.75,
+      "sourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+    }
+  ],
+  "summary": {
+    "en": "A short-lived Flash model for coding and agents, generally available on August 13, 2026 at an introductory $0.75 / $3.75 per million input / output tokens, with a 1,048,576-token input limit. Three weeks later Gemini 3.8 Flash launched, and on October 8, 2026 Google deprecated 3.7 Flash; requests to gemini-3.7-flash are now routed to gemini-3.8-flash.",
+    "tr": "Kodlama ve ajanlar için kısa ömürlü bir Flash modeli; 13 Ağustos 2026'da milyon girdi / çıktı tokenı başına 0,75 $ / 3,75 $ tanıtım fiyatıyla genel kullanıma açıldı, girdi sınırı 1.048.576 token. Üç hafta sonra Gemini 3.8 Flash çıktı ve Google 8 Ekim 2026'da 3.7 Flash'ı kullanımdan kaldırdı; gemini-3.7-flash istekleri artık gemini-3.8-flash'a yönlendiriliyor."
+  }
+}

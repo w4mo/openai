@@ -1,0 +1,171 @@
+---
+title: "What is function calling? Tool use in LLM APIs explained"
+description: "Function calling, or tool use, lets a model ask your code to run a function. What OpenAI, Anthropic, Google, DeepSeek, Mistral and xAI call it, and its cost."
+lang: en
+translationKey: what-is-function-calling-tool-use
+type: explainer
+publishedAt: 2026-12-23
+updatedAt: 2026-12-23
+companies:
+  - openai
+  - anthropic
+  - google
+  - deepseek
+  - mistral
+  - xai
+models:
+  - claude-opus-5-6
+  - claude-haiku-4-5
+topics:
+  - concepts
+  - model-guides
+  - api-pricing
+summary:
+  - "Function calling (Anthropic says tool use) lets a model return a structured request to run a function; your code runs it and sends the result back."
+  - "OpenAI added function calling to its API on 13 June 2023; Anthropic made tool use generally available on 30 May 2024; DeepSeek added it on 25 July 2024."
+  - "Tool definitions are billed as input tokens. Anthropic also adds a hidden tool-use system prompt of 285 tokens on Claude Opus 5.6."
+  - "Hosted tools such as web search cost extra per call: $10 per 1,000 at OpenAI and Anthropic, $5 at xAI, and $14 at Google after a free monthly allowance."
+sources:
+  - title: "Function calling"
+    url: "https://developers.openai.com/api/docs/guides/function-calling"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+  - title: "Using tools"
+    url: "https://developers.openai.com/api/docs/guides/tools"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+  - title: "OpenAI API pricing"
+    url: "https://developers.openai.com/api/docs/pricing"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+  - title: "Function calling and other API updates"
+    url: "https://openai.com/index/function-calling-and-other-api-updates/"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+  - title: "Tool use with Claude"
+    url: "https://platform.claude.com/docs/en/agents-and-tools/tool-use/overview"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-23
+  - title: "Web search tool"
+    url: "https://platform.claude.com/docs/en/agents-and-tools/tool-use/web-search-tool"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-23
+  - title: "Introducing Claude 2.1"
+    url: "https://www.anthropic.com/news/claude-2-1"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-23
+  - title: "Claude can now use tools"
+    url: "https://claude.com/resources/articles/tool-use-ga"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-23
+  - title: "Function calling with the Gemini API"
+    url: "https://aistudio.google.com/docs/function-calling"
+    publisher: "Google"
+    retrievedAt: 2026-12-23
+  - title: "Gemini API pricing"
+    url: "https://aistudio.google.com/docs/pricing"
+    publisher: "Google"
+    retrievedAt: 2026-12-23
+  - title: "It's time for developers and enterprises to build with Gemini Pro"
+    url: "https://blog.google/technology/ai/gemini-api-developers-cloud/"
+    publisher: "Google"
+    retrievedAt: 2026-12-23
+  - title: "Tool Calls"
+    url: "https://api-docs.deepseek.com/guides/tool_calls/"
+    publisher: "DeepSeek"
+    retrievedAt: 2026-12-23
+  - title: "Thinking Mode"
+    url: "https://api-docs.deepseek.com/guides/thinking_mode/"
+    publisher: "DeepSeek"
+    retrievedAt: 2026-12-23
+  - title: "DeepSeek API Upgrade"
+    url: "https://api-docs.deepseek.com/news/news0725"
+    publisher: "DeepSeek"
+    retrievedAt: 2026-12-23
+  - title: "Function Calling"
+    url: "https://docs.mistral.ai/capabilities/function_calling/"
+    publisher: "Mistral AI"
+    retrievedAt: 2026-12-23
+  - title: "Tools overview"
+    url: "https://docs.grok.com/developers/tools/overview"
+    publisher: "SpaceX Super Intelligence"
+    retrievedAt: 2026-12-23
+  - title: "API Pricing"
+    url: "https://docs.grok.com/developers/pricing"
+    publisher: "SpaceX Super Intelligence"
+    retrievedAt: 2026-12-23
+draft: false
+---
+
+Function calling is the feature that lets a language model ask for a piece of software to be run. You describe one or more functions to the model, each with a name, a description and a schema for its arguments. When a request needs one of them, the model does not run anything itself: it returns a structured call, such as `get_weather` with `{"location": "Paris"}`, your application executes it, and you send the result back so the model can finish its answer. Anthropic's documentation uses the name tool use and says it is "also called function calling".
+
+This explainer covers how the round trip works, what each lab we track calls the feature, and what it adds to the bill. Model Context Protocol, the open standard for packaging tools so that many applications can use them, has its own explainer: [what is MCP](/blog/what-is-model-context-protocol-mcp/).
+
+## How a tool call works
+
+The steps are the same at every lab whose documentation we read for this article:
+
+1. Your request includes the user's message plus a list of tool definitions. Each definition is a JSON schema; Anthropic calls the field `input_schema`.
+2. The model decides whether a tool is needed. If it is, the response contains a tool call with the arguments instead of, or before, a final answer. On Anthropic's API the response stops with `stop_reason: "tool_use"`.
+3. Your code runs the function, for example a database lookup, and appends the result to the conversation.
+4. You send the conversation back. The model reads the result and writes the answer, or asks for another tool.
+
+Because the model only proposes the call, the application keeps control over what actually runs. The same loop, repeated many times with the model choosing the next step, is what vendors describe as an agent.
+
+Most APIs also let you steer the choice. With the default setting the model decides on its own; other settings force it to call some tool, force one named tool, or forbid tools for that turn. Several vendors offer a strict option that makes the arguments follow your schema exactly: OpenAI says setting `strict` to `true` will "ensure function calls reliably adhere to the function schema", and Anthropic documents the same `strict: true` flag.
+
+## What each lab calls it
+
+The feature has several names, which matters when you search a vendor's documentation. The table uses each vendor's own page title and wording, read on 23 December 2026.
+
+| Vendor | Name in the docs | How the docs describe it | Tool-choice settings listed | Schema enforcement |
+| --- | --- | --- | --- | --- |
+| OpenAI | Function calling (also "tool calling") | A way for models "to interface with external systems" | Auto (default), Required, Forced Function, Allowed tools | `strict: true` |
+| Anthropic | Tool use | "lets Claude call functions that you define or that Anthropic provides" | auto (default), any, tool, none | `strict: true` |
+| Google | Function calling | "lets you connect models to external tools and APIs" | auto (default), any, none, validated | `validated` mode |
+| DeepSeek | Tool Calls | "allows the model to call external tools to enhance its capabilities" | `none` disables tools; other values not listed on the page | `strict`, in beta on the `/beta` endpoint |
+| Mistral AI | Function calling, "under the Tool Calling umbrella" | Lets models "connect to external local tools" | auto (default), any, none | none listed on the page |
+| xAI | Function calling | "Custom functions you define that the model can invoke" | none listed on the overview page | none listed on the overview page |
+
+Two distinctions run through these pages. Anthropic separates client tools, which run in your application, from server tools such as web search, web fetch and code execution, which "run on Anthropic's infrastructure". xAI draws the same line between built-in tools that its server runs and functions that your code runs. OpenAI calls its hosted set built-in tools; its tools page lists web search, file search, shell, computer use, image generation, tool search and remote MCP servers among them.
+
+The [OpenAI hub](/openai/) and the [Anthropic hub](/anthropic/) list the models these features apply to. Model support varies by tool: OpenAI's tools page, for example, says tool search works only with `gpt-5.4` and later models.
+
+## When each lab added it
+
+Function calling arrived in the APIs we track over about a year:
+
+| Date | Vendor | What happened |
+| --- | --- | --- |
+| 13 June 2023 | OpenAI | Function calling added to the Chat Completions API, announced with new `gpt-4` and `gpt-3.5-turbo` snapshots |
+| 21 November 2023 | Anthropic | Claude 2.1 launched with tool use in beta, which Anthropic said was "in early development" |
+| 13 December 2023 | Google | The Gemini API for Gemini Pro launched with function calling among its listed features |
+| 30 May 2024 | Anthropic | Tool use became generally available for the Claude 3 family on its API, Amazon Bedrock and Vertex AI |
+| 25 July 2024 | DeepSeek | Function calling added to `/chat/completions` for `deepseek-chat` and `deepseek-coder` |
+
+We did not find a dated launch announcement for function calling on Mistral AI's or xAI's own sites, so they are left out of the timeline rather than given an estimated date.
+
+## How tool use is billed
+
+There is no separate fee for your own functions. You pay for tokens, and tools add tokens in three places:
+
+- The definitions. OpenAI's guide says function definitions "count against the model's context limit and are billed as input tokens". A long list of tools is sent with every request, which is one reason vendors now offer tool search, loading definitions only when needed.
+- The calls and results. The `tool_use` and `tool_result` blocks are part of the conversation and are billed like any other input and output.
+- A hidden system prompt. Anthropic adds a tool-use system prompt whenever tools are present and publishes its size per model. On [Claude Opus 5.6](/models/claude-opus-5-6/) it is 285 tokens; on [Claude Haiku 4.5](/models/claude-haiku-4-5/) it is 496 tokens with the default setting and 588 when a tool call is forced.
+
+Each token is charged at the model's normal rate, which our [pricing table](/pricing/) lists and our guide on [how to read AI API pricing](/blog/how-to-read-ai-api-pricing/) explains. Because the same definitions repeat on every turn, they are a natural fit for prompt caching, covered in our guide to [batch and caching discounts](/blog/batch-api-discount-prompt-caching-pricing/).
+
+Hosted tools are different: the vendor runs them and charges per use on top of tokens. Web search is the one that all four vendors below price per call:
+
+| Vendor | Hosted web search price | Search results in the bill |
+| --- | --- | --- |
+| OpenAI | $10 per 1,000 calls | Search content tokens billed at model rates |
+| Anthropic | $10 per 1,000 searches | Results count as input tokens; failed searches are not billed |
+| xAI | $5 per 1,000 calls | Billed by tokens and tool invocations |
+| Google | $14 per 1,000 requests after 5,000 free per month | Free allowance shared across Gemini 3 and newer models; cap of 1,500 requests a day |
+
+Other hosted tools carry their own rates. OpenAI charges $2.50 per 1,000 file search tool calls plus $0.10 per GB of storage a day after the first free GB; xAI charges $2.50 per 1,000 calls for collections search and $5 per 1,000 for code execution.
+
+## Why it matters
+
+Function calling is how a model moves from writing text to taking actions: reading a calendar, querying a database or filing a ticket. It is also where costs can grow quietly, because definitions and results are resent on each turn. When comparing vendors, check three things on their own pages: the name they use, whether schema enforcement is available on the model you want, and whether the tools you need are hosted and priced per call or left to your own code.

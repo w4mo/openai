@@ -1,0 +1,21 @@
+{
+  "id": "gpt-6-1-terra",
+  "slug": "gpt-6-1-terra",
+  "name": "GPT-6.1 Terra",
+  "companyId": "openai",
+  "status": "current",
+  "releaseDate": "2026-10-26",
+  "contextWindowTokens": 1050000,
+  "modalities": ["text", "image"],
+  "pricing": {
+    "inputPerMTok": 1,
+    "outputPerMTok": 5,
+    "currency": "USD",
+    "asOf": "2026-12-22",
+    "sourceUrl": "https://developers.openai.com/api/docs/pricing"
+  },
+  "summary": {
+    "en": "A faster, more efficient OpenAI model aimed at visual reasoning, computer use and natural writing. Released on October 26, 2026, it accepts text and image input, returns text and has a 1,050,000-token context window, at $1 per million input tokens and $5 per million output tokens.",
+    "tr": "OpenAI'ın görsel akıl yürütme, bilgisayar kullanımı ve doğal yazım için tanımladığı daha hızlı ve verimli modeli. 26 Ekim 2026'da çıktı; metin ve görsel girdisi alır, metin üretir, bağlam penceresi 1.050.000 token. Fiyatı milyon girdi tokeni için 1 dolar, milyon çıktı tokeni için 5 dolar."
+  }
+}

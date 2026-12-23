@@ -1,0 +1,135 @@
+---
+title: "Qwen models: Alibaba's Qwen2.5 to Qwen4 timeline"
+description: "Every Qwen model from Qwen2.5 in 2024 to Qwen4-Max in November 2026: API and open-weight releases, dates, context windows, prices and retirements."
+lang: en
+translationKey: qwen-models-timeline
+type: timeline
+publishedAt: 2026-12-22
+updatedAt: 2026-12-22
+companies:
+  - alibaba
+models:
+  - qwen2-5-max
+  - qwen3-max
+  - qwen3-7-plus
+  - qwen3-8-max
+  - qwen3-8-flash
+  - qwen4-max
+topics:
+  - history
+  - model-guides
+  - open-models
+summary:
+  - "Qwen runs on two tracks: open-weight model families on Hugging Face and paid Max, Plus and Flash models on Alibaba Cloud Model Studio."
+  - "The Max-tier flagship went from Qwen2.5-Max (January 2025) to Qwen3-Max, Qwen3.8-Max and Qwen4-Max (November 2026)."
+  - "Qwen4-Max costs $1.50 / $4.50 per million input / output tokens internationally, less than Qwen3.8-Max at $2 / $6."
+  - "The newest open-weight release is Qwen4-35B-A3B from 4 December 2026, under Apache 2.0."
+sources:
+  - title: "Qwen2.5-Max: Exploring the Intelligence of Large-scale MoE Model"
+    url: "https://qwenlm.github.io/blog/qwen2.5-max/"
+    publisher: "Qwen"
+    retrievedAt: 2026-12-22
+  - title: "Qwen2.5: A Party of Foundation Models"
+    url: "https://qwenlm.github.io/blog/qwen2.5/"
+    publisher: "Qwen"
+    retrievedAt: 2026-12-22
+  - title: "Qwen3: Think Deeper, Act Faster"
+    url: "https://qwenlm.github.io/blog/qwen3/"
+    publisher: "Qwen"
+    retrievedAt: 2026-12-22
+  - title: "Newly released models"
+    url: "https://www.alibabacloud.com/help/en/model-studio/newly-released-models"
+    publisher: "Alibaba Cloud"
+    retrievedAt: 2026-12-22
+  - title: "Model pricing"
+    url: "https://www.alibabacloud.com/help/en/model-studio/model-pricing"
+    publisher: "Alibaba Cloud"
+    retrievedAt: 2026-12-22
+  - title: "Model deprecation"
+    url: "https://www.alibabacloud.com/help/en/model-studio/model-depreciation"
+    publisher: "Alibaba Cloud"
+    retrievedAt: 2026-12-22
+  - title: "Qwen/Qwen4-35B-A3B model card"
+    url: "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+    publisher: "Hugging Face"
+    retrievedAt: 2026-12-22
+  - title: "Qwen/Qwen3.8-2.4T-A95B model card"
+    url: "https://huggingface.co/Qwen/Qwen3.8-2.4T-A95B"
+    publisher: "Hugging Face"
+    retrievedAt: 2026-12-22
+  - title: "Model Studio models (archived copy, 9 April 2025)"
+    url: "https://web.archive.org/web/20250409115449/https://www.alibabacloud.com/help/en/model-studio/models"
+    publisher: "Alibaba Cloud"
+    retrievedAt: 2026-12-22
+  - title: "Model Studio models (archived copy, 2 October 2025)"
+    url: "https://web.archive.org/web/20251002105154/https://www.alibabacloud.com/help/en/model-studio/models"
+    publisher: "Alibaba Cloud"
+    retrievedAt: 2026-12-22
+draft: false
+---
+
+Alibaba's Qwen models, from oldest to newest flagship, are Qwen2.5 (September 2024), Qwen2.5-Max (January 2025), Qwen3 (April 2025), Qwen3-Max (September 2025), the Qwen3.5 to Qwen3.8 series through 2026, and Qwen4-Max, released on 16 November 2026. This timeline lists each release with its date, context window, international list price and, where it applies, retirement date, from the Qwen team's posts and Alibaba Cloud Model Studio's documentation as read on 22 December 2026.
+
+## Two tracks: open weights and Model Studio
+
+Qwen, also called Tongyi Qianwen, is published in two ways. The Qwen team releases open-weight model families that anyone can download, and [Alibaba Cloud](/alibaba/) sells hosted models through Model Studio in three tiers that it describes as "best performance" (Max), "default choice" (Plus) and "cost first" (Flash). The two tracks share version numbers but not always models: Qwen2.5-Max, for example, was offered through Qwen Chat and the API, and its launch post does not offer the weights for download. Model Studio also hosts some open-weight releases, such as Qwen3.8-2.4T-A95B and Qwen4-35B-A3B.
+
+Model Studio prices differ by deployment region. Figures here are the international (Singapore) list prices in US dollars per million tokens, the same rates as our [AI API pricing table](/pricing/).
+
+## The Max-tier flagships
+
+| Model | International release | Context window | Input / output per 1M (list price) | Status on 22 December 2026 |
+| --- | --- | --- | --- | --- |
+| Qwen2.5-Max | 28 January 2025 | 32,768 | $1.60 / $6.40 | Retired 13 May 2026 (Beijing and Singapore) |
+| Qwen3-Max | 24 September 2025 | 262,144 | $1.20 / $6 | Retired 10 October 2026 |
+| Qwen3.8-Max | 2 August 2026 | 1M | $2 / $6 | Listed under legacy models |
+| Qwen4-Max | 16 November 2026 | 1M | $1.50 / $4.50 | Current flagship |
+
+Two prices need a note. The Qwen2.5-Max price is the earliest one we could confirm, from an April 2025 copy of Model Studio's model list; the launch-day price was not found. Qwen3-Max was billed by prompt length, and the table shows the lowest tier, for prompts up to 32K tokens, from an October 2025 copy of the same list; Qwen3-Max no longer appears on the current pricing page. Between Qwen3-Max and Qwen3.8-Max sat qwen3.7-max (May 2026), which this site does not track as a separate model.
+
+Read across the rows, the context window grew from 32,768 tokens to 1M, and the flagship's output price went from $6.40 to $4.50 per million tokens. [Qwen4-Max](/models/qwen4-max/) is cheaper than the [Qwen3.8-Max](/models/qwen3-8-max/) it replaced on both input and output.
+
+## Timeline, 2024 to 2026
+
+### 2024 and 2025
+
+- 19 September 2024: the Qwen2.5 open-weight family, seven sizes from 0.5B to 72B parameters, pretrained on up to 18 trillion tokens with up to 128K tokens of context. All except the 3B and 72B models are under Apache 2.0.
+- 28 January 2025: [Qwen2.5-Max](/models/qwen2-5-max/), a large mixture-of-experts model pretrained on over 20 trillion tokens, launches as `qwen-max-2025-01-25` on Model Studio.
+- 29 April 2025: the Qwen3 open-weight family under Apache 2.0: six dense models from 0.6B to 32B and two mixture-of-experts models, Qwen3-30B-A3B and Qwen3-235B-A22B, each with a thinking and a non-thinking mode.
+- 28 July 2025: the first `qwen-plus` snapshot with a 1M-token context window and length-tiered pricing.
+- 13 August 2025: Model Studio retires the older Qwen1.5 and Qwen2 open-source models.
+- 5 September 2025: `qwen3-max-preview`, with thinking and non-thinking modes in one model.
+- 24 September 2025: [Qwen3-Max](/models/qwen3-max/) (`qwen3-max-2025-09-23`) is released internationally.
+
+### 2026
+
+- 23 January 2026: a new Qwen3-Max snapshot, `qwen3-max-2026-01-23`, adds web search and a code interpreter in thinking mode.
+- 15 February 2026: `qwen3.5-plus`, followed by `qwen3.5-flash` on 23 February.
+- 1 April 2026: `qwen3.6-plus`, followed by `qwen3.6-flash` on 17 April.
+- 13 May 2026: Model Studio retires Qwen2.5-Max (`qwen-max-2025-01-25`) and the Qwen2.5 open models it hosted, in its Beijing and Singapore regions.
+- 21 May 2026: `qwen3.7-max`, text only at first; a 10 June snapshot adds image understanding.
+- 1 June 2026: [Qwen3.7-Plus](/models/qwen3-7-plus/) reaches the international region with a 1M-token context window and image and video understanding. Its list price is $0.40 per million input tokens and $1.60 per million output tokens for prompts up to 256K tokens (a limited-time 20% discount applies on 22 December 2026).
+- 21 July 2026: `qwen3.7-flash`, with prices tiered by prompt length.
+- 2 August 2026: Qwen3.8-Max is released internationally, with text, reasoning and image understanding. An upgraded snapshot, `qwen3.8-max-0902`, follows on 2 September.
+- 12 August 2026: Qwen3.8-2.4T-A95B, an open-weight model with 2.4T total parameters, about 95B active and a 1M-token context window.
+- 26 August 2026: [Qwen3.8-Flash](/models/qwen3-8-flash/) is released internationally at $0.15 / $0.47, one rate for prompts up to 1M tokens.
+- 10 October 2026: Model Studio retires Qwen3-Max with all of its snapshots and previews.
+- 11 November 2026: `qwen4-max-preview`, retired on 25 November with requests routed to the full model at the standard rate.
+- 16 November 2026: Qwen4-Max, a mixture-of-experts model with text, image and video understanding and deep thinking, is released internationally.
+- 4 December 2026: Qwen4-35B-A3B, an open-weight model with 35B total parameters, about 3B active and a 1M-token context window, under Apache 2.0.
+- 8 December 2026: Qwen3.7-Plus, Qwen3.8-Flash and Qwen4-Max are added to Model Studio's Global deployment scope.
+
+## Open-weight releases and their licences
+
+| Release | Open-weight model | Size | Licence |
+| --- | --- | --- | --- |
+| 19 September 2024 | Qwen2.5 family | 0.5B to 72B, dense | Apache 2.0, except the 3B and 72B models |
+| 29 April 2025 | Qwen3 family | 0.6B to 32B dense; 30B and 235B mixture-of-experts | Apache 2.0 |
+| 12 August 2026 | Qwen3.8-2.4T-A95B | 2.4T total, about 95B active | A model-specific licence, named "qwen3.8-max" on Hugging Face |
+| 4 December 2026 | Qwen4-35B-A3B | 35B total, about 3B active | Apache 2.0 |
+
+The pattern is that the largest Qwen models arrive first as paid API models, while the open releases come either as smaller models or, in the case of Qwen3.8-2.4T-A95B, under a licence of their own. Our explainer on [open-weight AI models in 2026](/blog/open-weight-ai-models-2026/) compares these licences with those of DeepSeek, Meta, Mistral and others.
+
+## What comes next on Model Studio
+
+Model Studio has announced one more retirement: `qwen3.5-plus`, its snapshots and `qwen3.5-397b-a17b` go offline on 19 January 2027, and new purchases stopped on 18 November 2026. Alibaba Cloud's policy is to notify at least three months before a generally available model is taken offline. Benchmark figures in the Qwen team's posts are the vendor's own and are not repeated here.

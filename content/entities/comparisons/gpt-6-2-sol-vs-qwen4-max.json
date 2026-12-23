@@ -1,0 +1,12 @@
+{
+  "id": "gpt-6-2-sol-vs-qwen4-max",
+  "kind": "models",
+  "items": [
+    "gpt-6-2-sol",
+    "qwen4-max"
+  ],
+  "intro": {
+    "en": "Qwen4-Max and GPT-6.2 Sol launched a day apart. Alibaba Cloud released Qwen4-Max in Model Studio's international region on November 16, 2026, after a preview from November 11, and OpenAI released Sol on November 17. They hold different ranks at home: Qwen4-Max is Alibaba's flagship, recommended by Model Studio for tasks with the highest reasoning demands, while Sol sits one rung below OpenAI's top model, GPT-6.3 Astra. Qwen4-Max costs less per token, $1.50 input and $4.50 output per million against $2 / $10, and the gap is wider on output (December 22, 2026). Alibaba's figure is the international (Singapore) list price and differs by region, while Sol's rate rises to $4 / $15 above 272,000 input tokens. Sol's window is 50,000 tokens larger at 1,050,000. Qwen4-Max reads video as well as text and images, and allows up to 262,144 tokens of thinking plus output, against 128,000 output tokens on Sol. The real cost of a task also hinges on how many tokens each model writes, a figure no price list contains; the answers themselves are not judged here.",
+    "tr": "Qwen4-Max ve GPT-6.2 Sol bir gün arayla çıktı. Alibaba Cloud, 11 Kasım'da başlayan önizlemenin ardından Qwen4-Max'i 16 Kasım 2026'da Model Studio'nun uluslararası bölgesinde yayımladı; OpenAI de Sol'ü 17 Kasım'da çıkardı. Kendi şirketlerinde farklı basamaklardalar: Qwen4-Max, Model Studio'nun en yüksek akıl yürütme gerektiren işler için önerdiği Alibaba amiral gemisi; Sol ise OpenAI'ın en üst modeli GPT-6.3 Astra'nın bir basamak altında. Qwen4-Max token başına daha ucuz: milyon girdi tokenı başına 1,50 $, milyon çıktı tokenı başına 4,50 $; Sol'de 2 $ / 10 $. Fark çıktıda daha geniş (22 Aralık 2026). Alibaba'nın rakamı uluslararası (Singapur) liste fiyatı ve bölgeye göre değişiyor; Sol'ün fiyatı ise 272.000 girdi tokenının üstünde 4 $ / 15 $'a çıkıyor. Sol'ün penceresi 50.000 token daha büyük: 1.000.000'a karşı 1.050.000. Qwen4-Max metin ve görselin yanında video da okuyor ve düşünme ile çıktı toplamında 262.144 tokena kadar izin veriyor; Sol'de çıktı sınırı 128.000 token. Bir işin gerçek maliyeti, her modelin kaç token yazdığına da bağlı ve bu rakam hiçbir fiyat listesinde yok; yanıtların kendisi burada değerlendirilmiyor."
+  }
+}

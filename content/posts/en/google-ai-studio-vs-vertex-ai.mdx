@@ -1,0 +1,97 @@
+---
+title: "Google AI Studio vs Vertex AI: two ways into the Gemini API"
+seoTitle: "Google AI Studio vs Vertex AI for the Gemini API"
+description: "The Gemini Developer API in AI Studio vs Google Cloud's Vertex AI, now Gemini Enterprise Agent Platform: sign-up, free use, prices and quotas compared."
+lang: en
+translationKey: ai-studio-vertex
+type: comparison
+publishedAt: 2026-12-23
+updatedAt: 2026-12-23
+companies:
+  - google
+models:
+  - gemini-4-neon
+  - gemini-helium
+  - gemini-4-carbon
+  - gemini-3-8-flash
+topics:
+  - comparisons
+  - api-pricing
+summary:
+  - "Google offers Gemini through two API products: the Gemini Developer API, used from Google AI Studio with an API key, and the Gemini platform API on Google Cloud, formerly Vertex AI."
+  - "Vertex AI became Gemini Enterprise Agent Platform on 22 April 2026; Google says all Vertex AI services are now delivered through it."
+  - "List prices on the Cloud platform's global endpoint match the Developer API, for example $3 / $15 for Gemini 4 Neon; non-global endpoints cost 10% more."
+  - "Google tells most developers to start with the Developer API and to move to the Cloud platform for enterprise controls, provisioned throughput or higher grounding quotas."
+sources:
+  - title: "Gemini Developer API vs. Gemini platform"
+    url: "https://aistudio.google.com/docs/migrate-to-cloud"
+    publisher: "Google"
+    retrievedAt: 2026-12-23
+  - title: "Gemini Developer API pricing"
+    url: "https://aistudio.google.com/docs/pricing"
+    publisher: "Google"
+    retrievedAt: 2026-12-23
+  - title: "Billing"
+    url: "https://aistudio.google.com/docs/billing"
+    publisher: "Google"
+    retrievedAt: 2026-12-23
+  - title: "Gemini platform pricing"
+    url: "https://cloud.google.com/model-garden/pricing"
+    publisher: "Google Cloud"
+    retrievedAt: 2026-12-23
+  - title: "Introducing Gemini Enterprise Agent Platform, powering the next wave of agents"
+    url: "https://cloud.google.com/blog/products/ai-machine-learning/introducing-gemini-enterprise-agent-platform"
+    publisher: "Google Cloud"
+    retrievedAt: 2026-12-23
+  - title: "The Gemini platform in express mode overview"
+    url: "https://docs.cloud.google.com/gemini/platform/models/start/express-mode"
+    publisher: "Google Cloud"
+    retrievedAt: 2026-12-23
+draft: false
+---
+
+Google sells access to its Gemini models through two separate API products. The Gemini Developer API is the one you reach from Google AI Studio with an API key. The Gemini platform API runs inside Google Cloud and is what used to be called Vertex AI; since 22 April 2026 its name is Gemini Enterprise Agent Platform. Google's own documentation says: "Most developers should use the Gemini Developer API unless there is a need for specific enterprise controls." The two share models and SDKs but differ in sign-up, free use, pricing options, quotas and the features around the model.
+
+This comparison uses Google's documentation and pricing pages read on 23 December 2026. Prices for individual models are on our [AI model pricing table](/pricing/), and Google's company page is [Google DeepMind](/google/).
+
+## What changed with the Vertex AI name
+
+On 22 April 2026 Google Cloud announced Gemini Enterprise Agent Platform and called it "the evolution of Vertex AI". The announcement says that "all Vertex AI services and roadmap evolutions will be delivered exclusively through the Agent Platform, rather than as a standalone service". Google's developer documentation now shortens the name to "Gemini platform", and the code samples for it still accept the older `vertexai=True` switch in the Python SDK for the `generateContent` API, alongside a newer `enterprise=True` option for the Interactions API. People still search for Vertex AI, so this article uses both names.
+
+## The two compared
+
+| | Gemini Developer API (Google AI Studio) | Gemini platform API (formerly Vertex AI) |
+| --- | --- | --- |
+| Who Google points to it | Most developers; "the fastest path" to production | Teams that need enterprise controls on Google Cloud |
+| How you authenticate | API key created in AI Studio | Google Cloud service accounts; an API key in express mode |
+| Free use | Free tier on selected models | Express mode: no-cost trial for up to 90 days within quotas, for eligible new users |
+| How you pay | Prepaid credits by default, usually from $5, or Postpay | Google Cloud billing, with Flexible Savings Plans available |
+| Gemini 4 Neon, standard, per 1M tokens | $3 input / $15 output | $3 / $15 on the global endpoint; regional endpoints 10% higher |
+| Reserved capacity | Only via the Enterprise option, which routes to the Cloud platform; usage tiers with spend caps | Provisioned Throughput, bought per GSU with commitments from 1 week to 1 year |
+| Search grounding quota | Default cap of 1,500 requests per day per project on Gemini 3 and newer | Contact the account team above 1 million grounding prompts per day |
+| Other models | Gemini models and Gemma | Model Garden with more than 200 models, including Anthropic's Claude |
+| Gemma 4 | Free tier only; paid tier "Not available" | Gemma 4 26B billed at $0.15 / $0.60 per 1M tokens |
+
+## Code and migration
+
+Both products are reached through the same Google GenAI SDKs (Python, JavaScript and TypeScript, Go) and Google recommends the same Interactions API on each. In Google's side-by-side examples the only change for the Cloud platform is the client set-up: a project ID and a location such as `global` instead of an API key. The model name, for example `gemini-helium` for [Gemini Helium](/models/gemini-helium/), stays the same.
+
+Google's migration notes list what does change. Authentication moves to Google Cloud service accounts. Supported regions can differ, and during the preview the Interactions API on the Gemini platform only works on the `global` endpoint. Any models you created in Google AI Studio have to be retrained on the Gemini platform.
+
+## Prices: mostly the same, with two exceptions
+
+On the global endpoint, the Gemini platform's standard list prices match the Developer API. [Gemini 4 Neon](/models/gemini-4-neon/) is $3 / $15 per million input / output tokens on both, Gemini Helium $1.50 / $7.50 on both, and [Gemini 4 Carbon](/models/gemini-4-carbon/) $4 / $20 on both. [Gemini 3.8 Flash](/models/gemini-3-8-flash/) has the same introductory $0.75 / $3.75 on both pages, ending 31 December 2026; the Developer API pricing page lists $1.50 / $7.50 from 1 January 2027.
+
+The first exception is location. The Gemini platform charges more on non-global (regional) endpoints: Neon costs $3.30 / $16.50 there, 10% above the global rate. Its pricing page says this regional pricing has applied to generally available Gemini 3 and later models since 1 July 2026. The Developer API has no regional price column.
+
+The second is the discount options. The Developer API offers Batch, Flex and Priority processing. The Gemini platform has Priority and a "Batch / Deferred" tier, plus Provisioned Throughput, where a customer commits to generative AI scale units (GSUs) for a week up to a year, with longer commitments priced lower per GSU. The Developer API's own pricing page sends customers who want provisioned throughput, volume discounts and dedicated support to the Cloud platform.
+
+## Free use on each side
+
+The Developer API's free tier covers only some models, uses per-project rate limits, and lets Google use prompts and responses to improve its products. Our guide to the [Gemini API free tier](/blog/gemini-api-free-tier-limits/) covers it in detail. The Gemini platform's equivalent is express mode, a preview feature: eligible new Google Cloud users with a gmail.com account can try Gemini "at no cost for up to 90 days, within the specified quotas", without billing details. After 90 days, access stops until the account adds Cloud Billing.
+
+The $300 Google Cloud welcome credit sits between the two. Google's AI Studio billing page says accounts opened after 2 March 2026 cannot spend it on the Gemini API or AI Studio, but can spend it on other Google Cloud products.
+
+## Which one to start with
+
+Google's own advice is to start with the Developer API and AI Studio. The Gemini platform becomes the more practical route if you already run on Google Cloud, need service-account authentication, regional endpoints, provisioned capacity or high search-grounding volumes, or want Claude and other non-Google models under the same bill. Our comparison of [where Claude is available](/blog/claude-bedrock-vertex-foundry-vs-anthropic-api/) covers Anthropic's models on Google Cloud, and the [Gemini API pricing history](/blog/gemini-api-pricing-history/) shows how the list prices got here. Model Ledger is independent and not affiliated with Google.

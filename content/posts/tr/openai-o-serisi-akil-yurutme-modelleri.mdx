@@ -1,0 +1,163 @@
+---
+title: "OpenAI o serisi akıl yürütme modelleri: o1, o3 ve o4-mini"
+description: "OpenAI'ın o1-preview'dan o4-mini'ye o serisi akıl yürütme modelleri: çıkış tarihleri, ilk fiyatlar, kapanış tarihleri ve OpenAI'ın her biri için önerdiği model."
+lang: tr
+translationKey: openai-o-series
+type: explainer
+publishedAt: 2026-12-22
+updatedAt: 2026-12-22
+companies:
+  - openai
+models:
+  - o1-preview
+  - o1
+  - o3-mini
+  - o3
+  - o4-mini
+  - gpt-5
+  - gpt-5-mini
+  - gpt-5-6-sol
+  - gpt-5-6-terra
+  - gpt-6-2-sol
+topics:
+  - history
+  - model-guides
+summary:
+  - "OpenAI'ın o serisi, Eylül 2024 (o1-preview) ile Nisan 2025 (o3 ve o4-mini) arasında çıkan ayrı bir akıl yürütme modeli hattıydı."
+  - "GPT-5, 7 Ağustos 2025'te ChatGPT'de o3 ve o4-mini'nin yerini aldı ve akıl yürütmeyi ana GPT hattına taşıdı."
+  - "o serisinin tüm modelleri API'de kapandı; sonuncular, o3 ve o3-pro, 11 Aralık 2026'da kapatıldı."
+  - "OpenAI'ın kullanımdan kaldırma sayfası o3 için GPT-6.2 Sol'u, eski modeller için GPT-5.6 Sol ya da Terra'yı öneriyor."
+sources:
+  - title: "Introducing OpenAI o1-preview"
+    url: "https://openai.com/index/introducing-openai-o1-preview/"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-22
+  - title: "OpenAI o1 and new tools for developers"
+    url: "https://openai.com/index/o1-and-new-tools-for-developers/"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-22
+  - title: "OpenAI o3-mini"
+    url: "https://openai.com/index/openai-o3-mini/"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-22
+  - title: "Introducing OpenAI o3 and o4-mini"
+    url: "https://openai.com/index/introducing-o3-and-o4-mini/"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-22
+  - title: "o3 is 80% cheaper and introducing o3-pro"
+    url: "https://community.openai.com/t/o3-is-80-cheaper-and-introducing-o3-pro/1284925"
+    publisher: "OpenAI Developer Community"
+    retrievedAt: 2026-12-22
+  - title: "Introducing GPT-5"
+    url: "https://openai.com/index/introducing-gpt-5/"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-22
+  - title: "Deprecations"
+    url: "https://developers.openai.com/api/docs/deprecations"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-22
+  - title: "o3 model page"
+    url: "https://developers.openai.com/api/docs/models/o3"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-22
+  - title: "o4-mini model page"
+    url: "https://developers.openai.com/api/docs/models/o4-mini"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-22
+  - title: "OpenAI API changelog"
+    url: "https://developers.openai.com/api/docs/changelog"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-22
+  - title: "o1-preview model page"
+    url: "https://developers.openai.com/api/docs/models/o1-preview"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-22
+  - title: "o1 model page"
+    url: "https://developers.openai.com/api/docs/models/o1"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-22
+  - title: "o3-mini model page"
+    url: "https://developers.openai.com/api/docs/models/o3-mini"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-22
+  - title: "GPT-5.6 Sol model page"
+    url: "https://developers.openai.com/api/docs/models/gpt-5.6-sol"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-22
+  - title: "GPT-5.6 Terra model page"
+    url: "https://developers.openai.com/api/docs/models/gpt-5.6-terra"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-22
+  - title: "GPT-6.2 Sol model page"
+    url: "https://developers.openai.com/api/docs/models/gpt-6.2-sol"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-22
+  - title: "OpenAI API pricing (archived 17 October 2024)"
+    url: "https://web.archive.org/web/20241017141009/https://openai.com/api/pricing/"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-22
+  - title: "OpenAI API pricing (archived 21 March 2025)"
+    url: "https://web.archive.org/web/20250321002735/https://openai.com/api/pricing/"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-22
+  - title: "OpenAI API pricing (archived 12 May 2025)"
+    url: "https://web.archive.org/web/20250512064648/https://openai.com/api/pricing/"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-22
+draft: false
+---
+
+OpenAI'ın o serisi (o1, o3, o4-mini ve türevleri), Eylül 2024 ile Nisan 2025 arasında çıkan ayrı bir akıl yürütme modeli hattıydı ve bugün API'de bu modellerin hiçbiri çalışmıyor. Ağustos 2025'te GPT-5 bu hattı içine aldı: ChatGPT'de o3 ve o4-mini'nin yerine varsayılan model oldu ve OpenAI o tarihten beri yeni bir o modeli çıkarmadı. Son iki model, o3 ve o3-pro, 11 Aralık 2026'da API'de kapatıldı.
+
+Bu yazı o serisinin her modelini tarihleri ve ilk fiyatıyla, OpenAI'ın kullanımdan kaldırma (deprecations) sayfasında önerdiği yeni modelle birlikte listeliyor. Bütün bilgiler OpenAI'ın duyurularından, model sayfalarından, kullanımdan kaldırma sayfasından ve fiyat sayfasının arşivlenmiş kopyalarından alındı; hepsi 22 Aralık 2026'da okundu. Fiyatlar milyon girdi / çıktı tokenı başına ABD dolarıdır.
+
+## o serisi kısaca
+
+OpenAI, o1-preview'u 12 Eylül 2024'te yanıt vermeden önce daha uzun süre "düşünmek" üzere tasarlanmış bir seri olarak tanıttı; hedefi bilim, kodlama ve matematikteki zor problemlerdi. Duyuruda OpenAI'ın sayacı yeniden 1'e aldığı yazıyor; hattın adı bu yüzden GPT-5 değil o1 oldu. Bu modeller yanıt vermeden önce iç akıl yürütme tokenları üretiyor ve bu tokenlar çıktı olarak faturalanıyor.
+
+2025 boyunca OpenAI iki hattı yan yana yürüttü: hızlı genel kullanım için [GPT-4o](/tr/models/gpt-4o/) ve GPT-4.1 gibi GPT modelleri, adım adım ve daha yavaş akıl yürütme için o modelleri. ChatGPT kullanıcıları ikisi arasında bir model menüsünden seçim yapıyordu. İki hattın tam sırası [GPT modelleri listemizde](/tr/blog/gpt-modelleri-listesi/) yer alıyor.
+
+## Tarihleri ve fiyatlarıyla tüm o serisi modelleri
+
+| Model | Çıkış | İlk fiyat | Bağlam / en yüksek çıktı | API'de kapanış | OpenAI'ın önerdiği model |
+| --- | --- | --- | --- | --- | --- |
+| [o1-preview](/tr/models/o1-preview/) | 12 Eylül 2024 | 15 $ / 60 $ | 128 bin / 32.768 | 28 Temmuz 2025 | o3 |
+| o1-mini | 12 Eylül 2024 | kaynak yok | kaynak yok | 27 Ekim 2025 | o4-mini |
+| [o1](/tr/models/o1/) | 17 Aralık 2024 | 15 $ / 60 $ | 200 bin / 100 bin | 23 Ekim 2026 | gpt-5.6-sol |
+| o1-pro | 19 Mart 2025 | kaynak yok | kaynak yok | 23 Ekim 2026 | pro akıl yürütme modunda gpt-5.6-sol |
+| [o3-mini](/tr/models/o3-mini/) | 31 Ocak 2025 | 1,10 $ / 4,40 $ | 200 bin / 100 bin | 23 Ekim 2026 | gpt-5.6-sol |
+| [o3](/tr/models/o3/) | 16 Nisan 2025 | 10 $ / 40 $ | 200 bin / 100 bin | 11 Aralık 2026 | gpt-6.2-sol |
+| [o4-mini](/tr/models/o4-mini/) | 16 Nisan 2025 | 1,10 $ / 4,40 $ | 200 bin / 100 bin | 23 Ekim 2026 | gpt-5.6-terra |
+| o3-pro | 10 Haziran 2025 | 20 $ / 80 $ | kaynak yok | 11 Aralık 2026 | pro akıl yürütme modunda gpt-6.2-sol |
+
+Çıkış tarihleri OpenAI'ın duyurularından ve API değişiklik günlüğünden, kapanış tarihleri ve önerilen modeller kullanımdan kaldırma sayfasından, bağlam ve çıktı sınırları her modelin kendi sayfasından alındı. Tanıtım duyuruları token fiyatı vermediği için fiyatlar OpenAI fiyat sayfasının arşivlenmiş kopyalarından geliyor: o1-preview için Ekim 2024, o1 ve o3-mini için Mart 2025, o3 ve o4-mini için Mayıs 2025. OpenAI, o1-mini'nin o1-preview'dan yaklaşık %80 daha ucuz olduğunu söyledi; ancak o1-mini ve o1-pro için resmi bir token fiyatı bulamadık, bu yüzden tablo o hücreleri boş bırakıyor. ChatGPT'de o1-mini daha erken çekildi: o3-mini duyurusu, model seçicide o1-mini'nin yerini o3-mini'nin alacağını söylüyor. İlk iki satır, sonradan tekrarlanan bir düzeni gösteriyor: kapanan bir o modeli, o hattı tükenene kadar daha yeni bir o modeline yönlendirildi.
+
+## Her model hatta ne kattı
+
+- 12 Eylül 2024: o1-preview ve o1-mini, ChatGPT Plus ve Team kullanıcılarına ve API'de 5. kullanım katmanındaki geliştiricilere dakikada 20 istek sınırıyla açıldı. OpenAI, o1-mini'yi özellikle kodlamada etkili, daha hızlı ve daha ucuz bir akıl yürütme modeli olarak tanımladı.
+- 17 Aralık 2024: o1, fonksiyon çağırma, Structured Outputs, geliştirici mesajları, görsel girdi ve modelin yanıt vermeden önce ne kadar düşüneceğini ayarlayan yeni `reasoning_effort` parametresiyle API'ye geldi. Bağlam penceresi o1-preview'daki 128 bin tokendan 200 bine çıktı.
+- 31 Ocak 2025: o3-mini düşük, orta ve yüksek akıl yürütme düzeyleri getirdi. OpenAI'ın duyurusuna göre ücretsiz ChatGPT kullanıcıları onu "Reason" düğmesiyle deneyebildi; bu, ücretsiz planda sunulan ilk akıl yürütme modeliydi. Görsel girdi desteği yoktu; OpenAI görsel akıl yürütme için o1'i önerdi.
+- 16 Nisan 2025: o3 ve o4-mini. OpenAI, akıl yürütme modellerinin ilk kez ChatGPT'deki tüm araçları (web araması, Python, görsel üretimi) kendi başına kullanıp birleştirebildiğini ve görselleri akıl yürütmesine katabildiğini yazdı.
+- 10 Haziran 2025: o3'ün API fiyatı %80 düşerek 2 $ / 8 $ oldu. OpenAI'ın forum gönderisi bunu aynı modelin daha ucuz hâli olarak tanımladı ve 20 $ / 80 $ fiyatla o3-pro'yu duyurdu.
+
+o3'ün 10 $ / 40 $ olan ilk fiyatı, 2 $ / 8 $'a yapılan %80'lik indirimden çıkıyor; OpenAI'ın gönderisi eski fiyatı metinde vermiyor. Fiyat sayfasının Mayıs 2025 tarihli arşiv kopyası da o3'ü 10 $ / 40 $ olarak gösteriyor. [o3 sayfamız](/tr/models/o3/) iki fiyatı da tarihleriyle tutuyor.
+
+## o serisinin yerini alan GPT-5
+
+OpenAI, 7 Ağustos 2025'te [GPT-5](/tr/models/gpt-5/)'i ChatGPT'nin varsayılan modeli yaptı; duyuruya göre GPT-5, GPT-4o, o3, o4-mini, GPT-4.1 ve GPT-4.5'in yerini aldı. GPT-5 iki model türünü tek bir adın arkasında topladı: OpenAI onu çoğu soruyu yanıtlayan hızlı bir model, zor sorular için daha derin bir akıl yürütme modeli ("GPT-5 thinking") ve ikisi arasında seçim yapan gerçek zamanlı bir yönlendiriciden oluşan birleşik bir sistem olarak anlatıyor. API'de GPT-5, o serisinin getirdiği `reasoning_effort` ayarını devraldı. O günden beri her GPT modeli akıl yürütme ayarlarıyla geliyor ve OpenAI yeni bir o modeli duyurmadı.
+
+Kapanışlar iki dalga hâlinde geldi. OpenAI 22 Nisan 2026'da o1, o1-pro, o3-mini ve o4-mini için bildirim yaptı; bunlar 23 Ekim 2026'da kapandı. Aynı gün bildirilen o3 ve o4-mini deep research modelleri ise 23 Temmuz 2026'da kapandı. 11 Haziran 2026'da o3 ve o3-pro için bildirim yapıldı; ikisi 11 Aralık 2026'da GPT-5, GPT-5 mini ve GPT-5 nano ile birlikte kapandı. 2027'de gelecek kapanışlar dahil tüm takvim [OpenAI model kapanış tarihleri](/tr/blog/openai-model-kapanis-tarihleri/) yazımızda.
+
+## Bugünkü karşılıklar
+
+OpenAI'ın bu modeller için tuttuğu sayfalar halef konusunda aynı şeyi söylemiyor. o3'ün model sayfası halefi olarak GPT-5'i, o4-mini'nin sayfası [GPT-5 mini](/tr/models/gpt-5-mini/)'yi gösteriyor; ancak GPT-5 ve GPT-5 mini de 11 Aralık 2026'da kapatıldı. Hâlâ çalışan karşılıkları kullanımdan kaldırma sayfası veriyor:
+
+| Kapanan model | Kullanımdan kaldırma sayfasındaki karşılığı | Karşılığın bugünkü fiyatı |
+| --- | --- | --- |
+| o3, o3-pro | [GPT-6.2 Sol](/tr/models/gpt-6-2-sol/) | 2 $ / 10 $ |
+| o1, o1-pro, o3-mini | [GPT-5.6 Sol](/tr/models/gpt-5-6-sol/) | 5 $ / 30 $ |
+| o4-mini | [GPT-5.6 Terra](/tr/models/gpt-5-6-terra/) | 2 $ / 12 $ |
+
+Fiyatlar, OpenAI'ın fiyat sayfasında 22 Aralık 2026'da yer alan standart, kısa bağlam ücretleridir. Yeni modeller birebir karşılık değil: GPT-6.2 Sol ve GPT-5.6 modellerinin bağlam penceresi, o serisinin 200 bin tokenına karşı 1,05 milyon token ve o modellerinde olmayan akıl yürütme düzeylerini kabul ediyorlar. OpenAI'ın bugün ne sattığı için [OpenAI](/tr/openai/) sayfamıza ve [fiyat tablosuna](/tr/pricing/) bakabilirsiniz.
+
+Bugünkü akıl yürütme modellerinin efor ayarlarının karşılaştırması [akıl yürütme efor seviyeleri karşılaştırması](/tr/blog/akil-yurutme-efor-seviyeleri-karsilastirma/) yazısında.

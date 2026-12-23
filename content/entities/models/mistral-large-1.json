@@ -1,0 +1,20 @@
+{
+  "id": "mistral-large-1",
+  "slug": "mistral-large-1",
+  "name": "Mistral Large 1.0",
+  "aliases": ["mistral-large-2402"],
+  "companyId": "mistral",
+  "status": "retired",
+  "replacedBy": {
+    "modelId": "mistral-large-3",
+    "sourceUrl": "https://docs.mistral.ai/getting-started/models/models_overview/"
+  },
+  "releaseDate": "2024-02-26",
+  "retirementDate": "2025-06-16",
+  "contextWindowTokens": 32000,
+  "modalities": ["text"],
+  "summary": {
+    "en": "The first Mistral Large, announced on February 26, 2024 as mistral-large-2402. It was API-only rather than open-weight, offered on La Plateforme and, as its first distribution partner, on Microsoft Azure, with a 32K-token context window and native fluency in English, French, Spanish, German and Italian. It also powered the first beta of Le Chat. Mistral's docs list it as retired on June 16, 2025; Mistral Large 2 succeeded it. Mistral's documentation lists Mistral Large 3 as the replacement.",
+    "tr": "26 Şubat 2024'te mistral-large-2402 adıyla duyurulan ilk Mistral Large. Açık ağırlıklı değildi, yalnızca API üzerinden sunuldu: La Plateforme'da ve ilk dağıtım ortağı Microsoft Azure'da. 32 bin tokenlık bağlam penceresi vardı; İngilizce, Fransızca, İspanyolca, Almanca ve İtalyancayı ana dil düzeyinde kullandığı belirtiliyordu. Le Chat'in ilk beta sürümü de bu modelle çalışıyordu. Mistral'in belgeleri 16 Haziran 2025'te emekliye ayrıldığını gösteriyor; yerini Mistral Large 2 aldı. Mistral'in belgelerinde gösterilen yeni model: Mistral Large 3."
+  }
+}

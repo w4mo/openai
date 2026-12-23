@@ -1,0 +1,22 @@
+{
+  "id": "qwen3-8-flash",
+  "slug": "qwen3-8-flash",
+  "name": "Qwen3.8-Flash",
+  "aliases": ["Qwen3.8 Flash", "qwen3.8-flash"],
+  "companyId": "alibaba",
+  "status": "current",
+  "releaseDate": "2026-08-26",
+  "contextWindowTokens": 1000000,
+  "modalities": ["text", "image", "video"],
+  "pricing": {
+    "inputPerMTok": 0.15,
+    "outputPerMTok": 0.47,
+    "currency": "USD",
+    "asOf": "2026-12-22",
+    "sourceUrl": "https://www.alibabacloud.com/help/en/model-studio/model-pricing"
+  },
+  "summary": {
+    "en": "Qwen3.8-Flash is the low-cost, fast model in Alibaba Cloud's current Qwen line-up, released in Model Studio's international region on August 26, 2026. It has a 1M-token context window, thinking and non-thinking modes, image and video understanding and up to 128K output tokens, and Alibaba Cloud says it works with OpenAI- and Anthropic-compatible tools. It costs $0.15 per million input tokens and $0.47 per million output tokens, with one rate for prompts up to 1M tokens, while the older Qwen3.7-Flash still uses length tiers.",
+    "tr": "Qwen3.8-Flash, Alibaba Cloud'un güncel Qwen yelpazesindeki düşük maliyetli ve hızlı model; 26 Ağustos 2026'da Model Studio'nun uluslararası bölgesinde yayımlandı. 1 milyon tokenlık bağlam penceresi, düşünmeli ve düşünmesiz modları, görsel ve video anlama özelliği ve 128K tokene kadar çıktısı var; Alibaba Cloud OpenAI ve Anthropic uyumlu araçlarla çalıştığını belirtiyor. Fiyatı milyon girdi tokeni için 0,15 dolar, milyon çıktı tokeni için 0,47 dolar; 1 milyon tokene kadar tüm istemlerde tek fiyat geçerli, eski Qwen3.7-Flash ise hâlâ uzunluk kademeleri kullanıyor."
+  }
+}

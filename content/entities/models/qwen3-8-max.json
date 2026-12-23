@@ -1,0 +1,22 @@
+{
+  "id": "qwen3-8-max",
+  "slug": "qwen3-8-max",
+  "name": "Qwen3.8-Max",
+  "aliases": ["Qwen3.8 Max", "qwen3.8-max"],
+  "companyId": "alibaba",
+  "status": "current",
+  "releaseDate": "2026-08-02",
+  "contextWindowTokens": 1000000,
+  "modalities": ["text", "image", "video"],
+  "pricing": {
+    "inputPerMTok": 2,
+    "outputPerMTok": 6,
+    "currency": "USD",
+    "asOf": "2026-12-22",
+    "sourceUrl": "https://www.alibabacloud.com/help/en/model-studio/model-pricing"
+  },
+  "summary": {
+    "en": "Qwen3.8-Max was Alibaba Cloud's flagship Qwen model from August 2, 2026, when it reached Model Studio's international region with a 1M-token context window, thinking mode and image and video understanding. An upgraded snapshot, qwen3.8-max-0902, followed in September 2026. It still costs $2 per million input tokens and $6 per million output tokens, but since Qwen4-Max arrived in November 2026 Model Studio lists Qwen3.8-Max under legacy models.",
+    "tr": "Qwen3.8-Max, 2 Ağustos 2026'da 1 milyon tokenlık bağlam penceresi, düşünme modu ve görsel ile video anlama özellikleriyle Model Studio'nun uluslararası bölgesine geldiğinde Alibaba Cloud'un amiral gemisi Qwen modeliydi. Eylül 2026'da geliştirilmiş qwen3.8-max-0902 sürümü çıktı. Fiyatı hâlâ milyon girdi tokeni için 2 dolar, milyon çıktı tokeni için 6 dolar; ancak Kasım 2026'da Qwen4-Max gelince Model Studio onu eski modeller arasında listelemeye başladı."
+  }
+}

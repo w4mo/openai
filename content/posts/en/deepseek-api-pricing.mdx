@@ -1,0 +1,166 @@
+---
+title: "DeepSeek API pricing: peak, off-peak and every price change"
+description: "DeepSeek API prices in December 2026: peak and off-peak rates for deepseek-flash and V4-Pro, the peak-hour schedule, and every price change since 2024."
+lang: en
+translationKey: deepseek-api-pricing
+type: analysis
+publishedAt: 2026-12-22
+updatedAt: 2026-12-23
+companies:
+  - deepseek
+models:
+  - deepseek-v4-1-flash
+  - deepseek-v4-pro
+  - deepseek-v4-flash
+  - deepseek-v3-2
+  - deepseek-v3-1
+  - deepseek-r1
+  - deepseek-v3
+  - deepseek-v2-5
+topics:
+  - api-pricing
+  - history
+summary:
+  - "Peak rates per million input / output tokens: DeepSeek-V4.1-Flash $0.30 / $1.20; DeepSeek-V4-Pro $1.32 / $3.96."
+  - "Off-peak rates are half the peak rates. Peak hours are 01:00 to 04:00 and 06:00 to 10:00 UTC on weekdays, except Chinese public holidays."
+  - "Our table lists eleven dated standard rates since September 2024; V4-Pro's peak output rate is now above its launch list price."
+  - "Cached input is billed far lower: $0.006 per million tokens at peak on deepseek-flash."
+sources:
+  - title: "Models & Pricing"
+    url: "https://api-docs.deepseek.com/quick_start/pricing"
+    publisher: "DeepSeek"
+    retrievedAt: 2026-12-22
+  - title: "Change Log"
+    url: "https://api-docs.deepseek.com/updates"
+    publisher: "DeepSeek"
+    retrievedAt: 2026-12-22
+  - title: "Introducing DeepSeek-V3"
+    url: "https://api-docs.deepseek.com/news/news1226"
+    publisher: "DeepSeek"
+    retrievedAt: 2026-12-22
+  - title: "DeepSeek-R1 Release"
+    url: "https://api-docs.deepseek.com/news/news250120"
+    publisher: "DeepSeek"
+    retrievedAt: 2026-12-22
+  - title: "DeepSeek-V3.1 Release"
+    url: "https://api-docs.deepseek.com/news/news250821"
+    publisher: "DeepSeek"
+    retrievedAt: 2026-12-22
+  - title: "Context Caching is Available"
+    url: "https://api-docs.deepseek.com/news/news0802"
+    publisher: "DeepSeek"
+    retrievedAt: 2026-12-22
+  - title: "DeepSeek-V4.1-Flash Release"
+    url: "https://api-docs.deepseek.com/news/news260910"
+    publisher: "DeepSeek"
+    retrievedAt: 2026-12-22
+  - title: "Models & Pricing, archived 26 April 2026"
+    url: "https://web.archive.org/web/20260426151133/https://api-docs.deepseek.com/quick_start/pricing"
+    publisher: "Internet Archive"
+    retrievedAt: 2026-12-22
+  - title: "Models & Pricing, archived 27 May 2026"
+    url: "https://web.archive.org/web/20260527122812/https://api-docs.deepseek.com/quick_start/pricing"
+    publisher: "Internet Archive"
+    retrievedAt: 2026-12-22
+  - title: "Models & Pricing, archived 3 June 2026"
+    url: "https://web.archive.org/web/20260603104331/https://api-docs.deepseek.com/quick_start/pricing"
+    publisher: "Internet Archive"
+    retrievedAt: 2026-12-22
+  - title: "Models & Pricing, archived 2 March 2025"
+    url: "https://web.archive.org/web/20250302032242/https://api-docs.deepseek.com/quick_start/pricing"
+    publisher: "Internet Archive"
+    retrievedAt: 2026-12-22
+  - title: "Models & Pricing, archived 4 December 2024"
+    url: "https://web.archive.org/web/20241204012811/https://api-docs.deepseek.com/quick_start/pricing"
+    publisher: "Internet Archive"
+    retrievedAt: 2026-12-22
+  - title: "Models & Pricing, archived 10 September 2025"
+    url: "https://web.archive.org/web/20250910145213/https://api-docs.deepseek.com/quick_start/pricing"
+    publisher: "Internet Archive"
+    retrievedAt: 2026-12-22
+  - title: "Models & Pricing, archived 30 October 2025"
+    url: "https://web.archive.org/web/20251030080010/https://api-docs.deepseek.com/quick_start/pricing"
+    publisher: "Internet Archive"
+    retrievedAt: 2026-12-22
+  - title: "Models & Pricing, archived 21 August 2026"
+    url: "https://web.archive.org/web/20260821151358/https://api-docs.deepseek.com/quick_start/pricing"
+    publisher: "Internet Archive"
+    retrievedAt: 2026-12-22
+  - title: "DeepSeek-V2.5: A New Open-Source Model Combining General and Coding Capabilities"
+    url: "https://api-docs.deepseek.com/news/news0905"
+    publisher: "DeepSeek"
+    retrievedAt: 2026-12-22
+  - title: "DeepSeek-R1-Lite-Preview is now live: unleashing supercharged reasoning power!"
+    url: "https://api-docs.deepseek.com/news/news1120"
+    publisher: "DeepSeek"
+    retrievedAt: 2026-12-23
+draft: false
+---
+
+DeepSeek API pricing has two rates for every token: a peak rate on weekday working hours in China and an off-peak rate, half as high, at all other times. At peak, DeepSeek-V4.1-Flash (`deepseek-flash`) costs $0.30 per million input tokens and $1.20 per million output tokens, and DeepSeek-V4-Pro costs $1.32 and $3.96. This article sets out the current rates, the peak-hour schedule and every price change since 2024, from DeepSeek's pricing page and change log as read on 22 December 2026.
+
+## Current DeepSeek API prices
+
+DeepSeek's pricing page lists two models. Both have a 1M-token context window, up to 384K output tokens and thinking and non-thinking modes; only Flash reads images. Prices are in US dollars per million tokens. "Cache miss" input is the ordinary input rate; "cache hit" applies to the part of a prompt that DeepSeek has already cached from an earlier request.
+
+| Model (API name) | Peak (standard) input / output | Off-peak input / output (50% discount) | Cache-hit input, peak / off-peak |
+| --- | --- | --- | --- |
+| DeepSeek-V4.1-Flash (deepseek-flash) | $0.30 / $1.20 | $0.15 / $0.60 | $0.006 / $0.003 |
+| DeepSeek-V4-Pro (deepseek-v4-pro) | $1.32 / $3.96 | $0.66 / $1.98 | $0.044 / $0.022 |
+
+Model Ledger records the peak rate as each model's standard price, which is the figure in our [AI API pricing table](/pricing/) and on the [DeepSeek-V4.1-Flash](/models/deepseek-v4-1-flash/) and [DeepSeek-V4-Pro](/models/deepseek-v4-pro/) model pages. The off-peak and cache-hit columns come from DeepSeek's pricing page only. The [DeepSeek overview](/deepseek/) summarises the company and its current models.
+
+The old model names `deepseek-v4-flash` and `deepseek-v4-flash-vision-exp` still work, but DeepSeek serves them with V4.1-Flash and bills them at the Flash rate.
+
+## When peak hours apply
+
+DeepSeek defines peak hours as 01:00 to 04:00 and 06:00 to 10:00 UTC, Monday to Friday, excluding Chinese public holidays. Everything else is off-peak, including whole weekends and Chinese public holidays. In Turkey (UTC+3), that puts the peak windows at 04:00 to 07:00 and 09:00 to 13:00 on weekdays, so a Turkish team's working afternoon and evening fall in the off-peak period.
+
+The time of the request decides the rate, so a job that can wait, such as a nightly batch of summaries, can be scheduled into the off-peak hours. DeepSeek's pricing page lists no separate batch tier.
+
+## What a job costs at peak and off-peak
+
+Take a job with 10 million input tokens, none of them cached, and 2 million output tokens.
+
+- deepseek-flash at peak: 10 × $0.30 + 2 × $1.20 = $5.40. Off-peak the same job costs $2.70.
+- V4-Pro at peak: 10 × $1.32 + 2 × $3.96 = $21.12. Off-peak it costs $10.56.
+
+If 8 of the 10 million input tokens were cache hits on deepseek-flash at peak, the input part would fall to 2 × $0.30 + 8 × $0.006 = $0.648, and the whole job to about $3.05. On DeepSeek's models the cache-hit rate is 2 percent of the cache-miss rate on Flash and about 3 percent on V4-Pro.
+
+## Every DeepSeek price change since 2024
+
+The table lists the standard rate (cache-miss input / output, per million tokens) each time it changed, as recorded in our model entries from DeepSeek's pricing pages and release notes. From 16 August 2026 the standard rate is the peak rate.
+
+| Effective date | Model | Input / output per 1M (standard) | What changed |
+| --- | --- | --- | --- |
+| 5 September 2024 | DeepSeek-V2.5 | $0.14 / $0.28 | Launch of the merged chat and coder model |
+| 26 December 2024 | DeepSeek-V3 | $0.27 / $1.10 | New list price, charged only from 8 February 2025 |
+| 20 January 2025 | DeepSeek-R1 | $0.55 / $2.19 | First reasoning model on the API, reasoning tokens billed as output |
+| 5 September 2025 | DeepSeek-V3.1 | $0.56 / $1.68 | One price for both modes; nightly discount ends |
+| 1 December 2025 | DeepSeek-V3.2 | $0.28 / $0.42 | Rate set with V3.2-Exp on 29 September 2025, a cut of half on input and 75 percent on output |
+| 24 April 2026 | DeepSeek-V4-Flash | $0.14 / $0.28 | V4 launch, 1M context |
+| 24 April 2026 | DeepSeek-V4-Pro | $1.74 / $3.48 | List price at launch |
+| 25 April 2026 | DeepSeek-V4-Pro | $0.435 / $0.87 | 75% promotional rate; it became the list price on 31 May 2026 |
+| 16 August 2026 | DeepSeek-V4-Flash | $0.44 / $1.32 | Peak and off-peak pricing begins |
+| 16 August 2026 | DeepSeek-V4-Pro | $1.32 / $3.96 | Peak and off-peak pricing begins |
+| 10 September 2026 | DeepSeek-V4.1-Flash | $0.30 / $1.20 | V4.1-Flash replaces V4-Flash at a lower peak rate |
+
+A few points need more than a table row.
+
+**V3's first six weeks.** DeepSeek announced the $0.27 / $1.10 list price for DeepSeek-V3 on 26 December 2024 but said that until 8 February 2025 it would keep the V2 prices, so V3 users were billed $0.14 / $0.28 during that discount period.
+
+**The 2025 night discount.** DeepSeek's pricing page in early 2025 showed a daily discount window from 16:30 to 00:30 UTC: 50 percent off for `deepseek-chat` and 75 percent off for `deepseek-reasoner`. In that window both models cost $0.135 per million cache-miss input tokens and $0.55 per million output tokens. The archived page does not show when the window started. It ended with the V3.1 price change at 16:00 UTC on 5 September 2025.
+
+**V4-Pro's path.** V4-Pro launched on 24 April 2026 at a $1.74 / $3.48 list price, and from 25 April it was billed at a limited-time 75 percent discount, $0.435 / $0.87, which DeepSeek extended to 31 May 2026. Its pricing page then said the price would be "officially adjusted to 1/4 of the original price" once the promotion ended, so 31 May changed the list price but not what customers paid. When peak pricing began on 16 August 2026, the peak rate became $1.32 / $3.96. Its peak output rate is now higher than the launch list price, while its peak input rate is lower.
+
+**Cached input.** DeepSeek introduced disk-based context caching on 2 August 2024, with cache hits at $0.014 per million tokens, and described it as cutting API costs by up to 90 percent. On 26 April 2026 it cut cache-hit prices for all models to a tenth of the V4 launch level.
+
+## Prices DeepSeek charges outside the token rate
+
+DeepSeek's pricing page and change log list a few extra charges. The standalone Search API and Fetch API cost $0.75 per 1,000 successful requests each. Since 18 November 2026, search and fetch tools that the model calls inside a request are not billed per call; the results they return are billed as tokens.
+
+## How to read DeepSeek's prices
+
+Three habits help. First, check the time zone: a price quoted without "peak" or "off-peak" is ambiguous, and Model Ledger always means the peak rate. Second, separate cache hits from misses, because DeepSeek bills a cache hit at 2 to 3 percent of the cache-miss rate. Third, date every price you copy: in 2026 alone V4-Pro has had three different standard rates. Our guide on [how to read AI API pricing](/blog/how-to-read-ai-api-pricing/) explains the input and output arithmetic, and the [DeepSeek model history](/blog/deepseek-model-history/) shows which model sat behind each API name. For the same workloads priced on OpenAI's models, see [DeepSeek vs OpenAI API pricing](/blog/deepseek-vs-openai-api-pricing/).
+
+Model Ledger is independent and not affiliated with DeepSeek.

@@ -1,0 +1,166 @@
+---
+title: "Uzun bağlam fiyatlandırması: hangi API ne zaman pahalılaşır"
+description: "Hangi yapay zekâ API'leri uzun istemlerde token fiyatını artırıyor, eşikler nerede (100K, 200K, 256K, 272K) ve bu ek ücret gerçek faturaya nasıl yansıyor."
+lang: tr
+translationKey: long-context-pricing-surcharges
+type: explainer
+publishedAt: 2026-12-22
+updatedAt: 2026-12-23
+companies:
+  - openai
+  - anthropic
+  - google
+  - xai
+  - alibaba
+  - meta
+  - deepseek
+  - mistral
+models:
+  - gpt-6-3-astra
+  - gpt-6-2-sol
+  - gpt-6-1-terra
+  - gpt-6-luna
+  - claude-haiku-5-5
+  - claude-opus-5-6
+  - gemini-3-1-pro
+  - gemini-4-carbon
+  - grok-4-3
+  - grok-4-7
+  - qwen3-7-plus
+  - muse-ember-1-1
+  - gemini-1-5-pro
+  - gemini-2-5-pro
+  - gemini-3-pro
+  - qwen3-max
+topics:
+  - api-pricing
+  - model-guides
+summary:
+  - "Takip ettiğimiz beş laboratuvar, istem belirli bir boyutu aşınca daha yüksek token fiyatı alıyor: OpenAI, Anthropic, Google, xAI ve Alibaba Cloud."
+  - "Eşikler 100.000 token (Claude Haiku 5.5), 200.000 (Gemini 3.1 Pro, Grok), 256.000 (Qwen3.7-Plus) ve 272.000 (OpenAI)."
+  - "Her durumda yüksek oran yalnızca eşiği aşan tokenlara değil, isteğin tamamına uygulanıyor."
+  - "GPT-6.3 Astra'ya 300.000 tokenlık bir istem, 270.000 tokenlık bir istemin yaklaşık iki katına mal oluyor."
+sources:
+  - title: "OpenAI API pricing"
+    url: "https://developers.openai.com/api/docs/pricing"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-22
+  - title: "OpenAI API changelog"
+    url: "https://developers.openai.com/api/docs/changelog"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-22
+  - title: "Claude API pricing"
+    url: "https://platform.claude.com/docs/en/about-claude/pricing"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-22
+  - title: "Claude API pricing, snapshot of 9 December 2025"
+    url: "https://web.archive.org/web/20251209044621/https://platform.claude.com/docs/en/about-claude/pricing"
+    publisher: "Anthropic, via Internet Archive"
+    retrievedAt: 2026-12-22
+  - title: "Gemini API pricing"
+    url: "https://aistudio.google.com/docs/pricing"
+    publisher: "Google"
+    retrievedAt: 2026-12-22
+  - title: "Gemini API pricing, snapshot of 22 May 2024"
+    url: "https://web.archive.org/web/20240522205945/https://ai.google.dev/pricing"
+    publisher: "Google, via Internet Archive"
+    retrievedAt: 2026-12-22
+  - title: "Gemini API pricing, snapshot of 26 December 2025"
+    url: "https://web.archive.org/web/20251226023945/https://ai.google.dev/gemini-api/docs/pricing"
+    publisher: "Google, via Internet Archive"
+    retrievedAt: 2026-12-22
+  - title: "Grok API pricing"
+    url: "https://docs.grok.com/developers/pricing"
+    publisher: "SpaceX Super Intelligence"
+    retrievedAt: 2026-12-22
+  - title: "Grok models and pricing"
+    url: "https://docs.grok.com/developers/models"
+    publisher: "SpaceX Super Intelligence"
+    retrievedAt: 2026-12-22
+  - title: "Alibaba Cloud Model Studio pricing"
+    url: "https://www.alibabacloud.com/help/en/model-studio/model-pricing"
+    publisher: "Alibaba Cloud"
+    retrievedAt: 2026-12-22
+  - title: "Alibaba Cloud Model Studio models, snapshot of 2 October 2025"
+    url: "https://web.archive.org/web/20251002105154/https://www.alibabacloud.com/help/en/model-studio/models"
+    publisher: "Alibaba Cloud, via Internet Archive"
+    retrievedAt: 2026-12-22
+  - title: "Meta Model API pricing"
+    url: "https://dev.meta.ai/docs/pricing-rate-limits"
+    publisher: "Meta"
+    retrievedAt: 2026-12-22
+  - title: "Mistral AI API pricing"
+    url: "https://docs.mistral.ai/inference/pricing"
+    publisher: "Mistral AI"
+    retrievedAt: 2026-12-22
+  - title: "DeepSeek models and pricing"
+    url: "https://api-docs.deepseek.com/quick_start/pricing"
+    publisher: "DeepSeek"
+    retrievedAt: 2026-12-22
+draft: false
+---
+
+Takip ettiğimiz laboratuvarlardan beşi, istem çok uzun olduğunda token başına daha fazla ücret alıyor: OpenAI 272.000 girdi tokenının üzerinde, Anthropic Claude Haiku 5.5'te 100.000'in üzerinde, Google Gemini 3.1 Pro'da 200.000'in üzerinde, xAI Grok modellerinde 200.000'den itibaren ve Alibaba Cloud Qwen3.7-Plus'ta 256.000'in üzerinde. Her durumda eşiği aşmak isteğin tamamını yeniden fiyatlandırıyor; tek bir fazla token faturayı ikiye katlayabiliyor. Bu yazı belgelenmiş her eşiği listeliyor ve hesabı gösteriyor.
+
+Aşağıdaki tüm eşikler ve oranlar 22 Aralık 2026'da sağlayıcıların fiyat sayfalarından okundu; geçmişe ait olanlar bu sayfaların arşiv kopyalarından alındı. Oranlar milyon token başına ABD doları cinsinden, girdi / çıktı. Token fiyatlandırmasının temelleri [yapay zekâ API fiyatları nasıl okunur](/tr/blog/yapay-zeka-api-fiyatlari-nasil-okunur/) rehberimizde.
+
+## Uzun bağlam ek ücreti nasıl işler
+
+Bu yöntemi kullanan sağlayıcılar aynı model için iki fiyat satırı yayımlıyor: biri istem boyutu eşiğinin altındaki istekler, biri üstündekiler için. Burada listelenen tüm sağlayıcılarda üç kural ortak:
+
+- Eşik, istekteki girdi tokenlarını sayıyor; önbellekteki tokenlar da dahil. Anthropic, bir Haiku 5.5 isteminin uzunluğunun önbellekten okunan ve önbelleğe yazılan tokenlar dahil tüm girdi tokenlarını kapsadığını belirtiyor.
+- Eşiğin üstünde, yüksek oran o isteğin tüm girdi ve çıktı tokenlarına uygulanıyor. OpenAI'ın sayfası "Long" oranların istekteki tüm girdi ve çıktı tokenlarına uygulandığını yazıyor; xAI eşiğe ulaşan isteklerin tüm tokenlarının yüksek oranla faturalandığını, Alibaba Cloud da istekteki tüm tokenların ilgili kademenin birim fiyatıyla faturalandığını söylüyor.
+- Her istek ayrı fiyatlanıyor. Eşiği aşacak kadar büyüyen bir sohbet, yüksek oranı yalnızca istemi eşiğin üstünde olan turlarda ödüyor.
+
+## Sağlayıcıya göre güncel eşikler
+
+| Model | Eşik | Eşiğin altındaki standart fiyat | Eşiğin üstündeki uzun bağlam fiyatı | Girdi / çıktı çarpanı |
+| --- | --- | --- | --- | --- |
+| Claude Haiku 5.5 | 100.000 tokenın üzerinde | 0,10 $ / 0,50 $ | 0,50 $ / 2,50 $ | 5 × / 5 × |
+| Gemini 3.1 Pro | 200.000 tokenın üzerinde | 2 $ / 12 $ | 4 $ / 18 $ | 2 × / 1,5 × |
+| Grok 4.3 | 200.000 token ve üzeri | 1,25 $ / 2,50 $ | 2,50 $ / 5 $ | 2 × / 2 × |
+| Grok 4.7 | 200.000 token ve üzeri | 2 $ / 6 $ | 4 $ / 12 $ | 2 × / 2 × |
+| Qwen3.7-Plus | 256.000 tokenın üzerinde | 0,40 $ / 1,60 $ | 1,20 $ / 4,80 $ | 3 × / 3 × |
+| GPT-6 Luna | 272.000 tokenın üzerinde | 0,10 $ / 0,50 $ | 0,20 $ / 0,75 $ | 2 × / 1,5 × |
+| GPT-6.1 Terra | 272.000 tokenın üzerinde | 1 $ / 5 $ | 2 $ / 7,50 $ | 2 × / 1,5 × |
+| GPT-6.2 Sol | 272.000 tokenın üzerinde | 2 $ / 10 $ | 4 $ / 15 $ | 2 × / 1,5 × |
+| GPT-6.3 Astra | 272.000 tokenın üzerinde | 8 $ / 40 $ | 16 $ / 60 $ | 2 × / 1,5 × |
+
+xAI kuralı tüm güncel metin modellerini kapsıyor: Grok 4.5 ve Grok 4.6, Grok 4.7 ile aynı oranlara, üç Grok 4.20 varyantı da Grok 4.3 ile aynı oranlara sahip. OpenAI'ın fiyat sayfası GPT-6.3 Astra, GPT-6.2 Sol, GPT-6.1 Terra ve GPT-6 Luna için "Long" oranlar listeliyor; çarpanlar hepsinde aynı. Ayrı bir model olarak takip etmediğimiz Meta Muse Ember 1.0, 200.000 girdi tokenını aşan isteklerde 0,10 $ / 0,50 $ yerine 0,30 $ / 1,50 $ alıyor; ardılı Muse Ember 1.1 ise her uzunlukta tek oran uyguluyor.
+
+## Her uzunlukta tek oran uygulayan laboratuvarlar ve modeller
+
+Güncel modellerin çoğu, bağlam penceresinin tamamında ek ücret almıyor:
+
+- Anthropic: Claude 4.6'dan itibaren Haiku 5.5 dışındaki her Claude modeli. Anthropic'in sayfası 900 bin tokenlık bir isteğin 9 bin tokenlık bir istekle aynı token oranından faturalandığını söylüyor; bu Claude Opus 5.6'yı ve güncel model ailesinin geri kalanını kapsıyor.
+- Google: Gemini 4 Carbon dahil Gemini 4 modelleri tek oran listeliyor.
+- Meta: Muse Wonder, Muse Spark 1.3 ve Muse Ember 1.1. Fiyat sayfası Ember 1.1'in her bağlam uzunluğunda aynı oranı aldığını belirtiyor.
+- DeepSeek ve Mistral AI: DeepSeek'in fiyat sayfası 1 milyon tokenlık bağlam için model başına tek oran listeliyor; Mistral AI'ın sayfasında da model başına tek oran var ve boyut kademesi yok.
+
+Moonshot AI'ın fiyat tabloları kontrol ettiğimizde yüklenmediği için Kimi K3'te boyut kademesi olup olmadığını söyleyemiyoruz.
+
+## Çözümlü örnek
+
+GPT-6.3 Astra'ya gönderilen ve her biri 5.000 çıktı tokenı üreten iki isteği düşünün.
+
+- 270.000 tokenlık bir istem eşiğin altında kalıyor: 0,27 × 8 $ + 0,005 × 40 $ = 2,16 $ + 0,20 $ = 2,36 $.
+- 300.000 tokenlık bir istem eşiği aşıyor, bu yüzden her token uzun bağlam oranıyla faturalanıyor: 0,3 × 16 $ + 0,005 × 60 $ = 4,80 $ + 0,30 $ = 5,10 $.
+
+İkinci istem yüzde 11 daha uzun ama yüzde 116 daha pahalı. Çarpanın beş olduğu Claude Haiku 5.5'te sıçrama daha sert: 2.000 çıktı tokenıyla 99.000 tokenlık bir istem 0,099 × 0,10 $ + 0,002 × 0,50 $ = 0,0109 $ tutarken aynı çıktıyla 120.000 tokenlık bir istem 0,12 × 0,50 $ + 0,002 × 2,50 $ = 0,065 $, yani altı katı tutuyor.
+
+Bir iş yükü eşiğe yakınsa istemi kısaltmak, belgeyi birkaç isteğe bölmek ya da ek ücret almayan bir model seçmek, etiket fiyatından daha önemli olabilir. Önbellekteki tokenlar eşiğe sayıldığı için istem önbelleği ek ücreti engellemiyor; ikisinin sağlayıcı bazında nasıl etkileştiğini [Batch API indirimi ve önbellek fiyatları rehberimiz](/tr/blog/batch-api-indirimi-onbellek-fiyatlari/) anlatıyor.
+
+## Geçmişteki eşikler
+
+Uzun bağlam kademeleri bugünkü model ailelerinden eski. Google bunları 2024'ten beri kullanıyor; Alibaba Cloud bir zamanlar tek bir modelde üç kademe uyguladı.
+
+| Model | Arşivlenmiş fiyat sayfasındaki dönem | Eşik | Standart fiyat | Uzun bağlam fiyatı |
+| --- | --- | --- | --- | --- |
+| Gemini 1.5 Pro | Mayıs 2024 | 128.000 tokenın üzerinde | 3,50 $ / 10,50 $ | 7 $ / 21 $ |
+| Gemini 2.5 Pro | Aralık 2025 | 200.000 tokenın üzerinde | 1,25 $ / 10 $ | 2,50 $ / 15 $ |
+| Gemini 3 Pro | Aralık 2025 | 200.000 tokenın üzerinde | 2 $ / 12 $ | 4 $ / 18 $ |
+| Qwen3-Max | Ekim 2025 | 32.000 ve 128.000 tokenın üzerinde | 1,20 $ / 6 $ | 2,40 $ / 12 $, ardından 3 $ / 15 $ |
+
+Gemini 1.5 Flash'ta da 2024'te aynı 128.000 tokenlık sınır vardı. O zamandan beri yön, daha az ek ücrete doğru: Claude Sonnet 4 ve Sonnet 4.5'te 200.000 girdi tokenının üzerinde ek ücret alan Anthropic, Claude 4.6'dan itibaren tüm pencereyi standart fiyatla sunuyor, Google'ın Gemini 4 modellerinde ek ücret yok, Meta da Muse Ember 1.0 ile 1.1 arasında kademeyi kaldırdı.
+
+[Fiyat tablomuz](/tr/pricing/) takip edilen her modelin standart oranlarını listeliyor; [OpenAI genel bakışı](/tr/openai/) ve [Anthropic genel bakışı](/tr/anthropic/) her şirketin diğer fiyat kurallarını anlatıyor. Kısa istemlerde en ucuz modeller için [en ucuz yapay zekâ API'leri sıralamamıza](/tr/blog/en-ucuz-yapay-zeka-api-aralik-2026/) bakın.

@@ -1,0 +1,69 @@
+---
+lang: en
+company: moonshot
+updatedAt: 2026-12-23
+description: "Moonshot AI in brief: the company behind Kimi, its current Kimi API models, how the pay-as-you-go API is billed, and what its pages do not state."
+summary:
+  - "Moonshot AI makes the Kimi models and offers them through the Kimi app and the Kimi API Platform."
+  - "Kimi K3.1 Pro is the current flagship API model, with a context window of about one million tokens."
+  - "Kimi K3.1 Pro costs $2 / $10 per million input / output tokens and Kimi K3 $3 / $15; batch inference is billed at 60% of the standard price."
+  - "Kimi K3.2 Flash was announced on December 22, 2026 but is not yet available on the API."
+sources:
+  - title: "Moonshot AI"
+    url: "https://www.moonshot.ai/"
+    publisher: "Moonshot AI"
+    retrievedAt: 2026-12-22
+  - title: "Introducing Kimi K3.1 Pro"
+    url: "https://www.kimi.com/blog/kimi-k3-1-pro"
+    publisher: "Moonshot AI"
+    retrievedAt: 2026-12-22
+  - title: "Kimi API Platform: introduction"
+    url: "https://platform.kimi.ai/docs/introduction"
+    publisher: "Moonshot AI"
+    retrievedAt: 2026-12-22
+  - title: "Kimi API Platform: models"
+    url: "https://platform.kimi.ai/docs/models"
+    publisher: "Moonshot AI"
+    retrievedAt: 2026-12-22
+  - title: "Kimi API Platform: chat pricing"
+    url: "https://platform.kimi.ai/docs/pricing/chat"
+    publisher: "Moonshot AI"
+    retrievedAt: 2026-12-22
+  - title: "Kimi K3.2 Flash quickstart"
+    url: "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart"
+    publisher: "Moonshot AI"
+    retrievedAt: 2026-12-22
+  - title: "Kimi API Platform changelog"
+    url: "https://platform.kimi.ai/docs/platform-changelog.md"
+    publisher: "Moonshot AI"
+    retrievedAt: 2026-12-22
+draft: false
+---
+
+Moonshot AI is the company that makes the Kimi models. Its website gives its aim as "seeking the optimal conversion from energy to intelligence" and says its research team "works toward AGI while sharing the latest research with the global open-source community." Its first open-weight Kimi K2 model appeared in July 2025, and the Kimi K3 line followed in July 2026; our [Kimi model history](/blog/kimi-model-history/) lists every release. This overview summarises its current API models and billing from Moonshot AI's own pages, retrieved on December 22, 2026.
+
+## What Moonshot AI offers
+
+Moonshot AI offers Kimi as an app at kimi.com and in mobile apps, and as an API on the Kimi API Platform at platform.kimi.ai. The platform describes the API as a service based on models that Moonshot AI developed and trained itself. Developers create API keys in the platform console.
+
+## Current API models
+
+The platform's models page lists three current models:
+
+- **Kimi K3.1 Pro** (`kimi-k3.1-pro`): "a 3T-class model with native visual understanding and a 1M-token context window". Moonshot AI's news page dates its release to October 24, 2026, and the launch post said the full model weights would be released by November 4, 2026.
+- **Kimi K3.1 Pro highspeed** (`kimi-k3.1-pro-highspeed`): described as "same intelligence, about 2-3× the speed."
+- **Kimi K3** (`kimi-k3`): the previous flagship, also with native visual understanding and a 1M-token context window.
+
+The pricing page also lists Kimi K3.2 Flash (`kimi-k3.2-flash`), which Moonshot describes as "Kimi's first Flash model, designed with a focus on speed and cost efficiency". It was announced on December 22, 2026, and its quickstart says it is not yet available on the API.
+
+Older K2 models, including [Kimi K2.6](/models/kimi-k2-6/) and Kimi K2.7 Code, are closed to newly registered users, and the pricing page says Moonshot plans to retire all K2 models by the end of December 2026. We track eight Kimi models, from Kimi K2 to K3.2 Flash: two current, two deprecated, three retired and one announced; see [Kimi K3.1 Pro](/models/kimi-k3-1-pro/) for the current flagship. The company itself, its funding and its apps are covered in [Moonshot AI and Kimi](/blog/moonshot-ai-company-kimi/), and Kimi's prices beside DeepSeek's and Qwen's in [Chinese LLM APIs compared](/blog/chinese-llm-api-comparison/).
+
+## How API pricing works
+
+The pricing page states that inference "is billed on a pay-as-you-go basis, with no subscription plan." Batch inference for `kimi-k3.1-pro` and `kimi-k3` is "billed at 60% of the standard price." Context caching is applied automatically to repeated request prefixes, and "prices exclude applicable taxes", which are calculated at checkout by jurisdiction.
+
+Per million input / output tokens, the page lists Kimi K3.1 Pro at $2 / $10 and Kimi K3 at $3 / $15, with cache hits at $0.20 and $0.30 per million tokens respectively. The highspeed variant, `kimi-k3.1-pro-highspeed`, is listed at $4 / $20, twice those rates. The tables are drawn by the page's scripts, so they may not appear in every browser or tool; the figures here were read from the page source. Our [pricing table](/pricing/) shows the tracked Kimi rates next to other labs'.
+
+## What this overview leaves out
+
+Moonshot AI's pages show prices with a dollar sign but do not otherwise state the billing currency, and they do not say whether the Kimi app offers a Turkish interface, so neither is covered. Its platform changelog records model launches and retirements by month only. Model Ledger is independent and not affiliated with Moonshot AI; accounts are managed on kimi.com and platform.kimi.ai.

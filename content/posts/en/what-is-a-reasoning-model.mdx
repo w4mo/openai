@@ -1,0 +1,151 @@
+---
+title: "What is a reasoning model? Thinking tokens and effort"
+description: "A reasoning model writes hidden thinking tokens before it answers. How OpenAI, Anthropic, Google, DeepSeek and xAI name, control and bill that thinking."
+lang: en
+translationKey: what-is-a-reasoning-model
+type: explainer
+publishedAt: 2026-12-23
+updatedAt: 2026-12-23
+companies:
+  - openai
+  - anthropic
+  - google
+  - deepseek
+  - xai
+models:
+  - gpt-6-3-astra
+  - claude-opus-5-6
+  - claude-fable-5-2
+  - gemini-4-carbon
+  - gemini-helium
+  - deepseek-v4-pro
+  - grok-4-7
+  - grok-4-3
+topics:
+  - concepts
+  - model-guides
+  - api-pricing
+summary:
+  - "A reasoning model generates internal thinking tokens before its answer; OpenAI calls them reasoning tokens, Anthropic and Google call them thinking."
+  - "All five labs in this explainer let developers set how much the model thinks, with level names that run from none or minimal up to max."
+  - "Thinking is billed at the output rate at OpenAI, Anthropic and Google, even though their APIs return only a summary or nothing of the raw thinking."
+  - "In an example usage record from OpenAI's guide, 1,024 of 1,186 output tokens were reasoning, about 85% of the request's cost at GPT-6.3 Astra rates."
+sources:
+  - title: "Reasoning models"
+    url: "https://developers.openai.com/api/docs/guides/reasoning"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+  - title: "GPT-6.3 Astra model page"
+    url: "https://developers.openai.com/api/docs/models/gpt-6.3-astra"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+  - title: "Thinking"
+    url: "https://platform.claude.com/docs/en/build-with-claude/thinking"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-23
+  - title: "Adaptive thinking"
+    url: "https://platform.claude.com/docs/en/build-with-claude/adaptive-thinking"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-23
+  - title: "Effort"
+    url: "https://platform.claude.com/docs/en/build-with-claude/effort"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-23
+  - title: "Extended thinking"
+    url: "https://platform.claude.com/docs/en/build-with-claude/extended-thinking"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-23
+  - title: "Gemini thinking"
+    url: "https://aistudio.google.com/docs/thinking"
+    publisher: "Google"
+    retrievedAt: 2026-12-23
+  - title: "Gemini 4 Carbon model page"
+    url: "https://aistudio.google.com/docs/models/gemini-4-carbon"
+    publisher: "Google"
+    retrievedAt: 2026-12-23
+  - title: "Thinking Mode"
+    url: "https://api-docs.deepseek.com/guides/thinking_mode"
+    publisher: "DeepSeek"
+    retrievedAt: 2026-12-23
+  - title: "Models & Pricing"
+    url: "https://api-docs.deepseek.com/quick_start/pricing"
+    publisher: "DeepSeek"
+    retrievedAt: 2026-12-23
+  - title: "Reasoning"
+    url: "https://docs.grok.com/docs/guides/reasoning"
+    publisher: "SpaceX Super Intelligence"
+    retrievedAt: 2026-12-23
+  - title: "Grok 4.7 model page"
+    url: "https://docs.grok.com/developers/models/grok-4.7"
+    publisher: "SpaceX Super Intelligence"
+    retrievedAt: 2026-12-23
+draft: false
+---
+
+A reasoning model is a language model that writes a stretch of internal working, called reasoning or thinking tokens, before it produces the answer you see. OpenAI's guide puts it plainly: reasoning models "use internal reasoning tokens before producing a response", which helps them plan, use tools and work through multi-step problems. Those hidden tokens are billed, they take up room in the context window, and each of the five labs covered here lets developers set how much of them the model spends.
+
+This explainer covers what thinking tokens are, the controls each lab offers, and how the bill works. It does not repeat the history of OpenAI's first reasoning line; that is in our article on [the o1, o3 and o4-mini models](/blog/openai-o-series-reasoning-models/). All facts below come from each vendor's documentation, opened on 23 December 2026.
+
+## What thinking tokens are
+
+A model writes text one token at a time. Without a thinking phase, the first tokens it writes are already the answer. Anthropic's documentation describes thinking as room to work first: before it answers, Claude "restates the problem, tests approaches, checks results, and drops paths that don't hold up", then writes the answer from that work. Anthropic adds that thinking does not add facts; the model still works from the prompt, tool results and its training.
+
+The labs use different words for the same thing. OpenAI says reasoning tokens and a `reasoning.effort` setting. Anthropic and Google say thinking, and Google's docs refer to "thought" steps and thought summaries. DeepSeek calls it thinking mode and returns the content in a field named `reasoning_content`. xAI's docs say reasoning, the same as OpenAI's.
+
+Thinking tokens also count against the request's limits. OpenAI says reasoning tokens "occupy space in the model's context window" even though they are not visible. Anthropic says thinking counts toward `max_tokens`, so a long think can use the whole output budget before the answer starts. How that budget works is covered in our explainer on [what a context window is](/blog/what-is-a-context-window/).
+
+## How each lab names, controls and bills it
+
+The table lists one current flagship per lab and the controls its documentation describes. "Default" is what the API does when the request does not set a level.
+
+| Lab | Model | Name in the docs | Control and levels | Default | What the API returns | Billing of thinking |
+| --- | --- | --- | --- | --- | --- | --- |
+| OpenAI | [GPT-6.3 Astra](/models/gpt-6-3-astra/) | Reasoning tokens | `reasoning.effort`: low, medium, high, xhigh, max | medium | No raw reasoning; optional summary | "Billed as output tokens" |
+| Anthropic | [Claude Opus 5.6](/models/claude-opus-5-6/) | Adaptive thinking | `effort`: low, medium, high, xhigh, max | medium | Summary or empty block, plus an encrypted signature | "All thinking as output tokens" |
+| Google | [Gemini 4 Carbon](/models/gemini-4-carbon/) | Thinking | `thinking_level`: low, medium, high | medium | Thought summaries when enabled | Output price "including thinking tokens" |
+| DeepSeek | [DeepSeek-V4-Pro](/models/deepseek-v4-pro/) | Thinking mode | `reasoning_effort`: low, high, max; can be switched off | On, at high | Chain of thought in `reasoning_content` | One output price for the model |
+| xAI | [Grok 4.7](/models/grok-4-7/) | Reasoning | `reasoning_effort`: low, medium, high, xhigh | high | Encrypted reasoning; `reasoning_tokens` in usage | "Billed as part of your total consumption" |
+
+A few details the table cannot hold:
+
+- OpenAI lists seven possible effort values across its models, from `none` and `minimal` to `max`, and says supported values depend on the model and API. GPT-6.3 Astra's page offers low to max; the guide notes that Chat Completions may reject `max` for it, and that several GPT-6 models reject `none`.
+- Anthropic's effort page says Claude Opus 5.6, Claude Opus 5.5, Claude Sonnet 5.6 and Claude Haiku 5.5 default to medium, and every other model that supports effort defaults to high. [Claude Fable 5.2](/models/claude-fable-5-2/) is one of the high-default models.
+- Google's thinking page gives different ranges per model. [Gemini Helium](/models/gemini-helium/) takes five levels, minimal to xhigh, and defaults to high; Gemini 4 Carbon takes three and defaults to medium.
+- DeepSeek maps the names it does not use onto its own: a request for minimal becomes low, medium becomes high, xhigh becomes high, and ultra becomes max.
+- xAI says only [Grok 4.3](/models/grok-4-3/) accepts `none`; on Grok 4.5 and later, reasoning cannot be turned off and a request with `none` returns a 400 error.
+
+## You pay for thinking you do not see
+
+The billing rule matters more than the controls. OpenAI, Anthropic and Google each say in their documentation that thinking is charged as output, while their APIs do not hand back the raw thinking. Anthropic's wording is that you pay "for all thinking as output tokens, whether or not you see it", and that showing a summary costs the same as not showing one. Google's page says pricing "is based on the full thought tokens the model needs to generate, despite only the summary being output from the API."
+
+DeepSeek is the exception on visibility: its docs say the chain of thought comes back in `reasoning_content`. Its pricing page lists a single output price per model and states that thinking is the default mode. xAI returns the reasoning encrypted, so it can be sent back in a later turn but not read.
+
+On GPT-6.3 Astra an output token costs five times as much as an input token, so a model that thinks at length can cost several times what its visible answer suggests. OpenAI's reasoning guide prints an example usage record: 75 input tokens and 1,186 output tokens, of which 1,024 were reasoning tokens. Priced at GPT-6.3 Astra's standard rates of $8 input and $40 output per million tokens, that comes to:
+
+| Part of the request | Tokens | Cost at $8 / $40 per 1M |
+| --- | --- | --- |
+| Input | 75 | $0.0006 |
+| Reasoning (billed as output) | 1,024 | $0.04096 |
+| Visible answer (output) | 162 | $0.00648 |
+| Total | 1,261 | $0.04804 |
+
+In that example, reasoning is about 85% of the cost. The visible answer alone would have cost less than a cent. Prices for every model are in our [pricing table](/pricing/), and the arithmetic is explained in [how to read AI API pricing](/blog/how-to-read-ai-api-pricing/).
+
+## How to see what thinking cost
+
+Each lab reports thinking separately in the response's usage data, which is the only reliable way to measure it:
+
+- OpenAI: `output_tokens_details.reasoning_tokens`.
+- Anthropic: `output_tokens_details.thinking_tokens`, as shown on its adaptive thinking page.
+- Google: `total_thought_tokens`, next to `total_output_tokens`.
+- xAI: `reasoning_tokens` in the usage metrics.
+
+Anthropic's adaptive thinking page gives a sense of scale: in one test at the default effort, a question about a capital city used 0 to 6 thinking tokens, while a pricing problem with two options used 90 to 163. The amount depends on the request as much as on the setting.
+
+## From a fixed budget to an effort level
+
+Early controls set a number of thinking tokens; current ones set a level and let the model decide. Anthropic's extended thinking, which took a fixed `budget_tokens` value, is now marked as a legacy feature: its documentation says Claude 4.7 and later models reject it with a 400 error and points to adaptive thinking instead. OpenAI's guide likewise says its models "reason adaptively across reasoning efforts, using fewer tokens for simpler tasks." Anthropic calls effort "a behavioral signal, not a strict token budget"; the hard cap on spending remains the output token limit.
+
+For developers the practical steps are the same at every lab. Start at the default level, read the thinking count in the usage data, and lower the level for routine requests where the answers stay good enough. For OpenAI's current models and how their tiers differ, see the [OpenAI overview](/openai/); Anthropic's and Google's line-ups are on the [Anthropic](/anthropic/) and [Google](/google/) pages.
+
+How the effort settings of current reasoning models change their scores, speed and cost is compared in [reasoning effort levels compared](/blog/reasoning-effort-comparison/).

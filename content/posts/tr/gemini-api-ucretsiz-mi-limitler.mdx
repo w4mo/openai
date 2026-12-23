@@ -1,0 +1,123 @@
+---
+title: "Gemini API ücretsiz mi? Ücretsiz katman ve limitler"
+description: "Gemini API ücretsiz katmanı hangi modelleri kapsıyor, hız limitleri nasıl işliyor, Google verileri nasıl kullanıyor ve faturalandırma açılınca ne değişiyor."
+lang: tr
+translationKey: gemini-free-tier
+type: guide
+publishedAt: 2026-12-23
+updatedAt: 2026-12-23
+companies:
+  - google
+models:
+  - gemini-4-carbon
+  - gemini-4-neon
+  - gemini-helium
+  - gemini-4-hydrogen
+  - gemini-3-8-flash
+  - gemini-3-6-flash
+  - gemini-3-5-flash-lite
+  - gemini-3-1-flash-lite
+  - gemini-3-1-pro
+  - gemini-3-flash
+  - gemini-2-5-flash-lite
+topics:
+  - api-pricing
+  - model-guides
+summary:
+  - "Evet, Gemini API'nin ücretsiz katmanı var: Helium, Hydrogen, 3.8 Flash ve Flash-Lite modelleri limitler dahilinde ücretsiz; Carbon, Neon ve 3.1 Pro yalnızca ücretli."
+  - "Ücretsiz katman limitleri proje başına dakikalık istek, dakikalık token ve günlük istek olarak belirleniyor; Google her projenin rakamlarını belgelerinde değil AI Studio'da gösteriyor."
+  - "Ücretsiz katmanda Google istemleri ve yanıtları ürünlerini geliştirmek için kullanabiliyor, insan değerlendiriciler bunları okuyabiliyor; ücretli katmanda kullanmıyor."
+  - "Faturalandırmayı açmak genellikle en az 5 dolarlık ön ödemeli bakiye, Tier 1 hız limitleri ve 250 dolarlık aylık harcama tavanı demek; Tier 2 ve 3'te bunlar yükseliyor."
+sources:
+  - title: "Gemini Developer API pricing"
+    url: "https://aistudio.google.com/docs/pricing"
+    publisher: "Google"
+    retrievedAt: 2026-12-23
+  - title: "Rate limits"
+    url: "https://aistudio.google.com/docs/rate-limits"
+    publisher: "Google"
+    retrievedAt: 2026-12-23
+  - title: "Billing"
+    url: "https://aistudio.google.com/docs/billing"
+    publisher: "Google"
+    retrievedAt: 2026-12-23
+  - title: "Gemini API Additional Terms of Service"
+    url: "https://aistudio.google.com/docs/terms"
+    publisher: "Google"
+    retrievedAt: 2026-12-23
+draft: false
+---
+
+Evet, Gemini API ücretsiz kullanılabiliyor. Google'ın fiyat sayfası, bir grup modelde "ücretsiz girdi ve çıktı tokenı" veren, proje başına hız limitleriyle sınırlı ve faturalandırma hesabı gerektirmeyen bir Free (ücretsiz) katman listeliyor. Ücretsiz katman her modeli kapsamıyor: [Gemini 4 Carbon](/tr/models/gemini-4-carbon/), [Gemini 4 Neon](/tr/models/gemini-4-neon/) ve [Gemini 3.1 Pro](/tr/models/gemini-3-1-pro/) yalnızca ücretli. Ücretsiz kullanımın ücretli katmanda olmayan bir koşulu da var: Google gönderdiğiniz içeriği ürünlerini geliştirmek için kullanabiliyor.
+
+Bu rehber yalnızca Google'ın 23 Aralık 2026'da okunan fiyat, hız limiti, faturalandırma ve kullanım koşulları sayfalarına dayanıyor. Her modelin ücretli fiyatı için [yapay zekâ model fiyatları tablomuza](/tr/pricing/) ve [Gemini API fiyat geçmişine](/tr/blog/gemini-api-fiyat-gecmisi/) bakabilirsiniz.
+
+## Hangi modeller ücretsiz
+
+Google'ın fiyat sayfasında her modelin ücretli fiyatının yanında bir Free Tier (ücretsiz katman) sütunu var. Standard katmanda bu sütun ya "Free of charge" (ücretsiz) ya da "Not available" (kullanılamaz) diyor. Aşağıdaki tablo takip ettiğimiz metin modellerini kapsıyor.
+
+| Model | Ücretsiz katman (Standard) | Ücretsiz katman (Batch) | Ücretli girdi / çıktı, 1M token başına |
+| --- | --- | --- | --- |
+| Gemini 4 Carbon | Yok | Yok | 4 $ / 20 $ |
+| Gemini 4 Neon | Yok | Yok | 3 $ / 15 $ |
+| Gemini Helium | Ücretsiz | Yok | 1,50 $ / 7,50 $ |
+| Gemini 4 Hydrogen | Ücretsiz | Yok | 1,50 $ / 7,50 $ |
+| Gemini 3.1 Pro (önizleme) | Yok | Yok | 2 $ / 12 $ |
+| Gemini 3.8 Flash | Ücretsiz | Yok | 31 Aralık 2026'ya kadar 0,75 $ / 3,75 $ |
+| Gemini 3.6 Flash | Ücretsiz | Yok | 31 Aralık 2026'ya kadar 0,75 $ / 3,75 $ |
+| Gemini 3 Flash (önizleme) | Ücretsiz | Yok | 0,50 $ / 3 $ |
+| Gemini 3.5 Flash-Lite | Ücretsiz | Ücretsiz | 0,30 $ / 2,50 $ |
+| Gemini 3.1 Flash-Lite (kullanımdan kaldırıldı, kapanış tarihi 7 Mayıs 2027) | Ücretsiz | Ücretsiz | 0,25 $ / 1,50 $ |
+| Gemini 2.5 Flash-Lite | Ücretsiz | Yok | 0,10 $ / 0,40 $ |
+
+Ücretli fiyatlar, 200.000 tokena kadar olan istemler için Standard ücretlerdir. İki Flash modelinin bugünkü ücretli fiyatı 31 Aralık 2026'ya kadar geçerli. Aynı sayfa bu fiyatın 1 Ocak 2027'de iki katına, 1,50 $ / 7,50 $'a çıktığını gösteriyor; bu değişiklik ücretsiz katmanı etkilemiyor.
+
+Ücretsiz katman bazı özel modelleri de kapsıyor: Gemini Live 1 ve Gemini 4 Live ses modelleri, Gemini Transcribe 1, Gemini Decision modelleri, Gemini Embedding 2 ve açık model Gemma 4. Gemma 4, Carbon'un tersi: sayfa onu ücretsiz, ücretli katmanını ise "Not available" olarak gösteriyor. Görsel üretimi (Nano Banana modelleri), müzik (Lyria) ve video (Omni Flash) ücretsiz katmanda yok.
+
+Aynı sayfadan iki küçük ayrıntı daha. Bağlam önbelleği (context caching) Helium ve 3.8 Flash gibi bazı ücretsiz katman modellerinde ücretsiz, Flash-Lite modelleri gibi bazılarında ise kullanılamıyor. Google Arama ile temellendirme (Grounding with Google Search), Gemini 3 ve sonraki modellerde ücretsiz katmanda "Not available"; Gemini 2.5 Flash-Lite'ta ise ücretsiz katman günde 500'e kadar temellendirilmiş istek içeriyor.
+
+## Ücretsiz katman limitleri nasıl işliyor
+
+Google'ın hız limitleri sayfasına göre limitler dakikadaki istek (RPM), dakikadaki girdi tokenı (TPM) ve günlük istek (RPD) olarak ölçülüyor. Herhangi birini aşmak, diğerlerine ulaşılmamış olsa bile hata döndürüyor. Limitler "API anahtarı başına değil, proje başına" uygulanıyor ve günlük kotalar Pasifik saatiyle gece yarısı sıfırlanıyor. Önizleme ve deneysel modellerin limitleri daha dar.
+
+Ana metin modelleri için sayfa rakam vermiyor. Limitlerin Google AI Studio'da görülebildiğini ve katmanınıza ve hesap durumunuza göre değiştiğini söylüyor; yani geçerli olan rakam projenizin hız limiti ekranındaki rakam. Sayfa bazı özel modeller için tablo veriyor ve bunlar ücretsiz katmanın ilk ücretli katmandan ne kadar küçük olduğunu gösteriyor:
+
+| Model | Ücretsiz katman RPM / TPM / RPD | Tier 1 RPM / TPM / RPD |
+| --- | --- | --- |
+| Gemini Transcribe 1 | 30 / 100.000 / 300 | 150 / 1.000.000 / 1.500 |
+| Gemini Live 1 | 5 / 65.000 / 20 | 150 / 250.000 / 5.000 |
+| Gemini Decision 2 | 200 / 50.000 / 10.000 | 4.500 / 3.000.000 / 150.000 |
+| Gemini Nano Banana 3 | Desteklenmiyor | 100 / 500.000 / 1.000 |
+
+Google, belirttiği hız limitlerinin garanti olmadığını ve gerçek kapasitenin değişebileceğini de ekliyor.
+
+## Google ücretsiz katman verileriyle ne yapıyor
+
+Pratikteki ana fark bu. Google'ın 23 Mart 2026'dan beri geçerli Gemini API Ek Hizmet Koşulları, AI Studio'nun ücretsiz kullanımını ve API'nin ücretsiz kotasını Unpaid Services (ücretsiz hizmetler) olarak tanımlıyor. Bunlarda Google, gönderilen içeriği ve üretilen yanıtları Google ürün ve hizmetlerini ve makine öğrenimi teknolojilerini sunmak, geliştirmek ve iyileştirmek için kullandığını söylüyor. İnsan değerlendiriciler, Google veriyi hesaptan, API anahtarından ve projeden ayırdıktan sonra API girdi ve çıktılarını okuyabiliyor, etiketleyebiliyor ve işleyebiliyor; koşullar kullanıcılara hassas, gizli veya kişisel bilgi göndermemelerini söylüyor.
+
+Paid Services (ücretli hizmetler) için ise koşullar, Google'ın istemleri ve yanıtları ürünlerini geliştirmek için kullanmadığını, bunları yalnızca politika ihlallerini tespit etmek ve yasal nedenlerle sınırlı bir süre kaydettiğini belirtiyor. Fiyat sayfası bunu her modelde bir satırla tekrarlıyor: "Used to improve our products" (ürünlerimizi geliştirmek için kullanılır) satırı ücretsiz katmanda Yes, ücretli katmanda No diyor.
+
+Bir bölgesel istisna var. Avrupa Ekonomik Alanı, İsviçre ve Birleşik Krallık'taki kullanıcılar için koşullar, ücretli hizmet veri kurallarını AI Studio ve ücretsiz API kotası dahil tüm hizmetlere uyguluyor. Koşullara göre bu ülkelerdeki kullanıcılara sunulan API istemcilerinde yalnızca ücretli hizmetler kullanılabiliyor; yani bu kullanıcılara yönelik bir uygulama ücretsiz katmanda çalıştırılamıyor.
+
+## Faturalandırmayı açınca ne değişiyor
+
+Ücretli katmana geçmek, AI Studio'da projeye bir Cloud Billing hesabı bağlamak demek. Yeni kullanıcılar varsayılan olarak Prepay (ön ödemeli) plana alınıyor: önce kredi satın alıyorsunuz; asgari alım "genellikle 5 dolar", üst sınır 5.000 dolar. Kullanım bu bakiyeden düşülüyor ve bakiye 0 dolara indiğinde faturalandırma hesabına bağlı tüm API anahtarları HTTP 402 hatasıyla çalışmayı durduruyor. Ön ödemeli krediler 12 ay sonra sona eriyor ve hesap Postpay'e (sonradan ödemeli) geçmedikçe iade edilmiyor.
+
+Faturalandırma projeyi ayrıca kendi hız limitleri ve aylık harcama tavanı olan bir kullanım katmanına taşıyor:
+
+| Kullanım katmanı | Prepay'de koşul | Aylık harcama tavanı | 10 dakikalık harcama limiti |
+| --- | --- | --- | --- |
+| Free | Etkin proje veya ücretsiz deneme | Yok | Yok |
+| Tier 1 | Faturalandırmayı kurmak ve asgari alımı yapmak | 250 $ | 10 $ |
+| Tier 2 | Toplam 100 $ kredi alımı | 2.000 $ | 200 $ |
+| Tier 3 | Toplam 1.000 $ kredi alımı | 20.000 $ ile 100.000 $ üzeri | 200 $ |
+
+Postpay'de Tier 2 ve Tier 3 için 100 dolar veya 1.000 dolarlık toplam Google Cloud ödemesi ile ilk ödemeden bu yana 3 veya 30 gün gerekiyor. Bir faturalandırma hesabı katman tavanına ulaştığında, bağlı tüm projelerde hizmet bir sonraki ayın birine kadar duruyor.
+
+Faturalandırmanın gözden kaçabilecek başka etkileri de var. AI Studio'nun kendisi, orada ücretli bir API anahtarı kullanmadığınız sürece ücretsiz kalıyor; kullanırsanız o kullanım ücretlendiriliyor. Ücretli katman çoğu modelde Standard ücretin yarısına Batch ve Flex işlemeyi, ücretsiz katmanda olmayan yerlerde bağlam önbelleğini ve ücretsiz katmanı olmayan modelleri açıyor. 2 Mart 2026'dan sonra açılan hesaplarda 300 dolarlık Google Cloud hoş geldin kredisi Gemini API ve AI Studio kullanımını karşılamıyor. Ücretsiz katmana dönmek için Google'ın faturalandırma SSS'si projede faturalandırmayı kapatmayı söylüyor.
+
+## Ücretsiz mi ücretli mi: kısa kontrol listesi
+
+Ücretsiz katman modelleri denemek, prototipler ve gizli bilgi göndermeyen kişisel projeler için uygun. Carbon, Neon veya 3.1 Pro'ya, daha yüksek hız limitlerine, çoğu modelde Batch işlemeye ya da istemlerin eğitimde kullanılmayacağı güvencesine ihtiyacınız varsa ücretli katman gerekiyor. Google'ın kendi sayfası da ayrımı aynı biçimde yapıyor: Free plan başlangıç aşamasındaki geliştiriciler ve küçük projeler, Paid plan ise üretim uygulamaları için.
+
+Gemini'yi kurumsal kontrollerle Google Cloud içinde çalıştırmayı düşünüyorsanız [Google AI Studio ile Vertex AI karşılaştırmamız](/tr/blog/google-ai-studio-vertex-ai-farki/) bu yolu anlatıyor. Google'ın modelleri ve şirket geçmişi [Google DeepMind sayfasında](/tr/google/). Model Ledger bağımsızdır ve Google ile bağlantılı değildir.

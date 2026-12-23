@@ -1,0 +1,42 @@
+{
+  "id": "deepseek-v4-pro",
+  "slug": "deepseek-v4-pro",
+  "name": "DeepSeek-V4-Pro",
+  "aliases": ["DeepSeek V4 Pro"],
+  "companyId": "deepseek",
+  "status": "current",
+  "releaseDate": "2026-04-24",
+  "contextWindowTokens": 1000000,
+  "modalities": ["text"],
+  "pricing": {
+    "inputPerMTok": 1.32,
+    "outputPerMTok": 3.96,
+    "currency": "USD",
+    "asOf": "2026-12-22",
+    "sourceUrl": "https://api-docs.deepseek.com/quick_start/pricing"
+  },
+  "priceHistory": [
+    {
+      "date": "2026-04-24",
+      "inputPerMTok": 1.74,
+      "outputPerMTok": 3.48,
+      "sourceUrl": "https://api-docs.deepseek.com/quick_start/pricing"
+    },
+    {
+      "date": "2026-04-25",
+      "inputPerMTok": 0.435,
+      "outputPerMTok": 0.87,
+      "sourceUrl": "https://api-docs.deepseek.com/quick_start/pricing"
+    },
+    {
+      "date": "2026-08-16",
+      "inputPerMTok": 1.32,
+      "outputPerMTok": 3.96,
+      "sourceUrl": "https://api-docs.deepseek.com/quick_start/pricing"
+    }
+  ],
+  "summary": {
+    "en": "DeepSeek-V4-Pro is DeepSeek's largest API model, a 1.6T-parameter mixture-of-experts model (49B active) with a 1M-token context window, text only. It launched in preview on April 24, 2026 and reached general availability as DeepSeek-V4-Pro-0813 in August 2026. Its peak-hour price is $1.32 per million input tokens and $3.96 per million output tokens; off-peak hours cost half. DeepSeek planned to route it to V4.1-Flash in September 2026 but kept serving it after user feedback.",
+    "tr": "DeepSeek-V4-Pro, DeepSeek'in API'deki en büyük modelidir: 1,6 trilyon parametreli (49 milyarı etkin), 1 milyon tokenlık bağlam penceresine sahip, yalnızca metin işleyen bir uzman karışımı modeli. 24 Nisan 2026'da önizleme olarak çıktı, Ağustos 2026'da DeepSeek-V4-Pro-0813 adıyla genel kullanıma açıldı. Yoğun saat fiyatı milyon girdi tokeni için 1,32 dolar, milyon çıktı tokeni için 3,96 dolar; sakin saatlerde yarı fiyat uygulanıyor. DeepSeek Eylül 2026'da modeli V4.1-Flash'a yönlendirmeyi planladı, kullanıcı talebi üzerine sunmaya devam etti."
+  }
+}

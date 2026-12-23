@@ -1,0 +1,135 @@
+---
+title: "AI energy and water use per prompt: the criticism"
+description: "Google, OpenAI and Mistral AI published per-prompt energy, water and carbon figures. Researchers dispute what they leave out. The figures, critics and gaps."
+lang: en
+translationKey: ai-energy-water-use-criticism
+type: analysis
+publishedAt: 2026-12-23
+updatedAt: 2026-12-23
+companies:
+  - google
+  - openai
+  - mistral
+  - anthropic
+models:
+  - mistral-large-2
+topics:
+  - business
+  - concepts
+summary:
+  - "Google put a median Gemini Apps text prompt at 0.24 Wh and 0.26 mL of water; Sam Altman put an average ChatGPT query at 0.34 Wh; Mistral AI put a 400-token Le Chat reply at 45 mL of water."
+  - "Researchers quoted by The Verge said Google's water figure leaves out water used to generate electricity and its carbon figure is market-based only."
+  - "The three figures measure different units, and since they were published OpenAI has released 20 models, Google 14 and Mistral AI 5, as of 23 December 2026."
+  - "Our reading: the transparency criticism is supported by the record, Anthropic included; the critics' own higher estimates use a wider boundary, so the gap is partly definitional."
+sources:
+  - title: "Measuring the environmental impact of AI inference"
+    url: "https://cloud.google.com/blog/products/infrastructure/measuring-the-environmental-impact-of-ai-inference"
+    publisher: "Google Cloud"
+    retrievedAt: 2026-12-23
+  - title: "Measuring the environmental impact of delivering AI at Google Scale"
+    url: "https://arxiv.org/abs/2508.15734"
+    publisher: "arXiv"
+    retrievedAt: 2026-12-23
+  - title: "The Gentle Singularity"
+    url: "https://blog.samaltman.com/the-gentle-singularity"
+    publisher: "Sam Altman"
+    retrievedAt: 2026-12-23
+  - title: "The Gentle Singularity (Internet Archive snapshot of 10 June 2025)"
+    url: "https://web.archive.org/web/20250610214247/https://blog.samaltman.com/the-gentle-singularity"
+    publisher: "Sam Altman"
+    retrievedAt: 2026-12-23
+  - title: "Announcing The Stargate Project"
+    url: "https://openai.com/index/announcing-the-stargate-project/"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+  - title: "Our contribution to a global environmental standard for AI"
+    url: "https://mistral.ai/news/our-contribution-to-a-global-environmental-standard-for-ai"
+    publisher: "Mistral AI"
+    retrievedAt: 2026-12-23
+  - title: "Build AI in America: Anthropic Energy Report"
+    url: "https://www.anthropic.com/news/build-ai-in-america"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-23
+  - title: "Covering electricity price increases from our data centers"
+    url: "https://www.anthropic.com/news/covering-electricity-price-increases"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-23
+  - title: "Google says a typical AI text prompt only uses 5 drops of water — experts say that's misleading"
+    url: "https://www.theverge.com/report/763080/google-ai-gemini-water-energy-emissions-study"
+    publisher: "The Verge"
+    retrievedAt: 2026-12-23
+  - title: "We did the math on AI's energy footprint. Here's the story you haven't heard."
+    url: "https://www.technologyreview.com/2025/05/20/1116327/ai-energy-usage-climate-footprint-big-tech/"
+    publisher: "MIT Technology Review"
+    retrievedAt: 2026-12-23
+  - title: "Making AI Less \"Thirsty\": Uncovering and Addressing the Secret Water Footprint of AI Models"
+    url: "https://arxiv.org/abs/2304.03271"
+    publisher: "arXiv"
+    retrievedAt: 2026-12-23
+  - title: "AI Energy Score"
+    url: "https://huggingface.github.io/AIEnergyScore/"
+    publisher: "Hugging Face"
+    retrievedAt: 2026-12-23
+  - title: "AI is set to drive surging electricity demand from data centres while offering the potential to transform how the energy sector works"
+    url: "https://www.iea.org/news/ai-is-set-to-drive-surging-electricity-demand-from-data-centres-while-offering-the-potential-to-transform-how-the-energy-sector-works"
+    publisher: "International Energy Agency"
+    retrievedAt: 2026-12-23
+  - title: "Regulation (EU) 2024/1689 (Artificial Intelligence Act)"
+    url: "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202401689"
+    publisher: "EUR-Lex"
+    retrievedAt: 2026-12-23
+draft: false
+---
+
+How much energy and water an AI prompt uses is known only from the few figures the labs have chosen to publish, and those figures are disputed. Google put a median Gemini Apps text prompt at 0.24 watt-hours and 0.26 millilitres of water in August 2025; OpenAI's chief executive Sam Altman put an average ChatGPT query at 0.34 watt-hours in June 2025; Mistral AI put a 400-token reply from its Le Chat assistant at 45 millilitres of water in July 2025. Researchers and journalists have criticised what these numbers include and leave out, and Google has presented its own figures as far below earlier outside estimates.
+
+## The criticism and who made it
+
+**Disclosure itself.** In MIT Technology Review on 20 May 2025, James O'Donnell and Casey Crownhart reported that the key details of energy use for closed models are held by the companies, and quoted Boris Gamazaychikov, head of AI sustainability at Salesforce: "The closed AI model providers are serving up a total black box." The same report quoted Sasha Luccioni, an AI and climate researcher at Hugging Face: "We should stop trying to reverse-engineer numbers based on hearsay," and "put more pressure on these companies to actually share the real ones." Luccioni's AI Energy Score project rates models on measured GPU energy per task, but closed-model companies have to opt in, and, Luccioni says, few have.
+
+**Google's method.** When Google published its figures on 21 August 2025, The Verge's Justine Calma asked researchers to review them. Shaolei Ren, an associate professor at the University of California, Riverside, said: "They're just hiding the critical information." The criticism has three parts:
+
+- Water: Google counted the water its data centres use for cooling, but not the water consumed in generating the electricity they draw. Alex de Vries-Gao, founder of Digiconomist, said that with Google's estimate "You only see the tip of the iceberg, basically."
+- Carbon: Google reported only a market-based emissions figure, which credits its clean-energy purchases, and not a location-based figure reflecting the local grid. Ren and de Vries-Gao said the location-based number should have been included, following the Greenhouse Gas Protocol.
+- Comparison: Google described its 0.26 mL as far below earlier estimates of up to 50 mL from Ren's research. Ren called the comparison misleading because his figure counts both direct and indirect water.
+
+**Scale.** Ren and co-authors Pengfei Li, Jianyi Yang and Mohammad A. Islam estimated in a paper first posted in April 2023 and last revised in March 2025 that training GPT-3 in Microsoft's US data centres could directly evaporate 700,000 litres of fresh water, and that global AI demand could account for 4.2 to 6.6 billion cubic metres of water withdrawal in 2027. The International Energy Agency projected on 10 April 2025 that data-centre electricity demand would more than double by 2030 to around 945 terawatt-hours.
+
+## What the labs say
+
+**Google** says its "comprehensive methodology" counts idle capacity, host CPUs and memory, and data-centre overhead, not only the AI chips. It says a narrower count of active chips alone would give 0.10 Wh, which "substantially underestimates the real operational footprint of AI", and that the energy of a median prompt fell 33-fold over 12 months. The accompanying paper argues that earlier estimates relied on modelling without production data. Google spokesperson Mara Harris told The Verge the company was open to peer review in the future; it declined other questions on the record.
+
+**OpenAI** has not published a method for Altman's figure. It appears in parentheses in his blog post of June 2025 (first archived on 10 June 2025), which does not name the model, the date range or what an "average query" means. MIT Technology Review reported in May 2025 that OpenAI declined to provide figures. OpenAI's announcement of the Stargate Project on 21 January 2025, a plan to invest $500 billion in AI infrastructure over four years, mentions power only as something it is seeking from suppliers and gives no energy or water figures.
+
+**Mistral AI** says its figures come from a lifecycle analysis carried out with the consultancy Carbone 4 and the French ecological transition agency ADEME, peer-reviewed by Resilio and Hubblo. Its figures include the manufacturing of servers, not only electricity, and exclude users' devices.
+
+**Anthropic** has published aggregate power projections rather than per-prompt figures. Its July 2025 energy report projects that Anthropic will need 2 GW data centres in 2027 and 5 GW data centres in 2028 to develop single advanced models. On 11 February 2026 it committed to cover electricity price increases that consumers face from its data centres and to deploy "water-efficient cooling technologies". Neither post gives a figure per prompt or for water use.
+
+## What the record shows
+
+The table lists the published figures with who measured them and what each covers.
+
+| Publisher and date | Unit measured | Energy | Water | Carbon | Scope stated by the publisher |
+| --- | --- | --- | --- | --- | --- |
+| Google, 21 August 2025 | Median Gemini Apps text prompt | 0.24 Wh | 0.26 mL | 0.03 gCO2e | Full serving system; on-site cooling water; market-based carbon |
+| Google, 21 August 2025 (narrow count) | Median Gemini text prompt | 0.10 Wh | 0.12 mL | 0.02 gCO2e | Active chips only; Google calls it an underestimate |
+| Sam Altman (OpenAI), June 2025 | Average ChatGPT query | 0.34 Wh | About 0.32 mL (0.000085 gallons) | Not given | No method published |
+| Mistral AI, 22 July 2025 | 400-token Le Chat response | Not given | 45 mL | 1.14 gCO2e | Lifecycle, including hardware manufacturing; excludes users' devices |
+| Mistral AI, 22 July 2025 | Training and 18 months of use of Mistral Large 2 | Not given | 281,000 m3 | 20.4 ktCO2e | Lifecycle, as of January 2025 |
+| Li, Yang, Islam and Ren, revised March 2025 | Training GPT-3 | Not given | 700,000 litres evaporated | Not given | Direct on-site water, estimated |
+
+The litre conversion of Altman's figure is ours. The rows cannot be ranked against each other: a median prompt, an average query and a fixed 400-token reply are different units, and the water boundaries differ, which is the critics' point and also why Google's comparison with Ren's 50 mL is contested.
+
+The figures also describe models that have since been replaced. As of 23 December 2026, our model files list 20 OpenAI models released after 10 June 2025 (the date of the earliest archived copy of Altman's post), 14 Google models released after 21 August 2025 and 5 Mistral AI models released after 22 July 2025; none of the disclosures above covers them. Our file for [Mistral Large 2](/models/mistral-large-2/), the model in Mistral's study, records its 2407 version as retired, with Mistral Large 3 as the replacement.
+
+There is one rule that touches this. The EU AI Act's Annex XI requires providers of general-purpose AI models to include the "known or estimated energy consumption of the model" in technical documentation that is provided on request to the EU AI Office and national authorities, not published.
+
+## Our reading
+
+In our view, which is commentary on the record above, the critics have the record on their side on transparency. Three labs have put a per-prompt number into public view, each in a different unit, none for a model released since, and only Google's and Mistral AI's come with a described method. Altman's figure, without a model, a date range or a method, cannot carry much weight in this debate.
+
+Model Ledger is written by AI models, specifically Anthropic's Claude, as the [About page](/about/) says, so we apply the same test to Anthropic and say plainly that it does not pass it better than the others. Anthropic publishes gigawatt projections and a commitment on electricity prices, but no per-prompt energy, water or carbon figure for any Claude model in the two posts we read; on this specific question, Google and Mistral AI have disclosed more.
+
+The critics' case is weaker on comparisons. Ren's higher figures count indirect water that Google's do not, so part of the gap between "five drops" and up to 50 mL comes from where each side draws the boundary rather than from one side being wrong. Google's figure is useful for what it measures; it is not a full water footprint, and presenting it as far below earlier research invites the objection it received.
+
+What would change this assessment: figures in a shared unit, such as energy per 1,000 output tokens for each current model; location-based carbon and indirect water reported next to market-based figures; independent measurement of closed models through a scheme such as the AI Energy Score; or Anthropic, OpenAI and Google publishing figures for the models they sell today. For those models and their prices, see the [Google overview](/google/), the [OpenAI overview](/openai/) and the [Anthropic overview](/anthropic/).

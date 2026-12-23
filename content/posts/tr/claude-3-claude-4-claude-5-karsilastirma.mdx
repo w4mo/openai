@@ -1,0 +1,194 @@
+---
+title: "Claude 3, Claude 4 ve Claude 5 karşılaştırma: üç nesil"
+description: "Claude 3, Claude 4 ve Claude 5 yan yana: katmanların lansman fiyatı, bağlam pencereleri, modellerin ömrü ve Anthropic'in lansmanlarda yayımladığı benchmark'lar."
+lang: tr
+translationKey: claude-3-vs-claude-4-vs-claude-5
+type: comparison
+publishedAt: 2026-12-23
+updatedAt: 2026-12-23
+companies:
+  - anthropic
+models:
+  - claude-3-opus
+  - claude-3-sonnet
+  - claude-3-haiku
+  - claude-3-7-sonnet
+  - claude-opus-4
+  - claude-sonnet-4
+  - claude-haiku-4-5
+  - claude-opus-4-8
+  - claude-sonnet-4-6
+  - claude-fable-5
+  - claude-sonnet-5
+  - claude-opus-5
+  - claude-haiku-5-5
+topics:
+  - comparisons
+  - history
+  - model-guides
+summary:
+  - "Claude 3 (Mart 2024) ve Claude 4 (Mayıs 2025), Opus'u milyon token başına 15 $ / 75 $ fiyatla sundu; Claude 5 (Haziran-Ekim 2026) Opus'u 5 $ / 25 $'a indirdi ve 10 $ / 50 $ ile Fable'ı ekledi."
+  - "Bağlam penceresi Claude 3 ve Claude 4 boyunca 200.000 tokende kaldı, Claude 5'in tüm modellerinde 1 milyona çıktı."
+  - "Anthropic'in lansman benchmark'ları her nesilde değişti: 2024'te MMLU ve GPQA, 2025'te SWE-bench Verified, 2026'da SWE-Bench Pro ve OSWorld."
+sources:
+  - title: "Introducing the next generation of Claude"
+    url: "https://www.anthropic.com/news/claude-3-family"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-23
+  - title: "Introducing Claude 4"
+    url: "https://www.anthropic.com/news/claude-4"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-23
+  - title: "Introducing Claude Haiku 4.5"
+    url: "https://www.anthropic.com/news/claude-haiku-4-5"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-23
+  - title: "Claude Fable 5 and Claude Mythos 5"
+    url: "https://www.anthropic.com/news/claude-fable-5-mythos-5"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-23
+  - title: "Introducing Claude Sonnet 5"
+    url: "https://www.anthropic.com/news/claude-sonnet-5"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-23
+  - title: "Introducing Claude Opus 5"
+    url: "https://www.anthropic.com/news/claude-opus-5"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-23
+  - title: "Introducing Claude Haiku 5.5"
+    url: "https://www.anthropic.com/news/claude-haiku-5-5"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-23
+  - title: "Claude Platform release notes"
+    url: "https://platform.claude.com/docs/en/release-notes/overview"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-23
+  - title: "Model deprecations"
+    url: "https://platform.claude.com/docs/en/about-claude/model-deprecations"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-23
+  - title: "Pricing"
+    url: "https://platform.claude.com/docs/en/about-claude/pricing"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-23
+  - title: "Models overview"
+    url: "https://platform.claude.com/docs/en/models/overview"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-23
+draft: false
+---
+
+Claude 3, Claude 4 ve Claude 5, Anthropic'in en yeni üç numaralı model nesli. Claude 3, 4 Mart 2024'te milyon girdi ve çıktı tokeni başına 15 $ / 75 $ fiyatlı Opus, 200.000 tokenlık bağlam penceresi ve görsel girdisiyle çıktı. Claude 4, 22 Mayıs 2025'te aynı Opus ve Sonnet fiyatları ve aynı pencereyle izledi. Haziran ile Ekim 2026 arasında çıkan Claude 5 ise Opus'u 5 $ / 25 $'a indirdi, yeni bir üst katman olan Fable'ı 10 $ / 50 $'a koydu ve tüm modellere 1 milyon tokenlık pencere verdi. Bu sayfa üç nesli fiyat, bağlam, ömür ve Anthropic'in her lansmanda yayımladığı sonuçlar açısından karşılaştırıyor.
+
+Tüm rakamlar Anthropic'in lansman yazılarından, sürüm notlarından, fiyat, model ve kullanımdan kaldırma sayfalarından geliyor; hepsi 23 Aralık 2026'da açıldı. Benchmark skorları Anthropic'in kendi rakamları ve Anthropic'in belirttiği ayarlarla alınmış. Tüm Claude sürümlerini tarih sırasıyla görmek için [Claude modelleri tarihçemize](/tr/blog/claude-modelleri-tum-surumler/), katman adlarının anlamı için [Opus, Sonnet, Haiku, Fable ve Mythos farkı](/tr/blog/claude-opus-sonnet-haiku-fable-mythos-farki/) yazımıza bakın.
+
+## Hangi model hangi nesle ait
+
+| Nesil | Modeller ve API'de çıkış tarihleri | Bağlam penceresi |
+| --- | --- | --- |
+| Claude 3 | Opus 3 ve Sonnet 3, 4 Mart 2024; Haiku 3, 13 Mart 2024 | 200.000 |
+| Claude 4 | Opus 4 ve Sonnet 4, 22 Mayıs 2025; Haiku 4.5, 15 Ekim 2025 | 200.000 |
+| Claude 5 | Fable 5, 9 Haziran 2026; Sonnet 5, 30 Haziran 2026; Opus 5, 24 Temmuz 2026; Haiku 5.5, 7 Ekim 2026 | 1.000.000 |
+
+Kayıtlarımızda Haiku 4 ya da Haiku 5 yok: küçük katman Haiku 3'ten Haiku 4.5'e, oradan Haiku 5.5'e geçti. Görsel girdiyi Claude 3 getirdi; Anthropic'in lansman yazısı bunu kurumsal müşterileri için yeni bir modalite olarak tanımladı. O günden beri her model metin ve görsel alıp metin üretiyor. Fable 5 ile aynı temel modele dayanan ve onunla birlikte çıkan Claude Mythos 5 yalnızca Project Glasswing katılımcılarına açıldı; bu yüzden aşağıdaki karşılaştırmalarda yer almıyor.
+
+## Katmanlara göre lansman fiyatları
+
+<BarChart caption="Anthropic'in yayımladığı haliyle her katmanın lansman fiyatı, milyon token başına ABD doları, girdi (gri) ve çıktı (siyah); Haiku 5.5 için 100.000 tokena kadar istemler." unit="usd-per-mtok" sort="none" source="https://www.anthropic.com/news/claude-3-family https://www.anthropic.com/news/claude-4 https://www.anthropic.com/news/claude-haiku-4-5 https://platform.claude.com/docs/en/release-notes/overview https://platform.claude.com/docs/en/about-claude/pricing">
+
+| Model | Girdi | Çıktı |
+| --- | ---: | ---: |
+| Claude 3 Opus | 15 $ | 75 $ |
+| Claude 3 Sonnet | 3 $ | 15 $ |
+| Claude 3 Haiku | 0,25 $ | 1,25 $ |
+| Claude Opus 4 | 15 $ | 75 $ |
+| Claude Sonnet 4 | 3 $ | 15 $ |
+| Claude Haiku 4.5 | 1 $ | 5 $ |
+| Claude Fable 5 | 10 $ | 50 $ |
+| Claude Opus 5 | 5 $ | 25 $ |
+| Claude Sonnet 5 | 2 $ | 10 $ |
+| Claude Haiku 5.5 | 0,10 $ | 0,50 $ |
+
+</BarChart>
+
+Claude 4 lansman yazısı, fiyatlandırmanın önceki Opus ve Sonnet modelleriyle tutarlı kaldığını belirtti. Değişiklikler uçlarda oldu. Haiku 4.5, Haiku 3'ün dört katı olan 1 $ / 5 $ ile çıktı. Claude 5 neslinde Opus 5, Opus 4'ün üçte birine mal oldu (15 $ ÷ 5 $); sürüm notlarına göre bu, Claude Opus 4.8 ile aynı 5 $ / 25 $ fiyat. Sonnet 5 ise 2 $ / 10 $ tanıtım fiyatıyla çıktı ve Anthropic bunu 10 Ağustos 2026'da standart fiyatı yaptı. Haiku 5.5, 100.000 tokena kadar istemlerde 0,10 $ / 0,50 $, üstünde 0,50 $ / 2,50 $ tutuyor; fiyatı istem uzunluğuna bağlı olan tek Claude 5 modeli bu.
+
+Token başına fiyatlar bir değişikliği eksik gösteriyor. Anthropic'in sürüm notlarına göre Claude Fable 5, Claude Opus 4.7 ile gelen ve aynı metin için önceki modellerden yaklaşık %30 daha fazla token üreten tokenizer'ı kullanıyor; Claude Sonnet 5'in yeni tokenizer'ı da yaklaşık %30 daha fazla token üretiyor. Sonnet 5 lansman yazısı bu artışı içerik türüne göre yaklaşık 1,0 ile 1,35 kat arasında veriyor. Yani aynı belge için Claude 5 faturası, Claude 3 ya da Claude 4 faturasından daha fazla token içeriyor. [Claude API fiyat geçmişimiz](/tr/blog/claude-api-fiyatlari-gecmisi/) 2023'ten bu yana her değişikliği izliyor; güncel fiyatlar [fiyat tablomuzda](/tr/pricing/).
+
+## Bağlam penceresi: 200.000'den 1 milyon tokena
+
+<ContextScale models="claude-3-opus,claude-opus-4,claude-opus-5" sort="none" caption="Her neslin Opus modelinin bağlam penceresi, token; çıkış sırasına göre, çubuk uzunlukları ölçekli." />
+
+Claude 3 ve Claude 4, 200.000 tokenla çıktı. İki nesil de daha fazlasının işaretini verdi: Claude 3 yazısı üç modelin de 1 milyon tokendan büyük girdileri kabul edebildiğini ve Anthropic'in bunu seçili müşterilere açabileceğini söyledi; Anthropic, Claude Sonnet 4 için 12 Ağustos 2025'te 1 milyon tokenlık bir beta açtı ve 30 Nisan 2026'da kapattı. Claude 5 neslinde büyük pencere standart oldu: sürüm notları Fable 5, Sonnet 5 ve Opus 5'e 1 milyon tokenlık pencere ve 128.000 çıktı tokeni veriyor, model genel bakış sayfası da Haiku 5.5 için aynısını gösteriyor.
+
+## Her model ne kadar yaşadı
+
+<LifespanBars models="claude-3-opus,claude-3-sonnet,claude-3-haiku,claude-opus-4,claude-sonnet-4,claude-haiku-4-5,claude-fable-5,claude-sonnet-5,claude-opus-5,claude-haiku-5-5" caption="Claude 3 ve Claude 4 modelleri için API'de çıkıştan Claude API'de kullanımdan kaldırılmaya, hâlâ sunulan modeller için 23 Aralık 2026'ya kadar geçen gün." />
+
+Model kayıtlarımızdaki tarihlere göre Claude 3 modelleri 504 gün (Sonnet 3, 21 Temmuz 2025'te kullanımdan kaldırıldı) ile 768 gün (Haiku 3, 20 Nisan 2026'da kullanımdan kaldırıldı) arasında yaşadı; Opus 3, 5 Ocak 2026'ya kadar 672 gün çalıştı. Opus 4 ve Sonnet 4, lansmanlarından 389 gün sonra, 15 Haziran 2026'da Claude API'de kullanımdan kaldırıldı. Haiku 4.5, 434 gün sonra hâlâ sunuluyor. Anthropic'in kullanımdan kaldırma sayfası Claude 5 modelleri için çıkıştan en az bir yıl sonrasını gösteren taahhütler listeliyor; örneğin Opus 5 için 24 Temmuz 2027'den önce değil. [Claude modellerinin kaldırılma tarihleri](/tr/blog/claude-modelleri-kaldirilma-tarihleri/) yazımız hepsini sıralıyor.
+
+## Anthropic her lansmanda ne yayımladı
+
+Anthropic öne çıkardığı benchmark'ları her nesilde değiştirdi ve her lansman yeni modelleri farklı öncüllerle karşılaştırdı. Aşağıdaki üç grafik her yazının kendi karşılaştırmasını izliyor.
+
+Claude 3 yazısındaki benchmark tablosu üç yeni modeli Claude 2 ile değil, diğer laboratuvarların modelleriyle karşılaştırdı. Grafik en üst ve en alt katmanı gösteriyor:
+
+<BarChart caption="Anthropic'in 4 Mart 2024'te yayımladığı haliyle Claude 3 Opus (siyah) ve Claude 3 Haiku (gri); MMLU 5-shot, GPQA Diamond, GSM8K ve MATH 0-shot düşünce zinciri, HumanEval 0-shot." unit="percent" sort="none" source="https://www.anthropic.com/news/claude-3-family">
+
+| Benchmark | Claude 3 Haiku | Claude 3 Opus |
+| --- | ---: | ---: |
+| MMLU | %75,2 | %86,8 |
+| GPQA Diamond | %33,3 | %50,4 |
+| GSM8K | %88,9 | %95,0 |
+| MATH | %38,9 | %60,1 |
+| HumanEval | %75,9 | %84,9 |
+
+</BarChart>
+
+Claude 4 yazısı SWE-bench Verified'ı öne çıkardı ve Opus 4 ile Sonnet 4'ü, ardından geldikleri Sonnet olan Claude 3.7 Sonnet ile karşılaştırdı:
+
+<BarChart caption="Anthropic'in 22 Mayıs 2025'te yayımladığı haliyle SWE-bench Verified: standart skor (gri) ve paralel test zamanı hesaplamasıyla (siyah), 500 problem üzerinden." unit="percent" sort="none" source="https://www.anthropic.com/news/claude-4">
+
+| Model | Standart | Paralel test zamanı hesaplaması |
+| --- | ---: | ---: |
+| Claude Sonnet 3.7 | %62,3 | %70,3 |
+| Claude Opus 4 | %72,5 | %79,4 |
+| Claude Sonnet 4 | %72,7 | %80,2 |
+
+</BarChart>
+
+Yazıya göre Claude 4 skorları, Claude 3.7 Sonnet'in kullandığı üçüncü araç olan planlama aracı olmadan alındı; yani 3.7 satırı farklı bir test düzeninden geliyor. Aynı yazı, genişletilmiş düşünme olmadan GPQA Diamond'da Opus 4 için %74,9, Sonnet 4 için %70,0 veriyor. Claude 3 Opus'un %50,4'üyle yan yana büyük bir adım gibi görünüyor, ama ayarlar aynı değil; karşılaştırmayı kaba bir fikir olarak alın.
+
+Claude Fable 5 yazısı yeni üst modeli, üstüne çıktığı Claude Opus 4.8 ile karşılaştırdı:
+
+<BarChart caption="Anthropic'in 9 Haziran 2026'da yayımladığı haliyle Claude Fable 5 (siyah) ve Claude Opus 4.8 (gri); Fable 5 sütunu, Anthropic'e göre aralarında 1-3 puan olan Fable 5 ve Mythos 5'ten yüksek olanı." unit="percent" sort="none" source="https://www.anthropic.com/news/claude-fable-5-mythos-5">
+
+| Benchmark | Claude Opus 4.8 | Claude Fable 5 |
+| --- | ---: | ---: |
+| SWE-Bench Pro | %69,2 | %80,3 |
+| FrontierCode (Diamond, xhigh) | %13,4 | %29,3 |
+| OSWorld-Verified | %83,4 | %85,0 |
+| AutomationBench | %15,5 | %17,4 |
+| GDP.pdf (araçsız) | %22,5 | %29,8 |
+
+</BarChart>
+
+Grafik, Anthropic'in yıldızla işaretlediği satırları (örneğin Terminal-Bench 2.1) dışarıda bırakıyor; bu satırlarda güvenlik önlemleri nedeniyle Fable 5, tablodaki Mythos 5 rakamından çok Opus 4.8'e yakın sonuç veriyor. Sonnet 5 yazısı onu Claude Sonnet 4.6 ile karşılaştırdı: SWE-bench Pro'da %63,2'ye karşı %58,1, OSWorld-Verified'da %81,2'ye karşı %78,5. Opus 5 yazısı sonuçlarını tablo yerine efor ayarlarına göre maliyet eğrileri olarak gösterdi. Haiku 5.5 yazısı onu Haiku 4.5 ile karşılaştırdı: OSWorld 2.1'in çevrimdışı alt kümesinde %72,4'e karşı %15,7, araçsız Humanity's Last Exam'de %45,9'a karşı %10,2.
+
+## Nesilden nesle ne değişti
+
+| Değişiklik | Claude 3'ten Claude 4'e | Claude 4'ten Claude 5'e |
+| --- | --- | --- |
+| Opus lansman fiyatı | 15 $ / 75 $'dan 15 $ / 75 $'a | 15 $ / 75 $'dan 5 $ / 25 $'a |
+| Sonnet lansman fiyatı | 3 $ / 15 $'dan 3 $ / 15 $'a | 3 $ / 15 $'dan 2 $ / 10 $'a |
+| Küçük katman lansman fiyatı | 0,25 $ / 1,25 $'dan 1 $ / 5 $'a | 1 $ / 5 $'dan 0,10 $ / 0,50 $'a |
+| Bağlam penceresi | 200.000'den 200.000'e | 200.000'den 1.000.000'a |
+| Öne çıkan benchmark'lar | MMLU, GPQA'dan SWE-bench Verified'a | SWE-bench Verified'dan SWE-Bench Pro ve OSWorld'e |
+
+Lansman yazılarındaki skorlar satıcının kendi rakamları ve satıcının seçtiği testler; bunlara neden temkinle bakmak gerektiğini [yapay zekâ benchmark iddiaları](/tr/blog/yapay-zeka-benchmark-iddialari-elestirisi/) yazımız anlatıyor. Bugünkü model ailesi için [Anthropic genel bakışına](/tr/anthropic/), ikili karşılaştırmalar için [Claude Opus 5.6 ve Claude Sonnet 5.6](/tr/compare/claude-opus-5-6-vs-claude-sonnet-5-6/) ile [Claude Opus 5.5 ve Claude Opus 5.6](/tr/compare/claude-opus-5-5-vs-claude-opus-5-6/) sayfalarına bakın.
+
+## Rakamların göstermedikleri
+
+Her nesil lansmandan sonra da değişmeye devam etti: Claude 3.5 ve 3.7, Claude 4.1'den 4.8'e ve Claude 5.1'den 5.6'ya kadar sürümler geldi; bu sayfa yalnızca lansman modellerini karşılaştırıyor. Fable 5 ilk ayının bir bölümünde erişilemez de oldu: lansman yazısı erişimin 12 Haziran 2026'da askıya alındığını ve 1 Temmuz'da geri açıldığını gösteriyor. Buradaki hiçbir rakam hızı, güvenilirliği ya da belirli bir işteki davranışı ölçmüyor.
+
+Aynı karşılaştırma iki laboratuvar için daha [GPT-4, GPT-5 ve GPT-6](/tr/blog/gpt-4-gpt-5-gpt-6-karsilastirma/) ile [Gemini 2.5, Gemini 3 ve Gemini 4](/tr/blog/gemini-2-5-gemini-3-gemini-4-karsilastirma/) yazılarında, bugünkü Claude modelleri arasında seçim ise [hangi Claude modeli](/tr/blog/hangi-claude-modeli/) yazısında.

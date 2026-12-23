@@ -1,0 +1,22 @@
+{
+  "id": "gemini-3-flash",
+  "slug": "gemini-3-flash",
+  "name": "Gemini 3 Flash",
+  "aliases": ["gemini-3-flash-preview"],
+  "companyId": "google",
+  "status": "current",
+  "releaseDate": "2025-12-17",
+  "contextWindowTokens": 1048576,
+  "modalities": ["text", "image", "audio", "video"],
+  "pricing": {
+    "inputPerMTok": 0.5,
+    "outputPerMTok": 3,
+    "currency": "USD",
+    "asOf": "2026-12-22",
+    "sourceUrl": "https://aistudio.google.com/docs/pricing"
+  },
+  "summary": {
+    "en": "The Flash model of the Gemini 3 generation, launched on December 17, 2025 as gemini-3-flash-preview and still offered only as a preview in December 2026. It takes text, image, video, audio and PDF input up to 1,048,576 tokens and costs $0.50 / $3 per million input / output tokens, with a free tier. Google now recommends Gemini 3.6 Flash as its replacement.",
+    "tr": "Gemini 3 neslinin Flash modeli; 17 Aralık 2025'te gemini-3-flash-preview olarak çıktı ve Aralık 2026'da hâlâ yalnızca önizleme olarak sunuluyor. 1.048.576 tokena kadar metin, görsel, video, ses ve PDF girdisi alıyor; milyon girdi / çıktı tokenı başına 0,50 $ / 3 $ fiyatlı ve ücretsiz katmanı var. Google artık yerine Gemini 3.6 Flash'ı öneriyor."
+  }
+}

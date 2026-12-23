@@ -1,0 +1,24 @@
+{
+  "id": "qwen3-max",
+  "slug": "qwen3-max",
+  "name": "Qwen3-Max",
+  "aliases": ["Qwen 3 Max", "qwen3-max"],
+  "companyId": "alibaba",
+  "status": "retired",
+  "releaseDate": "2025-09-24",
+  "retirementDate": "2026-10-10",
+  "contextWindowTokens": 262144,
+  "modalities": ["text"],
+  "priceHistory": [
+    {
+      "date": "2025-10-02",
+      "inputPerMTok": 1.2,
+      "outputPerMTok": 6,
+      "sourceUrl": "https://www.alibabacloud.com/help/en/model-studio/models"
+    }
+  ],
+  "summary": {
+    "en": "Qwen3-Max was the Max-tier model of the Qwen3 series, released on Alibaba Cloud Model Studio on September 24, 2025 after a preview earlier that month. It had a 262,144-token context window and Alibaba Cloud highlighted its agent programming and tool use. International pricing was tiered by prompt length, starting at $1.20 per million input tokens and $6 per million output tokens for prompts up to 32K tokens. A January 2026 snapshot followed, and Alibaba Cloud retired qwen3-max on October 10, 2026.",
+    "tr": "Qwen3-Max, Qwen3 serisinin Max katmanındaki modeliydi; aynı ayın başındaki önizlemenin ardından 24 Eylül 2025'te Alibaba Cloud Model Studio'da yayımlandı. 262.144 tokenlık bağlam penceresi vardı ve Alibaba Cloud ajan tabanlı programlama ile araç kullanımını öne çıkarıyordu. Uluslararası fiyatı istem uzunluğuna göre kademeliydi: 32K tokene kadar istemlerde milyon girdi tokeni 1,20 dolar, milyon çıktı tokeni 6 dolardan başlıyordu. Ocak 2026'da yeni bir sürümü geldi; Alibaba Cloud qwen3-max'i 10 Ekim 2026'da kullanımdan kaldırdı."
+  }
+}

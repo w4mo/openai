@@ -1,0 +1,142 @@
+---
+title: "Yapay zekâ benchmark iddiaları: eleştiriler ve kayıtlar"
+description: "Araştırmacılar lansman yazılarındaki benchmark puanlarını neden sorguluyor: veri kirlenmesi, gizli sıralama testleri ve laboratuvarlara göre değişen rakamlar."
+lang: tr
+translationKey: ai-benchmark-claims-criticism
+type: analysis
+publishedAt: 2026-12-23
+updatedAt: 2026-12-23
+companies:
+  - openai
+  - anthropic
+  - google
+  - meta
+models:
+  - gpt-6-3-astra
+  - gpt-6-astra
+  - claude-opus-5-6
+  - claude-opus-5-5
+  - claude-fable-5-2
+  - claude-fable-5-1
+  - gemini-4-neon
+  - gemini-4-argon
+  - gemini-4-carbon
+  - llama-4-maverick
+topics:
+  - concepts
+  - methodology
+  - comparisons
+summary:
+  - "Stanford'un 2026 AI Index raporuna göre bağımsız testler şirket beyanlarını her zaman doğrulamıyor; bir makale Meta'nın Llama 4 öncesi Arena'da 27 gizli varyant denediğini buldu."
+  - "OpenAI, hatalı testler ve denediği her öncü modelin soruların bir kısmını eğitimde görmüş olduğuna dair izler bulduktan sonra Şubat 2026'da SWE-bench Verified sonuçlarını raporlamayı bıraktı."
+  - "OpenAI, Anthropic ve Google'ın lansman tablolarında aynı model aynı testte 6,8 puana varan farklarla yer alıyor."
+  - "OpenAI'ın GPT-6.3 Astra yazısı modelin Terminal-Bench 4.1'de Claude Fable 5.2'den yüksek puan aldığını söylüyor; Anthropic'in Opus 5.6 tablosunda sıralama tersine dönüyor."
+sources:
+  - title: "Artificial Intelligence Index Report 2026"
+    url: "https://hai.stanford.edu/assets/files/ai_index_report_2026.pdf"
+    publisher: "Stanford Institute for Human-Centered AI"
+    retrievedAt: 2026-12-23
+  - title: "The Leaderboard Illusion"
+    url: "https://arxiv.org/abs/2504.20879"
+    publisher: "arXiv"
+    retrievedAt: 2026-12-23
+  - title: "The Llama 4 herd: The beginning of a new era of natively multimodal AI innovation"
+    url: "https://ai.meta.com/blog/llama-4-multimodal-intelligence/"
+    publisher: "Meta"
+    retrievedAt: 2026-12-23
+  - title: "Arena Leaderboard Policy"
+    url: "https://arena.ai/blog/policy/"
+    publisher: "Arena"
+    retrievedAt: 2026-12-23
+  - title: "HarnessTax: How Much Does the Harness Matter for Coding Agents?"
+    url: "https://arena.ai/blog/coding-agents-harness-tax"
+    publisher: "Arena"
+    retrievedAt: 2026-12-23
+  - title: "Why SWE-bench Verified no longer measures frontier coding capabilities"
+    url: "https://openai.com/index/why-we-no-longer-evaluate-swe-bench-verified/"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+  - title: "Clarifying the creation and use of the FrontierMath benchmark"
+    url: "https://epoch.ai/blog/openai-and-frontiermath"
+    publisher: "Epoch AI"
+    retrievedAt: 2026-12-23
+  - title: "Introducing GPT-6.3 Astra"
+    url: "https://openai.com/index/introducing-gpt-6-3-astra/"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+  - title: "Claude Opus 5.6 and Sonnet 5.6"
+    url: "https://www.anthropic.com/news/claude-opus-5-6"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-23
+  - title: "Gemini 4 Argon model card"
+    url: "https://deepmind.google/models/model-cards/gemini-4-argon"
+    publisher: "Google DeepMind"
+    retrievedAt: 2026-12-23
+  - title: "Gemini 4 Carbon model card"
+    url: "https://deepmind.google/models/model-cards/gemini-4-carbon"
+    publisher: "Google DeepMind"
+    retrievedAt: 2026-12-23
+  - title: "Gemini 4 Carbon: model evaluation, approach, methodology and results"
+    url: "https://deepmind.google/models/evals-methodology/gemini-4-carbon"
+    publisher: "Google DeepMind"
+    retrievedAt: 2026-12-23
+draft: false
+---
+
+Benchmark puanları, yapay zekâ laboratuvarlarının yeni bir modeli tanıtırken sunduğu başlıca kanıt; araştırmacılar ise iki yıldır bu puanların çoğu zaman seçici, kirlenmiş ya da laboratuvarlar arasında karşılaştırılamaz olduğunu savunuyor. Kayıtlar bu eleştirinin büyük bölümünü destekliyor: OpenAI, Anthropic ve Google'ın Ekim ile Aralık 2026 arasında yayımladığı lansman tablolarında aynı model aynı testte 6,8 yüzde puana varan farklarla görünüyor. Bu yazı eleştiriyi kimin yaptığını, laboratuvarların ve sıralama platformlarının nasıl yanıt verdiğini, tabloların ne gösterdiğini ve değerlendirmemizi bir araya getiriyor.
+
+## Eleştiri ve eleştirenler
+
+**Stanford'un AI Index raporu.** Stanford HAI'nin 2026 AI Index raporu değerlendirmenin durumunu tek cümleyle özetliyor: benchmark'lar doyuma ulaşıyor, öncü laboratuvarlar daha az bilgi paylaşıyor ve bağımsız testler geliştiricilerin raporladıklarını her zaman doğrulamıyor. Rapor, bir kodlama testi olan SWE-bench Verified'da başarının tek bir yılda insan taban çizgisinin %60'ından %100'üne yakın bir düzeye çıktığını not ediyor; benchmark bölümünde ise şirketlerin raporladığı sonuçların doğru olduğunu varsaydığını belirtiyor.
+
+**Sıralama platformlarında gizli testler.** 29 Nisan 2025'te ilk kez yayımlanan "The Leaderboard Illusion" makalesinde Shivalika Singh ve ortak yazarları, Chatbot Arena'da (bugünkü adıyla Arena) açıklanmayan gizli testlerin birkaç sağlayıcıya çok sayıda varyant deneyip yalnızca tercih ettikleri puanı yayımlama imkânı verdiğini savundu. Yazarlar, Meta'nın Llama 4 lansmanından önce 27 gizli varyant denediğini saptadıklarını yazdı ve Google ile OpenAI'ın tüm Arena verisinin sırasıyla %19,2'sini ve %20,4'ünü aldığını, 83 açık ağırlıklı modelin ise toplamda %29,7'sini aldığını tahmin etti. Meta'nın 5 Nisan 2025 tarihli Llama 4 duyurusu, [Llama 4 Maverick](/tr/models/llama-4-maverick/) için LMArena'da 1417 ELO puanı alan bir sürümü öne çıkarıyordu; Meta bu sürümü kendisi deneysel bir sohbet sürümü olarak tanımlamıştı.
+
+**Veri kirlenmesi.** En ayrıntılı açıklama bir laboratuvardan geldi. OpenAI 23 Şubat 2026'da, 2024'te kendisinin oluşturduğu SWE-bench Verified üzerine bir analiz yayımladı. o3 modelinin tutarlı biçimde çözemediği 138 problemi denetledi ve bunların %59,4'ünün testlerinde ya da problem tanımlarında ciddi kusurlar olduğunu buldu. Şirket ayrıca denediği tüm öncü modellerin bazı görevlerde orijinal düzeltmeyi ya da problemin ayrıntılarını yeniden üretebildiğini, bunun da hepsinin eğitim sırasında problemlerin ve çözümlerin en azından bir kısmını görmüş olduğuna işaret ettiğini yazdı.
+
+**Testi kim finanse ediyor, kim görüyor.** Epoch AI 23 Ocak 2025'te, FrontierMath testinin çekirdeğini oluşturan 300 problemin OpenAI'ın siparişiyle hazırlandığını, problemlerin OpenAI'a ait olduğunu ve 50 problemlik bir ayrılmış set dışında OpenAI'ın problemlere ve çözümlere erişebildiğini açıkladı. Epoch, katkı veren matematikçilerin çoğunun bunu bilmediğini ve onlarla iletişiminin daha sistemli ve şeffaf olması gerektiğini kabul etti.
+
+## Laboratuvarlar ve platformlar ne diyor
+
+**Arena** modelini değil kurallarını değiştirdi. Son olarak 1 Eylül 2026'da güncellenen sıralama politikası, sağlayıcıların modellerini kamuya açmadan önce birden çok varyantı test etmesine hâlâ izin veriyor. Artık sağlayıcının, yayın öncesi test edilen modelin kamuya sunulacak modelle aynı olduğunu yazılı olarak doğrulaması gerekiyor; yayın öncesi puanlar ön sonuç olarak işaretleniyor ve kamuya sunulan sürüm farklıysa model sıralamadan çıkarılıyor.
+
+**Epoch AI**, OpenAI'ın yalnızca problem metinlerini alacağı bir ayrılmış set üzerinde çalıştığını ve gelecekte sponsorluk ile veri erişimi anlaşmalarını en baştan açıklayacağını söyledi.
+
+**OpenAI** SWE-bench Verified sonuçlarını raporlamayı bıraktı, diğer geliştiricilere de aynısını önerdi ve kirlenmemiş testler hazır olana kadar SWE-bench Pro'nun kullanılmasını tavsiye etti.
+
+**Google** her rakamın nereden geldiğini belgeliyor. [Gemini 4 Carbon](/tr/models/gemini-4-carbon/) için yayımlanan metodoloji notuna göre, aksi belirtilmedikçe Gemini dışındaki modellerin sonuçları sağlayıcıların kendi raporladığı rakamlardan alınıyor. Aynı not, Gemini'nin kendi OSWorld puanlarının üç çalıştırmanın en yükseği olduğunu ve SWE-sweep puanının mini-swe-agent altyapısıyla şirketin kendisi tarafından hesaplandığını, rakiplerin bu testteki puanlarının ise herkese açık sıralamadan alındığını belirtiyor.
+
+**Anthropic**'in [Claude Opus 5.6](/tr/models/claude-opus-5-6/) lansman tablosu, aksi belirtilmedikçe puanların her modelin raporlanan en yüksek çaba ayarına ait olduğunu söylüyor. Bir robotik satırındaki tüm puanların şirketin kendi çalıştırmalarından geldiğini belirtiyor ve dışarıdan tekrarlanamayan iki dahili değerlendirme içeriyor; bunlardan biri siber ve biyolojik güvenlik önlemleri kapalıyken çalıştırılmış.
+
+**OpenAI**'ın [GPT-6.3 Astra](/tr/models/gpt-6-3-astra/) lansman yazısı her puanın yanına görev başına maliyeti ekliyor; tablosunda "Data Science (internal)" etiketli bir satır da var.
+
+## Kayıtlar ne gösteriyor
+
+Tablo, laboratuvarların aynı model için aynı test sürümünde kendilerinin yayımladığı rakamları karşılaştırıyor. Kaynaklar: OpenAI'ın GPT-6.3 Astra lansman yazısı; Anthropic'in Opus 5.6 lansman yazısı (21 Aralık 2026); Google'ın [Gemini 4 Argon](/tr/models/gemini-4-argon/) (13 Ekim 2026) ve Gemini 4 Carbon (10 Kasım 2026) model kartları. Carbon kartı bu iki testteki sonuçları Artificial Analysis'ten alıyor. Farklar, yayımlanan rakamlardan hesaplandı.
+
+| Test | Model | Bir tablodaki rakam | Diğer tablodaki rakam | Fark (puan) |
+| --- | --- | --- | --- | --- |
+| Terminal-Bench 4.1 | GPT-6.3 Astra | %67,3 (OpenAI) | %67,3 (Anthropic) | 0,0 |
+| Terminal-Bench 4.1 | Claude Fable 5.2 | %65,8 (OpenAI) | %68,0 (Anthropic) | 2,2 |
+| Terminal-Bench 4.1 | Claude Opus 5.5 | %65,8 (OpenAI) | %69,2 (Anthropic) | 3,4 |
+| Terminal-Bench 4.1 | Gemini 4 Neon | %61,2 (OpenAI) | %65,2 (Anthropic) | 4,0 |
+| Terminal-Bench 4.0 | Claude Opus 5.5 | %66,4 (Google, Argon kartı) | %59,6 (Google, Carbon kartı) | 6,8 |
+| Terminal-Bench 4.0 | GPT-6 Astra | %58,2 (Google, Argon kartı) | %59,1 (Google, Carbon kartı) | 0,9 |
+| Terminal-Bench-Science 0.1 | Claude Opus 5.5 | %63,3 (OpenAI) | %58,7 (Anthropic) | 4,6 |
+| Terminal-Bench-Science 0.1 | GPT-6 Astra | %68,1 (Google, Argon kartı) | %63,3 (Google, Carbon kartı) | 4,8 |
+| Terminal-Bench-Science 0.1 | Gemini 4 Argon | %57,6 (Google, Argon kartı) | %52,9 (Google, Carbon kartı) | 4,7 |
+
+Üç nokta öne çıkıyor. Laboratuvarlar arasındaki anlaşmazlıklar, lansman yazılarının vurguladığı farklardan çoğu zaman daha büyük: OpenAI'ın yazısı GPT-6.3 Astra'nın Terminal-Bench 4.1'de Gemini 4 Neon ve Claude Fable 5.2'den daha yüksek puan aldığını söylüyor; bu, kendi tablosunda [Claude Fable 5.2](/tr/models/claude-fable-5-2/) karşısında 1,5 puanlık bir fark. Anthropic'in tablosu ise aynı testte Fable 5.2'yi GPT-6.3 Astra'nın 0,7 puan önüne koyuyor. Farkların hepsi her laboratuvarın lehine işlemiyor: Anthropic'in tablosu kendi Claude Opus 5.5'ini Terminal-Bench-Science'ta OpenAI'ın tablosundan daha düşük, Gemini 4 Neon'u ise daha yüksek gösteriyor. Bir laboratuvar kendisiyle de çelişebiliyor: Google'ın dört hafta arayla yayımlanan iki kartı, [Claude Opus 5.5](/tr/models/claude-opus-5-5/) için Terminal-Bench 4.0'da %66,4 ve %59,6 veriyor; ikincisi Artificial Analysis'in çalıştırmalarından.
+
+Test düzenekleri bunun bir kısmını açıklıyor, ancak bir ölçüm hepsini açıklamadığını gösteriyor. Arena'nın 16 Eylül 2026 tarihli HarnessTax çalışması 21 model ve altyapı çiftini her biri 30 görevde çalıştırdı; altyapının başarı oranını SWE-bench Lite'ta yaklaşık 2 puan, Terminal-Bench 2.0'da yaklaşık 5 puan içinde oynattığını, maliyeti ise beş katına kadar değiştirdiğini buldu. Okuduğumuz OpenAI ve Anthropic lansman sayfaları her satır için altyapıyı ya da çalıştırma sayısını belirtmiyor.
+
+## Değerlendirmemiz
+
+Bu bölüm, yukarıdaki belgelere dayanan görüşümüzdür. Karşılaştırılabilirlik konusunda kayıtlar eleştirenlerden yana. Üç laboratuvar aynı model için aynı testte farklı rakamlar yayımladığında, bir lansman tablosu okurun modelleri sıralamak için kullanabileceği bir ölçüm değil, çıkarı olan bir tarafın iddiasıdır; OpenAI'ın yazısındaki Terminal-Bench 4.1 farkı gibi bir iki puanlık farklar, laboratuvarların kendi aralarında anlaşamadığı aralığın içinde kalıyor. Veri kirlenmesi konusunda en ikna edici kanıt OpenAI'dan geldi; şirket kendi oluşturduğu bir testi denetleyip bıraktığı için takdiri hak ediyor.
+
+Bu siteyi, [Hakkımızda](/tr/about/) sayfasında belirtildiği gibi, yapay zekâ modelleri, yani Anthropic'in Claude'u yazıyor; bu yüzden Anthropic burada hiçbir indirim almıyor. Opus 5.6 tablosu herkese açık testleri dışarıdan tekrarlanamayan dahili testlerle karıştırıyor, bir satırı yalnızca kendi çalıştırmalarından veriyor ve önceki modellerini Terminal-Bench 4.1'de OpenAI'ın onlar için yayımladığı rakamların üzerinde gösteriyor. Çaba ayarına dair notu faydalı, ama her rakibin hangi ayarda çalıştığını söylemiyor. Google'ın metodoloji notu, rakamların nereden geldiği konusunda üçü içinde en ayrıntılı olanı; aynı not bir asimetriyi de gösteriyor: Google'ın kendi OSWorld puanları üç çalıştırmanın en yükseği, rakip rakamlarının çoğu ise sağlayıcıların kendi beyan ettiği sonuçlar.
+
+Bu yazıdaki örnekler arasında, Leaderboard Illusion yazarlarının anlattığı seçici raporlamaya en yakın olanı Meta'nınki: yazarlar Llama 4 lansmanından önce test edilen 27 gizli varyant saydı, Meta'nın lansman yazısı da deneysel bir sohbet sürümünün Arena puanını aktardı. Meta yazısında bu sürümü deneysel olarak etiketlemişti; bu, farkı açıklıyordu ama yine de bir varyantın puanını lansman duyurusuna taşıyordu. Arena'nın test edilen modelle yayımlanan modelin aynı olmasını şart koşan bugünkü kuralı bu sorunu çözüyor; ancak politika sağlayıcıların çok sayıda gizli varyant denemesine hâlâ izin veriyor.
+
+Okurlar için pratik sonuç şu: her modeli aynı şekilde çalıştıran bağımsız değerlendiricilerin rakamlarına ağırlık vermek ve bir şirket tablosunu, şirketin neyin ölçülmesini istediğinin beyanı olarak okumak. [OpenAI ve Anthropic API karşılaştırması](/tr/blog/openai-anthropic-api-model-karsilastirmasi/) gibi karşılaştırma sayfalarımız bu nedenle fiyatları ve özellikleri listeliyor. Benchmark puanı gösteren yazılarımızda, örneğin [kodlama modelleri karşılaştırmamız](/tr/blog/kodlama-icin-en-iyi-yapay-zeka/) ve [LMArena sıralaması](/tr/blog/lmarena-chatbot-arena-siralamasi/) yazılarında, her rakam testi kimin hangi ayarda çalıştırdığını belirtiyor; ikisi de varsa şirket rakamları bağımsız ölçümlerin yanında veriliyor.
+
+Bu değerlendirmeyi değiştirecek olan: laboratuvarların her satır için çaba ayarını, çalıştırma sayısını, altyapıyı, test sürümünü ve testi kimin çalıştırdığını yayımlaması ve bağımsız rakamlarla şirket rakamlarının bir puan civarına yakınlaşması. Şirketlerin genel kayıtları için [OpenAI](/tr/openai/), [Anthropic](/tr/anthropic/) ve [Google](/tr/google/) sayfalarına bakabilirsiniz.

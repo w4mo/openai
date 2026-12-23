@@ -1,0 +1,111 @@
+---
+title: "OpenAI API key: how to get one and what it costs to start"
+description: "How to get an OpenAI API key as OpenAI's docs describe it in December 2026: phone check, project keys, the $5 minimum credit purchase and the usage tiers."
+lang: en
+translationKey: openai-api-key
+type: guide
+publishedAt: 2026-12-23
+updatedAt: 2026-12-23
+companies:
+  - openai
+models:
+  - gpt-6-luna
+  - gpt-6-2-sol
+topics:
+  - products
+  - api-pricing
+summary:
+  - "You create an OpenAI API key on the API platform's API keys page; the first key needs phone verification by SMS, or WhatsApp in some countries including Turkey."
+  - "OpenAI shows the full secret key only once, when it is created; a lost key has to be replaced with a new one."
+  - "New API accounts are prepaid: the minimum credit purchase is $5, the default is $10, and purchased credits expire after one year."
+  - "A ChatGPT subscription does not pay for API use; API usage is billed to the organization that owns the key."
+sources:
+  - title: "API credits for ChatGPT subscribers"
+    url: "https://developers.openai.com/api/docs/guides/chatgpt-api-credits"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+  - title: "Developer quickstart"
+    url: "https://developers.openai.com/api/docs/quickstart"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+  - title: "Where do I find my OpenAI API Key?"
+    url: "https://help.openai.com/en/articles/4936850-where-do-i-find-my-openai-api-key"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+  - title: "What does phone verification look like?"
+    url: "https://help.openai.com/en/articles/8983040-what-does-phone-verification-look-like"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+  - title: "Managing projects in the API platform"
+    url: "https://help.openai.com/en/articles/9186755-managing-projects-in-the-api-platform"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+  - title: "Setting up and managing prepaid API billing"
+    url: "https://help.openai.com/en/articles/8264644-how-can-i-set-up-prepaid-billing"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+  - title: "Rate limits"
+    url: "https://developers.openai.com/api/docs/guides/rate-limits"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+  - title: "Supported countries and territories"
+    url: "https://developers.openai.com/api/docs/supported-countries"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+  - title: "OpenAI API pricing"
+    url: "https://developers.openai.com/api/docs/pricing"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+draft: false
+---
+
+To get an OpenAI API key, sign in to OpenAI's API platform, verify a mobile number, and create a secret key on the API keys page or inside a project. Using the key costs money from the first request: new API accounts are prepaid, and OpenAI's help centre puts the minimum credit purchase at $5. This guide follows OpenAI's own documentation as it read on 23 December 2026, step by step, and then sets out what the first few dollars buy.
+
+The API is a separate product from ChatGPT, with its own account and bill. OpenAI's quickstart says API usage is charged to the API organization that holds the key, separately from ChatGPT. The explainer on [ChatGPT and the OpenAI API](/blog/chatgpt-vs-openai-api/) covers that split, and the [OpenAI overview](/openai/) covers the company.
+
+## Step by step: getting the key
+
+| Step | Where | What OpenAI's documentation says |
+| --- | --- | --- |
+| 1. Check your country | Supported countries list | Access from outside the listed countries and territories "may result in your account being blocked or suspended"; Turkey is on the list |
+| 2. Verify a phone number | API platform, first key only | Required "for generating your initial API key", not for later keys |
+| 3. Create the key | API keys page or a project's API Keys settings | Select "Create new secret key"; each project has its own keys |
+| 4. Save it | Your own machine | The full secret key "is only shown when you create it" |
+| 5. Export it | Terminal | The quickstart uses an environment variable named OPENAI_API_KEY, which each OpenAI SDK reads automatically |
+| 6. Add credits | The organization's billing overview | Minimum purchase $5, default $10 |
+
+Phone verification works by SMS or, in some countries, WhatsApp. OpenAI's list of WhatsApp countries includes Turkey, along with India, Indonesia, Egypt, Pakistan and others. Landlines, VoIP numbers, Google Voice numbers and premium numbers are not accepted, and codes cannot be sent by email or phone call.
+
+Keys belong to projects. Every organization has a Default project that cannot be deleted, and a key created inside a project is scoped to that project and its resources. When you create a key you can restrict its permissions, for example to read files without uploading or deleting them. If the option is available in your project, you can also set a monthly hard spend limit in US dollars on the key itself; once enforcement takes effect, requests with that key fail with the code `api_key_spend_limit_exceeded`. OpenAI warns that enforcement can take time, so spending can pass the limit you set.
+
+## What it costs to start
+
+| Item | Amount | Source |
+| --- | --- | --- |
+| Minimum first credit purchase | $5 | Prepaid billing help article |
+| Default first purchase | $10 | Prepaid billing help article |
+| Minimum automatic recharge | $5 | Prepaid billing help article |
+| Credit expiry | One year (180 days for credits bought in Japan after 13 November 2026) | Prepaid billing help article |
+| Monthly usage limit, Free tier | $100 | Rate limits guide |
+| Monthly usage limit after $5 of purchases (Build tier) | $500 | Rate limits guide |
+
+During setup, OpenAI turns auto-reload on by default; switch it off before confirming if you do not want automatic top-ups. Purchased credits are non-refundable except where law, contract or an approved exception applies. If your balance runs out, requests return a billing error with the code `credit_balance_exhausted`. OpenAI also warns that access "may not stop immediately", so usage in the gap appears as a negative balance taken from your next purchase, and the prepaid balance should not be treated as an instant spending cut-off.
+
+The tiers matter for speed as well as spending. Your first $5 of credit purchases moves the organization to the Build tier, and further purchases to Launch and Grow. Our guide to [OpenAI rate limits and usage tiers](/blog/openai-rate-limits-usage-tiers/) has the full table.
+
+## What $5 buys
+
+Prices are per million tokens and differ by model. On OpenAI's pricing page, [GPT-6 Luna](/models/gpt-6-luna/), the lowest-priced of the four GPT-6 models in its flagship table, costs $0.10 per million input tokens and $0.50 per million output tokens; [GPT-6.2 Sol](/models/gpt-6-2-sol/) costs $2 / $10. Take one request with 1,000 input tokens and 500 output tokens:
+
+| Model | Cost of one request | Requests per $5 |
+| --- | --- | --- |
+| GPT-6 Luna | $0.0001 + $0.00025 = $0.00035 | About 14,285 |
+| GPT-6.2 Sol | $0.002 + $0.005 = $0.007 | About 714 |
+
+These are list prices at the standard rate. Cached input, the Batch API and other options change the rate, as explained in our guide on [how to read AI API pricing](/blog/how-to-read-ai-api-pricing/); every current model's price is in the [pricing table](/pricing/).
+
+## Common problems
+
+A ChatGPT subscription does not fund the API. The exception is a benefit on eligible Pro and Business plans that grants monthly API credits, up to $500 a month, to an API organization the subscriber owns and links; OpenAI's quickstart tells eligible subscribers to claim those and check the grant before buying credits. If a key stops working, check the error code first: a billing error, a spend limit and a rate limit each return HTTP 429 but need different fixes. If you lose a key, delete it from the API keys page and create a new one; OpenAI notes that applications relying on a deleted key may stop working, so update them first.
+
+Model Ledger is independent and not affiliated with OpenAI. Create keys only on OpenAI's own platform and never share them.

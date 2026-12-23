@@ -1,0 +1,11 @@
+{
+  "id": "hollow",
+  "slug": "hollow",
+  "name": "Hollow Labs",
+  "tagline": { "en": "Fixture company with no models and no posts.", "tr": "Modeli ve yazısı olmayan test şirketi." },
+  "description": {
+    "en": "Fixture data. Hollow Labs has no tracked models and no articles, so its page must show empty states.",
+    "tr": "Test verisi. Hollow Labs'ın takip edilen modeli ve yazısı yok; sayfası boş durumları göstermeli."
+  },
+  "website": "https://hollow-labs.dev"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "moonshot",
+  "slug": "moonshot",
+  "name": "Moonshot AI",
+  "tagline": {
+    "en": "The AI company behind the Kimi models.",
+    "tr": "Kimi modellerinin arkasındaki yapay zekâ şirketi."
+  },
+  "description": {
+    "en": "Moonshot AI develops the Kimi models, which are offered to developers through the Kimi API platform. Its current flagship line is the K3 series, with a context window of about one million tokens. Model Ledger is independent and not affiliated with Moonshot AI.",
+    "tr": "Moonshot AI, geliştiricilere Kimi API platformu üzerinden sunulan Kimi modellerini geliştiriyor. Güncel amiral gemisi hattı, yaklaşık bir milyon token bağlam penceresine sahip K3 serisi. Model Ledger bağımsızdır ve Moonshot AI ile bağlantılı değildir."
+  },
+  "website": "https://www.kimi.com",
+  "officialDomains": ["kimi.com", "kimi.ai", "moonshot.ai", "moonshot.cn"]
+}

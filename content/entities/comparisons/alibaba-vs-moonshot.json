@@ -1,0 +1,16 @@
+{
+  "id": "alibaba-vs-moonshot",
+  "kind": "companies",
+  "items": [
+    "alibaba",
+    "moonshot"
+  ],
+  "title": {
+    "en": "Alibaba Cloud vs Moonshot AI: Qwen and Kimi API prices",
+    "tr": "Alibaba Cloud ile Moonshot AI: Qwen ve Kimi fiyatları"
+  },
+  "intro": {
+    "en": "Alibaba Cloud and Moonshot AI compete for the same developers, and Alibaba's Model Studio also hosts Kimi models next to its own Qwen line. Their flagship releases have tracked each other through 2026: Moonshot's Kimi K3 came out on July 16 and Alibaba's Qwen3.8-Max on August 2, then Kimi K3.1 Pro on October 24 and Qwen4-Max on November 16. On price, Qwen4-Max at $1.50 / $4.50 per million input / output tokens costs less than Kimi K3.1 Pro at $2 / $10 and well under Kimi K3 at $3 / $15. For Alibaba these are Model Studio's Singapore rates; other regions price differently. At the low end Qwen3.8-Flash costs $0.15 / $0.47, while Moonshot's Kimi K3.2 Flash, announced on December 22, 2026 at $0.30 / $1.20, is not yet callable (all prices December 22, 2026). Current models on both sides read text, images and video, with 1,000,000-token windows at Alibaba and 1,048,576 on Kimi's K3 line. Moonshot has published open weights for Kimi K3, and Alibaba releases some Qwen models as open weights. Benchmark results are not covered.",
+    "tr": "Alibaba Cloud ve Moonshot AI aynı geliştiriciler için yarışıyor; Alibaba'nın Model Studio platformu kendi Qwen serisinin yanında Kimi modellerini de barındırıyor. 2026 boyunca amiral gemisi modelleri birbirini izledi: Moonshot'ın Kimi K3'ü 16 Temmuz'da, Alibaba'nın Qwen3.8-Max'i 2 Ağustos'ta çıktı; ardından 24 Ekim'de Kimi K3.1 Pro, 16 Kasım'da Qwen4-Max geldi. Fiyatta milyon girdi / çıktı tokenı başına 1,50 $ / 4,50 $'lık Qwen4-Max, 2 $ / 10 $'lık Kimi K3.1 Pro'dan ucuz ve 3 $ / 15 $'lık Kimi K3'ün epey altında. Alibaba için bunlar Model Studio'nun Singapur fiyatları; diğer bölgelerde fiyatlar farklı. Alt uçta Qwen3.8-Flash 0,15 $ / 0,47 $; Moonshot'ın 22 Aralık 2026'da 0,30 $ / 1,20 $ ile duyurduğu Kimi K3.2 Flash ise henüz çağrılamıyor (tüm fiyatlar 22 Aralık 2026). İki taraftaki güncel modeller metin, görsel ve video okuyor; pencereler Alibaba'da 1.000.000, Kimi'nin K3 serisinde 1.048.576 token. Moonshot, Kimi K3'ün ağırlıklarını açık yayımladı; Alibaba da bazı Qwen modellerini açık ağırlıklı olarak yayımlıyor. Benchmark sonuçları kapsamda değil."
+  }
+}

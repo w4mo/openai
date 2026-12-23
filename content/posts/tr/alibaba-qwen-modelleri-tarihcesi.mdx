@@ -1,0 +1,135 @@
+---
+title: "Alibaba Qwen modelleri tarihçesi: Qwen2.5'ten Qwen4'e"
+description: "2024'teki Qwen2.5'ten Kasım 2026'daki Qwen4-Max'e tüm Qwen modelleri: API ve açık ağırlıklı sürümler, tarihler, bağlam pencereleri, fiyatlar ve emeklilikler."
+lang: tr
+translationKey: qwen-models-timeline
+type: timeline
+publishedAt: 2026-12-22
+updatedAt: 2026-12-22
+companies:
+  - alibaba
+models:
+  - qwen2-5-max
+  - qwen3-max
+  - qwen3-7-plus
+  - qwen3-8-max
+  - qwen3-8-flash
+  - qwen4-max
+topics:
+  - history
+  - model-guides
+  - open-models
+summary:
+  - "Qwen iki kanaldan ilerliyor: Hugging Face'te açık ağırlıklı model aileleri ve Alibaba Cloud Model Studio'da ücretli Max, Plus ve Flash modelleri."
+  - "Max katmanındaki amiral gemisi Qwen2.5-Max'ten (Ocak 2025) Qwen3-Max, Qwen3.8-Max ve Qwen4-Max'e (Kasım 2026) uzandı."
+  - "Qwen4-Max uluslararası bölgede milyon girdi / çıktı tokeni başına 1,50 $ / 4,50 $; Qwen3.8-Max ise 2 $ / 6 $."
+  - "En yeni açık ağırlıklı sürüm, 4 Aralık 2026 tarihli ve Apache 2.0 lisanslı Qwen4-35B-A3B."
+sources:
+  - title: "Qwen2.5-Max: Exploring the Intelligence of Large-scale MoE Model"
+    url: "https://qwenlm.github.io/blog/qwen2.5-max/"
+    publisher: "Qwen"
+    retrievedAt: 2026-12-22
+  - title: "Qwen2.5: A Party of Foundation Models"
+    url: "https://qwenlm.github.io/blog/qwen2.5/"
+    publisher: "Qwen"
+    retrievedAt: 2026-12-22
+  - title: "Qwen3: Think Deeper, Act Faster"
+    url: "https://qwenlm.github.io/blog/qwen3/"
+    publisher: "Qwen"
+    retrievedAt: 2026-12-22
+  - title: "Newly released models"
+    url: "https://www.alibabacloud.com/help/en/model-studio/newly-released-models"
+    publisher: "Alibaba Cloud"
+    retrievedAt: 2026-12-22
+  - title: "Model pricing"
+    url: "https://www.alibabacloud.com/help/en/model-studio/model-pricing"
+    publisher: "Alibaba Cloud"
+    retrievedAt: 2026-12-22
+  - title: "Model deprecation"
+    url: "https://www.alibabacloud.com/help/en/model-studio/model-depreciation"
+    publisher: "Alibaba Cloud"
+    retrievedAt: 2026-12-22
+  - title: "Qwen/Qwen4-35B-A3B model card"
+    url: "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+    publisher: "Hugging Face"
+    retrievedAt: 2026-12-22
+  - title: "Qwen/Qwen3.8-2.4T-A95B model card"
+    url: "https://huggingface.co/Qwen/Qwen3.8-2.4T-A95B"
+    publisher: "Hugging Face"
+    retrievedAt: 2026-12-22
+  - title: "Model Studio models (archived copy, 9 April 2025)"
+    url: "https://web.archive.org/web/20250409115449/https://www.alibabacloud.com/help/en/model-studio/models"
+    publisher: "Alibaba Cloud"
+    retrievedAt: 2026-12-22
+  - title: "Model Studio models (archived copy, 2 October 2025)"
+    url: "https://web.archive.org/web/20251002105154/https://www.alibabacloud.com/help/en/model-studio/models"
+    publisher: "Alibaba Cloud"
+    retrievedAt: 2026-12-22
+draft: false
+---
+
+Alibaba'nın Qwen modelleri, eskiden yeniye amiral gemileriyle şöyle sıralanıyor: Qwen2.5 (Eylül 2024), Qwen2.5-Max (Ocak 2025), Qwen3 (Nisan 2025), Qwen3-Max (Eylül 2025), 2026 boyunca Qwen3.5'ten Qwen3.8'e uzanan seri ve 16 Kasım 2026'da çıkan Qwen4-Max. Bu tarihçe her sürümü tarihi, bağlam penceresi, uluslararası liste fiyatı ve varsa kullanımdan kaldırılma tarihiyle, Qwen ekibinin yazılarına ve Alibaba Cloud Model Studio belgelerine dayanarak veriyor; kaynaklar 22 Aralık 2026'da okundu.
+
+## İki kanal: açık ağırlıklar ve Model Studio
+
+Tongyi Qianwen olarak da bilinen Qwen iki yoldan yayımlanıyor. Qwen ekibi herkesin indirebileceği açık ağırlıklı model aileleri çıkarıyor; [Alibaba Cloud](/tr/alibaba/) ise barındırılan modelleri Model Studio'da üç katmanda satıyor ve bunları "en iyi performans" (Max), "varsayılan seçim" (Plus) ve "önce maliyet" (Flash) diye tanımlıyor. İki kanal aynı sürüm numaralarını paylaşıyor ama her zaman aynı modelleri değil: örneğin Qwen2.5-Max, Qwen Chat ve API üzerinden sunuldu; tanıtım yazısında ağırlıklarını indirme seçeneği yok. Model Studio, Qwen3.8-2.4T-A95B ve Qwen4-35B-A3B gibi bazı açık ağırlıklı sürümleri de barındırıyor.
+
+Model Studio fiyatları dağıtım bölgesine göre değişiyor. Buradaki rakamlar, milyon token başına ABD doları cinsinden uluslararası (Singapur) liste fiyatları; [yapay zekâ API fiyat tablomuzdaki](/tr/pricing/) fiyatlarla aynı.
+
+## Max katmanındaki amiral gemileri
+
+| Model | Uluslararası çıkış | Bağlam penceresi | Milyon token başına girdi / çıktı (liste fiyatı) | 22 Aralık 2026 itibarıyla durumu |
+| --- | --- | --- | --- | --- |
+| Qwen2.5-Max | 28 Ocak 2025 | 32.768 | 1,60 $ / 6,40 $ | 13 Mayıs 2026'da kaldırıldı (Pekin ve Singapur) |
+| Qwen3-Max | 24 Eylül 2025 | 262.144 | 1,20 $ / 6 $ | 10 Ekim 2026'da kaldırıldı |
+| Qwen3.8-Max | 2 Ağustos 2026 | 1M | 2 $ / 6 $ | Eski modeller arasında listeleniyor |
+| Qwen4-Max | 16 Kasım 2026 | 1M | 1,50 $ / 4,50 $ | Güncel amiral gemisi |
+
+İki fiyat için not gerekiyor. Qwen2.5-Max fiyatı, doğrulayabildiğimiz en erken fiyat; Model Studio model listesinin Nisan 2025 tarihli bir kopyasından alındı, çıkış günündeki fiyat bulunamadı. Qwen3-Max istem uzunluğuna göre faturalanıyordu; tabloda aynı listenin Ekim 2025 tarihli bir kopyasındaki, 32K tokene kadar istemler için geçerli en düşük kademe var. Qwen3-Max güncel fiyat sayfasında artık yer almıyor. Qwen3-Max ile Qwen3.8-Max arasında, bu sitenin ayrı bir model olarak izlemediği qwen3.7-max (Mayıs 2026) vardı.
+
+Satırlar boyunca bağlam penceresi 32.768 tokenden 1 milyona çıktı; amiral geminin çıktı fiyatı milyon token başına 6,40 dolardan 4,50 dolara indi. [Qwen4-Max](/tr/models/qwen4-max/), yerini aldığı [Qwen3.8-Max](/tr/models/qwen3-8-max/)'ten hem girdide hem çıktıda ucuz.
+
+## 2024'ten 2026'ya tarihçe
+
+### 2024 ve 2025
+
+- 19 Eylül 2024: 0,5 ile 72 milyar parametre arasında yedi boyuttan oluşan Qwen2.5 açık ağırlıklı ailesi; ön eğitim verisi 18 trilyon tokene kadar, bağlamı 128K tokene kadar. 3B ve 72B dışındaki tüm modeller Apache 2.0 lisanslı.
+- 28 Ocak 2025: 20 trilyonu aşkın token üzerinde ön eğitimden geçmiş büyük bir uzman karışımı modeli olan [Qwen2.5-Max](/tr/models/qwen2-5-max/), Model Studio'da `qwen-max-2025-01-25` adıyla çıktı.
+- 29 Nisan 2025: Apache 2.0 lisanslı Qwen3 açık ağırlıklı ailesi: 0,6B ile 32B arasında altı yoğun model ve iki uzman karışımı modeli, Qwen3-30B-A3B ile Qwen3-235B-A22B; hepsinde düşünmeli ve düşünmesiz mod var.
+- 28 Temmuz 2025: 1 milyon tokenlık bağlam penceresi ve uzunluğa göre kademeli fiyatlandırmaya sahip ilk `qwen-plus` sürümü.
+- 13 Ağustos 2025: Model Studio, eski Qwen1.5 ve Qwen2 açık kaynak modellerini kaldırdı.
+- 5 Eylül 2025: düşünmeli ve düşünmesiz modları tek modelde birleştiren `qwen3-max-preview`.
+- 24 Eylül 2025: [Qwen3-Max](/tr/models/qwen3-max/) (`qwen3-max-2025-09-23`) uluslararası bölgede yayımlandı.
+
+### 2026
+
+- 23 Ocak 2026: yeni Qwen3-Max sürümü `qwen3-max-2026-01-23`, düşünme modunda web araması ve kod yorumlayıcı ekledi.
+- 15 Şubat 2026: `qwen3.5-plus`; ardından 23 Şubat'ta `qwen3.5-flash`.
+- 1 Nisan 2026: `qwen3.6-plus`; ardından 17 Nisan'da `qwen3.6-flash`.
+- 13 Mayıs 2026: Model Studio, Pekin ve Singapur bölgelerinde Qwen2.5-Max'i (`qwen-max-2025-01-25`) ve barındırdığı Qwen2.5 açık modellerini kaldırdı.
+- 21 Mayıs 2026: başlangıçta yalnızca metin işleyen `qwen3.7-max`; 10 Haziran sürümü görsel anlama ekledi.
+- 1 Haziran 2026: [Qwen3.7-Plus](/tr/models/qwen3-7-plus/), 1 milyon tokenlık bağlam penceresi ile görsel ve video anlama özelliğiyle uluslararası bölgeye geldi. 256K tokene kadar istemlerde liste fiyatı milyon girdi tokeni için 0,40 dolar, milyon çıktı tokeni için 1,60 dolar (22 Aralık 2026'da %20'lik süreli bir indirim uygulanıyor).
+- 21 Temmuz 2026: fiyatı istem uzunluğuna göre kademelenen `qwen3.7-flash`.
+- 2 Ağustos 2026: Qwen3.8-Max metin, akıl yürütme ve görsel anlama özellikleriyle uluslararası bölgede yayımlandı. Geliştirilmiş `qwen3.8-max-0902` sürümü 2 Eylül'de geldi.
+- 12 Ağustos 2026: 2,4 trilyon toplam ve yaklaşık 95 milyar etkin parametreli, 1 milyon tokenlık bağlam penceresine sahip açık ağırlıklı model Qwen3.8-2.4T-A95B.
+- 26 Ağustos 2026: [Qwen3.8-Flash](/tr/models/qwen3-8-flash/), 1 milyon tokene kadar istemlerde tek fiyatla, 0,15 $ / 0,47 $ olarak uluslararası bölgede yayımlandı.
+- 10 Ekim 2026: Model Studio, Qwen3-Max'i tüm sürümleri ve önizlemeleriyle birlikte kaldırdı.
+- 11 Kasım 2026: `qwen4-max-preview`; 25 Kasım'da kaldırıldı ve istekler standart fiyattan tam modele yönlendirildi.
+- 16 Kasım 2026: metin, görsel ve video anlama ile derin düşünmeyi birleştiren uzman karışımı modeli Qwen4-Max uluslararası bölgede yayımlandı.
+- 4 Aralık 2026: 35 milyar toplam ve yaklaşık 3 milyar etkin parametreli, 1 milyon tokenlık bağlam penceresine sahip, Apache 2.0 lisanslı açık ağırlıklı model Qwen4-35B-A3B.
+- 8 Aralık 2026: Qwen3.7-Plus, Qwen3.8-Flash ve Qwen4-Max, Model Studio'nun Global dağıtım kapsamına eklendi.
+
+## Açık ağırlıklı sürümler ve lisansları
+
+| Sürüm tarihi | Açık ağırlıklı model | Boyut | Lisans |
+| --- | --- | --- | --- |
+| 19 Eylül 2024 | Qwen2.5 ailesi | 0,5B ile 72B arası, yoğun | Apache 2.0; 3B ve 72B modeller hariç |
+| 29 Nisan 2025 | Qwen3 ailesi | 0,6B ile 32B arası yoğun; 30B ve 235B uzman karışımı | Apache 2.0 |
+| 12 Ağustos 2026 | Qwen3.8-2.4T-A95B | 2,4T toplam, yaklaşık 95B etkin | Modele özgü bir lisans; Hugging Face'te adı "qwen3.8-max" |
+| 4 Aralık 2026 | Qwen4-35B-A3B | 35B toplam, yaklaşık 3B etkin | Apache 2.0 |
+
+Görülen düzen şu: en büyük Qwen modelleri önce ücretli API modeli olarak geliyor; açık sürümler ya daha küçük modeller oluyor ya da Qwen3.8-2.4T-A95B örneğindeki gibi kendine özgü bir lisansla çıkıyor. [2026'da açık kaynak yapay zekâ modelleri](/tr/blog/acik-kaynak-yapay-zeka-modelleri-2026/) yazımız bu lisansları DeepSeek, Meta, Mistral ve diğerlerininkiyle karşılaştırıyor.
+
+## Model Studio'da sırada ne var?
+
+Model Studio bir kaldırma daha duyurdu: `qwen3.5-plus`, sürümleri ve `qwen3.5-397b-a17b` 19 Ocak 2027'de kapanıyor; yeni satın almalar 18 Kasım 2026'da durduruldu. Alibaba Cloud'un politikası, genel kullanımdaki bir modeli kapatmadan en az üç ay önce bildirimde bulunmak. Qwen ekibinin yazılarındaki kıyaslama sonuçları üreticinin kendi ölçümleri olduğu için burada tekrarlanmıyor.

@@ -1,0 +1,21 @@
+{
+  "id": "claude-opus-5-6",
+  "slug": "claude-opus-5-6",
+  "name": "Claude Opus 5.6",
+  "companyId": "anthropic",
+  "status": "current",
+  "releaseDate": "2026-12-21",
+  "contextWindowTokens": 1000000,
+  "modalities": ["text", "image"],
+  "pricing": {
+    "inputPerMTok": 4,
+    "outputPerMTok": 20,
+    "currency": "USD",
+    "asOf": "2026-12-22",
+    "sourceUrl": "https://platform.claude.com/docs/en/models/overview"
+  },
+  "summary": {
+    "en": "Anthropic's model for long-running agentic coding and knowledge work, and the one it suggests starting with for most workloads. Released on December 21, 2026, it accepts text and images, returns text, has a 1M-token context window and costs $4 per million input tokens and $20 per million output tokens.",
+    "tr": "Anthropic'in uzun süren ajan tabanlı kodlama ve bilgi işi için tanımladığı, çoğu iş yükü için başlangıç olarak önerdiği model. 21 Aralık 2026'da çıktı; metin ve görsel alır, metin üretir, 1 milyon tokenlık bağlam penceresi var ve fiyatı milyon girdi tokeni için 4 dolar, milyon çıktı tokeni için 20 dolar."
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "id": "meta-vs-openai",
+  "kind": "companies",
+  "items": [
+    "openai",
+    "meta"
+  ],
+  "intro": {
+    "en": "For most of the past three years Meta and OpenAI took opposite routes. Meta released Llama 2, Llama 3, Llama 3.1 and Llama 4 between 2023 and 2025 as downloadable weights, while OpenAI sold access to its GPT models through an API. Since April 2026 Meta's new models come from Meta Superintelligence Labs under the Muse name, and some are now sold per token through the Meta Model API: Muse Wonder at $4 / $20 per million input / output tokens, Muse Spark 1.3 at $1.25 / $4.25 and Muse Ember 1.1 at $0.07 / $0.35, each with a 1,048,576-token context. OpenAI's nearest rungs are GPT-6.3 Astra at $8 / $40, GPT-6.2 Sol at $2 / $10 and GPT-6 Luna at $0.10 / $0.50 (all December 22, 2026). Meta still publishes weights as well, for example Muse Spark Open on October 15, 2026 under the Muse Model License; OpenAI's open-weight models, gpt-oss, date from August 2025. All three Muse API models accept audio and video next to text and images. Llama models show no price because Meta distributed them as weights rather than selling them per token, and quality is not compared here.",
+    "tr": "Son üç yılın büyük bölümünde Meta ile OpenAI ters yönlerde ilerledi. Meta, Llama 2, Llama 3, Llama 3.1 ve Llama 4'ü 2023-2025 arasında indirilebilir ağırlıklar olarak yayımladı; OpenAI ise GPT modellerine API üzerinden ücretli erişim sattı. Nisan 2026'dan bu yana Meta'nın yeni modelleri Meta Superintelligence Labs'den Muse adıyla çıkıyor ve bir kısmı Meta Model API'de token başına satılıyor: milyon girdi / çıktı tokenı başına Muse Wonder 4 $ / 20 $, Muse Spark 1.3 1,25 $ / 4,25 $, Muse Ember 1.1 0,07 $ / 0,35 $; hepsinde bağlam 1.048.576 token. OpenAI'ın en yakın basamakları 8 $ / 40 $'lık GPT-6.3 Astra, 2 $ / 10 $'lık GPT-6.2 Sol ve 0,10 $ / 0,50 $'lık GPT-6 Luna (tümü 22 Aralık 2026). Meta ağırlık yayımlamayı da sürdürüyor; örneğin Muse Spark Open'ı 15 Ekim 2026'da Muse Model License ile çıkardı. OpenAI'ın açık ağırlıklı modelleri gpt-oss ise Ağustos 2025 tarihli. Üç Muse API modeli de metin ve görselin yanında ses ve video kabul ediyor. Llama modellerinde fiyat yok, çünkü Meta onları token başına satmadı, ağırlık olarak dağıttı. Kalite bu sayfada karşılaştırılmıyor."
+  }
+}

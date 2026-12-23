@@ -1,0 +1,133 @@
+---
+title: "Claude Opus vs Sonnet vs Haiku, plus Fable and Mythos"
+description: "What Anthropic says each Claude tier is for, from Haiku to Fable and the restricted Mythos line, and what each costs per million tokens in December 2026."
+lang: en
+translationKey: claude-opus-sonnet-haiku-fable-mythos-explained
+type: explainer
+publishedAt: 2026-12-22
+updatedAt: 2026-12-23
+companies:
+  - anthropic
+models:
+  - claude-fable-5-2
+  - claude-mythos-5-2
+  - claude-opus-5-6
+  - claude-sonnet-5-6
+  - claude-haiku-5-5
+  - claude-opus-5-5
+  - claude-fable-5
+  - claude-3-opus
+topics:
+  - model-guides
+  - api-pricing
+summary:
+  - "Anthropic sells five Claude lines: Haiku, Sonnet, Opus and Fable for everyone, and Mythos for verified organizations only."
+  - "Current API prices per million input / output tokens: Fable 5.2 $8 / $40, Opus 5.6 $4 / $20, Sonnet 5.6 $2 / $10, Haiku 5.5 from $0.10 / $0.50."
+  - "Anthropic advises starting with Claude Opus 5.6 for most workloads and moving to Fable 5.2 only when Opus falls short."
+  - "Mythos 5.2 has the same specifications and price as Fable 5.2; the difference is who may use it."
+sources:
+  - title: "Models overview"
+    url: "https://platform.claude.com/docs/en/models/overview"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-22
+  - title: "Choosing the right model"
+    url: "https://platform.claude.com/docs/en/about-claude/models/choosing-a-model"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-22
+  - title: "Pricing"
+    url: "https://platform.claude.com/docs/en/about-claude/pricing"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-22
+  - title: "Claude Mythos 5.2 model page"
+    url: "https://platform.claude.com/docs/en/models/mythos-5-2/overview"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-22
+  - title: "Claude Haiku 5.5 model page"
+    url: "https://platform.claude.com/docs/en/models/haiku-5-5/overview"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-22
+  - title: "Claude Fable 5 model page"
+    url: "https://platform.claude.com/docs/en/models/fable-5/overview"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-22
+  - title: "Claude Fable 5.1 model page"
+    url: "https://platform.claude.com/docs/en/models/fable-5-1/overview"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-22
+  - title: "Project Glasswing"
+    url: "https://www.anthropic.com/glasswing"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-22
+  - title: "Introducing the next generation of Claude (Claude 3)"
+    url: "https://www.anthropic.com/news/claude-3-family"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-22
+draft: false
+---
+
+Claude Opus, Sonnet and Haiku are three price tiers of the same model family: Anthropic positions Opus for long-running agentic coding and knowledge work, Sonnet as the balance of speed and capability, and Haiku for high-volume, latency-sensitive tasks. Since June 2026 two more lines sit above them, Fable for demanding reasoning and long-horizon agent work, and Mythos, which matches Fable but is open only to verified organizations. On 22 December 2026 the newest model in each line cost from $0.10 to $8 per million input tokens; the older Claude Fable 5 and 5.1, still on sale, cost $10.
+
+Everything below about what a tier is for is Anthropic's own description, taken from its models overview, its "Choosing the right model" guide and its model pages, retrieved on 22 December 2026. This article does not rank the models by quality. Prices are US dollars per million input / output tokens on the Claude API; our [pricing table](/pricing/) shows them next to other labs' rates.
+
+## The five lines at a glance
+
+| Line | Current model | How Anthropic describes it | Price per 1M tokens (input / output) | Released | Default effort |
+| --- | --- | --- | --- | --- | --- |
+| Fable | Claude Fable 5.2 | "For demanding reasoning and long-horizon agentic work" | $8 / $40 | 9 November 2026 | high |
+| Mythos | Claude Mythos 5.2 | "Claude Fable 5.2 for verified organizations" | $8 / $40 | 9 November 2026 | high |
+| Opus | Claude Opus 5.6 | "For long-running agentic coding and knowledge work" | $4 / $20 | 21 December 2026 | medium |
+| Sonnet | Claude Sonnet 5.6 | "The best combination of speed and intelligence" | $2 / $10 | 21 December 2026 | medium |
+| Haiku | Claude Haiku 5.5 | "For high-volume, latency-sensitive tasks such as classification, extraction, and routing" | from $0.10 / $0.50 | 7 October 2026 | medium |
+
+All five have a one-million-token context window and up to 128,000 output tokens, and all take text and images in and give text out. Anthropic's overview lists the comparative latency as moderate for Fable, Mythos and Opus, fast for Sonnet and fastest for Haiku.
+
+## Haiku: the high-volume tier
+
+Anthropic's Haiku 5.5 page says the model is built for "classification, routing, extraction, and subagent tasks". In its selection guide Anthropic lists Haiku for "the lowest latency and price", with real-time applications and cost-sensitive deployments as examples, and suggests an "efficiency-first" approach that starts with Haiku and upgrades only if needed.
+
+Claude Haiku 5.5 is the only current model priced by prompt length: $0.10 / $0.50 for prompts up to 100,000 tokens and $0.50 / $2.50 for prompts over 100,000 tokens. That is why the overview labels its price "from".
+
+## Sonnet: the middle tier
+
+Anthropic calls Sonnet 5.6 "the best combination of speed and intelligence". Its selection matrix places Sonnet where a team needs "speed and capability for well-scoped coding, agent, and enterprise workloads", naming bug fixes, targeted code generation, data analysis and content creation. At $2 / $10, Claude Sonnet 5.6 costs half as much as Opus 5.6.
+
+## Opus: the default starting point
+
+Anthropic's overview says: "If you're unsure which model to use, start with Claude Opus 5.6 for most workloads." The selection matrix lists Opus for "complex agentic coding and enterprise work", with multihour autonomous coding agents, large-scale refactoring and computer use as examples. The pricing page gives the same advice for cost control: start with Opus 5.6, then try a lower effort level or a cheaper model.
+
+Opus has also become cheaper over time. Claude 3 Opus launched in March 2024 at $15 / $75; Claude Opus 5.5 and Opus 5.6 cost $4 / $20. Older Opus models that are still active, such as Opus 5 and Opus 4.8, stay at $5 / $25.
+
+## Fable: the top tier for all customers
+
+Fable first appeared on 9 June 2026. Anthropic's selection guide describes Claude Fable 5.2 as "Anthropic's most capable model open to all customers" and says to move to it "if your evals at `xhigh` or `max` effort still fall short" on Opus 5.6. Its example uses are agent sessions that run for hours, multistep deep research, and analysis carried through to a finished document, spreadsheet or deck.
+
+Of the five models in the table, Fable 5.2 and Mythos 5.2 are the only ones with a default effort of high (the older Fable 5 and Fable 5.1 also default to high), and the 5.2 models' cache reads are billed at 0.025 times the input price. Fable models, like Opus 5.6, have data-retention conditions: Anthropic's release notes state that Fable 5 requires 30-day data retention and is not available under zero data retention, and its overview tells organizations with that arrangement to check the retention rules before choosing Fable 5.2 or Opus 5.6. Claude Fable 5, the first version, still costs $10 / $50.
+
+## Mythos: the restricted line
+
+Mythos is the line most people cannot use. Anthropic's Mythos 5.2 page describes it as "Claude Fable 5.2 for verified organizations", with "the same specifications and pricing". Access is through Anthropic's verification programs, such as its Cyber Verification Program, and the Fable 5 page says Mythos "is offered separately for defensive cybersecurity workflows".
+
+The line began with Claude Mythos Preview on 7 April 2026, which Anthropic's Project Glasswing page calls "a general-purpose, unreleased frontier model", offered by invitation for defensive security work. That page says Anthropic has no plans for a general release and that, after the credit-funded preview, participants would pay $25 / $125 per million tokens. Mythos Preview has been deprecated since 9 June 2026.
+
+## What one request costs on each tier
+
+The table works through one request with 10,000 input tokens and 2,000 output tokens at standard rates, without caching or batch discounts. For Opus 5.6 the sum is 10,000 / 1,000,000 × $4 = $0.04 for input plus 2,000 / 1,000,000 × $20 = $0.04 for output, so $0.08 in total.
+
+| Model | Cost of 10,000 input + 2,000 output tokens | Relative to Haiku 5.5 |
+| --- | --- | --- |
+| Claude Fable 5.2 | $0.16 | 80 times |
+| Claude Opus 5.6 | $0.08 | 40 times |
+| Claude Sonnet 5.6 | $0.04 | 20 times |
+| Claude Haiku 5.5 | $0.002 | baseline |
+
+Mythos 5.2 costs the same as Fable 5.2. The Batch API halves all of these figures.
+
+## How the tier names started
+
+Anthropic introduced the three original names on 4 March 2024 with Claude 3. Its launch post presented Claude 3 Opus as the highest-capability model, for work such as task automation and research; Claude 3 Sonnet as the middle ground between capability and speed for enterprise workloads; and Claude 3 Haiku as a quick, lightweight model for near-instant replies such as live customer support. Fable and Mythos were added in 2026. The order in which each tier was updated is in our [list of every Claude version](/blog/claude-versions-model-history/), and the [Anthropic overview](/anthropic/) summarises how the company bills.
+
+## Limits of this explainer
+
+Anthropic's descriptions are marketing positions, not test results, and this article adds no benchmark data. Tier prices change with each generation; check the [Claude Opus 5.6](/models/claude-opus-5-6/) and other model pages here or Anthropic's pricing page before budgeting.
+
+Which of these tiers fits a given task is covered in [which Claude model to use](/blog/which-claude-model-to-use/), and OpenAI's tier names in [OpenAI's current API models explained](/blog/openai-current-api-models-explained/).

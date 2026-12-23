@@ -1,0 +1,133 @@
+---
+title: "Bağlam penceresi nedir? Context window ve çıktı sınırı"
+description: "Bağlam penceresi (context window), bir modelin tek istekte istem ve yanıt için kullanabildiği token bütçesidir. Çıktı sınırından farkı, sağlayıcı örnekleriyle."
+lang: tr
+translationKey: what-is-a-context-window
+type: explainer
+publishedAt: 2026-12-22
+updatedAt: 2026-12-23
+companies:
+  - anthropic
+  - openai
+  - google
+  - deepseek
+  - xai
+models:
+  - gpt-6-3-astra
+  - gpt-4o
+  - gemini-4-carbon
+  - claude-opus-5-6
+  - claude-haiku-5-5
+  - claude-haiku-4-5
+  - deepseek-v4-pro
+  - grok-4-7
+topics:
+  - model-guides
+  - api-pricing
+  - concepts
+summary:
+  - "Bağlam penceresi, bir modelin tek istekte işleyebileceği en yüksek token sayısıdır; istem, önceki konuşma ve modelin yazdığı yanıt birlikte sayılır."
+  - "Çıktı sınırı yalnızca yanıta uygulanan ayrı ve daha küçük bir tavandır: GPT-6.3 Astra'nın penceresi 1.050.000 token, ama en fazla 128.000 token yazabiliyor."
+  - "Sohbette önceki her tur yeniden gönderilir; bu yüzden mesajlar kısa olsa da konuşma pencereyi doldurur."
+  - "Uzun istemler token başına daha pahalı olabilir: OpenAI ve xAI bir eşikten sonra daha yüksek oran uygular, Anthropic ise çoğu modelde 1 milyonun tamamında aynı oranı alır."
+sources:
+  - title: "Context windows"
+    url: "https://platform.claude.com/docs/en/build-with-claude/context-windows"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-22
+  - title: "GPT-6.3 Astra model page"
+    url: "https://developers.openai.com/api/docs/models/gpt-6.3-astra"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-22
+  - title: "OpenAI API pricing"
+    url: "https://developers.openai.com/api/docs/pricing"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-22
+  - title: "Introducing GPT-4.1 in the API"
+    url: "https://openai.com/index/gpt-4-1/"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-22
+  - title: "GPT-4o model page"
+    url: "https://developers.openai.com/api/docs/models/gpt-4o"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-22
+  - title: "Gemini 4 Carbon model page"
+    url: "https://aistudio.google.com/docs/models/gemini-4-carbon"
+    publisher: "Google"
+    retrievedAt: 2026-12-22
+  - title: "DeepSeek models and pricing"
+    url: "https://api-docs.deepseek.com/quick_start/pricing"
+    publisher: "DeepSeek"
+    retrievedAt: 2026-12-22
+  - title: "Grok 4.7 model page"
+    url: "https://docs.grok.com/developers/models/grok-4.7"
+    publisher: "SpaceX Super Intelligence"
+    retrievedAt: 2026-12-22
+  - title: "Claude Haiku 5.5 model page"
+    url: "https://platform.claude.com/docs/en/models/haiku-5-5/overview"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-22
+draft: false
+---
+
+Bağlam penceresi (context window), bir dil modelinin tek bir istekte dikkate alabileceği en büyük metin miktarıdır ve token cinsinden ölçülür. O istekte modelin gördüğü ve yazdığı her şeyi kapsar: talimatlar, o ana kadarki konuşma, belgeler veya görseller ve modelin ürettiği yanıt. Anthropic'in belgeleri bunu modelin "çalışma belleği" olarak tanımlıyor ve modelin eğitildiği çok daha büyük veri kümesinden ayırıyor.
+
+Bu yazı pencereye nelerin sayıldığını, çıktı sınırından nasıl ayrıldığını ve bir istek sığmadığında ne olduğunu anlatıyor. Takip ettiğimiz her güncel modelin penceresini boyuta göre sıralı görmek için [bağlam penceresi karşılaştırmamıza](/tr/blog/baglam-penceresi-karsilastirmasi/) bakabilirsiniz.
+
+## Kelime değil, token
+
+Pencereler token ile ölçülür; token, modelin tokenleştiricisinin metni böldüğü birimdir. Bir token çoğu zaman kısa bir kelime ya da uzun bir kelimenin parçasıdır; bu yüzden aynı metin farklı modellerde farklı token sayısı verir. Görseller, PDF sayfaları ve ses de tokena dönüştürülür. Anthropic örneğin güncel modellerine giden tek bir isteğin 600'e kadar görsel veya PDF sayfası içerebileceğini ve bir isteğin token sınırına varmadan boyut sınırına takılabileceğini belirtiyor.
+
+Sayım tokenleştiriciye bağlı olduğu için laboratuvarlar arası pencere karşılaştırması yaklaşıktır. Bir laboratuvardaki 1 milyon tokenlık pencere ile bir başkasındaki 1 milyon tokenlık pencere tam olarak aynı sayıda kelime almaz.
+
+## Pencereye neler sayılır
+
+Anthropic'in belgeleri kendi API'sinde nelerin sayıldığını listeliyor: sistem istemi, araç sonuçları, görseller ve belgeler dahil konuşmadaki her mesaj, araç tanımları ve modelin ürettiği çıktı; akıl yürütme ("thinking") tokenları da buna dahil. Diğer laboratuvarlar da model özelliklerinde aynı fikri anlatıyor.
+
+Sohbette model önceki turları kendiliğinden hatırlamaz. Her yeni istek konuşmanın tamamını yeniden gönderir; üçüncü tur, birinci ve ikinci turun metnini de taşır. Bu yüzden her mesaj kısa olsa bile uzun bir konuşma pencereyi doldurur. Sohbet uygulamaları bunu en eski turları düşürerek veya özetleyerek yönetir; Anthropic'in belgeleri claude.ai'ın pencereyi "ilk giren ilk çıkar" esasıyla yönettiğini anlatıyor.
+
+Önbelleğe alınmış istemler de sayılır. İstem önbelleği yeniden gönderilen tokenların fiyatını düşürür, ama bu tokenlar pencerede yer kaplamaya devam eder.
+
+## Bağlam penceresi ile çıktı sınırı arasındaki fark
+
+Çıktı sınırı (genellikle max output tokens), yanıtın ne kadar uzun olabileceğini sınırlar. Bağlam penceresinden ayrı bir sayıdır ve genellikle çok daha küçüktür. Yanıt da pencerenin içinde yer aldığı için girdiye kalan alan, pencereden çıktıya ayrılan payın düşülmesiyle bulunur.
+
+OpenAI'ın GPT-6.3 Astra sayfası bunu açıkça gösteriyor: 1.050.000 tokenlık bağlam penceresi, en fazla 922.000 token girdi ve en fazla 128.000 token çıktı. İki parça tam olarak toplamı veriyor: 922.000 + 128.000 = 1.050.000.
+
+| Model | Laboratuvar | Bağlam penceresi (token) | En yüksek çıktı (token) | Sağlayıcının ifadesi |
+| --- | --- | --- | --- | --- |
+| GPT-6.3 Astra | OpenAI | 1.050.000 | 128.000 | Ayrıca en fazla 922.000 token girdi |
+| Gemini 4 Carbon | Google | 1.048.576 | Varsayılan 65.536 | Girdi ve çıktı için tek ortak sınır; uzun çözümlemeyle daha uzun çıktı |
+| Claude Opus 5.6 | Anthropic | 1.000.000 | 128.000 | Pencere konuşmayı ve yeni çıktıyı birlikte tutar |
+| DeepSeek-V4-Pro | DeepSeek | 1.000.000 | 384.000 | İki rakam da fiyat sayfasında |
+| Grok 4.7 | xAI | 500.000 | Kullanılan sayfada yok | 200.000 istem tokenından itibaren daha yüksek oran |
+| Claude Haiku 4.5 | Anthropic | 200.000 | 64.000 | Daha küçük pencereli eski model |
+| GPT-4o | OpenAI | 128.000 | 16.384 | Kullanımdan kaldırılıyor; OpenAI API'si 14 Ocak 2027'de kapatıyor |
+
+Çıktı sınırı göründüğünden daha önemlidir. 1 milyon tokenlık penceresi olan bir model uzun bir sözleşmeyi tek istekte okuyabilir, ama sonuç 128.000 tokenı aşacaksa o sözleşmenin tamamını tek yanıtta yeniden yazamaz. DeepSeek'in 384.000 tokenlık çıktı sınırı bu tablodaki modeller arasında en yükseği.
+
+Akıl yürüten modeller çıktı bütçesinin bir kısmını düşünmeye harcar. Anthropic'in belgelerine göre düşünme tokenları `max_tokens` ayarının bir parçasıdır ve çıktı tokenı olarak faturalanır; yani uzun düşünen bir istek görünür yanıta daha az yer bırakır.
+
+## Bir istek sığmadığında ne olur
+
+Anthropic bu davranışı ayrıntılı belgeliyor. Girdi tek başına pencereden büyükse API isteği "istem çok uzun" hatasıyla reddeder. Claude 4.5 ve daha yeni modellerde girdi ile `max_tokens` toplamı pencereyi aşan bir istek kabul edilir; üretim sınıra ulaştığında `model_context_window_exceeded` durma nedeniyle kesilir. Daha eski modeller bunun yerine doğrulama hatası döndürüyordu.
+
+Pratik kural her laboratuvarda aynı: uzun bir isteği göndermeden önce tokenları sayın. Anthropic bunun için bir token sayma uç noktası sunuyor ve yanıtlarında her isteğin ne kadar tükettiğini `usage` alanında bildiriyor.
+
+## Uzun bağlam ve fiyat
+
+Büyük pencere her zaman sabit fiyat anlamına gelmiyor. Birçok laboratuvar istem belli bir eşiği geçince daha fazla ücret alıyor:
+
+- OpenAI: 272.000 girdi tokenının üstünde isteğin tamamına Long oranları uygulanır. GPT-6.3 Astra için bu, uzun bağlamlı isteklerde milyon girdi / çıktı tokenı başına 16 $ / 60 $ demek; standart oran ise 8 $ / 40 $.
+- xAI: Grok 4.7, 200.000 istem tokenının altında milyon token başına 2 $ / 6 $, bu çizginin üstündeki uzun bağlamlı isteklerde 4 $ / 12 $.
+- Anthropic: güncel modellerde uzun bağlamlı istekler standart oranla faturalanır; istisna Claude Haiku 5.5, 100.000 tokenı aşan istemlerde 0,50 $ / 2,50 $.
+
+Standart oranlar [fiyat tablomuzda](/tr/pricing/); uzun bağlam ve önbellek ayarlamalarını örneklerle anlatan rehberimiz ise [yapay zekâ API fiyatları nasıl okunur](/tr/blog/yapay-zeka-api-fiyatlari-nasil-okunur/).
+
+## Büyük olan her zaman daha iyi değil
+
+Anthropic'in belgeleri daha fazla bağlamın kendiliğinden daha iyi olmadığı konusunda uyarıyor: token sayısı arttıkça doğruluk ve hatırlama düşebiliyor; Anthropic buna "context rot" diyor. Laboratuvarların yanıtı pencereyi doldurmak yerine yönetmek; örneğin eski turları özetlemek (Anthropic buna compaction diyor) veya eski araç sonuçlarını temizlemek. Belirli bir modelin uzun pencereyi ne kadar iyi kullandığı bir kalite sorusudur ve bu yazı onu ölçmüyor.
+
+Bir modelin pencere boyutu ömrü boyunca da değişebilir. OpenAI'ın 14 Nisan 2025'te yayımlanan GPT-4.1 modeli, OpenAI modellerinin penceresini GPT-4o'nun 128.000 tokenından yaklaşık 1 milyon tokena çıkardı. Güncel rakam [OpenAI genel bakış sayfamızda](/tr/openai/) ve her [model sayfasında](/tr/models/) yer alıyor.
+
+Hangi modellerin bir milyon token veya daha büyük pencere sunduğu [1 milyon token bağlam penceresi olan modeller](/tr/blog/1m-baglam-penceresi-modelleri/) yazısında listeleniyor.

@@ -1,0 +1,16 @@
+{
+  "id": "anthropic-vs-xai",
+  "kind": "companies",
+  "items": [
+    "anthropic",
+    "xai"
+  ],
+  "title": {
+    "en": "Anthropic vs xAI: Claude and Grok API models compared",
+    "tr": "Anthropic ile xAI: Claude ve Grok API modelleri"
+  },
+  "intro": {
+    "en": "Claude and Grok are sold per token through their makers' own APIs, one by Anthropic and the other by xAI, which joined SpaceX in 2026 and whose websites and developer pages now carry the name SpaceX Super Intelligence (SpaceXSI). The two price ladders barely overlap. Grok's current models run from Grok 4.20 and Grok 4.3 at $1.25 / $2.50 per million input / output tokens to Grok 4.5, 4.6 and 4.7 at $2 / $6, all for prompts under 200,000 tokens. Anthropic's newest tiers run from Claude Haiku 5.5 at $0.10 / $0.50 through Claude Sonnet 5.6 at $2 / $10 and Claude Opus 5.6 at $4 / $20 to Claude Fable 5.2 at $8 / $40 (all December 22, 2026). Anthropic is therefore cheaper at the bottom and dearer at the top, and Sonnet 5.6 matches Grok 4.7's input price at a higher output price. Grok's three newest models have half the context of the current Claude models, 500,000 tokens against 1,000,000 (Claude Haiku 4.5 is the exception at 200,000), while the cheaper Grok 4.3 and 4.20 match Claude's million. Text and image input is common to both lines. Output quality is not part of the comparison.",
+    "tr": "Claude ve Grok, üreticilerinin kendi API'leri üzerinden token başına satılıyor; birini Anthropic, diğerini 2026'da SpaceX'e katılan ve web siteleriyle geliştirici sayfaları artık SpaceX Super Intelligence (SpaceXSI) adını taşıyan xAI satıyor. İki fiyat merdiveni neredeyse hiç örtüşmüyor. Grok'un güncel modelleri, milyon girdi / çıktı tokenı başına 1,25 $ / 2,50 $'lık Grok 4.20 ve Grok 4.3'ten 2 $ / 6 $'lık Grok 4.5, 4.6 ve 4.7'ye uzanıyor; bu fiyatların hepsi 200.000 tokenın altındaki istemler için. Anthropic'in en yeni katmanları ise 0,10 $ / 0,50 $'lık Claude Haiku 5.5'ten 2 $ / 10 $'lık Claude Sonnet 5.6 ve 4 $ / 20 $'lık Claude Opus 5.6 üzerinden 8 $ / 40 $'lık Claude Fable 5.2'ye çıkıyor (tümü 22 Aralık 2026). Yani Anthropic altta daha ucuz, üstte daha pahalı; Sonnet 5.6 girdide Grok 4.7 ile aynı fiyatta, çıktıda daha pahalı. Grok'un en yeni üç modelinin bağlamı güncel Claude modellerinin yarısı, 1.000.000'a karşı 500.000 token (istisna 200.000 tokenlık Claude Haiku 4.5); daha ucuz Grok 4.3 ve 4.20 ise Claude'un 1 milyonuna eşit. Metin ve görsel girdisi iki seride de ortak. Çıktı kalitesi karşılaştırmanın parçası değil."
+  }
+}

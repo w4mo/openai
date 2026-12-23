@@ -1,0 +1,21 @@
+{
+  "id": "gpt-6-luna",
+  "slug": "gpt-6-luna",
+  "name": "GPT-6 Luna",
+  "companyId": "openai",
+  "status": "current",
+  "releaseDate": "2026-09-22",
+  "contextWindowTokens": 1050000,
+  "modalities": ["text", "image"],
+  "pricing": {
+    "inputPerMTok": 0.1,
+    "outputPerMTok": 0.5,
+    "currency": "USD",
+    "asOf": "2026-12-22",
+    "sourceUrl": "https://developers.openai.com/api/docs/pricing"
+  },
+  "summary": {
+    "en": "OpenAI's most efficient model, aimed at focused, high-volume tasks. Out since September 22, 2026, it is the cheapest of the current GPT-6 models at $0.10 per million input tokens and $0.50 per million output tokens. It takes text and image input, returns text and has a 1,050,000-token context window.",
+    "tr": "OpenAI'ın odaklı, yüksek hacimli işler için tanımladığı en verimli modeli. 22 Eylül 2026'dan beri sunuluyor ve milyon girdi tokeni için 0,10 dolar, milyon çıktı tokeni için 0,50 dolarla güncel GPT-6 modellerinin en ucuzu. Metin ve görsel girdisi alır, metin üretir; bağlam penceresi 1.050.000 token."
+  }
+}

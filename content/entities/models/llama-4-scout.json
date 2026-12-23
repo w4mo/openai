@@ -1,0 +1,14 @@
+{
+  "id": "llama-4-scout",
+  "slug": "llama-4-scout",
+  "name": "Llama 4 Scout",
+  "companyId": "meta",
+  "status": "deprecated",
+  "releaseDate": "2025-04-05",
+  "contextWindowTokens": 10000000,
+  "modalities": ["text", "image"],
+  "summary": {
+    "en": "The smaller Llama 4 model, released by Meta on April 5, 2025 alongside Llama 4 Maverick. It is a natively multimodal mixture-of-experts with 17 billion active and 109 billion total parameters across 16 experts, and Meta gave it a 10M-token context window, the longest of any Llama. The weights are downloadable from llama.com and Hugging Face under the Llama 4 licence. Meta has not released a newer Llama since; its new models are the Muse family.",
+    "tr": "Meta'nın 5 Nisan 2025'te Llama 4 Maverick ile birlikte yayımladığı küçük Llama 4 modeli. 16 uzmana dağılmış, 17 milyar etkin ve 109 milyar toplam parametreli, doğuştan çok kipli bir uzmanlar karışımı (MoE) modeli; Meta ona Llama modelleri içinde en uzun olan 10 milyon tokenlık bağlam penceresi verdi. Ağırlıkları llama.com ve Hugging Face'ten Llama 4 lisansıyla indirilebiliyor. Meta o günden bu yana yeni bir Llama yayımlamadı; yeni modelleri Muse ailesinden."
+  }
+}

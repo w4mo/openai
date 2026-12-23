@@ -1,0 +1,12 @@
+{
+  "id": "gpt-4-vs-gpt-4o",
+  "kind": "models",
+  "items": [
+    "gpt-4",
+    "gpt-4o"
+  ],
+  "intro": {
+    "en": "GPT-4 and GPT-4o are fourteen months apart, and the price change between them was steep. GPT-4 was announced on March 14, 2023 with an 8,192-token context in its API version and a price of $30 per million input tokens and $60 per million output tokens, which never changed. GPT-4o, OpenAI's omni model, arrived on May 13, 2024 at $5 / $15 with a 128,000-token window, and its August 6, 2024 snapshot dropped the price to $2.50 / $10. Measured against the original GPT-4, that is a twelfth of the input price and a sixth of the output price. GPT-4 read text only in that API version, while GPT-4o reads text and images. Both are at the end of their API life. OpenAI shut GPT-4 down on October 23, 2026 and names GPT-5.6 Sol as its replacement. GPT-4o is deprecated and remains callable at $2.50 / $10 until January 14, 2027, when GPT-6 Luna takes its place. GPT-4 Turbo came between the two and has its own page. The launch benchmark claims of both models are left aside.",
+    "tr": "GPT-4 ile GPT-4o arasında on dört ay var ve fiyat değişimi sert oldu. GPT-4, 14 Mart 2023'te duyuruldu; API sürümünün bağlamı 8.192 token, fiyatı milyon girdi tokenı başına 30 $, milyon çıktı tokenı başına 60 $'dı ve bu fiyat hiç değişmedi. OpenAI'ın omni modeli GPT-4o ise 13 Mayıs 2024'te 128.000 tokenlık pencereyle 5 $ / 15 $ fiyatla geldi; 6 Ağustos 2024 sürümü fiyatı 2,50 $ / 10 $'a indirdi. Bu, ilk GPT-4'e göre girdide on ikide bir, çıktıda altıda bir fiyat demek. GPT-4 o API sürümünde yalnızca metin okuyordu; GPT-4o metin ve görsel okuyor. İkisi de API ömrünün sonunda. OpenAI, GPT-4'ü 23 Ekim 2026'da kapattı ve yerine GPT-5.6 Sol'ü gösteriyor. GPT-4o ise kullanımdan kaldırılmış durumda; 14 Ocak 2027'ye kadar 2,50 $ / 10 $ fiyatla çağrılabiliyor, o tarihte yerini GPT-6 Luna alıyor. İkisinin arasında GPT-4 Turbo vardı ve onun ayrı bir sayfası bulunuyor. İki modelin çıkışta öne sürülen benchmark iddiaları burada ele alınmıyor."
+  }
+}

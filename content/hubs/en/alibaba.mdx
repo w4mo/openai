@@ -1,0 +1,67 @@
+---
+lang: en
+company: alibaba
+updatedAt: 2026-12-23
+description: "Alibaba Cloud and the Qwen models in brief: the current Model Studio text line-up, how regional and tiered pricing works, and which Qwen models were retired."
+summary:
+  - "Alibaba Cloud serves the Qwen (Tongyi Qianwen) models, plus third-party models such as DeepSeek and Kimi, through Alibaba Cloud Model Studio."
+  - "Model Studio recommends Qwen3.7-Plus by default, Qwen4-Max for the hardest tasks and Qwen3.8-Flash when cost comes first."
+  - "Prices differ by deployment region; this page uses the international (Singapore) list prices, which are in US dollars."
+  - "Qwen2.5-Max and Qwen3-Max, the Max-tier models of 2025, were retired in 2026."
+sources:
+  - title: "Model Studio: Select Model"
+    url: "https://www.alibabacloud.com/help/en/model-studio/models"
+    publisher: "Alibaba Cloud"
+    retrievedAt: 2026-12-22
+  - title: "Model Studio: Model invocation price"
+    url: "https://www.alibabacloud.com/help/en/model-studio/model-pricing"
+    publisher: "Alibaba Cloud"
+    retrievedAt: 2026-12-22
+  - title: "Model Studio: Text generation models"
+    url: "https://www.alibabacloud.com/help/en/model-studio/text-generation-model"
+    publisher: "Alibaba Cloud"
+    retrievedAt: 2026-12-22
+  - title: "Model Studio: Newly released models"
+    url: "https://www.alibabacloud.com/help/en/model-studio/newly-released-models"
+    publisher: "Alibaba Cloud"
+    retrievedAt: 2026-12-22
+  - title: "Model Studio: Notes on the model offline mechanism"
+    url: "https://www.alibabacloud.com/help/en/model-studio/model-depreciation"
+    publisher: "Alibaba Cloud"
+    retrievedAt: 2026-12-22
+  - title: "Qwen2.5-Max: Exploring the Intelligence of Large-scale MoE Model"
+    url: "https://qwenlm.github.io/blog/qwen2.5-max/"
+    publisher: "Qwen Team"
+    retrievedAt: 2026-12-22
+draft: false
+---
+
+Alibaba Cloud is the cloud computing business of Alibaba and the provider of the Qwen language models, known in Chinese as Tongyi Qianwen. Developers use them through Alibaba Cloud Model Studio. This overview covers the current text models, how Model Studio prices them and which earlier Qwen models were retired, based on Alibaba Cloud's documentation retrieved on December 22, 2026.
+
+## What Alibaba Cloud offers
+
+Model Studio hosts Qwen models for text, vision, speech and embeddings, Wan models for image and video generation, and models from other companies, including DeepSeek, Kimi, GLM and MiniMax. Qwen4-Max and Qwen3.8-Flash accept requests in OpenAI-compatible and Anthropic-compatible formats, so code written for [OpenAI's API](/openai/) can call them with a changed endpoint and model name. The Qwen team also publishes open-weight models, such as Qwen4-35B-A3B in December 2026.
+
+## Current text models
+
+Model Studio's text generation guide names three featured Qwen models, each with a 1M-token context window, thinking mode and image and video understanding:
+
+- **[Qwen4-Max](/models/qwen4-max/)** (`qwen4-max`): the flagship, released in the international region on November 16, 2026 and recommended for tasks with the highest reasoning demands.
+- **[Qwen3.7-Plus](/models/qwen3-7-plus/)** (`qwen3.7-plus`): the default choice for balancing capability and cost, available internationally since June 1, 2026.
+- **[Qwen3.8-Flash](/models/qwen3-8-flash/)** (`qwen3.8-flash`): the cost-first option, released on August 26, 2026.
+
+[Qwen3.8-Max](/models/qwen3-8-max/), the flagship from August 2026, is still available but now listed among legacy models.
+
+## How API pricing works
+
+Model Studio bills per input and output token, and the price depends on the deployment region: International (Singapore), Global, US, Chinese mainland and others. This site records the international list prices. Some models use length tiers, where the whole request is billed at the rate of the tier its input falls in. Batch calls cost half on models that support them, and cached input is billed at 10% of the input rate.
+
+Internationally, Qwen4-Max costs $1.50 per million input tokens and $4.50 per million output tokens. Qwen3.8-Flash costs $0.15 per million input tokens and $0.47 per million output tokens. For Qwen3.7-Plus, prompts up to 256K tokens cost $0.40 per million input tokens and $1.60 per million output tokens; longer prompts cost more. Model Studio says its tables show original prices and that time-limited discounts appear in the console. Our [pricing table](/pricing/) lists these rates next to other labs' models.
+
+## Earlier Qwen generations
+
+The Qwen team announced [Qwen2.5-Max](/models/qwen2-5-max/) on January 28, 2025 as a mixture-of-experts model pretrained on over 20 trillion tokens. [Qwen3-Max](/models/qwen3-max/) replaced it at the top of the range in September 2025 with a 262,144-token context window. Model Studio retires models on a published schedule: GA models get at least three months' notice before service stops. The Qwen2.5-Max snapshot stopped on May 13, 2026 and Qwen3-Max on October 10, 2026. The Qwen3.5-Plus versions are scheduled to go offline on January 19, 2027. Our [Qwen models timeline](/blog/qwen-models-timeline/) lists every release in order. We track six Qwen models: four current and two retired. How the Qwen app, Qwen Chat and Model Studio fit together is explained in [Qwen Chat and Alibaba Model Studio](/blog/qwen-chat-alibaba-model-studio/), and Qwen's prices beside DeepSeek's and Kimi's in [Chinese LLM APIs compared](/blog/chinese-llm-api-comparison/).
+
+## What this overview leaves out
+
+Prices in other regions, including the lower Global and Chinese mainland rates, are not tracked here, and neither are Model Studio's subscription plans or free quotas. Benchmark figures in release notes are the vendor's own measurements. Model Ledger is independent and not affiliated with Alibaba Cloud.

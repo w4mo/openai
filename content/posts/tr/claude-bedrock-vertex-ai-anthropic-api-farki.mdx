@@ -1,0 +1,148 @@
+---
+title: "Claude: Bedrock, Vertex AI, Foundry ve Anthropic API farkı"
+seoTitle: "Claude Bedrock, Vertex AI ve Anthropic API farkı"
+description: "Claude Aralık 2026'da nereden alınır: Claude API, Amazon Bedrock, Google Cloud ve Microsoft Foundry modeller, eksik özellikler ve fiyatlarla karşılaştırıldı."
+lang: tr
+translationKey: claude-platforms
+type: comparison
+publishedAt: 2026-12-23
+updatedAt: 2026-12-23
+companies:
+  - anthropic
+models:
+  - claude-opus-5-6
+  - claude-sonnet-5-6
+  - claude-fable-5-2
+  - claude-haiku-5-5
+  - claude-sonnet-4-5
+  - claude-opus-4
+topics:
+  - comparisons
+  - api-pricing
+summary:
+  - "Claude, Anthropic API'nin yanı sıra AWS, Google Cloud ve Microsoft Foundry'de satılıyor; her bulutta Anthropic işletimli, AWS ve Google Cloud'da ayrıca bulut işletimli bir seçenek var."
+  - "Bulutun işlettiği sürümlerde (Amazon Bedrock, Agent Platform'da Google yönetimli Claude) Files API, kod çalıştırma, Agent Skills ve Message Batches API gibi özellikler yok."
+  - "Global liste fiyatları aynı: Claude Opus 5.6, Claude API'de, Bedrock'un ve Google Cloud'un global uç noktalarında milyon token başına 4 $ / 20 $; bölgesel uç noktalar yüzde 10 ekliyor."
+  - "Model listeleri farklı: bedrock-mantle uç noktası Opus 5.6 ve Sonnet 5.6'yı sunmuyor; Claude API'de kullanımdan kaldırılan bazı modeller Bedrock'ta veya Google Cloud'da hâlâ çalışıyor."
+sources:
+  - title: "Introducing Gemini Enterprise Agent Platform, powering the next wave of agents"
+    url: "https://cloud.google.com/blog/products/ai-machine-learning/introducing-gemini-enterprise-agent-platform"
+    publisher: "Google Cloud"
+    retrievedAt: 2026-12-23
+  - title: "Pricing"
+    url: "https://platform.claude.com/docs/en/about-claude/pricing"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-23
+  - title: "Claude Platform on AWS"
+    url: "https://platform.claude.com/docs/en/build-with-claude/claude-platform-on-aws"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-23
+  - title: "Claude in Amazon Bedrock (bedrock-mantle)"
+    url: "https://platform.claude.com/docs/en/build-with-claude/claude-in-amazon-bedrock"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-23
+  - title: "Claude on Amazon Bedrock (bedrock-runtime)"
+    url: "https://platform.claude.com/docs/en/build-with-claude/claude-on-amazon-bedrock-legacy"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-23
+  - title: "Claude Models on Google Cloud"
+    url: "https://platform.claude.com/docs/en/build-with-claude/claude-models-on-google-cloud/overview"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-23
+  - title: "Claude Models on Google Cloud (Google managed)"
+    url: "https://platform.claude.com/docs/en/build-with-claude/claude-models-on-google-cloud/google-managed"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-23
+  - title: "Claude Models on Google Cloud (Anthropic managed)"
+    url: "https://platform.claude.com/docs/en/build-with-claude/claude-models-on-google-cloud/anthropic-managed"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-23
+  - title: "Claude in Microsoft Foundry"
+    url: "https://platform.claude.com/docs/en/build-with-claude/claude-in-microsoft-foundry"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-23
+  - title: "Claude Platform release notes"
+    url: "https://platform.claude.com/docs/en/release-notes/overview"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-23
+  - title: "Partner Models Pricing"
+    url: "https://cloud.google.com/model-garden/partner-models/pricing"
+    publisher: "Google Cloud"
+    retrievedAt: 2026-12-23
+  - title: "AWS Price List: Amazon Bedrock Foundation Models (us-east-1)"
+    url: "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrockFoundationModels/current/region_index.json"
+    publisher: "Amazon Web Services"
+    retrievedAt: 2026-12-23
+draft: false
+---
+
+Claude'u doğrudan Anthropic'ten ya da üç büyük bulut üzerinden satın alabilirsiniz ve aradaki farklar fiyat listesinin gösterdiğinden büyük. Claude API'de her şeyi Anthropic işletiyor. Amazon Bedrock'ta ve Google Cloud'un Agent Platform'unda (Google'ın Nisan 2026'da Vertex AI'ın devamı olarak sunduğu platform) modeli bulut sağlayıcısı işletiyor ve bazı Claude API özellikleri eksik. Her bulutta artık bir ara seçenek de var: Claude Platform on AWS, Claude Models on Google Cloud (Anthropic managed) ve Claude in Microsoft Foundry; bunlarda hizmeti Anthropic yürütüyor, oturum açma ve faturayı bulut üstleniyor. Global uç noktalardaki liste fiyatları her yerde aynı; bölgesel uç noktalar yüzde 10 daha pahalı.
+
+Bu karşılaştırma yalnızca belgelenmiş farkları kullanıyor: Anthropic'in platform belgeleri ve fiyat sayfası, Google Cloud'un iş ortağı modelleri fiyat listesi ve AWS'nin fiyat listesi, hepsi 23 Aralık 2026'da okundu. Anthropic'in modelleri ve şirket geçmişi için [Anthropic sayfamıza](/tr/anthropic/) bakabilirsiniz.
+
+## Claude'u çağırmanın yedi yolu
+
+Anthropic'in belgelerinde yedi ayrı yol sayıyoruz. Ana ayrım, çıkarım altyapısını kimin işlettiği.
+
+| Yol | Kim işletiyor | Çağrılan API | Faturalandırma | Hız limitlerini belirleyen |
+| --- | --- | --- | --- | --- |
+| Claude API | Anthropic | Claude API | Anthropic | Anthropic |
+| Claude Platform on AWS | Anthropic | Claude API | AWS Marketplace | Anthropic |
+| Amazon Bedrock (bedrock-mantle) | AWS | Bedrock uç noktasında Messages API | AWS | AWS |
+| Amazon Bedrock (bedrock-runtime) | AWS | Bedrock InvokeModel ve Converse | AWS | AWS |
+| Google Cloud'da Claude, Anthropic yönetimli | Anthropic | Claude API | Google Cloud Marketplace | Anthropic |
+| Google Cloud'da Claude, Google yönetimli | Google | Agent Platform tahmin uç noktaları | Google Cloud | Google Cloud |
+| Claude in Microsoft Foundry | Anthropic, Azure'da veya Anthropic altyapısında | Claude API biçimi | Azure Marketplace | Azure (artış Azure üzerinden isteniyor) |
+
+Anthropic'in sürüm notlarına göre Claude in Microsoft Foundry 18 Kasım 2025'te, Claude Platform on AWS 11 Mayıs 2026'da, Claude Models on Google Cloud (Anthropic managed) ise 22 Ekim 2026'da kullanıma açıldı. Anthropic'in işlettiği üç bulut yolunda kullanım Claude Consumption Unit (CCU) ile ölçülüyor: bir birim 0,01 dolar; standart model fiyatlarıyla hesaplanıyor ve bulutun pazar yeri üzerinden aylık olarak sonradan faturalanıyor.
+
+## Hangi yol hangi modelleri sunuyor
+
+Belgelenmiş ilk fark model erişimi. Tablo, her platform sayfasındaki model listelerinden güncel ve kullanımdan kaldırılmış modellerden bir örneklem veriyor.
+
+| Model | Claude API | Claude Platform on AWS | Bedrock (mantle) | Bedrock (runtime) | Google Cloud (Google yönetimli) | Microsoft Foundry |
+| --- | --- | --- | --- | --- | --- | --- |
+| Claude Fable 5.2 | Var | Var | Yok | Var | Var | Yalnızca Anthropic barındırmalı |
+| Claude Opus 5.6 | Var | Var | Yok | Var | Var | Yalnızca Anthropic barındırmalı |
+| Claude Sonnet 5.6 | Var | Var | Yok | Var | Var | Var, iki barındırma seçeneğinde |
+| Claude Haiku 5.5 | Var | Var | Var | Var | Var | Var, iki barındırma seçeneğinde |
+| Claude Sonnet 4.5 | Kullanımdan kaldırıldı | Yok | Yok | Var (kullanımdan kaldırılması planlanıyor) | Yok | Yok |
+| Claude Opus 4 | Kullanımdan kaldırıldı | Yok | Yok | Yok | Var (kullanımdan kaldırılması planlanıyor) | Yok |
+
+Anthropic yönetimli Google Cloud yolu, Claude API ile aynı güncel modelleri listeliyor. İki eğilim göze çarpıyor. Birincisi, AWS en yeni modelleri yalnızca eski bedrock-runtime uç noktasında sunuyor: Anthropic'in bedrock-mantle sayfası Bedrock'un Fable 5.2'yi yalnızca o uç noktada sunduğunu söylüyor ve model listesi [Claude Opus 5.6](/tr/models/claude-opus-5-6/) ile [Claude Sonnet 5.6](/tr/models/claude-sonnet-5-6/)'dan önce bitiyor. İkincisi, bulutlar Anthropic'in kullanımdan kaldırdığı bazı modelleri çalıştırmaya devam ediyor: Anthropic'in fiyat sayfası Sonnet 4.5'i Amazon Bedrock (bedrock-runtime) dışında kullanımdan kaldırılmış, Opus 4 ve Sonnet 4'ü ise Google yönetimli Claude dışında kullanımdan kaldırılmış olarak gösteriyor. Anthropic'e göre iş ortağının işlettiği platformlarda yaşam döngüsü tarihlerini iş ortağı belirliyor. Claude API takvimi için [Claude modellerinin kaldırılma tarihleri](/tr/blog/claude-modelleri-kaldirilma-tarihleri/) yazımıza bakabilirsiniz.
+
+## Bulutun işlettiği yollarda eksik özellikler
+
+AWS'nin ve Google'ın işlettiği yolların eksikleri büyük ölçüde aynı. Anthropic'in sayfaları Bedrock'ta (iki uç noktada da) ve Google yönetimli Claude'da şunların desteklenmediğini belirtiyor:
+
+- Files API ve görseller ile belgeler için URL kaynakları
+- sunucu taraflı araçlar: kod çalıştırma, web fetch ve advisor aracı (web arama Bedrock'ta da yok, Google yönetimli Claude'da ise destekleniyor)
+- Agent Skills, MCP bağlayıcısı ve programatik araç çağırma
+- Message Batches, Models, Admin, Compliance ile Usage and Cost API uç noktaları
+- sunucu taraflı yedek model (fallback)
+
+Claude Managed Agents, bedrock-runtime'da ve Google yönetimli Claude'da yok; bedrock-mantle ise kendi istemcisiyle sunuyor. Bedrock istek boyutunu 20 MB, Google'ın Agent Platform'u 30 MB ile sınırlıyor.
+
+Anthropic'in işlettiği bulut yollarında eksikler çok daha az. Claude Platform on AWS, fast mode, OAuth ile oturum açma, Admin API'nin bazı bölümleri ve OpenAI uyumlu uç noktalar gibi kısa bir liste dışında Claude API ile özellik eşitliği olduğunu söylüyor. Anthropic yönetimli Google Cloud yolunda API anahtarları desteklenmiyor; kimlik doğrulama Google Cloud kimlik bilgileriyle yapılıyor. Microsoft Foundry, Message Batches API'yi, advisor aracını, Managed Agents'ı, Admin ve Compliance API'lerini desteklemiyor; Azure'da barındırılan dağıtımlarda ayrıca kod çalıştırma, web arama ve web fetch'in yeni sürümleri, Agent Skills ve Files API de yok.
+
+## Fiyatlar: aynı liste fiyatı, artı bölgesel ek ücret
+
+Global uç noktalarda token başına fiyat Claude API fiyatıyla aynı. Claude Opus 5.6 için bu, Claude API'de, Bedrock'un global uç noktasında (AWS fiyat listesi, us-east-1) ve Google Cloud'un global uç noktasında milyon girdi tokenı başına 4 dolar, milyon çıktı tokenı başına 20 dolar. Claude Sonnet 5.6 üçünde de 2 $ / 10 $. AWS, Google Cloud ve Azure'daki Anthropic işletimli yollar da aynı standart fiyatlarla faturalanıyor.
+
+Veriyi tek bir yerde tutmanın ek ücreti yola göre değişiyor:
+
+| Yol | Seçenek | Opus 5.6 girdi / çıktı, 1M token başına |
+| --- | --- | --- |
+| Claude API | Global (varsayılan) | 4 $ / 20 $ |
+| Claude API, Claude Platform on AWS, Anthropic yönetimli Google Cloud | Yalnızca ABD'de çıkarım, 1,1 kat | 4,40 $ / 22 $ |
+| Amazon Bedrock | Bölgesel uç nokta, us-east-1 | 4,40 $ / 22 $ |
+| Google Cloud, Google yönetimli | ABD çoklu bölge uç noktası | 4,40 $ / 22 $ |
+| Microsoft Foundry | US Data Zone Standard dağıtımı, 1,1 kat | 4,40 $ / 22 $ |
+
+Anthropic'in fiyat sayfası, Claude 4.5 ve sonraki modellerde Bedrock ve Google Cloud'daki bölgesel ve çoklu bölge uç noktalarının global uç noktalara göre yüzde 10 ek ücret içerdiğini söylüyor. Claude API'de yalnızca ABD seçeneği Claude 4.6 ve sonraki modellere uygulanıyor. [Yapay zekâ model fiyatları tablomuz](/tr/pricing/) her Claude modelinin standart fiyatını, [Claude API fiyat geçmişi](/tr/blog/claude-api-fiyatlari-gecmisi/) ise bu fiyatların nasıl değiştiğini gösteriyor.
+
+## Hangisi seçilmeli
+
+Belgelenmiş denge, kontrol ile özellikler arasında. Anthropic'in kendi AWS sayfası, FedRAMP High gerektiren veya AWS'nin tek veri işleyen olmasını isteyen kuruluşlara Bedrock'u öneriyor; Anthropic'in Bedrock sayfası orada Anthropic personelinin çıkarım altyapısına erişimi olmadığını ekliyor. Yeni özellikleri çıktığı gün isteyen ekipler bunları Claude API'de ve genellikle aynı gün Claude Platform on AWS'de alıyor. Google Cloud ve Azure yolları, seçilen barındırma seçeneğine göre ikisinin arasında duruyor.
+
+Aynı "doğrudan mı, bulut üzerinden mi" sorusu OpenAI modelleri için de geçerli; bunu [Azure OpenAI ile OpenAI API karşılaştırmamız](/tr/blog/azure-openai-nedir-openai-api-farki/) ele alıyor. Google Cloud'daki Gemini için [Google AI Studio ve Vertex AI farkı](/tr/blog/google-ai-studio-vertex-ai-farki/), bu platformlarda Claude Code için [Claude Code nedir](/tr/blog/claude-code-nedir/) yazımıza bakabilirsiniz. Model Ledger bağımsızdır; Anthropic, Amazon, Google veya Microsoft ile bağlantılı değildir.

@@ -1,0 +1,142 @@
+---
+title: "gpt-oss nedir? OpenAI'ın açık ağırlıklı modeli ve lisansı"
+description: "gpt-oss-120b ve gpt-oss-20b nedir, Apache 2.0 lisansı neye izin veriyor, hangi donanım gerekiyor ve OpenAI'ın ücretli API modellerinden farkı ne."
+lang: tr
+translationKey: gpt-oss
+type: explainer
+publishedAt: 2026-12-23
+updatedAt: 2026-12-23
+companies:
+  - openai
+models:
+  - gpt-6-luna
+  - gpt-6-2-sol
+  - o4-mini
+  - o3-mini
+  - o3
+topics:
+  - open-models
+  - products
+  - model-guides
+summary:
+  - "5 Ağustos 2025'te yayımlanan gpt-oss-120b ve gpt-oss-20b, OpenAI'ın 2019'daki GPT-2'den bu yana ilk açık ağırlıklı dil modelleri."
+  - "İkisi de Apache 2.0 lisansı ve kısa bir kullanım politikasıyla yayımlandı; ticari olarak kullanılabiliyor, değiştirilebiliyor ve dağıtılabiliyor."
+  - "120b modeli 117 milyar parametreye (5,1 milyarı aktif) sahip ve tek bir 80 GB GPU'ya sığıyor; 20b modeli 21 milyar (3,6 milyarı aktif) ve 16 GB bellekte çalışıyor."
+  - "OpenAI'ın fiyat sayfasında gpt-oss için bir fiyat yok; ücretli GPT-6 modellerinin bağlam penceresi daha büyük, görsel girdi alıyor ve token başına fiyatlanıyor."
+sources:
+  - title: "Introducing gpt-oss"
+    url: "https://openai.com/index/introducing-gpt-oss/"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+  - title: "gpt-oss-120b & gpt-oss-20b Model Card"
+    url: "https://openai.com/index/gpt-oss-model-card/"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+  - title: "gpt-oss-120b & gpt-oss-20b Model Card (arXiv:2508.10925)"
+    url: "https://arxiv.org/abs/2508.10925"
+    publisher: "arXiv"
+    retrievedAt: 2026-12-23
+  - title: "Open models by OpenAI"
+    url: "https://openai.com/open-models/"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+  - title: "gpt-oss-120b"
+    url: "https://developers.openai.com/api/docs/models/gpt-oss-120b"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+  - title: "openai/gpt-oss-120b model card"
+    url: "https://huggingface.co/openai/gpt-oss-120b"
+    publisher: "Hugging Face"
+    retrievedAt: 2026-12-23
+  - title: "openai/gpt-oss-120b USAGE_POLICY"
+    url: "https://huggingface.co/openai/gpt-oss-120b/blob/main/USAGE_POLICY"
+    publisher: "Hugging Face"
+    retrievedAt: 2026-12-23
+  - title: "Introducing gpt-oss-safeguard"
+    url: "https://openai.com/index/introducing-gpt-oss-safeguard/"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+  - title: "GPT-2: 1.5B release"
+    url: "https://openai.com/index/gpt-2-1-5b-release/"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+  - title: "Introducing Whisper"
+    url: "https://openai.com/index/whisper/"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+  - title: "Deprecations"
+    url: "https://developers.openai.com/api/docs/deprecations"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+  - title: "Pricing"
+    url: "https://developers.openai.com/api/docs/pricing"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+draft: false
+---
+
+gpt-oss, OpenAI'ın açık ağırlıklı dil modeli ailesi: eğitilmiş ağırlıkları herkesin indirip çalıştırabildiği iki model, gpt-oss-120b ve gpt-oss-20b. OpenAI bunları 5 Ağustos 2025'te Apache 2.0 lisansıyla yayımladı ve GPT-2'den bu yana ilk açık ağırlıklı dil modelleri olarak tanıttı. Yalnızca metinle çalışan akıl yürütme modelleri bunlar. OpenAI'ın fiyat sayfasında gpt-oss için bir fiyat yok; modeller kendi donanımınızda veya başka sağlayıcılar üzerinden çalıştırılmak üzere sunuluyor.
+
+Bu yazı iki modelin ne olduğunu, lisansın neye izin verdiğini, hangi donanımın gerektiğini ve OpenAI API'sindeki ücretli modellerden nasıl ayrıldıklarını, OpenAI'ın 23 Aralık 2026'da okunan duyurusu, model kartı ve model sayfalarına dayanarak anlatıyor. gpt-oss'un diğer laboratuvarların açık modelleriyle karşılaştırması için [2026'nın açık kaynak yapay zekâ modelleri](/tr/blog/acik-kaynak-yapay-zeka-modelleri-2026/) yazımıza, OpenAI'ın genel görünümü için [OpenAI sayfamıza](/tr/openai/) bakabilirsiniz.
+
+## İki model
+
+İki model de uzmanlar karışımı (mixture-of-experts) tasarımlı Transformer'lar; yani her token için ağın yalnızca bir kısmı kullanılıyor. OpenAI'ın verdiği rakamlar:
+
+| | gpt-oss-120b | gpt-oss-20b |
+| --- | --- | --- |
+| Toplam parametre | 117 milyar | 21 milyar |
+| Token başına aktif parametre | 5,1 milyar | 3,6 milyar |
+| Katman | 36 | 24 |
+| Uzman sayısı (token başına aktif) | 128 (4) | 32 (4) |
+| Gereken bellek | Tek bir 80 GB GPU'ya sığıyor | 16 GB içinde çalışıyor |
+
+OpenAI'ın model sayfalarına göre iki modelin de bağlam penceresi 131.072 token; duyuru bunu 128k olarak yuvarlıyor. Model sayfası bilgi kesim tarihini 1 Haziran 2024 olarak veriyor. Ağırlıklar doğrudan MXFP4 adlı bir formatta nicemlenmiş (quantized) olarak geliyor; büyük modelin NVIDIA H100 gibi tek bir 80 GB GPU'ya sığmasını sağlayan da bu.
+
+İki model de üç akıl yürütme düzeyini (düşük, orta, yüksek), fonksiyon çağırmayı, web'de gezinme ve Python araçlarını ve Structured Outputs'u destekliyor. OpenAI'a göre modeller ağırlıklı olarak İngilizce, yalnızca metinden oluşan, STEM, kodlama ve genel bilgiye odaklı bir veri kümesiyle eğitildi. Modellere OpenAI'ın harmony yanıt formatıyla komut verilmesi gerekiyor; Hugging Face kartı, aksi halde modellerin doğru çalışmayacağını belirtiyor.
+
+## Lisans
+
+gpt-oss, yaygın kullanılan açık kaynak lisanslarından Apache 2.0 ile yayımlandı. OpenAI'ın açık modeller sayfası, bu lisansla geliştiricilerin copyleft kısıtlamaları veya patent riski kaygısı olmadan deneme, özelleştirme ve ticari dağıtım yapabileceğini söylüyor. Model kartı da modellerin Apache 2.0 lisansı ve OpenAI'ın gpt-oss kullanım politikası altında sunulduğunu ekliyor.
+
+Bu kullanım politikası oldukça kısa. Hugging Face deposundaki dosya iki cümleden oluşuyor: OpenAI araçlarının güvenli, sorumlu ve demokratik biçimde kullanılmasını amaçladığını ve kullanıcının bunları nasıl kullanacağı üzerindeki kontrolünü en üst düzeye çıkarmak istediğini söylüyor; gpt-oss-120b'yi kullanan herkesin yürürlükteki tüm yasalara uymayı kabul ettiğini belirtiyor. Açık ağırlık yazımızda karşılaştırılan bazı laboratuvarların özel lisanslarının aksine kullanıcı sayısı eşiği veya kullanım alanı kısıtlaması getirmiyor.
+
+Açık ağırlık, tam anlamıyla açık kaynaktan daha dar bir kavram. OpenAI'ın duyurusu ağırlıkları, PyTorch ve Apple Metal için örnek çıkarım kodunu, harmony oluşturucusunu ve o200k_harmony tokenizer'ını yayımlananlar arasında sayıyor; eğitim verisinden söz etmiyor.
+
+## gpt-oss, OpenAI'ın API modellerinden nasıl ayrılıyor
+
+| | gpt-oss-120b | gpt-oss-20b | GPT-6 Luna | GPT-6.2 Sol |
+| --- | --- | --- | --- | --- |
+| Ağırlıklar indirilebilir mi | Evet | Evet | Hayır | Hayır |
+| Lisans veya koşullar | Apache 2.0 ve kullanım politikası | Apache 2.0 ve kullanım politikası | OpenAI API koşulları | OpenAI API koşulları |
+| Bağlam penceresi | 131.072 token | 131.072 token | 1.050.000 token | 1.050.000 token |
+| Girdi | Metin | Metin | Metin ve görsel | Metin ve görsel |
+| OpenAI API'sindeki fiyat | Sunulmuyor | Sunulmuyor | Milyon token başına 0,10 $ / 0,50 $ | Milyon token başına 2 $ / 10 $ |
+| Nerede çalışıyor | Kendi donanımınız veya üçüncü taraf bir sağlayıcı | Dizüstü bilgisayarlar dahil kendi donanımınız | OpenAI sunucuları | OpenAI sunucuları |
+
+API fiyatları OpenAI'ın fiyat sayfasından; [GPT-6 Luna](/tr/models/gpt-6-luna/) en ucuz GPT-6 modeli, [GPT-6.2 Sol](/tr/models/gpt-6-2-sol/) ise onun 20 katı fiyatla daha büyük bir model. OpenAI'ın fiyat sayfasında gpt-oss için bir fiyat yok. OpenAI lansmanda, çok modlu girdi ve yerleşik araçlara ihtiyaç duyanlara API modellerini önerdiğini ve gelecekte gpt-oss için API desteğini değerlendirebileceğini söylemişti; 23 Aralık 2026 itibarıyla fiyat sayfasında hâlâ gpt-oss için bir fiyat yok.
+
+gpt-oss'u çalıştırmak ücretsiz değil: maliyet token başına ücretten donanıma, elektriğe veya bir barındırma sağlayıcısının kendi fiyatlarına kayıyor. OpenAI lansmanda dağıtım ortakları arasında Azure, Hugging Face, vLLM, Ollama, llama.cpp, LM Studio, AWS, Fireworks, Together AI, Baseten, Databricks, Vercel, Cloudflare ve OpenRouter'ı saymıştı.
+
+## OpenAI performans hakkında ne diyor
+
+OpenAI, gpt-oss'u kendi eski akıl yürütme modelleriyle karşılaştırıyor. Duyurusuna göre gpt-oss-120b temel akıl yürütme testlerinde o4-mini ile neredeyse aynı düzeyde, gpt-oss-20b ise yaygın testlerde o3-mini'ye benzer sonuçlar veriyor. Açık modeller sayfası, tamamı OpenAI tarafından ölçülen şu puanları listeliyor:
+
+| Kıyaslama testi | gpt-oss-120b | gpt-oss-20b | o3 | o4-mini |
+| --- | --- | --- | --- | --- |
+| MMLU | 90,0 | 85,3 | 93,4 | 93,0 |
+| GPQA Diamond | 80,1 | 71,5 | 83,3 | 81,4 |
+| Humanity's Last Exam | 19,0 | 17,3 | 24,9 | 17,7 |
+| AIME 2025 | 97,9 | 98,7 | 98,4 | 99,5 |
+
+Karşılaştırmadaki modeller o tarihten beri API'den çekildi: [o3](/tr/models/o3/), [o4-mini](/tr/models/o4-mini/) ve [o3-mini](/tr/models/o3-mini/) kullanımdan kaldırıldı; ayrıntılar [OpenAI o-serisi](/tr/blog/openai-o-serisi-akil-yurutme-modelleri/) yazımızda.
+
+## OpenAI'ın açık yayınları sırasıyla
+
+- **5 Kasım 2019:** OpenAI, aşamalı yayının son adımı olarak 1,5 milyar parametreli GPT-2'nin tamamını yayımladı.
+- **21 Eylül 2022:** OpenAI, Whisper konuşma tanıma modelini duyurdu ve modelleri çıkarım koduyla birlikte açık kaynak olarak yayımladı.
+- **5 Ağustos 2025:** gpt-oss-120b ve gpt-oss-20b Apache 2.0 ile yayımlandı.
+- **8 Ağustos 2025:** gpt-oss model kartı arXiv'e gönderildi.
+- **29 Ekim 2025:** Güvenlik sınıflandırması için ince ayarlanmış, çıkarım sırasında geliştiricinin kendi politikasını okuyan gpt-oss-safeguard-120b ve gpt-oss-safeguard-20b, aynı Apache 2.0 lisansıyla araştırma önizlemesi olarak yayımlandı.
+
+OpenAI'ın açık modeller sayfası 23 Aralık 2026 itibarıyla gpt-oss ve gpt-oss-safeguard dışında daha yeni bir model listelemiyor. Güncel OpenAI API fiyatları [fiyat tablomuzda](/tr/pricing/). Model Ledger bağımsızdır ve OpenAI ile bağlantılı değildir.

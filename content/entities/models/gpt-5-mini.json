@@ -1,0 +1,33 @@
+{
+  "id": "gpt-5-mini",
+  "slug": "gpt-5-mini",
+  "name": "GPT-5 mini",
+  "aliases": [
+    "gpt-5-mini"
+  ],
+  "companyId": "openai",
+  "status": "retired",
+  "replacedBy": {
+    "modelId": "gpt-6-1-terra",
+    "sourceUrl": "https://developers.openai.com/api/docs/deprecations#past-deprecations"
+  },
+  "releaseDate": "2025-08-07",
+  "retirementDate": "2026-12-11",
+  "contextWindowTokens": 400000,
+  "modalities": [
+    "text",
+    "image"
+  ],
+  "priceHistory": [
+    {
+      "date": "2025-08-07",
+      "inputPerMTok": 0.25,
+      "outputPerMTok": 2,
+      "sourceUrl": "https://openai.com/index/introducing-gpt-5-for-developers/"
+    }
+  ],
+  "summary": {
+    "en": "Lower-cost tier of GPT-5, released with it on 7 August 2025 at $0.25 per million input and $2 per million output tokens, with the same 400,000-token context and 128,000-token output limit. It succeeded o4-mini for fast, well-defined tasks. GPT-5.4 mini replaced it in March 2026, and the API shut GPT-5 mini down on 11 December 2026, recommending GPT-6.1 Terra.",
+    "tr": "GPT-5'in düşük maliyetli katmanı; 7 Ağustos 2025'te onunla birlikte, milyon token başına 0,25 dolar girdi ve 2 dolar çıktı fiyatıyla, aynı 400.000 token bağlam ve 128.000 token çıktı sınırıyla çıktı. Hızlı ve net tanımlı işlerde o4-mini'nin yerini aldı. Mart 2026'da GPT-5.4 mini geldi; API'de 11 Aralık 2026'da kapatıldı, önerilen geçiş modeli GPT-6.1 Terra."
+  }
+}

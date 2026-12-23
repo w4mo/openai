@@ -1,0 +1,32 @@
+{
+  "id": "gpt-5-1",
+  "slug": "gpt-5-1",
+  "name": "GPT-5.1",
+  "aliases": [
+    "gpt-5.1"
+  ],
+  "companyId": "openai",
+  "status": "deprecated",
+  "replacedBy": {
+    "modelId": "gpt-6-2-sol",
+    "sourceUrl": "https://developers.openai.com/api/docs/deprecations#upcoming-deprecations"
+  },
+  "releaseDate": "2025-11-13",
+  "retirementDate": "2027-04-01",
+  "contextWindowTokens": 400000,
+  "modalities": [
+    "text",
+    "image"
+  ],
+  "pricing": {
+    "inputPerMTok": 1.25,
+    "outputPerMTok": 10,
+    "currency": "USD",
+    "asOf": "2026-12-22",
+    "sourceUrl": "https://developers.openai.com/api/docs/pricing"
+  },
+  "summary": {
+    "en": "Update to GPT-5 released on 13 November 2025 at the same price, $1.25 per million input and $10 per million output tokens. It made \"none\" the default reasoning effort for low-latency replies and added 24-hour prompt caching. OpenAI reported 76.3% on SWE-bench Verified. GPT-5.1 is deprecated and will be shut down on 1 April 2027, with GPT-6.2 Sol as the replacement.",
+    "tr": "GPT-5'in 13 Kasım 2025'te aynı fiyatla (milyon token başına 1,25 dolar girdi, 10 dolar çıktı) çıkan güncellemesi. Düşük gecikme için varsayılan akıl yürütme ayarını \"none\" yaptı ve 24 saatlik prompt önbelleği ekledi. OpenAI SWE-bench Verified'da yüzde 76,3 bildirdi. Kullanımdan kaldırılıyor; 1 Nisan 2027'de kapanacak, yerine GPT-6.2 Sol öneriliyor."
+  }
+}

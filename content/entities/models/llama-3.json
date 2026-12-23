@@ -1,0 +1,13 @@
+{
+  "id": "llama-3",
+  "slug": "llama-3",
+  "name": "Llama 3",
+  "companyId": "meta",
+  "status": "deprecated",
+  "releaseDate": "2024-04-18",
+  "modalities": ["text"],
+  "summary": {
+    "en": "Meta's third Llama generation, released on April 18, 2024 in 8B and 70B sizes, each as a pretrained and an instruction-tuned model. Meta trained them on 8,192-token sequences and announced a longer context window for later releases, which came with Llama 3.1 in July 2024. The weights were published through Meta's Llama site and many cloud partners under the Meta Llama 3 licence, and they remain downloadable.",
+    "tr": "Meta'nın üçüncü Llama kuşağı; 18 Nisan 2024'te 8B ve 70B boyutlarında, her biri ön eğitimli ve talimatla ince ayarlı olmak üzere yayımlandı. Meta bu modelleri 8.192 tokenlık dizilerle eğitti ve sonraki sürümlerde daha uzun bir bağlam penceresi sözü verdi; bu pencere Temmuz 2024'te Llama 3.1 ile geldi. Ağırlıklar Meta'nın Llama sitesi ve pek çok bulut ortağı üzerinden Meta Llama 3 lisansıyla yayımlandı ve hâlâ indirilebiliyor."
+  }
+}

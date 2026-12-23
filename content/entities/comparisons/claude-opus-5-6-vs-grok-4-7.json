@@ -1,0 +1,12 @@
+{
+  "id": "claude-opus-5-6-vs-grok-4-7",
+  "kind": "models",
+  "items": [
+    "claude-opus-5-6",
+    "grok-4-7"
+  ],
+  "intro": {
+    "en": "Grok 4.7 is three months older than Claude Opus 5.6 and much cheaper on output. xAI released Grok 4.7 on September 21, 2026 as a coding and agent model at $2 per million input tokens and $6 per million output tokens for prompts under 200,000 tokens. Anthropic released Opus 5.6 on December 21, 2026 at $4 / $20 (both prices December 22, 2026), which makes Opus twice as expensive on input and more than three times on output. Long prompts narrow the gap: a Grok prompt of 200,000 tokens or more is billed at double rates, $4 / $12, for the whole request, whereas Opus keeps its standard rate across its window. That window is twice as large, 1,000,000 tokens against 500,000. Neither reads audio or video. xAI is now part of SpaceX, and its websites and developer pages carry the name SpaceX Super Intelligence (SpaceXSI); some sites list Grok under that name. A per-token rate does not show how many tokens a model spends per task, and neither model's output is judged here.",
+    "tr": "Grok 4.7, Claude Opus 5.6'dan üç ay eski ve çıktıda çok daha ucuz. xAI, Grok 4.7'yi 21 Eylül 2026'da kodlama ve ajan modeli olarak, 200.000 tokenın altındaki istemlerde milyon girdi tokenı başına 2 $, milyon çıktı tokenı başına 6 $ fiyatla çıkardı. Anthropic ise Opus 5.6'yı 21 Aralık 2026'da 4 $ / 20 $ ile yayımladı (iki fiyat da 22 Aralık 2026). Bu, Opus'u girdide iki, çıktıda üç kattan fazla pahalı yapıyor. Uzun istemler farkı daraltıyor: 200.000 token ya da üzeri bir Grok istemi baştan sona iki kat fiyatla, 4 $ / 12 $'dan faturalanıyor; Opus ise penceresinin tamamında standart fiyatını koruyor. O pencere de iki kat büyük: 500.000'e karşı 1.000.000 token. İkisi de ses ya da video okumuyor. xAI artık SpaceX'in parçası; web siteleri ve geliştirici sayfaları SpaceX Super Intelligence (SpaceXSI) adını taşıyor ve bazı siteler Grok'u bu adla listeliyor. Token başına fiyat, bir modelin bir işe kaç token harcadığını göstermez; burada iki modelin çıktısı da değerlendirilmiyor."
+  }
+}

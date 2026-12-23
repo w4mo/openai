@@ -1,0 +1,166 @@
+---
+title: "DeepSeek API fiyatları: yoğun ve sakin saat ücretleri"
+description: "Aralık 2026 DeepSeek API fiyatları: deepseek-flash ve V4-Pro için yoğun ve sakin saat ücretleri, yoğun saat takvimi ve 2024'ten beri tüm fiyat değişiklikleri."
+lang: tr
+translationKey: deepseek-api-pricing
+type: analysis
+publishedAt: 2026-12-22
+updatedAt: 2026-12-23
+companies:
+  - deepseek
+models:
+  - deepseek-v4-1-flash
+  - deepseek-v4-pro
+  - deepseek-v4-flash
+  - deepseek-v3-2
+  - deepseek-v3-1
+  - deepseek-r1
+  - deepseek-v3
+  - deepseek-v2-5
+topics:
+  - api-pricing
+  - history
+summary:
+  - "Milyon girdi / çıktı tokeni başına yoğun saat fiyatları: DeepSeek-V4.1-Flash 0,30 $ / 1,20 $; DeepSeek-V4-Pro 1,32 $ / 3,96 $."
+  - "Sakin saat fiyatları yoğun saatin yarısı. Yoğun saatler hafta içi UTC 01.00-04.00 ve 06.00-10.00; Çin resmi tatilleri hariç."
+  - "Tablomuz Eylül 2024'ten bu yana on bir tarihli standart fiyat içeriyor; V4-Pro'nun yoğun saat çıktı fiyatı artık çıkıştaki liste fiyatının üstünde."
+  - "Önbellekten okunan girdi çok daha ucuz: deepseek-flash'ta yoğun saatte milyon token başına 0,006 $."
+sources:
+  - title: "Models & Pricing"
+    url: "https://api-docs.deepseek.com/quick_start/pricing"
+    publisher: "DeepSeek"
+    retrievedAt: 2026-12-22
+  - title: "Change Log"
+    url: "https://api-docs.deepseek.com/updates"
+    publisher: "DeepSeek"
+    retrievedAt: 2026-12-22
+  - title: "Introducing DeepSeek-V3"
+    url: "https://api-docs.deepseek.com/news/news1226"
+    publisher: "DeepSeek"
+    retrievedAt: 2026-12-22
+  - title: "DeepSeek-R1 Release"
+    url: "https://api-docs.deepseek.com/news/news250120"
+    publisher: "DeepSeek"
+    retrievedAt: 2026-12-22
+  - title: "DeepSeek-V3.1 Release"
+    url: "https://api-docs.deepseek.com/news/news250821"
+    publisher: "DeepSeek"
+    retrievedAt: 2026-12-22
+  - title: "Context Caching is Available"
+    url: "https://api-docs.deepseek.com/news/news0802"
+    publisher: "DeepSeek"
+    retrievedAt: 2026-12-22
+  - title: "DeepSeek-V4.1-Flash Release"
+    url: "https://api-docs.deepseek.com/news/news260910"
+    publisher: "DeepSeek"
+    retrievedAt: 2026-12-22
+  - title: "Models & Pricing, archived 26 April 2026"
+    url: "https://web.archive.org/web/20260426151133/https://api-docs.deepseek.com/quick_start/pricing"
+    publisher: "Internet Archive"
+    retrievedAt: 2026-12-22
+  - title: "Models & Pricing, archived 27 May 2026"
+    url: "https://web.archive.org/web/20260527122812/https://api-docs.deepseek.com/quick_start/pricing"
+    publisher: "Internet Archive"
+    retrievedAt: 2026-12-22
+  - title: "Models & Pricing, archived 3 June 2026"
+    url: "https://web.archive.org/web/20260603104331/https://api-docs.deepseek.com/quick_start/pricing"
+    publisher: "Internet Archive"
+    retrievedAt: 2026-12-22
+  - title: "Models & Pricing, archived 2 March 2025"
+    url: "https://web.archive.org/web/20250302032242/https://api-docs.deepseek.com/quick_start/pricing"
+    publisher: "Internet Archive"
+    retrievedAt: 2026-12-22
+  - title: "Models & Pricing, archived 4 December 2024"
+    url: "https://web.archive.org/web/20241204012811/https://api-docs.deepseek.com/quick_start/pricing"
+    publisher: "Internet Archive"
+    retrievedAt: 2026-12-22
+  - title: "Models & Pricing, archived 10 September 2025"
+    url: "https://web.archive.org/web/20250910145213/https://api-docs.deepseek.com/quick_start/pricing"
+    publisher: "Internet Archive"
+    retrievedAt: 2026-12-22
+  - title: "Models & Pricing, archived 30 October 2025"
+    url: "https://web.archive.org/web/20251030080010/https://api-docs.deepseek.com/quick_start/pricing"
+    publisher: "Internet Archive"
+    retrievedAt: 2026-12-22
+  - title: "Models & Pricing, archived 21 August 2026"
+    url: "https://web.archive.org/web/20260821151358/https://api-docs.deepseek.com/quick_start/pricing"
+    publisher: "Internet Archive"
+    retrievedAt: 2026-12-22
+  - title: "DeepSeek-V2.5: A New Open-Source Model Combining General and Coding Capabilities"
+    url: "https://api-docs.deepseek.com/news/news0905"
+    publisher: "DeepSeek"
+    retrievedAt: 2026-12-22
+  - title: "DeepSeek-R1-Lite-Preview is now live: unleashing supercharged reasoning power!"
+    url: "https://api-docs.deepseek.com/news/news1120"
+    publisher: "DeepSeek"
+    retrievedAt: 2026-12-23
+draft: false
+---
+
+DeepSeek API'sinde her tokenin iki fiyatı var: Çin'de hafta içi mesai saatlerinde geçerli yoğun saat fiyatı ve diğer tüm saatlerde geçerli, bunun yarısı olan sakin saat fiyatı. Yoğun saatlerde DeepSeek-V4.1-Flash (`deepseek-flash`) için milyon girdi tokeni 0,30 dolar, milyon çıktı tokeni 1,20 dolar; DeepSeek-V4-Pro için 1,32 dolar ve 3,96 dolar. Bu yazı güncel fiyatları, yoğun saat takvimini ve 2024'ten bu yana her fiyat değişikliğini, DeepSeek'in 22 Aralık 2026'da okunan fiyat sayfası ve değişiklik günlüğüne dayanarak veriyor.
+
+## Güncel DeepSeek API fiyatları
+
+DeepSeek'in fiyat sayfasında iki model var. İkisinin de bağlam penceresi 1 milyon token, çıktısı 384K tokene kadar; ikisi de düşünmeli ve düşünmesiz modda çalışıyor, görselleri yalnızca Flash okuyor. Fiyatlar milyon token başına ABD doları. "Önbellek ıskalama" (cache miss) olağan girdi fiyatı; "önbellek isabeti" (cache hit) ise istemin DeepSeek'in önceki bir istekten önbelleğe aldığı kısmına uygulanıyor.
+
+| Model (API adı) | Yoğun saat (standart) girdi / çıktı | Sakin saat girdi / çıktı (%50 indirim) | Önbellek isabeti girdi, yoğun / sakin |
+| --- | --- | --- | --- |
+| DeepSeek-V4.1-Flash (deepseek-flash) | 0,30 $ / 1,20 $ | 0,15 $ / 0,60 $ | 0,006 $ / 0,003 $ |
+| DeepSeek-V4-Pro (deepseek-v4-pro) | 1,32 $ / 3,96 $ | 0,66 $ / 1,98 $ | 0,044 $ / 0,022 $ |
+
+Model Ledger her modelin standart fiyatı olarak yoğun saat fiyatını kaydediyor; [yapay zekâ API fiyat tablomuzda](/tr/pricing/) ve [DeepSeek-V4.1-Flash](/tr/models/deepseek-v4-1-flash/) ile [DeepSeek-V4-Pro](/tr/models/deepseek-v4-pro/) model sayfalarında görünen rakam bu. Sakin saat ve önbellek sütunları yalnızca DeepSeek'in fiyat sayfasından alındı. Şirketi ve güncel modellerini [DeepSeek genel bakışı](/tr/deepseek/) özetliyor.
+
+Eski model adları `deepseek-v4-flash` ve `deepseek-v4-flash-vision-exp` hâlâ çalışıyor; ancak DeepSeek bu istekleri V4.1-Flash ile yanıtlıyor ve Flash fiyatından faturalıyor.
+
+## Yoğun saatler ne zaman?
+
+DeepSeek yoğun saatleri pazartesiden cumaya UTC 01.00-04.00 ve 06.00-10.00 olarak tanımlıyor; Çin'deki resmi tatiller hariç. Hafta sonları ve Çin resmi tatilleri tamamen olmak üzere geri kalan her saat sakin saat sayılıyor. Türkiye saatiyle (UTC+3) yoğun dilimler hafta içi 04.00-07.00 ve 09.00-13.00 arasına denk geliyor; yani Türkiye'deki bir ekibin öğleden sonrası ve akşamı sakin saatlere düşüyor.
+
+Fiyatı isteğin zamanı belirlediği için bekleyebilecek işler, örneğin gece toplanan özetler, sakin saatlere planlanabilir. DeepSeek'in fiyat sayfasında ayrı bir toplu işlem fiyatı yok.
+
+## Bir iş yoğun ve sakin saatte ne tutar?
+
+Hiçbiri önbellekte olmayan 10 milyon girdi tokeni ve 2 milyon çıktı tokeni içeren bir iş düşünün.
+
+- Yoğun saatte deepseek-flash: 10 × 0,30 $ + 2 × 1,20 $ = 5,40 $. Aynı iş sakin saatte 2,70 dolar tutuyor.
+- Yoğun saatte V4-Pro: 10 × 1,32 $ + 2 × 3,96 $ = 21,12 $. Sakin saatte 10,56 dolar.
+
+Yoğun saatte deepseek-flash'ta 10 milyon girdi tokeninin 8 milyonu önbellek isabeti olsaydı girdi kısmı 2 × 0,30 $ + 8 × 0,006 $ = 0,648 $'a, işin tamamı yaklaşık 3,05 dolara inerdi. DeepSeek modellerinde önbellek isabeti fiyatı, ıskalama fiyatının Flash'ta yüzde 2'si, V4-Pro'da yaklaşık yüzde 3'ü.
+
+## 2024'ten bu yana tüm DeepSeek fiyat değişiklikleri
+
+Tablo, standart fiyatın (önbellek ıskalama girdisi / çıktı, milyon token başına) her değiştiği tarihi, DeepSeek'in fiyat sayfaları ve sürüm notlarından model kayıtlarımıza işlendiği haliyle listeliyor. 16 Ağustos 2026'dan beri standart fiyat yoğun saat fiyatı.
+
+| Geçerlilik tarihi | Model | Milyon token başına girdi / çıktı (standart) | Ne değişti |
+| --- | --- | --- | --- |
+| 5 Eylül 2024 | DeepSeek-V2.5 | 0,14 $ / 0,28 $ | Birleştirilmiş sohbet ve kod modelinin çıkışı |
+| 26 Aralık 2024 | DeepSeek-V3 | 0,27 $ / 1,10 $ | Yeni liste fiyatı, ancak 8 Şubat 2025'ten itibaren uygulandı |
+| 20 Ocak 2025 | DeepSeek-R1 | 0,55 $ / 2,19 $ | API'deki ilk akıl yürütme modeli; akıl yürütme tokenleri çıktı olarak faturalanıyor |
+| 5 Eylül 2025 | DeepSeek-V3.1 | 0,56 $ / 1,68 $ | İki mod için tek fiyat; gece indirimi sona eriyor |
+| 1 Aralık 2025 | DeepSeek-V3.2 | 0,28 $ / 0,42 $ | 29 Eylül 2025'te V3.2-Exp ile belirlenen, girdide yarıya, çıktıda yüzde 75 düşürülmüş fiyat |
+| 24 Nisan 2026 | DeepSeek-V4-Flash | 0,14 $ / 0,28 $ | V4 çıkışı, 1M bağlam |
+| 24 Nisan 2026 | DeepSeek-V4-Pro | 1,74 $ / 3,48 $ | Çıkıştaki liste fiyatı |
+| 25 Nisan 2026 | DeepSeek-V4-Pro | 0,435 $ / 0,87 $ | %75 kampanya fiyatı; 31 Mayıs 2026'da liste fiyatı oldu |
+| 16 Ağustos 2026 | DeepSeek-V4-Flash | 0,44 $ / 1,32 $ | Yoğun ve sakin saat fiyatlandırması başlıyor |
+| 16 Ağustos 2026 | DeepSeek-V4-Pro | 1,32 $ / 3,96 $ | Yoğun ve sakin saat fiyatlandırması başlıyor |
+| 10 Eylül 2026 | DeepSeek-V4.1-Flash | 0,30 $ / 1,20 $ | V4.1-Flash daha düşük yoğun saat fiyatıyla V4-Flash'ın yerini alıyor |
+
+Bazı noktalar bir tablo satırından fazlasını gerektiriyor.
+
+**V3'ün ilk altı haftası.** DeepSeek, DeepSeek-V3 için 0,27 $ / 1,10 $ liste fiyatını 26 Aralık 2024'te duyurdu; ancak 8 Şubat 2025'e kadar V2 fiyatlarını koruyacağını söyledi. Bu yüzden V3 kullanıcıları o indirim döneminde 0,14 $ / 0,28 $ ödedi.
+
+**2025'teki gece indirimi.** DeepSeek'in 2025 başındaki fiyat sayfası her gün UTC 16.30 ile 00.30 arasında indirimli bir zaman dilimi gösteriyordu: `deepseek-chat` için yüzde 50, `deepseek-reasoner` için yüzde 75 indirim. Bu dilimde iki modelde de önbellek ıskalama girdisi milyon token başına 0,135 dolar, çıktı 0,55 dolardı. Arşivlenmiş sayfa bu dilimin ne zaman başladığını göstermiyor. Dilim, 5 Eylül 2025'te UTC 16.00'da V3.1 fiyat değişikliğiyle sona erdi.
+
+**V4-Pro'nun fiyat yolu.** V4-Pro, 24 Nisan 2026'da 1,74 $ / 3,48 $ liste fiyatıyla çıktı; 25 Nisan'dan itibaren sınırlı süreli yüzde 75 indirimle, yani 0,435 $ / 0,87 $ üzerinden faturalandı ve DeepSeek bu indirimi 31 Mayıs 2026'ya kadar uzattı. Ardından fiyat sayfası, kampanya bitince fiyatın "officially adjusted to 1/4 of the original price" (site çevirisi: resmi olarak ilk fiyatın dörtte birine ayarlanacak) olacağını yazdı; yani 31 Mayıs liste fiyatını değiştirdi, müşterilerin ödediği tutarı değil. 16 Ağustos 2026'da yoğun saat fiyatlandırması başlayınca yoğun saat fiyatı 1,32 $ / 3,96 $ oldu. Yoğun saat çıktı fiyatı artık çıkıştaki liste fiyatından yüksek, girdi fiyatı ise düşük.
+
+**Önbellekli girdi.** DeepSeek disk tabanlı bağlam önbelleğini 2 Ağustos 2024'te, önbellek isabeti milyon token başına 0,014 dolar olacak şekilde tanıttı ve API maliyetlerini yüzde 90'a kadar düşürdüğünü söyledi. 26 Nisan 2026'da tüm modellerde önbellek isabeti fiyatını V4 çıkış seviyesinin onda birine indirdi.
+
+## Token fiyatı dışındaki ücretler
+
+DeepSeek'in fiyat sayfası ve değişiklik günlüğü birkaç ek ücret listeliyor. Bağımsız Search API ve Fetch API, başarılı her 1.000 istek için ayrı ayrı 0,75 dolar. 18 Kasım 2026'dan beri modelin bir istek içinde çağırdığı arama ve sayfa getirme araçları çağrı başına faturalanmıyor; döndürdükleri sonuçlar token olarak faturalanıyor.
+
+## DeepSeek fiyatları nasıl okunmalı?
+
+Üç alışkanlık işe yarar. Birincisi, saate bakın: "yoğun" ya da "sakin" denmeden verilen bir fiyat belirsizdir; Model Ledger her zaman yoğun saat fiyatını kastediyor. İkincisi, önbellek isabetini ıskalamadan ayırın; DeepSeek isabeti ıskalama fiyatının yüzde 2 ila 3'üyle faturalıyor. Üçüncüsü, kopyaladığınız her fiyatın tarihini not edin: yalnızca 2026'da V4-Pro'nun üç farklı standart fiyatı oldu. Girdi ve çıktı hesabını [yapay zekâ API fiyatları nasıl okunur](/tr/blog/yapay-zeka-api-fiyatlari-nasil-okunur/) rehberimiz anlatıyor; hangi API adının arkasında hangi modelin olduğunu [DeepSeek modelleri tarihçesi](/tr/blog/deepseek-modelleri-tarihcesi/) gösteriyor. Aynı iş yüklerinin OpenAI modellerindeki maliyeti için [DeepSeek ve OpenAI API fiyat karşılaştırması](/tr/blog/deepseek-openai-api-fiyat-karsilastirmasi/) yazısına bakın.
+
+Model Ledger bağımsızdır ve DeepSeek ile bağlantılı değildir.

@@ -1,0 +1,153 @@
+---
+title: "What is an AI agent? Definitions and products by lab"
+description: "An AI agent is a model that plans steps and uses tools to finish a task. How OpenAI, Anthropic, Google, Microsoft and Mistral define it, and what they sell."
+lang: en
+translationKey: what-is-an-ai-agent
+type: explainer
+publishedAt: 2026-12-23
+updatedAt: 2026-12-23
+companies:
+  - openai
+  - anthropic
+  - google
+  - microsoft
+  - mistral
+models:
+  - gemini-4-hydrogen
+topics:
+  - concepts
+  - products
+summary:
+  - "An AI agent is software in which a language model decides the next step, calls tools and keeps working across many steps to finish a task for a user."
+  - "Each lab words it differently: Anthropic contrasts agents with fixed workflows, Google stresses acting on a user's behalf, Mistral calls an agent a model and a harness."
+  - "OpenAI, Anthropic and Google opened hosted agent runtimes to developers between April and September 2026; all three are still in beta or preview."
+  - "Agents are billed mainly as model tokens, and they use many: Google says one interaction typically consumes 100,000 to 3 million tokens. Anthropic adds a runtime fee."
+sources:
+  - title: "Agents"
+    url: "https://developers.openai.com/api/docs/guides/agents"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+  - title: "OpenAI API changelog"
+    url: "https://developers.openai.com/api/docs/changelog"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+  - title: "Deprecations"
+    url: "https://developers.openai.com/api/docs/deprecations"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+  - title: "Introducing workspace agents in ChatGPT"
+    url: "https://openai.com/index/introducing-workspace-agents-in-chatgpt/"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+  - title: "Building effective AI agents"
+    url: "https://www.anthropic.com/engineering/building-effective-agents"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-23
+  - title: "Claude 3.7 Sonnet and Claude Code"
+    url: "https://www.anthropic.com/news/claude-3-7-sonnet"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-23
+  - title: "Agent SDK overview"
+    url: "https://platform.claude.com/docs/en/agent-sdk/overview"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-23
+  - title: "Claude Platform release notes"
+    url: "https://platform.claude.com/docs/en/release-notes/overview"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-23
+  - title: "Pricing"
+    url: "https://platform.claude.com/docs/en/about-claude/pricing"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-23
+  - title: "What are AI agents? Definition, examples, and types"
+    url: "https://cloud.google.com/discover/what-are-ai-agents"
+    publisher: "Google Cloud"
+    retrievedAt: 2026-12-23
+  - title: "AI | Google Public Policy"
+    url: "https://publicpolicy.google/ai/"
+    publisher: "Google"
+    retrievedAt: 2026-12-23
+  - title: "Agents overview - Gemini API"
+    url: "https://aistudio.google.com/docs/agents"
+    publisher: "Google"
+    retrievedAt: 2026-12-23
+  - title: "Gemini API release notes"
+    url: "https://aistudio.google.com/docs/changelog"
+    publisher: "Google"
+    retrievedAt: 2026-12-23
+  - title: "Google Antigravity"
+    url: "https://antigravity.google/"
+    publisher: "Google"
+    retrievedAt: 2026-12-23
+  - title: "Overview - Microsoft Copilot Studio"
+    url: "https://learn.microsoft.com/en-us/microsoft-copilot-studio/fundamentals-what-is-copilot-studio"
+    publisher: "Microsoft"
+    retrievedAt: 2026-12-23
+  - title: "What is Microsoft Foundry Agent Service?"
+    url: "https://learn.microsoft.com/en-us/azure/foundry/agents/overview"
+    publisher: "Microsoft"
+    retrievedAt: 2026-12-23
+  - title: "Managed Agents"
+    url: "https://docs.mistral.ai/agents/introduction"
+    publisher: "Mistral AI"
+    retrievedAt: 2026-12-23
+draft: false
+---
+
+An AI agent is software in which a language model does more than answer: it decides the next step, calls tools such as a web search, a code sandbox or a company's own systems, reads the results and keeps going until a task is done. The labs that sell models now publish their own definitions, and they agree on that core of tools, several steps and acting for a user. They differ on where an agent ends and a scripted workflow or a chatbot begins.
+
+This explainer sets out each lab's definition in its own words, then compares the agent products OpenAI, Anthropic, Google, Microsoft and Mistral AI sell to developers and businesses, as their documentation describes them on 23 December 2026.
+
+## How the labs define an agent
+
+| Lab | Definition, in the lab's words | Where it is published |
+| --- | --- | --- |
+| OpenAI | "Agents can plan and complete tasks using tools, work with other agents, and maintain context across steps." | Agents guide in the API docs |
+| Anthropic | "Agents, on the other hand, are systems where LLMs dynamically direct their own processes and tool usage, maintaining control over how they accomplish tasks." | Building effective agents, 19 December 2024 |
+| Google | "AI agents are software systems that use AI to pursue goals and complete tasks on behalf of users." | Google Cloud, What are AI agents?, updated 2 April 2026 |
+| Microsoft | "An agent is an AI assistant that handles conversations and completes tasks." | Copilot Studio overview, Microsoft Learn |
+| Mistral AI | "An agent is a model and a harness." | Managed Agents docs |
+
+Google's public policy page adds a point about control: agents "help people and businesses get things done by taking action on their behalf and under their supervision." Microsoft's Copilot Studio page says an agent follows its instructions, "draws on the knowledge sources you connect, and uses tools to take action".
+
+## Agent, workflow or assistant
+
+[Anthropic](/anthropic/)'s December 2024 engineering post groups everything built from a model plus tools under "agentic systems", then splits them into two kinds. "Workflows are systems where LLMs and tools are orchestrated through predefined code paths." In an agent, the model itself chooses the path. The post recommends "finding the simplest solution possible" and notes that this "might mean not building agentic systems at all".
+
+Google Cloud separates agents from assistants by complexity: "AI agents are designed to handle complex tasks and workflows, while AI assistants and bots are better suited for simpler tasks and interactions."
+
+Mistral AI's documentation breaks an agent into parts. The model "Decides the next step: answer, or call a tool"; the harness "Runs the agent loop"; the session is "The record of what happened"; and the environment is the computer the agent works on. That split is a useful way to read every product below: each lab sells a model, and increasingly also the harness, the session store and the sandbox.
+
+The building blocks have their own explainers. Calling a tool is [function calling](/blog/what-is-function-calling-tool-use/), connecting to outside systems through a shared standard is [the Model Context Protocol](/blog/what-is-model-context-protocol-mcp/), and the planning between steps is done by [reasoning models](/blog/what-is-a-reasoning-model/).
+
+## The agent products each lab sells
+
+All five labs now offer a hosted place to run agents, not only a model API. Status and dates are from each lab's documentation and release notes.
+
+| Lab | Hosted agent runtime | Status on 23 December 2026 | Developer toolkit | Products for people and teams |
+| --- | --- | --- | --- | --- |
+| OpenAI | Agents API, which runs a "managed Codex harness" | Public beta since 10 September 2026 | Agents SDK, released 11 March 2025 | Codex; workspace agents in ChatGPT |
+| Anthropic | Claude Managed Agents | Beta since 8 April 2026; beta on Amazon Bedrock from 1 December 2026 | Claude Agent SDK | Claude Code, first shown on 24 February 2025 |
+| Google | Managed Agents in the Gemini API, with the Antigravity and Deep Research agents | Public preview since 19 May 2026 | Custom agents built from the Antigravity agent | Google Antigravity, an agent platform for coding and work |
+| Microsoft | Foundry Agent Service | Page lists generally available and preview features | Hosted agents can use Agent Framework, LangGraph, the OpenAI Agents SDK or the Claude Agent SDK | Copilot Studio |
+| Mistral AI | Managed Agents, deployed with Studio | Public preview | Agents SDK (`mistralai-agents`), also in public preview | Studio |
+
+Some details from the same sources:
+
+- [OpenAI](/openai/) launched Agent Builder, a visual tool for multi-agent workflows, on 6 October 2025, announced its deprecation on 3 June 2026 and lists a shutdown date of 30 November 2026, with the Agents SDK or ChatGPT workspace agents as replacements. Workspace agents launched on 22 April 2026 as a research preview; OpenAI's page now says they are "generally available in ChatGPT Business, Enterprise, and Edu". ChatGPT's earlier agent features are covered in our [ChatGPT history](/blog/chatgpt-history-release-date/).
+- Anthropic describes the Agent SDK as giving developers "the same tools, agent loop, and context management that power Claude Code". On 12 November 2026 it launched a self-hosted version of Managed Agents, in which customers run the whole service on their own infrastructure.
+- [Google](/google/)'s release notes say Gemini Hydrogen became the default model for the Antigravity agent on 12 November 2026, and their 18 December 2026 entry names [Gemini Helium](/models/gemini-helium/) as Hydrogen's successor without saying whether the Antigravity default changed; Hydrogen's [model page](/models/gemini-4-hydrogen/) has the token prices. Google describes the Antigravity agent as able to "autonomously plan, reason, write and execute code, manage files, and browse the web inside its sandbox container".
+- [Microsoft](/microsoft/) calls Foundry Agent Service "a managed platform for building, deploying, and scaling AI agents" and lets it host agents written with other labs' SDKs.
+- [Mistral AI](/mistral/)'s documentation includes a guide for moving code from its earlier Agents and Conversations API to Managed Agents, and warns that the API, behaviour and limits "can change during the preview".
+
+## What an agent costs
+
+Through the APIs described here, the bill for an agent is mostly model tokens at the normal rates on our [pricing page](/pricing/), and an agent spends many of them, because each step sends the growing conversation back to the model. Google's agents page puts a number on it: a single interaction "can trigger multiple reasoning loops, typically consuming 100k to 3M tokens."
+
+On top of tokens, the labs charge differently for the sandbox:
+
+- Anthropic bills Claude Managed Agents "on two dimensions: tokens and session runtime". Runtime costs $0.08 per session-hour and counts only while a session is running, not while it waits. Web searches inside a session cost $10 per 1,000.
+- Google says environment compute "is not billed during the preview period" for its managed agents; tokens, including "intermediate input / reasoning tokens", are charged at standard Gemini rates.
+- OpenAI's changelog says that since 9 October 2026 "OpenAI-hosted sandbox compute is now billed during active turns", so idle time between turns no longer costs anything.
+
+Because much of an agent's prompt repeats from one step to the next, cached-input discounts can apply; [what is prompt caching](/blog/what-is-prompt-caching/) explains how they work. For the arithmetic of turning token counts into money, see [how to read AI API pricing](/blog/how-to-read-ai-api-pricing/).

@@ -1,0 +1,12 @@
+{
+  "id": "gpt-6-luna-vs-mistral-large-4",
+  "kind": "models",
+  "items": [
+    "mistral-large-4",
+    "gpt-6-luna"
+  ],
+  "intro": {
+    "en": "This pair sets a large open-weight model against OpenAI's cheapest closed tier. Mistral Large 4 is Mistral AI's largest model, a mixture-of-experts with about 1 trillion total and 52 billion active parameters, launched as a public preview on the Mistral API on October 6, 2026 at $0.70 per million input tokens and $2.10 per million output tokens. GPT-6 Luna is OpenAI's most efficient tier, released on September 22, 2026 at $0.10 / $0.50, so Large 4 costs seven times as much on input and 4.2 times on output (December 22, 2026). Image input comes with both, and Luna's window is the slightly larger one, 1,050,000 tokens to Large 4's 1,000,000. Licensing separates them. Large 4's weights are on Hugging Face under the Mistral Ecosystem Open-Weight licence, which asks hosted-service providers for a separate commercial licence, whereas Luna's weights are not published. Large 4 replaced Mistral Large 3, whose shutdown date is April 30, 2027, and Luna is the model OpenAI names in place of GPT-4o and GPT-4o mini, which shut down on January 14, 2027. Value for money in terms of answer quality is not evaluated here.",
+    "tr": "Bu ikili, büyük ve açık ağırlıklı bir modeli OpenAI'ın en ucuz kapalı katmanıyla karşı karşıya getiriyor. Mistral Large 4, Mistral AI'ın en büyük modeli: yaklaşık 1 trilyon toplam ve 52 milyar etkin parametreli bir uzmanlar karışımı; 6 Ekim 2026'da Mistral API'de genel önizleme olarak, milyon girdi tokenı başına 0,70 $ ve milyon çıktı tokenı başına 2,10 $ fiyatla çıktı. GPT-6 Luna ise OpenAI'ın en verimli katmanı; 22 Eylül 2026'da 0,10 $ / 0,50 $ ile çıktı. Yani Large 4 girdide yedi, çıktıda 4,2 kat pahalı (22 Aralık 2026). İkisi de görsel girdi kabul ediyor; biraz daha geniş pencere Luna'da: Large 4'ün 1.000.000 tokenına karşı 1.050.000 token. Onları lisans ayırıyor. Large 4'ün ağırlıkları Hugging Face'te, barındırılan hizmet sağlayıcılarından ayrı bir ticari lisans isteyen Mistral Ecosystem Open-Weight lisansıyla yayımlandı; Luna'nın ağırlıkları ise yayımlanmıyor. Large 4, kapanış tarihi 30 Nisan 2027 olan Mistral Large 3'ün yerini aldı; Luna da OpenAI'ın 14 Ocak 2027'de kapanacak GPT-4o ve GPT-4o mini yerine gösterdiği model. Yanıt kalitesi açısından fiyatına değip değmedikleri burada değerlendirilmiyor."
+  }
+}

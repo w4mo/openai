@@ -1,0 +1,22 @@
+{
+  "id": "mistral-5-nano",
+  "slug": "mistral-5-nano",
+  "name": "Mistral 5 Nano",
+  "aliases": ["mistral-5-nano"],
+  "companyId": "mistral",
+  "status": "current",
+  "releaseDate": "2026-12-17",
+  "contextWindowTokens": 1000000,
+  "modalities": ["text", "image"],
+  "pricing": {
+    "inputPerMTok": 0.105,
+    "outputPerMTok": 0.3,
+    "currency": "USD",
+    "asOf": "2026-12-22",
+    "sourceUrl": "https://docs.mistral.ai/inference/pricing"
+  },
+  "summary": {
+    "en": "The smaller Mistral 5 model, a 95-billion-parameter mixture-of-experts with about 7 billion active parameters that Mistral AI says runs on a single NVIDIA Hopper GPU. It came out alongside Mistral 5 Flash as a public preview on December 17, 2026, with open weights on Hugging Face; on the Mistral API it costs $0.105 per million input tokens and $0.30 per million output tokens. Mistral AI aims it at high-volume, latency-sensitive reasoning and agent tasks; it takes text and images and has a 1M-token context window.",
+    "tr": "Mistral 5 serisinin küçük modeli: toplam 95 milyar, etkin yaklaşık 7 milyar parametreli bir uzmanlar karışımı (MoE). Mistral AI tek bir NVIDIA Hopper GPU'da çalıştığını söylüyor. 17 Aralık 2026'da Mistral 5 Flash ile birlikte herkese açık önizleme olarak çıktı; ağırlıkları Hugging Face'te; Mistral API'de milyon girdi tokeni için 0,105 dolar, milyon çıktı tokeni için 0,30 dolar. Mistral AI onu yüksek hacimli ve gecikmeye duyarlı akıl yürütme ile ajan işleri için konumluyor; metin ve görsel alıyor, 1 milyon tokenlık bağlam penceresi var."
+  }
+}

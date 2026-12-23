@@ -1,0 +1,33 @@
+{
+  "id": "claude-3-opus",
+  "slug": "claude-3-opus",
+  "name": "Claude Opus 3",
+  "aliases": [
+    "Claude 3 Opus"
+  ],
+  "companyId": "anthropic",
+  "status": "retired",
+  "replacedBy": {
+    "modelId": "claude-opus-4-8",
+    "sourceUrl": "https://platform.claude.com/docs/en/about-claude/model-deprecations#deprecation-history"
+  },
+  "releaseDate": "2024-03-04",
+  "retirementDate": "2026-01-05",
+  "contextWindowTokens": 200000,
+  "modalities": [
+    "text",
+    "image"
+  ],
+  "priceHistory": [
+    {
+      "date": "2024-03-04",
+      "inputPerMTok": 15,
+      "outputPerMTok": 75,
+      "sourceUrl": "https://www.anthropic.com/news/claude-3-family"
+    }
+  ],
+  "summary": {
+    "en": "Claude Opus 3 was the top model of the Claude 3 family announced on March 4, 2024 (as Claude 3 Opus), the first Claude generation with vision. It cost $15 per million input tokens and $75 per million output tokens, had a 200K token context window and 4,096 output tokens. Anthropic deprecated it on June 30, 2025 and retired it on January 5, 2026; researchers can still request access. Anthropic's deprecation page names Claude Opus 4.8 as the recommended replacement.",
+    "tr": "Claude Opus 3, 4 Mart 2024'te Claude 3 Opus adıyla duyurulan Claude 3 ailesinin en üst modeliydi; Claude 3, görsel anlama sunan ilk Claude kuşağıydı. Fiyatı milyon girdi token için 15 $, milyon çıktı token için 75 $ idi; 200K token bağlam penceresi ve 4.096 token çıktı sınırı vardı. Anthropic 30 Haziran 2025'te kullanımdan kaldırma duyurusu yaptı ve modeli 5 Ocak 2026'da emekliye ayırdı; araştırmacılar hâlâ erişim talep edebiliyor. Anthropic'in kullanımdan kaldırma sayfasında önerilen yeni model: Claude Opus 4.8."
+  }
+}

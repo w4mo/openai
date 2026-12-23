@@ -1,0 +1,33 @@
+{
+  "id": "claude-3-haiku",
+  "slug": "claude-3-haiku",
+  "name": "Claude Haiku 3",
+  "aliases": [
+    "Claude 3 Haiku"
+  ],
+  "companyId": "anthropic",
+  "status": "retired",
+  "replacedBy": {
+    "modelId": "claude-haiku-4-5",
+    "sourceUrl": "https://platform.claude.com/docs/en/about-claude/model-deprecations#deprecation-history"
+  },
+  "releaseDate": "2024-03-13",
+  "retirementDate": "2026-04-20",
+  "contextWindowTokens": 200000,
+  "modalities": [
+    "text",
+    "image"
+  ],
+  "priceHistory": [
+    {
+      "date": "2024-03-13",
+      "inputPerMTok": 0.25,
+      "outputPerMTok": 1.25,
+      "sourceUrl": "https://www.anthropic.com/news/claude-3-family"
+    }
+  ],
+  "summary": {
+    "en": "Claude Haiku 3 was the smallest model of the Claude 3 family, made available on March 13, 2024 (as Claude 3 Haiku) at $0.25 per million input tokens and $1.25 per million output tokens, the lowest Claude API price until Claude Haiku 5.5. It had a 200K token context window, vision and 4,096 output tokens. It was deprecated on February 19, 2026 and retired on April 20, 2026, with Claude Haiku 4.5 as the replacement.",
+    "tr": "Claude Haiku 3, Claude 3 ailesinin en küçük modeliydi ve 13 Mart 2024'te Claude 3 Haiku adıyla milyon girdi token için 0,25 $, milyon çıktı token için 1,25 $ fiyatla kullanıma açıldı; Claude Haiku 5.5'e kadar Claude API'nin en düşük fiyatıydı. 200K token bağlam penceresi, görsel anlama ve 4.096 token çıktı sınırı vardı. 19 Şubat 2026'da kullanımdan kaldırma süreci başladı ve 20 Nisan 2026'da emekliye ayrıldı; yerine Claude Haiku 4.5 önerildi."
+  }
+}

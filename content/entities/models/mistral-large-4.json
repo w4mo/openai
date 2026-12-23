@@ -1,0 +1,22 @@
+{
+  "id": "mistral-large-4",
+  "slug": "mistral-large-4",
+  "name": "Mistral Large 4",
+  "aliases": ["mistral-large-4-0"],
+  "companyId": "mistral",
+  "status": "current",
+  "releaseDate": "2026-10-06",
+  "contextWindowTokens": 1000000,
+  "modalities": ["text", "image"],
+  "pricing": {
+    "inputPerMTok": 0.7,
+    "outputPerMTok": 2.1,
+    "currency": "USD",
+    "asOf": "2026-12-22",
+    "sourceUrl": "https://docs.mistral.ai/inference/pricing"
+  },
+  "summary": {
+    "en": "Mistral AI's largest model, a mixture-of-experts with about 1 trillion total and 52 billion active parameters that takes text and image input. It entered public preview on the Mistral API on October 6, 2026; the open weights followed later that month on Hugging Face under the Mistral Ecosystem Open-Weight licence, which asks hosted-service providers for a separate commercial licence. It replaced Mistral Large 3, has a 1M-token context window and costs $0.70 per million input tokens and $2.10 per million output tokens on the Mistral API.",
+    "tr": "Mistral AI'nin en büyük modeli: toplamda yaklaşık 1 trilyon, her token için 52 milyar etkin parametreli, metin ve görsel girdisi alan bir uzmanlar karışımı (MoE) modeli. 6 Ekim 2026'da Mistral API'de herkese açık önizlemeye çıktı; açık ağırlıkları aynı ay içinde Hugging Face'te, model barındırma hizmeti sunanlardan ayrı ticari lisans isteyen Mistral Ecosystem Open-Weight lisansıyla yayımlandı. Mistral Large 3'ün yerini aldı, 1 milyon tokenlık bağlam penceresi var ve Mistral API'deki fiyatı milyon girdi tokeni için 0,70 dolar, milyon çıktı tokeni için 2,10 dolar."
+  }
+}

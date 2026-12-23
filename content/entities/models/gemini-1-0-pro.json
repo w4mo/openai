@@ -1,0 +1,24 @@
+{
+  "id": "gemini-1-0-pro",
+  "slug": "gemini-1-0-pro",
+  "name": "Gemini 1.0 Pro",
+  "aliases": ["gemini-1.0-pro", "gemini-pro"],
+  "companyId": "google",
+  "status": "retired",
+  "releaseDate": "2023-12-13",
+  "retirementDate": "2025-02-18",
+  "contextWindowTokens": 30720,
+  "modalities": ["text"],
+  "priceHistory": [
+    {
+      "date": "2024-05-14",
+      "inputPerMTok": 0.5,
+      "outputPerMTok": 1.5,
+      "sourceUrl": "https://ai.google.dev/pricing"
+    }
+  ],
+  "summary": {
+    "en": "The first Gemini model developers could call, released in the Gemini API on December 13, 2023 under the ID gemini-pro. It took text only, with a 30,720-token input limit. Pay-as-you-go billing started in May 2024 at $0.50 / $1.50 per million input / output tokens. Google ended support on February 18, 2025, by which time Gemini 1.5 and 2.0 Flash had replaced it.",
+    "tr": "Geliştiricilerin çağırabildiği ilk Gemini modeli; Gemini API'ye 13 Aralık 2023'te gemini-pro kimliğiyle geldi. Yalnızca metin alıyordu ve girdi sınırı 30.720 tokendı. Kullandıkça öde faturalaması Mayıs 2024'te milyon girdi / çıktı tokenı başına 0,50 $ / 1,50 $ ile başladı. Google desteği 18 Şubat 2025'te sonlandırdı; o tarihte yerini Gemini 1.5 ve 2.0 Flash almıştı."
+  }
+}

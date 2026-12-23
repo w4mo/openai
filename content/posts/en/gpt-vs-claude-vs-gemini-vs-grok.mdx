@@ -1,0 +1,215 @@
+---
+title: "GPT vs Claude vs Gemini vs Grok: the flagships compared"
+description: "GPT-6.3 Astra, Claude Fable 5.2, Gemini 4 Carbon and Grok 4.7 side by side: prices, context, inputs, release dates and published benchmark results."
+lang: en
+translationKey: gpt-vs-claude-vs-gemini-vs-grok
+type: comparison
+publishedAt: 2026-12-23
+updatedAt: 2026-12-23
+companies:
+  - openai
+  - anthropic
+  - google
+  - xai
+models:
+  - gpt-6-3-astra
+  - claude-fable-5-2
+  - gemini-4-carbon
+  - grok-4-7
+  - claude-opus-5-6
+  - gemini-4-neon
+topics:
+  - comparisons
+  - model-guides
+summary:
+  - "GPT-6.3 Astra and Claude Fable 5.2 both list at $8 / $40 per million tokens, Gemini 4 Carbon at $4 / $20 and Grok 4.7 at $2 / $6."
+  - "Grok 4.7 has a 500,000-token window; the other three accept about 1 million. Of the four, only Carbon takes video natively; Astra reads video through a tool."
+  - "On the Artificial Analysis Intelligence Index v5.1, Fable 5.2 scores 62, Astra 61, Carbon 55 and Grok 4.7 34; Epoch AI's ECI ranks Astra first of the four."
+  - "Vendors and evaluators disagree: Anthropic reports 68.0% for Fable 5.2 on Terminal-Bench 4.1, Artificial Analysis measured 61.6%."
+sources:
+  - title: "Introducing GPT‑6.3 Astra"
+    url: "https://openai.com/index/introducing-gpt-6-3-astra/"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+  - title: "GPT-6.3 Astra Model"
+    url: "https://developers.openai.com/api/docs/models/gpt-6.3-astra"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+  - title: "Pricing"
+    url: "https://developers.openai.com/api/docs/pricing"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+  - title: "Updates"
+    url: "https://developers.openai.com/api/docs/changelog"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+  - title: "Introducing Claude Fable 5.2 and Claude Mythos 5.2"
+    url: "https://www.anthropic.com/claude-fable-and-mythos-5-2"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-23
+  - title: "Introducing Claude Opus 5.6 and Claude Sonnet 5.6"
+    url: "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-23
+  - title: "Pricing"
+    url: "https://platform.claude.com/docs/en/about-claude/pricing"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-23
+  - title: "Models overview"
+    url: "https://platform.claude.com/docs/en/models/overview"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-23
+  - title: "Gemini Carbon"
+    url: "https://aistudio.google.com/docs/models/gemini-4-carbon"
+    publisher: "Google"
+    retrievedAt: 2026-12-23
+  - title: "Gemini Developer API pricing"
+    url: "https://aistudio.google.com/docs/pricing"
+    publisher: "Google"
+    retrievedAt: 2026-12-23
+  - title: "Release notes"
+    url: "https://aistudio.google.com/docs/changelog"
+    publisher: "Google"
+    retrievedAt: 2026-12-23
+  - title: "Gemini 4 Carbon - Model Card"
+    url: "https://deepmind.google/models/model-cards/gemini-4-carbon/"
+    publisher: "Google DeepMind"
+    retrievedAt: 2026-12-23
+  - title: "Gemini 4 Neon - Model Card"
+    url: "https://deepmind.google/models/model-cards/gemini-4-neon/"
+    publisher: "Google DeepMind"
+    retrievedAt: 2026-12-23
+  - title: "Introducing Gemini 4 Neon"
+    url: "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/"
+    publisher: "Google"
+    retrievedAt: 2026-12-23
+  - title: "Introducing Grok 4.7"
+    url: "https://spacexsi.com/news/grok-4-7"
+    publisher: "SpaceX Super Intelligence"
+    retrievedAt: 2026-12-23
+  - title: "Grok models & pricing"
+    url: "https://docs.grok.com/developers/models"
+    publisher: "SpaceX Super Intelligence"
+    retrievedAt: 2026-12-23
+  - title: "LLM Leaderboard - Comparison of AI models from OpenAI, Anthropic, Google, Meta & others"
+    url: "https://artificialanalysis.ai/leaderboards/models"
+    publisher: "Artificial Analysis"
+    retrievedAt: 2026-12-23
+  - title: "Intelligence Benchmarking"
+    url: "https://artificialanalysis.ai/methodology/intelligence-benchmarking"
+    publisher: "Artificial Analysis"
+    retrievedAt: 2026-12-23
+  - title: "Epoch Capabilities Index"
+    url: "https://epoch.ai/eci"
+    publisher: "Epoch AI"
+    retrievedAt: 2026-12-23
+  - title: "ECI scores (CSV)"
+    url: "https://epoch.ai/data/eci_scores.csv"
+    publisher: "Epoch AI"
+    retrievedAt: 2026-12-23
+  - title: "ECI documentation – Overview"
+    url: "https://epoch.ai/data/eci-documentation"
+    publisher: "Epoch AI"
+    retrievedAt: 2026-12-23
+---
+
+The four flagships compared here are [GPT-6.3 Astra](/models/gpt-6-3-astra/) from [OpenAI](/openai/), [Claude Fable 5.2](/models/claude-fable-5-2/) from [Anthropic](/anthropic/), [Gemini 4 Carbon](/models/gemini-4-carbon/) from [Google](/google/) and [Grok 4.7](/models/grok-4-7/) from [xAI](/xai/). Astra and Fable cost the same per token, $8 per million input and $40 per million output; Carbon costs half that and Grok 4.7 a quarter of the input price. On the independent Artificial Analysis Intelligence Index, Fable 5.2 and Astra score 62 and 61, Carbon 55 and Grok 4.7 34.
+
+Each lab names one model its top tier, but two of them compare themselves against a second model too. Anthropic's newest table, published on 21 December, leads with [Claude Opus 5.6](/models/claude-opus-5-6/), which costs half as much as Fable. OpenAI's Astra launch post measures Astra against [Gemini 4 Neon](/models/gemini-4-neon/) rather than Carbon. Both appear below for that reason.
+
+## The four flagships on paper
+
+All figures are the vendors' own, as listed on their model and pricing pages on 23 December 2026.
+
+| Model | Lab | API release | List price (in / out per 1M) | Context window | Inputs |
+| --- | --- | --- | --- | --- | --- |
+| GPT-6.3 Astra | OpenAI | 11 December 2026 | $8 / $40 | 1,050,000 | Text, image, audio (video through a tool) |
+| Claude Fable 5.2 | Anthropic | 9 November 2026 | $8 / $40 | 1,000,000 | Text, image |
+| Gemini 4 Carbon | Google | 10 November 2026 | $4 / $20 | 1,048,576 | Text, image, audio, video |
+| Grok 4.7 | xAI | 21 September 2026 | $2 / $6 | 500,000 | Text, image |
+| Claude Opus 5.6 | Anthropic | 21 December 2026 | $4 / $20 | 1,000,000 | Text, image |
+| Gemini 4 Neon | Google | 18 November 2026 | $3 / $15 | 1,048,576 | Text, image, audio, video |
+
+<PriceBars models="gpt-6-3-astra,claude-fable-5-2,gemini-4-carbon,grok-4-7,claude-opus-5-6,gemini-4-neon" caption="Standard list price per million input and output tokens of the four flagships and two models their makers compare against, as of 22 December 2026." />
+
+The standard rates hide some conditions. OpenAI bills the whole request at higher rates above 272,000 input tokens, and the Grok models do the same above 200,000; our article on [long-context surcharges](/blog/long-context-pricing-surcharges/) lists them. For what a defined job costs on each model, see the worked examples in [LLM cost comparison: three workloads on ten flagship models](/blog/llm-cost-comparison-flagships/), and the [pricing table](/pricing/) for every model.
+
+<ContextScale models="gpt-6-3-astra,gemini-4-carbon,claude-fable-5-2,grok-4-7" caption="Context window in tokens of the four flagships as listed by their makers; bar lengths are to scale." />
+
+Three of the four accept about a million tokens; Grok 4.7 accepts half that. OpenAI's model page adds that Astra takes at most 922,000 input tokens within its 1,050,000-token window. Our [context window comparison](/blog/llm-context-window-comparison/) covers every current model.
+
+<ModalityMatrix models="gpt-6-3-astra,claude-fable-5-2,gemini-4-carbon,grok-4-7,claude-opus-5-6,gemini-4-neon" caption="Input types each model accepts through its maker's API, from the vendor model pages, December 2026." />
+
+The inputs differ more than the windows. Google's Gemini 4 models take video and audio directly. Astra added audio input, and OpenAI's changelog describes a separate video tool in the Responses API. The Claude and Grok models take text and images.
+
+<LifespanBars models="grok-4-7,claude-fable-5-2,gemini-4-carbon,gemini-4-neon,gpt-6-3-astra,claude-opus-5-6" caption="Time on the market of the six models compared here, from API release (September to December 2026) to today." />
+
+Grok 4.7 is the oldest of the four by seven weeks. The other five arrived within six weeks of each other.
+
+## Independent measurements
+
+Two evaluators publish a single score that covers many tasks and explain how it is built. Artificial Analysis runs its own tests: its Intelligence Index v5.1 averages nine evaluations in four equally weighted groups (knowledge work, coding, science, general), each run by Artificial Analysis under the same conditions for every model. It tests each model at several effort settings; the chart uses each model's highest-scoring setting as listed on 23 December 2026.
+
+<BarChart caption="Artificial Analysis Intelligence Index v5.1 at each model's highest-scoring effort setting (max for Opus, Fable and Astra; xhigh for Neon and Grok; high for Carbon), 23 December 2026." unit="score" source="https://artificialanalysis.ai/leaderboards/models">
+
+| Model (setting) | Index |
+| --- | ---: |
+| Claude Opus 5.6 (max) | 65 |
+| Claude Fable 5.2 (max) | 62 |
+| GPT-6.3 Astra (max) | 61 |
+| Gemini 4 Neon (xhigh) | 59 |
+| Gemini 4 Carbon (high) | 55 |
+| Grok 4.7 (xhigh) | 34 |
+
+</BarChart>
+
+The ranking depends on the setting. At its lowest setting Astra scores 39 on the same index, below Carbon's 50 at low. Artificial Analysis runs the Claude models with Anthropic's default safety fallback switched on, which it marks in its labels.
+
+Epoch AI's Epoch Capabilities Index takes a different route. It combines published scores from more than 50 benchmarks into one scale, so a model gets credit for doing well on harder tests even when Epoch did not run them all itself. Opus 5.6 is not on it yet.
+
+<BarChart caption="Epoch Capabilities Index (ECI) score of five of the models, from Epoch AI's published data file, 23 December 2026. Claude Opus 5.6 has no ECI score yet." unit="score" source="https://epoch.ai/data/eci_scores.csv">
+
+| Model | ECI |
+| --- | ---: |
+| GPT-6.3 Astra | 174.8 |
+| Claude Fable 5.2 | 172.1 |
+| Gemini 4 Neon | 170.9 |
+| Gemini 4 Carbon | 169.6 |
+| Grok 4.7 | 156.2 |
+
+</BarChart>
+
+On Epoch's scale Astra leads Fable 5.2, the reverse of Artificial Analysis's order, and Epoch's data file gives a confidence interval for each score that overlaps for the top four. Both evaluators place Grok 4.7 well below the others.
+
+## What the makers report, and where it differs
+
+Each launch post carries its own table, and the tables do not always agree. Terminal-Bench 4.1, a test of agentic work in a command-line terminal, is the one benchmark that OpenAI, Anthropic and Google all report and that Artificial Analysis also runs.
+
+<BarChart caption="Terminal-Bench 4.1 pass rate: the maker's figure at its highest reported effort (Google's Neon figure is cheating-adjusted, setting not stated) beside Artificial Analysis's run at max (Neon: xhigh), December 2026." unit="percent" source="https://openai.com/index/introducing-gpt-6-3-astra/ https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6 https://deepmind.google/models/model-cards/gemini-4-neon/ https://artificialanalysis.ai/leaderboards/models">
+
+| Model | Maker's figure | Artificial Analysis |
+| --- | ---: | ---: |
+| Claude Opus 5.6 | 73.0% | 73.2% |
+| GPT-6.3 Astra | 67.3% | 66.2% |
+| Claude Fable 5.2 | 68.0% | 61.6% |
+| Gemini 4 Neon (Google: cheating-adjusted) | 65.2% | 65.2% |
+
+</BarChart>
+
+For three models the two figures sit within about one point. For Fable 5.2 they do not: Anthropic's 21 December table gives 68.0%, Artificial Analysis measured 61.6% at max effort, and OpenAI's own table from 11 December quotes 65.8% for Fable. Gemini 4 Carbon and Grok 4.7 are missing from the chart because their makers publish no Terminal-Bench 4.1 figure. Google's Neon model card labels its figure cheating-adjusted, a label the other makers do not use. Google's Carbon model card quotes Artificial Analysis's 65.2% on the earlier Terminal-Bench 4.0, and xAI reports 37.6% for Grok 4.7 on Terminal-Bench 4.0 at xHigh effort; Artificial Analysis measured Carbon at 66.2% and Grok 4.7 at 24.2% on version 4.1.
+
+Index versions also move. OpenAI's Astra post quotes Astra at 64.0 on Intelligence Index v5.0.2, and Google's Carbon card quotes 59 on v5.0; on the current v5.1 they score 61 and 55. Artificial Analysis changed three of the nine evaluations in the v5.1 update, so scores from different versions should not be compared.
+
+Pairwise detail is on our compare pages: [Claude Fable 5.2 vs GPT-6.3 Astra](/compare/claude-fable-5-2-vs-gpt-6-3-astra/), [Gemini 4 Carbon vs GPT-6.3 Astra](/compare/gemini-4-carbon-vs-gpt-6-3-astra/), [GPT-6.3 Astra vs Grok 4.7](/compare/gpt-6-3-astra-vs-grok-4-7/), [Claude Opus 5.6 vs Gemini 4 Carbon](/compare/claude-opus-5-6-vs-gemini-4-carbon/) and [Claude Opus 5.6 vs Grok 4.7](/compare/claude-opus-5-6-vs-grok-4-7/).
+
+## Which model leads on what
+
+- Price: Grok 4.7 is the cheapest per token of the four ($2 / $6), Astra and Fable the most expensive ($8 / $40).
+- Context and inputs: Astra has the largest listed window (1,050,000 tokens); Carbon accepts the most input types.
+- Artificial Analysis Intelligence Index v5.1: Fable 5.2 leads the four flagships at 62, and Opus 5.6 scores 65.
+- Epoch Capabilities Index: Astra leads the compared models at 174.8 (OpenAI's limited-access GPT-Ada scores 177.4 in the same file).
+- Terminal-Bench 4.1 as measured by Artificial Analysis, at the settings charted: Opus 5.6 (max) at 73.2%, then Astra (max) and Carbon (high) at 66.2%; at xhigh Astra scores 66.7%.
+
+None of these numbers says which model will do a particular job best. Composite indexes weight tasks their makers chose, the top settings use many more tokens and minutes than the defaults, and vendor tables pick their comparisons. Our article on [criticism of AI benchmark claims](/blog/ai-benchmark-claims-criticism/) covers the known problems. For coding alone, see [the best AI model for coding by published benchmarks](/blog/best-ai-model-for-coding/).
+
+The mid-priced tiers of three of these labs are compared in [GPT Sol vs Claude Sonnet vs Gemini Flash](/blog/gpt-sol-vs-claude-sonnet-vs-gemini-flash/), and human-preference rankings in [the LMArena leaderboard](/blog/lmarena-leaderboard-2026/).

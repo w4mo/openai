@@ -1,0 +1,102 @@
+---
+title: "OpenAI'ın güncel API modelleri: Astra, Sol, Terra ve Luna"
+description: "OpenAI'ın Aralık 2026 itibarıyla API'de sunduğu dört GPT-6 ailesi katmanı, her birinin ne için olduğu, fiyatları, sınırları ve özel modeller."
+lang: tr
+translationKey: openai-current-api-models-explained
+type: explainer
+publishedAt: 2026-12-22
+updatedAt: 2026-12-22
+companies:
+  - openai
+models:
+  - gpt-6-3-astra
+  - gpt-6-2-sol
+  - gpt-6-1-terra
+  - gpt-6-luna
+topics:
+  - model-guides
+  - api-pricing
+summary:
+  - "OpenAI'ın API'sinde dört amiral gemisi katmanı listeleniyor: GPT-6.3 Astra, GPT-6.2 Sol, GPT-6.1 Terra ve GPT-6 Luna."
+  - "Astra, milyon token başına 8 $ / 40 $ ile en üst katman; Luna 0,10 $ / 0,50 $ ile en ucuzu."
+  - "Dördü de 1,05 milyon tokenlık bağlam penceresini ve 128 bin tokenlık çıktı sınırını paylaşıyor."
+  - "Görsel, ses, transkripsiyon ve güvenlik araştırması için ayrı özel modeller var."
+sources:
+  - title: "OpenAI API models"
+    url: "https://developers.openai.com/api/docs/models"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-22
+  - title: "OpenAI API pricing"
+    url: "https://developers.openai.com/api/docs/pricing"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-22
+  - title: "GPT-6.3 Astra model page"
+    url: "https://developers.openai.com/api/docs/models/gpt-6.3-astra"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-22
+  - title: "GPT-6.2 Sol model page"
+    url: "https://developers.openai.com/api/docs/models/gpt-6.2-sol"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-22
+  - title: "OpenAI API changelog"
+    url: "https://developers.openai.com/api/docs/changelog"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-22
+draft: false
+---
+
+OpenAI'ın API'si şu anda GPT-6 ailesinden Astra, Sol, Terra ve Luna adlı dört genel amaçlı model etrafında şekilleniyor; bunlar pahalı bir amiral gemisinden düşük maliyetli, yüksek hacimli bir modele uzanıyor. Bu yazı, OpenAI'ın kendi sayfalarının her biri hakkında ne söylediğini ve yanlarındaki özel modelleri özetliyor.
+
+Buradaki tüm veriler OpenAI'ın modeller sayfasından, fiyat sayfasından, tekil model sayfalarından ve API değişiklik günlüğünden alındı; hepsi 22 Aralık 2026 tarihinde okundu. Fiyatlar, standart katmanda ve kısa bağlam oranlarıyla milyon token başına ABD dolarıdır. OpenAI'ın sayfalarında yazmayan bir şey bu yazıda da yoktur.
+
+## Dört amiral gemisi katmanı
+
+OpenAI'ın modeller sayfası her modeli tek cümleyle tanımlıyor. Aşağıdaki tanımlar oradan alındı (özgün İngilizce metnin Türkçesi), tarihler ise değişiklik günlüğünden.
+
+| Model | OpenAI'ın tanımı | Milyon token başına girdi / çıktı | Milyon başına önbellekli girdi | Yayın tarihi |
+| --- | --- | --- | ---: | --- |
+| GPT-6.3 Astra | "En zor projeleriniz için amiral gemisi modelimiz" | 8 $ / 40 $ | 0,40 $ | 11 Ara 2026 |
+| GPT-6.2 Sol | "Kodlamadan ölçekli ajanlara kadar günlük işler için başvurduğumuz model." | 2 $ / 10 $ | 0,10 $ | 17 Kas 2026 |
+| GPT-6.1 Terra | "Görsel akıl yürütme, hassas bilgisayar kullanımı ve net, doğal yazım için hızlı ve verimli bir model." | 1 $ / 5 $ | 0,05 $ | 26 Eki 2026 |
+| GPT-6 Luna | "Odaklı, yüksek hacimli işler için en verimli modelimiz." | 0,10 $ / 0,50 $ | 0,01 $ | 22 Eyl 2026 |
+
+Model kimlikleri `gpt-6.3-astra`, `gpt-6.2-sol`, `gpt-6.1-terra` ve `gpt-6-luna`. Her katmanın kendi sürüm numarası var; bu yüzden numaralar birbirini tutmuyor: Astra 6.3'te, Sol 6.2'de, Terra 6.1'de ve Luna 6'da.
+
+### Ortak özellikler
+
+OpenAI'ın modeller sayfasına göre dördünün de bağlam penceresi 1,05 milyon token, en yüksek çıktı 128 bin token ve hepsi fonksiyonları, web aramasını, dosya aramasını ve bilgisayar kullanımını destekliyor. Sayfa, en yeni modellerin metin ve görsel girdi aldığını, metin çıktısı ürettiğini belirtiyor. GPT-6.3 Astra'nın kendi sayfası ayrıca ses girdisini listeliyor.
+
+İki alanda farklılar. Bilgi kesim tarihi Astra ve Luna için 18 Mayıs 2026, Sol ve Terra için 1 Haziran 2026. Akıl yürütme düzeyi ayarları da farklı: Astra ve Sol low, medium, high, xhigh ve max seçeneklerini listeliyor; Terra ve Luna buna "none" seçeneğini ekliyor.
+
+### Hangisi ne için
+
+OpenAI'ın ifadeleri aşağıdaki eşleşmeyi düşündürüyor; bu, OpenAI'ın önerisi değil, tanımların bir okumasıdır.
+
+- **Astra**, en zor projeler için konumlandırılmış. Model sayfası karmaşık kodlama, görsel tasarım ve araştırmayı anlatıyor; projenin kurallarını izleyebildiğini ve kendi işini kontrol edebildiğini söylüyor.
+- **Sol**, günlük işlerin modeli. 2 $ / 10 $ ile hem girdide hem çıktıda Astra'nın dörtte biri kadar tutuyor; bu, çok sayıda çağrı yapan ajanlar için önemli.
+- **Terra**, 1 $ / 5 $ ile görsel akıl yürütme, bilgisayar kullanımı ve yazım için konumlandırılmış.
+- **Luna**, odaklı ve yüksek hacimli işler için; token başına fiyatı Astra'nın seksende biri.
+
+### Faturayı değiştiren fiyat ayrıntıları
+
+Astra'nın sayfasındaki iki kural faturayı değiştirir. 272.000 girdi tokenını aşan istekler, tüm istek için 16 $ girdi ve 60 $ çıktı oranıyla faturalanır. Toplu işlem standart oranın yarısı, "Fast mode" ise iki katı tutar. Sol'ün sayfası önbelleğe yazmayı milyon token başına 2,50 $ olarak listeler. Bu düzenlemelerin maliyet tahminine nasıl girdiği için [yapay zekâ API fiyatları nasıl okunur](/tr/blog/yapay-zeka-api-fiyatlari-nasil-okunur/) rehberimize bakın.
+
+## Özel modeller
+
+OpenAI aynı sayfada, her biri kısa bir açıklamayla ve o sayfada fiyat olmadan ikinci bir grup listeliyor:
+
+- **Görsel üretimi ve düzenleme:** GPT-Image-2.6 Sunburst ve Flare ile GPT-Image-2.5 Sunburst ve Flare. Sunburst sürümleri ayrıntılı işler, Flare sürümleri hızlı yineleme için tanımlanıyor.
+- **Ses ve gerçek zamanlı:** GPT-Live-1.2 (canlı video girdili tam çift yönlü ses), GPT-Realtime-2.1 ve mini sürümü ile GPT-Realtime-Translate.
+- **Transkripsiyon:** GPT-Transcribe, GPT-Live-Transcribe ve GPT-Realtime-Whisper.
+- **Güvenlik araştırması:** Yetkili güvenlik açığı araştırması için GPT-6.2 Cyber, GPT-6 Cyber ve GPT-5.6 Cyber.
+- **Yaşam bilimleri:** Onaylı kuruluşlar için GPT-Rosalind.
+
+## Hâlâ fiyatlanan eski modeller
+
+OpenAI'ın fiyat sayfası önceki nesilleri de listelemeyi sürdürüyor: GPT-5.6 ailesi (örneğin gpt-5.6-sol 5 $ / 30 $), GPT-5.5, GPT-5.4, GPT-4.1 ve GPT-4o. Fiyat tek başına yeni işler için hangisinin önerildiğini göstermez. Modeller sayfası yukarıdaki dört katmanı amiral gemisi olarak sunuyor. Eski modellerin bir kısmının kapanış tarihi belli; bunları [OpenAI model kapanış tarihleri](/tr/blog/openai-model-kapanis-tarihleri/) rehberimiz listeliyor. Kadronun bugüne nasıl geldiğini [sırasıyla GPT modelleri listemiz](/tr/blog/gpt-modelleri-listesi/) gösteriyor. [OpenAI genel bakışı](/tr/openai/) şirketi ve güncel fiyatları özetliyor; [Anthropic kadrosuyla karşılaştırmamız](/tr/blog/openai-anthropic-api-model-karsilastirmasi/) ise dört katmanı Claude modellerinin yanına koyuyor.
+
+## Bu sayfanın kanıtlamadığı şeyler
+
+Kullanılan sayfalar kıyaslama sonucu vermiyor; bu yazı katmanlar arasındaki kalite farkları hakkında iddiada bulunmuyor. OpenAI'ın modeller sayfasında genişletilmeyen bir "tüm modelleri gör" listesi de var; bu yüzden özel model listesi eksik olabilir.
+
+Göreve göre öneriler [hangi GPT modeli](/tr/blog/hangi-gpt-modeli/) yazısında; diğer laboratuvarlar için benzer rehberler [hangi Claude modeli](/tr/blog/hangi-claude-modeli/) ve [hangi Gemini modeli](/tr/blog/hangi-gemini-modeli/).

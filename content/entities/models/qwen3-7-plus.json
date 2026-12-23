@@ -1,0 +1,22 @@
+{
+  "id": "qwen3-7-plus",
+  "slug": "qwen3-7-plus",
+  "name": "Qwen3.7-Plus",
+  "aliases": ["Qwen3.7 Plus", "qwen3.7-plus"],
+  "companyId": "alibaba",
+  "status": "current",
+  "releaseDate": "2026-06-01",
+  "contextWindowTokens": 1000000,
+  "modalities": ["text", "image", "video"],
+  "pricing": {
+    "inputPerMTok": 0.4,
+    "outputPerMTok": 1.6,
+    "currency": "USD",
+    "asOf": "2026-12-22",
+    "sourceUrl": "https://www.alibabacloud.com/help/en/model-studio/model-pricing"
+  },
+  "summary": {
+    "en": "Qwen3.7-Plus is the mid-priced model of Alibaba Cloud's Qwen3.7 series and the default choice Model Studio recommends for balancing capability and cost. It reached the international region on June 1, 2026, with a 1M-token context window, image and video understanding and up to 128K output tokens. The list price for prompts up to 256K tokens is $0.40 per million input tokens and $1.60 per million output tokens; longer prompts cost more, and a limited-time 20% discount was shown in December 2026.",
+    "tr": "Qwen3.7-Plus, Alibaba Cloud'un Qwen3.7 serisinin orta fiyatlı modeli ve Model Studio'nun yetenek ile maliyet dengesi için önerdiği varsayılan seçenek. 1 Haziran 2026'da uluslararası bölgede kullanıma açıldı; 1 milyon tokenlık bağlam penceresi, görsel ve video anlama ve 128K tokene kadar çıktı sunuyor. 256K tokene kadar istemlerde liste fiyatı milyon girdi tokeni için 0,40 dolar, milyon çıktı tokeni için 1,60 dolar; daha uzun istemler daha pahalı ve Aralık 2026'da sınırlı süreli yüzde 20 indirim gösteriliyordu."
+  }
+}

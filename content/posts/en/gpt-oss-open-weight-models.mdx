@@ -1,0 +1,142 @@
+---
+title: "gpt-oss explained: OpenAI's open-weight models and licence"
+description: "What gpt-oss-120b and gpt-oss-20b are, what the Apache 2.0 licence allows, the hardware they need, and how they differ from OpenAI's paid API models."
+lang: en
+translationKey: gpt-oss
+type: explainer
+publishedAt: 2026-12-23
+updatedAt: 2026-12-23
+companies:
+  - openai
+models:
+  - gpt-6-luna
+  - gpt-6-2-sol
+  - o4-mini
+  - o3-mini
+  - o3
+topics:
+  - open-models
+  - products
+  - model-guides
+summary:
+  - "gpt-oss-120b and gpt-oss-20b, released on 5 August 2025, are OpenAI's first open-weight language models since GPT-2 in 2019."
+  - "Both are released under Apache 2.0 plus a short usage policy, so they can be used, changed and deployed commercially."
+  - "The 120b model has 117B parameters (5.1B active) and fits one 80 GB GPU; the 20b has 21B (3.6B active) and runs in 16 GB of memory."
+  - "OpenAI's pricing page lists no gpt-oss rate; its paid GPT-6 models have larger context windows, image input and per-token prices."
+sources:
+  - title: "Introducing gpt-oss"
+    url: "https://openai.com/index/introducing-gpt-oss/"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+  - title: "gpt-oss-120b & gpt-oss-20b Model Card"
+    url: "https://openai.com/index/gpt-oss-model-card/"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+  - title: "gpt-oss-120b & gpt-oss-20b Model Card (arXiv:2508.10925)"
+    url: "https://arxiv.org/abs/2508.10925"
+    publisher: "arXiv"
+    retrievedAt: 2026-12-23
+  - title: "Open models by OpenAI"
+    url: "https://openai.com/open-models/"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+  - title: "gpt-oss-120b"
+    url: "https://developers.openai.com/api/docs/models/gpt-oss-120b"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+  - title: "openai/gpt-oss-120b model card"
+    url: "https://huggingface.co/openai/gpt-oss-120b"
+    publisher: "Hugging Face"
+    retrievedAt: 2026-12-23
+  - title: "openai/gpt-oss-120b USAGE_POLICY"
+    url: "https://huggingface.co/openai/gpt-oss-120b/blob/main/USAGE_POLICY"
+    publisher: "Hugging Face"
+    retrievedAt: 2026-12-23
+  - title: "Introducing gpt-oss-safeguard"
+    url: "https://openai.com/index/introducing-gpt-oss-safeguard/"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+  - title: "GPT-2: 1.5B release"
+    url: "https://openai.com/index/gpt-2-1-5b-release/"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+  - title: "Introducing Whisper"
+    url: "https://openai.com/index/whisper/"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+  - title: "Deprecations"
+    url: "https://developers.openai.com/api/docs/deprecations"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+  - title: "Pricing"
+    url: "https://developers.openai.com/api/docs/pricing"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+draft: false
+---
+
+gpt-oss is OpenAI's family of open-weight language models: two models, gpt-oss-120b and gpt-oss-20b, whose trained weights anyone can download and run. OpenAI released them on 5 August 2025 under the Apache 2.0 licence and called them its first open-weight language models since GPT-2. They are reasoning models that work with text only. OpenAI's pricing page lists no gpt-oss rate, and the models are meant to be run on your own hardware or through other providers.
+
+This explainer covers what the two models are, what the licence allows, what hardware they need and how they differ from the paid models in OpenAI's API, using OpenAI's announcement, model card and model pages read on 23 December 2026. For how gpt-oss compares with other labs' open models, see our overview of [open-weight AI models in 2026](/blog/open-weight-ai-models-2026/); for OpenAI generally, the [OpenAI overview](/openai/).
+
+## The two models
+
+Both models are Transformers with a mixture-of-experts design, which means only part of the network is used for each token. OpenAI's figures:
+
+| | gpt-oss-120b | gpt-oss-20b |
+| --- | --- | --- |
+| Total parameters | 117B | 21B |
+| Active parameters per token | 5.1B | 3.6B |
+| Layers | 36 | 24 |
+| Experts (active per token) | 128 (4) | 32 (4) |
+| Memory needed | Fits a single 80 GB GPU | Runs within 16 GB |
+
+Both have a context window of 131,072 tokens according to OpenAI's model pages; the announcement rounds this to 128k. The model page lists a knowledge cutoff of 1 June 2024. The weights ship natively quantised in a format called MXFP4, which is what lets the larger model fit on one 80 GB GPU such as an NVIDIA H100.
+
+Both support three reasoning levels (low, medium and high), function calling, web browsing and Python tools, and Structured Outputs. OpenAI says they were trained on "a mostly English, text-only dataset" with a focus on STEM, coding and general knowledge. The models must be prompted in OpenAI's harmony response format; the Hugging Face card says they "will not work correctly otherwise".
+
+## The licence
+
+gpt-oss is published under Apache 2.0, a widely used open-source licence. OpenAI's open models page puts it this way: "Build freely without worrying about copyleft restrictions or patent risk", whether experimenting, customising or deploying commercially. The model card adds that the models are available "under the Apache 2.0 license and our gpt-oss usage policy".
+
+That usage policy is short. The file in the Hugging Face repository reads, in full: "We aim for our tools to be used safely, responsibly, and democratically, while maximizing your control over how you use them. By using OpenAI gpt-oss-120b, you agree to comply with all applicable law." It sets no user-count threshold or field-of-use restriction, unlike some custom licences from other labs that our open-weight overview compares.
+
+Open weights are narrower than open source in the full sense. OpenAI's announcement lists the weights, reference inference code for PyTorch and Apple's Metal, the harmony renderer and the o200k_harmony tokenizer as released; it does not mention the training data.
+
+## How gpt-oss differs from OpenAI's API models
+
+| | gpt-oss-120b | gpt-oss-20b | GPT-6 Luna | GPT-6.2 Sol |
+| --- | --- | --- | --- | --- |
+| Weights downloadable | Yes | Yes | No | No |
+| Licence or terms | Apache 2.0 and usage policy | Apache 2.0 and usage policy | OpenAI API terms | OpenAI API terms |
+| Context window | 131,072 tokens | 131,072 tokens | 1,050,000 tokens | 1,050,000 tokens |
+| Input | Text | Text | Text and image | Text and image |
+| Price on OpenAI's API | Not offered | Not offered | $0.10 / $0.50 per million tokens | $2 / $10 per million tokens |
+| Where it runs | Your hardware or a third-party host | Your hardware, including laptops | OpenAI's servers | OpenAI's servers |
+
+The API prices are from OpenAI's pricing page; [GPT-6 Luna](/models/gpt-6-luna/) is the cheapest GPT-6 model and [GPT-6.2 Sol](/models/gpt-6-2-sol/) a larger one at 20 times its price. OpenAI's pricing page lists no gpt-oss rate. At launch OpenAI said that API models "remain the best option" for those who need multimodal input and built-in tools, and that it "may consider API support for gpt-oss in the future"; as of 23 December 2026 the pricing page still lists no gpt-oss rate.
+
+Running gpt-oss is not free: the cost moves from per-token fees to hardware, electricity or a hosting provider's own prices. At launch OpenAI named Azure, Hugging Face, vLLM, Ollama, llama.cpp, LM Studio, AWS, Fireworks, Together AI, Baseten, Databricks, Vercel, Cloudflare and OpenRouter among its deployment partners.
+
+## What OpenAI claims about performance
+
+OpenAI compares gpt-oss with its own earlier reasoning models. Its announcement says gpt-oss-120b achieves "near-parity with OpenAI o4-mini on core reasoning benchmarks" and that gpt-oss-20b gives results similar to o3-mini on common benchmarks. The open models page lists these scores, all measured by OpenAI:
+
+| Benchmark | gpt-oss-120b | gpt-oss-20b | o3 | o4-mini |
+| --- | --- | --- | --- | --- |
+| MMLU | 90.0 | 85.3 | 93.4 | 93.0 |
+| GPQA Diamond | 80.1 | 71.5 | 83.3 | 81.4 |
+| Humanity's Last Exam | 19.0 | 17.3 | 24.9 | 17.7 |
+| AIME 2025 | 97.9 | 98.7 | 98.4 | 99.5 |
+
+The comparison models have since left the API: [o3](/models/o3/), [o4-mini](/models/o4-mini/) and [o3-mini](/models/o3-mini/) are all retired, as our history of [OpenAI's o-series](/blog/openai-o-series-reasoning-models/) records.
+
+## OpenAI's open releases in order
+
+- **5 November 2019:** OpenAI releases the full 1.5B-parameter GPT-2, the final stage of a staged release.
+- **21 September 2022:** OpenAI announces Whisper, a speech recognition model, and open-sources the models and inference code.
+- **5 August 2025:** gpt-oss-120b and gpt-oss-20b released under Apache 2.0.
+- **8 August 2025:** The gpt-oss model card is submitted to arXiv.
+- **29 October 2025:** gpt-oss-safeguard-120b and gpt-oss-safeguard-20b, fine-tuned versions for safety classification that read a developer's own policy at inference time, released as a research preview under the same Apache 2.0 licence.
+
+OpenAI's open models page lists gpt-oss and gpt-oss-safeguard and nothing newer as of 23 December 2026. Current OpenAI API prices are in our [pricing table](/pricing/). Model Ledger is independent and not affiliated with OpenAI.

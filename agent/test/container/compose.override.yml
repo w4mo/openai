@@ -1,0 +1,31 @@
+# Test-only override used by agent/scripts/test-container.mjs (`npm run test:container`).
+#
+# It changes ONLY:
+#   - timing knobs: heartbeat interval / max age and the healthcheck cadence, so a stale
+#     heartbeat is detected in seconds instead of minutes;
+#   - the image tag (so the built image can be inspected and reused for `docker run` checks);
+#   - AGENT_DRY_RUN=true (nothing may ever be pushed from a test);
+#   - a read-only mount of a local bare repository used as AGENT_GIT_REMOTE.
+# It NEVER touches security settings (user, read_only, tmpfs, cap_drop, security_opt,
+# networks, resource limits), so every isolation check runs against the production
+# configuration in deploy/agent/docker-compose.yml.
+services:
+  agent:
+    image: ${ML_T1_IMAGE:?set by test-container.mjs}
+    environment:
+      AGENT_DRY_RUN: "true"
+      AGENT_HEARTBEAT_INTERVAL_MS: "2000"
+      AGENT_HEARTBEAT_MAX_AGE_S: "10"
+    volumes:
+      - remote:/remote:ro
+    healthcheck:
+      interval: 3s
+      timeout: 20s
+      retries: 2
+      start_period: 120s
+      start_interval: 2s
+
+volumes:
+  remote:
+    external: true
+    name: ${ML_T1_REMOTE_VOLUME:?set by test-container.mjs}

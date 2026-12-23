@@ -1,0 +1,63 @@
+---
+title: "Orbit 2 versus Acme One: an exhaustive, very long stress-test headline that runs to exactly the 110 limit, ok."
+description: "A deliberately long description used to stress layouts: it is written to land at exactly one hundred and seventy characters, which is the hard limit set by the Zod rules."
+lang: en
+translationKey: extreme-text-stress-test
+type: comparison
+publishedAt: 2026-12-15
+updatedAt: 2026-12-15
+companies:
+  - openai
+  - acme
+models:
+  - orbit-2
+  - acme-one
+topics:
+  - pricing-notes
+summary:
+  - "Very long words like Pneumonoultramicroscopicsilicovolcanoconiosis must wrap instead of widening the page on a 375 pixel wide phone screen."
+  - "Tables with nine columns must scroll inside their own region."
+  - "Escaped braces and HTML-looking text must render as text."
+sources:
+  - title: "https://developers.acme-ai.dev/docs/api/reference/models/acme-one/pricing/tiers/batch/cached-input/long-context/regional-processing/eu-west/very/long/path/segment?with=query&and=many&more=parameters&to=make&it=long"
+    url: "https://developers.acme-ai.dev/docs/api/reference/models/acme-one/pricing/tiers/batch/cached-input/long-context/regional-processing/eu-west/very/long/path/segment?with=query&and=many&more=parameters&to=make&it=long"
+    publisher: "Acme AI"
+    retrievedAt: 2026-12-15
+  - title: "OpenAI pricing"
+    url: "https://openai.com/api/pricing"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-15
+---
+
+This fixture post stresses every text-layout edge case we know about.
+
+## A very long unbroken word
+
+Supercalifragilisticexpialidociousxx_Pneumonoultramicroscopicsilicovolcanoconiosis_Hippopotomonstrosesquippedaliophobia_Floccinaucinihilipilification_end
+
+A bare long URL in prose: https://developers.acme-ai.dev/docs/api/reference/models/acme-one/pricing/tiers/batch/cached-input/long-context/regional-processing/eu-west/very/long/path/segment?with=query
+
+## A table with nine columns
+
+| Model | Company | Input / 1M | Output / 1M | Cached input | Batch input | Context window | Released | Status |
+| --- | --- | ---: | ---: | ---: | ---: | ---: | --- | --- |
+| Orbit 2 | OpenAI | $2.00 | $8.00 | $0.50 | $1.00 | 400,000 | 2026-09-01 | Current |
+| Acme One | Acme AI | $1.50 | $6.00 | $0.40 | $0.75 | 200,000 | 2026-06-10 | Current |
+
+<DataTable
+  caption="The same nine columns through the DataTable component."
+  columns={[{ key: "model", label: "Model" }, { key: "company", label: "Company" }, { key: "in", label: "Input / 1M", numeric: true }, { key: "out", label: "Output / 1M", numeric: true }, { key: "cached", label: "Cached input", numeric: true }, { key: "batch", label: "Batch input", numeric: true }, { key: "ctx", label: "Context window", numeric: true }, { key: "released", label: "Released" }, { key: "status", label: "Status" }]}
+  rows={[{ model: "Orbit 2", company: "OpenAI", in: "$2.00", out: "$8.00", cached: "$0.50", batch: "$1.00", ctx: "400,000", released: "2026-09-01", status: "Current" }, { model: "Acme One", company: "Acme AI", in: "$1.50", out: "$6.00", cached: "$0.40", batch: "$0.75", ctx: "200,000", released: "2026-06-10", status: "Current" }]}
+/>
+
+## Escaped characters and HTML-looking text
+
+Literal braces: \{ this is not an expression \} and a comparison: 3 &lt; 5.
+
+HTML-looking text: &lt;script&gt;window.__pwned = 1&lt;/script&gt; and &lt;img src=x onerror="window.__pwned=2"&gt; must show as plain text.
+
+Inline code stays code: `<b>not bold</b>` and `{curly}`.
+
+```html
+<div onclick="window.__pwned = 3">code block</div>
+```

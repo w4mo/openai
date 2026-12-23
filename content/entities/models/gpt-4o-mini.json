@@ -1,0 +1,32 @@
+{
+  "id": "gpt-4o-mini",
+  "slug": "gpt-4o-mini",
+  "name": "GPT-4o mini",
+  "aliases": [
+    "gpt-4o-mini"
+  ],
+  "companyId": "openai",
+  "status": "deprecated",
+  "replacedBy": {
+    "modelId": "gpt-6-luna",
+    "sourceUrl": "https://developers.openai.com/api/docs/deprecations#upcoming-deprecations"
+  },
+  "releaseDate": "2024-07-18",
+  "retirementDate": "2027-01-14",
+  "contextWindowTokens": 128000,
+  "modalities": [
+    "text",
+    "image"
+  ],
+  "pricing": {
+    "inputPerMTok": 0.15,
+    "outputPerMTok": 0.6,
+    "currency": "USD",
+    "asOf": "2026-12-22",
+    "sourceUrl": "https://developers.openai.com/api/docs/pricing"
+  },
+  "summary": {
+    "en": "Small, low-cost model launched on 18 July 2024 at $0.15 per million input and $0.60 per million output tokens, which OpenAI said was more than 60% cheaper than GPT-3.5 Turbo. It replaced GPT-3.5 in ChatGPT and has a 128,000-token context with up to 16,384 output tokens. The price never changed. It is deprecated and shuts down on 14 January 2027, with GPT-6 Luna as the successor.",
+    "tr": "18 Temmuz 2024'te milyon token başına 0,15 dolar girdi ve 0,60 dolar çıktı fiyatıyla çıkan küçük ve ucuz model; OpenAI GPT-3.5 Turbo'dan yüzde 60'tan fazla ucuz olduğunu söyledi. ChatGPT'de GPT-3.5'in yerini aldı. Bağlamı 128.000 token, çıktısı en fazla 16.384 token. Fiyatı hiç değişmedi. Kullanımdan kaldırılıyor; 14 Ocak 2027'de kapanacak, halefi GPT-6 Luna."
+  }
+}

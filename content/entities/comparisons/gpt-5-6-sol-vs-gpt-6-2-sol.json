@@ -1,0 +1,12 @@
+{
+  "id": "gpt-5-6-sol-vs-gpt-6-2-sol",
+  "kind": "models",
+  "items": [
+    "gpt-6-2-sol",
+    "gpt-5-6-sol"
+  ],
+  "intro": {
+    "en": "The Sol name spans two OpenAI generations with very different positions. GPT-5.6 Sol, released on July 9, 2026, was the top tier of the GPT-5.6 family, launched together with Terra and Luna. GPT-6.2 Sol, released on November 17, 2026, is the general-purpose middle tier of GPT-6, with Astra above it. The older model is the more expensive one: GPT-5.6 Sol costs $5 input and $30 output per million tokens, against $2 / $10 for GPT-6.2 Sol (December 22, 2026). Its price has also moved. A promotion from August 21, 2026 cut GPT-5.6 Sol to $4 / $20 until November 30, and the $5 / $30 rate returned on December 1. Context and inputs did not change between generations: 1,050,000 tokens, text and images. GPT-5.6 Sol is still listed as current, and OpenAI has named it as the replacement for several retired models, among them GPT-4, GPT-4 Turbo and o1. Staying on the older Sol costs two and a half to three times as much per token; whether it does anything better for a given task is not examined here.",
+    "tr": "Sol adı, konumları çok farklı iki OpenAI nesline yayılıyor. 9 Temmuz 2026'da çıkan GPT-5.6 Sol, Terra ve Luna ile birlikte duyurulan GPT-5.6 ailesinin en üst katmanıydı. 17 Kasım 2026'da çıkan GPT-6.2 Sol ise GPT-6'nın genel amaçlı orta katmanı; üstünde Astra var. Pahalı olan eski model: GPT-5.6 Sol milyon girdi tokenı başına 5 $, milyon çıktı tokenı başına 30 $; GPT-6.2 Sol'de 2 $ / 10 $ (22 Aralık 2026). Eski modelin fiyatı da değişti. 21 Ağustos 2026'da başlayan bir kampanya GPT-5.6 Sol'ü 30 Kasım'a kadar 4 $ / 20 $'a indirdi; 1 Aralık'ta 5 $ / 30 $ fiyatı geri geldi. Bağlam ve girdiler nesiller arasında değişmedi: 1.050.000 token, metin ve görsel. GPT-5.6 Sol hâlâ güncel olarak listeleniyor ve OpenAI onu aralarında GPT-4, GPT-4 Turbo ve o1'in de bulunduğu, kullanımdan kaldırılmış birkaç modelin yerine gösteriyor. Eski Sol'de kalmak token başına iki buçuk ila üç kat pahalı; belirli bir iş için daha iyi bir şey yapıp yapmadığı burada incelenmiyor."
+  }
+}

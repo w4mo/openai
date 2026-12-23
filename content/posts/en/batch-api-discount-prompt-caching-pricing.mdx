@@ -1,0 +1,163 @@
+---
+title: "Batch API discounts and prompt caching prices by vendor"
+description: "What ten AI API vendors publish for batch, cached-input and off-peak discounts in December 2026, checked on each pricing page, with a worked cost example."
+lang: en
+translationKey: batch-api-discount-prompt-caching-pricing
+type: guide
+publishedAt: 2026-12-22
+updatedAt: 2026-12-23
+companies:
+  - openai
+  - anthropic
+  - google
+  - deepseek
+  - xai
+  - mistral
+  - alibaba
+  - moonshot
+  - meta
+  - microsoft
+models:
+  - gpt-6-3-astra
+  - gpt-6-2-sol
+  - claude-opus-5-6
+  - claude-sonnet-5-6
+  - gemini-4-carbon
+  - deepseek-v4-1-flash
+  - grok-4-7
+  - mistral-large-4
+  - kimi-k3
+  - muse-wonder
+topics:
+  - api-pricing
+  - model-guides
+summary:
+  - "Batch processing costs half the standard rate at OpenAI, Anthropic, Google, Mistral AI, Alibaba Cloud and Microsoft Foundry; xAI gives 20 percent and Moonshot AI 40 percent."
+  - "Cached input is billed at 75 to 98 percent below the standard input rate, depending on vendor and model."
+  - "DeepSeek has no batch discount on its pricing page but charges half price outside weekday peak hours."
+  - "Anthropic says batch and caching discounts stack; Alibaba Cloud says its two cannot apply at the same time."
+sources:
+  - title: "OpenAI API pricing"
+    url: "https://developers.openai.com/api/docs/pricing"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-22
+  - title: "Claude API pricing"
+    url: "https://platform.claude.com/docs/en/about-claude/pricing"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-22
+  - title: "Gemini API pricing"
+    url: "https://aistudio.google.com/docs/pricing"
+    publisher: "Google"
+    retrievedAt: 2026-12-22
+  - title: "Gemini API changelog"
+    url: "https://aistudio.google.com/docs/changelog"
+    publisher: "Google"
+    retrievedAt: 2026-12-22
+  - title: "DeepSeek models and pricing"
+    url: "https://api-docs.deepseek.com/quick_start/pricing"
+    publisher: "DeepSeek"
+    retrievedAt: 2026-12-22
+  - title: "Grok API pricing"
+    url: "https://docs.grok.com/developers/pricing"
+    publisher: "SpaceX Super Intelligence"
+    retrievedAt: 2026-12-22
+  - title: "Mistral AI API pricing"
+    url: "https://docs.mistral.ai/inference/pricing"
+    publisher: "Mistral AI"
+    retrievedAt: 2026-12-22
+  - title: "Mistral AI FAQ"
+    url: "https://docs.mistral.ai/resources/faq"
+    publisher: "Mistral AI"
+    retrievedAt: 2026-12-22
+  - title: "Alibaba Cloud Model Studio pricing"
+    url: "https://www.alibabacloud.com/help/en/model-studio/model-pricing"
+    publisher: "Alibaba Cloud"
+    retrievedAt: 2026-12-22
+  - title: "Kimi API pricing"
+    url: "https://platform.kimi.ai/docs/pricing/chat"
+    publisher: "Moonshot AI"
+    retrievedAt: 2026-12-22
+  - title: "Kimi K3"
+    url: "https://www.kimi.com/en/blog/kimi-k3"
+    publisher: "Moonshot AI"
+    retrievedAt: 2026-12-22
+  - title: "Meta Model API pricing"
+    url: "https://dev.meta.ai/docs/pricing-rate-limits"
+    publisher: "Meta"
+    retrievedAt: 2026-12-22
+  - title: "Deployment types in Microsoft Foundry Models"
+    url: "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/deployment-types"
+    publisher: "Microsoft"
+    retrievedAt: 2026-12-22
+  - title: "Prompt caching"
+    url: "https://developers.openai.com/api/docs/guides/prompt-caching"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+draft: false
+---
+
+Most AI API vendors sell the same tokens for less if you can wait or repeat yourself. Batch processing costs half the standard rate at OpenAI, Anthropic, Google, Mistral AI, Alibaba Cloud and Microsoft Foundry, 20 percent less at xAI and 40 percent less at Moonshot AI. Cached input, the repeated start of a prompt, is billed at 75 to 98 percent below the normal input rate. DeepSeek instead halves its price outside weekday peak hours. Each discount below was checked on the vendor's own pricing or documentation page on 22 December 2026.
+
+This guide assumes you know how per-token prices work; if not, start with [how to read AI API pricing](/blog/how-to-read-ai-api-pricing/).
+
+## The three kinds of discount
+
+- Batch: you send a file of requests and collect the results later, usually within 24 hours. The vendor runs them when it has spare capacity and charges less.
+- Cached input: when the beginning of a prompt is identical to one sent recently, the vendor bills those tokens at a cache-read rate. Some vendors charge extra to write the cache in the first place.
+- Time-based or speed-based tiers: lower rates for requests that may wait (OpenAI's background windows and Flex, Google's Flex, DeepSeek's off-peak hours), and higher rates for faster service.
+
+## Batch and off-peak discounts by vendor
+
+| Vendor | Batch discount | Other lower-priced tiers | Notes from the vendor's page |
+| --- | --- | --- | --- |
+| OpenAI | 50% | Flex at half price on some models; background requests 30% below Standard (2-hour window) or 40% below (8-hour window) | For GPT-6.3 Astra, GPT-6.2 Astra and GPT-6.2 Sol the half-price rates apply only to the Batch API |
+| Anthropic | 50% on input and output | none | Batch can be combined with prompt caching; fast mode is not available with batch |
+| Google | 50% ("50% cost reduction") | Flex, listed at half the standard rate | Priority is listed at 1.8 times the standard rate |
+| Mistral AI | 50%, all models (FAQ) | none listed | Batch jobs expire after 24 hours by default (configurable up to 168 hours) |
+| Alibaba Cloud | 50% on models that support batch | none listed | In the international scope, batch pricing is listed for older models such as qwen3.7-flash, qwen-flash and qwen-max but not for the four we track (qwen4-max, qwen3.8-max, qwen3.8-flash, qwen3.7-plus); batch and cache discounts cannot apply together |
+| Microsoft Foundry | 50% (Global Batch, Data Zone Batch) | none listed | 24-hour target turnaround |
+| Moonshot AI | 40% (batch billed at 60% of standard) | none listed | Batch is supported on Kimi K3 and Kimi K3.1 Pro |
+| xAI | 20% | none listed | Applies to Grok 4.3 to 4.7 and the Grok 4.20 variants, on all token types |
+| DeepSeek | none on the pricing page | off-peak at half the peak rate | Peak hours are 01:00 to 04:00 and 06:00 to 10:00 UTC, Monday to Friday, excluding Chinese public holidays |
+| Meta | none listed | none listed | The only discount on the page is the cached-input rate |
+
+OpenAI's pricing page does not state a batch percentage in words; the batch rates it lists are half the standard ones (for GPT-6.3 Astra, $4 batch input against $8). The same applies to Google's Flex rates, which match its batch rates on every model that lists both.
+
+## Cached-input prices compared
+
+Cache-read prices are set per model. The table takes one current model from each vendor that publishes a per-model cache rate.
+
+| Model | Standard input | Cached input | Saving on cached tokens |
+| --- | --- | --- | ---: |
+| DeepSeek-V4.1-Flash | $0.30 | $0.006 | 98% |
+| GPT-6.3 Astra | $8 | $0.40 | 95% |
+| GPT-6.2 Sol | $2 | $0.10 | 95% |
+| Claude Opus 5.6 | $4 | $0.20 | 95% |
+| Claude Sonnet 5.6 | $2 | $0.10 | 95% |
+| Gemini 4 Carbon | $4 | $0.20 | 95% |
+| Muse Wonder | $4 | $0.20 | 95% |
+| Mistral Large 4 | $0.70 | $0.07 | 90% |
+| Kimi K3 | $3 | $0.30 | 90% |
+| Grok 4.7 | $2 | $0.50 | 75% |
+
+DeepSeek's figures are peak-hour rates; off-peak both halve. Alibaba Cloud gives its cache rates on a separate page and uses 10 percent of the input price as its example.
+
+Writing to the cache can cost extra. Anthropic charges 1.25 times the base input price for a five-minute cache write and 2 times for a one-hour write, and its cache-read multiplier ranges from 0.1 on most models down to 0.025 on Claude Fable 5.1 and 5.2. Alibaba Cloud prices explicit cache creation at 125 percent of input. OpenAI's prompt caching guide says that on GPT-5.6 and later models a 30-minute cache write costs 1.25 times the uncached input rate and a 12-hour write, available in the Responses API, 2.5 times; earlier models have no separate write charge. Google has announced that from 12 January 2027 cache writes on all Gemini 4 models will cost 1.25 times the base input rate. Anthropic notes that the five-minute cache pays for itself after one read and the one-hour cache after two.
+
+## A worked example: caching and batch together
+
+Take 1,000 requests to Claude Opus 5.6, each with a 10,000-token shared prefix (instructions and a reference document), 2,000 tokens that change per request and 1,000 output tokens. Assume the prefix is already in the cache, so the write cost is ignored.
+
+- No discounts: 12,000 × $4 / 1,000,000 + 1,000 × $20 / 1,000,000 = $0.048 + $0.02 = $0.068 per request, or $68 for 1,000.
+- With cache reads: 10,000 × $0.20 / 1,000,000 + 2,000 × $4 / 1,000,000 + 1,000 × $20 / 1,000,000 = $0.002 + $0.008 + $0.02 = $0.030 per request, or $30.
+- With cache reads and the Batch API: Anthropic says the multipliers stack, so the batch discount halves that again to $15.
+
+The same job falls from $68 to $15, a saving of 78 percent, without changing the model. At Alibaba Cloud the last step would not be available, since its page says batch and cache discounts "cannot take effect at the same time".
+
+## Things that cost more
+
+Vendors also publish premiums. OpenAI's Fast mode is listed at about twice the standard rate, its regional processing adds 10 percent for models released on or after 5 March 2026, and its Private Inference alpha adds 40 percent. Anthropic charges 1.1 times for US-only inference on Claude 4.6 and later models and sells fast mode on some Opus and Fable models at double the standard rate. xAI's US regional endpoint costs 1.1 times its global rates. Long prompts can also trigger higher rates; see our explainer on [long-context pricing](/blog/long-context-pricing-surcharges/).
+
+The standard rates these discounts start from are on our [pricing table](/pricing/), and our [ranking of the cheapest LLM APIs](/blog/cheapest-llm-api-december-2026/) orders current models by them. The [OpenAI overview](/openai/) and [Anthropic overview](/anthropic/) summarise each company's other billing rules.
+
+What these discounts do to the cost of a real workload, model by model, is worked out in [the effective cost of LLM APIs](/blog/llm-effective-cost-caching-batch/).

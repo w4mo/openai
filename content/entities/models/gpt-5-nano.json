@@ -1,0 +1,33 @@
+{
+  "id": "gpt-5-nano",
+  "slug": "gpt-5-nano",
+  "name": "GPT-5 nano",
+  "aliases": [
+    "gpt-5-nano"
+  ],
+  "companyId": "openai",
+  "status": "retired",
+  "replacedBy": {
+    "modelId": "gpt-6-luna",
+    "sourceUrl": "https://developers.openai.com/api/docs/deprecations#past-deprecations"
+  },
+  "releaseDate": "2025-08-07",
+  "retirementDate": "2026-12-11",
+  "contextWindowTokens": 400000,
+  "modalities": [
+    "text",
+    "image"
+  ],
+  "priceHistory": [
+    {
+      "date": "2025-08-07",
+      "inputPerMTok": 0.05,
+      "outputPerMTok": 0.4,
+      "sourceUrl": "https://openai.com/index/introducing-gpt-5-for-developers/"
+    }
+  ],
+  "summary": {
+    "en": "The smallest GPT-5 model, released on 7 August 2025 at $0.05 per million input and $0.40 per million output tokens, the lowest token price in that generation. It shared GPT-5's 400,000-token context. The API shut it down on 11 December 2026 and OpenAI points to GPT-6 Luna for speed- and cost-sensitive work.",
+    "tr": "GPT-5 ailesinin en küçük modeli; 7 Ağustos 2025'te milyon token başına 0,05 dolar girdi ve 0,40 dolar çıktıyla, o neslin en düşük token fiyatıyla çıktı. GPT-5 ile aynı 400.000 token bağlamı paylaşıyordu. API'de 11 Aralık 2026'da kapatıldı; OpenAI hız ve maliyet odaklı işler için GPT-6 Luna'yı öneriyor."
+  }
+}

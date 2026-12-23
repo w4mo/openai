@@ -1,0 +1,22 @@
+{
+  "id": "muse-wonder",
+  "slug": "muse-wonder",
+  "name": "Muse Wonder",
+  "aliases": ["muse-wonder-1.0"],
+  "companyId": "meta",
+  "status": "current",
+  "releaseDate": "2026-10-12",
+  "contextWindowTokens": 1048576,
+  "modalities": ["text", "image", "audio", "video"],
+  "pricing": {
+    "inputPerMTok": 4,
+    "outputPerMTok": 20,
+    "currency": "USD",
+    "asOf": "2026-12-22",
+    "sourceUrl": "https://dev.meta.ai/docs/pricing-rate-limits"
+  },
+  "summary": {
+    "en": "The most expensive model on Meta's Model API, introduced on October 12, 2026 by Meta Superintelligence Labs as a model for personal and professional AI agents that plan work, delegate to sub-agents and operate browsers and apps. On the Meta Model API it is muse-wonder-1.0, takes text, image, video, audio and PDF input, has a 1,048,576-token context window and is priced at $4 input and $20 output per million tokens. A Muse Wonder Full variant is offered only to Muse Code subscribers.",
+    "tr": "Meta Model API'deki en pahalı model; Meta Superintelligence Labs tarafından 12 Ekim 2026'da, işi planlayan, alt ajanlara dağıtan, tarayıcı ve uygulamaları kullanan kişisel ve profesyonel yapay zekâ ajanları için bir model olarak tanıtıldı. Meta Model API'deki adı muse-wonder-1.0; metin, görsel, video, ses ve PDF girdisi alıyor, 1.048.576 tokenlık bağlam penceresi var ve milyon token başına 4 dolar girdi, 20 dolar çıktı fiyatıyla sunuluyor. Muse Wonder Full sürümü yalnızca Muse Code abonelerine açık."
+  }
+}

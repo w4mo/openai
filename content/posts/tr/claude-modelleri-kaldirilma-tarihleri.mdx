@@ -1,0 +1,134 @@
+---
+title: "Claude modelleri ne zaman kaldırılıyor: tüm tarihler"
+description: "Claude modellerinin Claude API'den kaldırılma tarihleri, Anthropic'in verdiği bildirim süresi, önerilen yeni modeller ve sırada kaldırılacak model."
+lang: tr
+translationKey: claude-model-deprecations-retirement-dates
+type: guide
+publishedAt: 2026-12-22
+updatedAt: 2026-12-22
+companies:
+  - anthropic
+models:
+  - claude-2
+  - claude-2-1
+  - claude-3-opus
+  - claude-3-sonnet
+  - claude-3-haiku
+  - claude-3-5-sonnet
+  - claude-3-5-haiku
+  - claude-3-7-sonnet
+  - claude-opus-4
+  - claude-sonnet-4
+  - claude-opus-4-1
+  - claude-sonnet-4-5
+  - claude-opus-4-5
+  - claude-haiku-4-5
+  - claude-opus-4-8
+  - claude-sonnet-5-5
+  - claude-opus-5-6
+  - claude-sonnet-5-6
+topics:
+  - model-guides
+  - history
+summary:
+  - "Anthropic, Claude Haiku 4.5'ten önce çıkan tüm Claude modellerini kaldırdı; Claude 3.5 Sonnet 28 Ekim 2025'te kaldırıldı."
+  - "Aralık 2025'ten bu yana kullanımdan kalkma duyurusu ile kaldırma arasındaki süre 60 ile 62 gün; Anthropic'in herkese açık modeller için taahhüt ettiği 60 günlük alt sınıra yakın."
+  - "Sıradaki model Claude Opus 4.5: 22 Ocak 2027'de Claude API'den kaldırılacak; yerine Opus 5.6 ya da Opus 5.5 öneriliyor."
+  - "Kaldırılan modeller Claude API'de 404 hatası döndürüyor, ancak Amazon Bedrock veya Google Cloud'da daha uzun süre kalabiliyor."
+sources:
+  - title: "Model deprecations"
+    url: "https://platform.claude.com/docs/en/about-claude/model-deprecations"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-22
+  - title: "Claude Platform release notes"
+    url: "https://platform.claude.com/docs/en/release-notes/overview"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-22
+  - title: "Models overview"
+    url: "https://platform.claude.com/docs/en/models/overview"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-22
+  - title: "Pricing"
+    url: "https://platform.claude.com/docs/en/about-claude/pricing"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-22
+  - title: "Claude 2"
+    url: "https://www.anthropic.com/news/claude-2"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-22
+  - title: "Claude 2.1"
+    url: "https://www.anthropic.com/news/claude-2-1"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-22
+  - title: "Introducing the Claude 3 model family"
+    url: "https://www.anthropic.com/news/claude-3-family"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-22
+  - title: "Claude 3 Haiku: our fastest model yet"
+    url: "https://www.anthropic.com/news/claude-3-haiku"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-22
+  - title: "Claude 3.5 Sonnet"
+    url: "https://www.anthropic.com/news/claude-3-5-sonnet"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-22
+draft: false
+---
+
+Anthropic, Claude modellerini iki adımda kaldırıyor: önce modeli kullanımdan kalkan (deprecated) olarak işaretleyip bir kaldırılma tarihi veriyor, sonra modeli kapatıyor; bundan sonra Claude API'de o modele yapılan istekler başarısız oluyor. Ekim 2025'ten önce çıkan her Claude modeli bu iki adımı tamamladı; Claude 3.5 Sonnet de 28 Ekim 2025'te kaldırıldı. Sıradaki kaldırma 22 Ocak 2027'de Claude Opus 4.5. Bu rehber her kaldırmayı tarihleri, Anthropic'in verdiği süre ve önerdiği yeni modelle birlikte listeliyor.
+
+Tarihler Anthropic'in kullanımdan kaldırma sayfasından ve sürüm notlarından 22 Aralık 2026'da alındı. Claude API ve Anthropic'in işlettiği diğer platformlar için geçerli. Her modelin ilk ne zaman çıktığını [tüm Claude sürümleri listemizde](/tr/blog/claude-modelleri-tum-surumler/) bulabilirsiniz.
+
+## Model yaşam döngüsü nasıl işliyor
+
+Anthropic'in sayfası dört durum kullanıyor. Etkin (Active), modelin "tam olarak desteklendiği ve kullanılması önerildiği" anlamına geliyor. Eski (Legacy), modelin "artık güncelleme almayacağı ve ileride kullanımdan kaldırılabileceği" anlamına geliyor. Kullanımdan kalkan (Deprecated), modelin "hâlâ çalıştığı ama artık önerilmediği" anlamına geliyor; bu durumda bir yerine geçecek model ve kaldırılma tarihi veriliyor. Kaldırılan (Retired) ise modelin "artık kullanılamadığını" gösteriyor; Claude API'de Messages API bu durumda 404 `not_found_error` döndürüyor.
+
+Anthropic, herkese açık yayımlanan modeller için kaldırmadan "en az 60 gün önce" haber verdiğini söylüyor. Kaldırmaları bu sayfada duyuruyor ve Claude API'de o modeli etkin olarak kullanan müşterilere e-posta gönderiyor.
+
+## Kaldırılan ve kullanımdan kalkan tüm Claude modelleri
+
+| Model | Kullanımdan kalkma duyurusu | Claude API'den kaldırılma | Bildirim süresi (gün) | API'de kaldığı ay | Bugün önerilen model |
+| --- | --- | --- | --- | --- | --- |
+| Claude 1 ve Claude Instant | 4 Eylül 2024 | 6 Kasım 2024 | 63 | belirtilmemiş | `claude-haiku-4-5-20251001` |
+| Claude 2 | 21 Ocak 2025 | 21 Temmuz 2025 | 181 | 24,3 | `claude-opus-4-8` |
+| Claude 2.1 | 21 Ocak 2025 | 21 Temmuz 2025 | 181 | 20,0 | `claude-opus-4-8` |
+| Claude 3 Sonnet | 21 Ocak 2025 | 21 Temmuz 2025 | 181 | 16,6 | `claude-sonnet-5-5` |
+| Claude 3 Opus | 30 Haziran 2025 | 5 Ocak 2026 | 189 | 22,1 | `claude-opus-4-8` |
+| Claude 3.5 Sonnet (iki sürüm) | 13 Ağustos 2025 | 28 Ekim 2025 | 76 | 16,3 | `claude-sonnet-5-5` |
+| Claude 3.7 Sonnet | 28 Ekim 2025 | 19 Şubat 2026 | 114 | 11,8 | `claude-sonnet-5-5` |
+| Claude 3.5 Haiku | 19 Aralık 2025 | 19 Şubat 2026 | 62 | 15,5 | `claude-haiku-4-5-20251001` |
+| Claude 3 Haiku | 19 Şubat 2026 | 20 Nisan 2026 | 60 | 25,2 | `claude-haiku-4-5-20251001` |
+| Claude Opus 4 | 14 Nisan 2026 | 15 Haziran 2026 | 62 | 12,8 | `claude-opus-4-8` |
+| Claude Sonnet 4 | 14 Nisan 2026 | 15 Haziran 2026 | 62 | 12,8 | `claude-sonnet-5-5` |
+| Claude Opus 4.1 | 5 Haziran 2026 | 5 Ağustos 2026 | 61 | 12,0 | `claude-opus-4-8` |
+| Claude Sonnet 4.5 | 30 Eylül 2026 | 30 Kasım 2026 | 61 | 14,0 | `claude-sonnet-5-6` |
+| Claude Opus 4.5 | 23 Kasım 2026 | 22 Ocak 2027 (planlanan) | 60 | 13,9 | `claude-opus-5-6` veya `claude-opus-5-5` |
+| Claude Mythos Preview | 9 Haziran 2026 | açıklanacak | belirlenmedi | geçerli değil | listelenmemiş |
+
+Bildirim süresi, duyurudan kaldırılma tarihine kadar geçen gün sayısı. API'de kaldığı ay, ilk API sürümünden (Claude 3.5 Sonnet için Haziran 2024 sürümü) kaldırılmaya kadar geçen süre; ay başına 30,44 gün kullanıldı. İki sütun da Anthropic'in tarihlerinden yaptığımız hesaplamalar.
+
+## Tarihler ne gösteriyor
+
+Bildirim süreleri kısaldı. Claude 2, Claude 3 Sonnet ve Claude 3 Opus kaldırmaları yaklaşık altı ay önceden duyuruldu, Claude 3.5 Sonnet için 76, Claude 3.7 Sonnet için 114 gün verildi; Aralık 2025'ten bu yana duyurulan her kaldırma için 60 ile 62 gün verildi, bu da Anthropic'in taahhüt ettiği alt sınıra yakın. Modellerin ömrü de kısaldı: Claude 3 Haiku API'de yaklaşık 25 ay kaldı, Mayıs 2025'te duyurulan Claude 4 modelleri ise yaklaşık 13 ay.
+
+Önerilen modeller duyuru anında sabitlenmiyor. Anthropic'in 13 Ağustos 2025 tarihli sürüm notu, Claude 3.5 Sonnet'in yerine Claude Sonnet 4.5'i öneriyordu; ama Sonnet 4.5 de kaldırıldığı için sayfa artık `claude-sonnet-5-5` gösteriyor. Geç geçiş yapıyorsanız ilk duyuruya değil, sayfanın güncel haline bakın.
+
+## Claude 3.5 Sonnet ne zaman kaldırıldı
+
+Claude 3.5 Sonnet iki model kimliğini kapsıyordu: `claude-3-5-sonnet-20240620` ve `claude-3-5-sonnet-20241022`. Anthropic ikisinin de kullanımdan kalkacağını 13 Ağustos 2025'te duyurdu ve 28 Ekim 2025'te kaldırdı; sürüm notlarına göre o tarihten itibaren bu modellere yapılan tüm istekler hata döndürüyor. Bugün önerilen Claude Sonnet 5.5 milyon girdi / çıktı tokenı başına 2 $ / 10 $; Claude 3.5 Sonnet ise çıkışta 3 $ / 15 $ idi. Takip ettiğimiz tüm modellerin güncel fiyatları [fiyat tablomuzda](/tr/pricing/).
+
+## Sırada ne var
+
+Claude Opus 4.5, tarihsiz takma adı `claude-opus-4-5` ile birlikte 22 Ocak 2027'de Claude API'den kaldırılacak. Anthropic yerine Claude Opus 5.6'yı, Opus 5.6'nın veri saklama koşulunu karşılayamayan kuruluşlar için ise Claude Opus 5.5'i öneriyor. Başka hiçbir Claude modelinin planlanmış kaldırılma tarihi yok.
+
+Etkin modeller bunun yerine bir taahhüt taşıyor. Anthropic'in genel bakış sayfası her biri için "en erken" bir tarih veriyor; örneğin Opus 4.6 için 5 Şubat 2027, Sonnet 4.6 için 17 Şubat 2027, Opus 5.6 ve Sonnet 5.6 için 21 Aralık 2027. Claude Haiku 4.5'in 15 Ekim 2026 olan taahhüt tarihi geride kaldı ve model hâlâ etkin olarak listeleniyor. Model, taahhüt tarihinde kaldırılmış olmuyor; bu tarih bir kaldırmanın yürürlüğe girebileceği en erken gün ve Anthropic'in yine önceden haber vermesi gerekiyor. Her güncel modelin hangi katmana ait olduğunu [Opus, Sonnet, Haiku, Fable ve Mythos rehberimiz](/tr/blog/claude-opus-sonnet-haiku-fable-mythos-farki/) anlatıyor.
+
+## Bulut platformları ve araştırma erişimi
+
+Amazon Bedrock ve Google Cloud'un Google tarafından yönetilen hizmeti kendi takvimlerini belirliyor. 22 Aralık 2026'da Anthropic'in genel bakış sayfası Claude Sonnet 4.5'i Bedrock'un `bedrock-runtime` uç noktasında, Claude Opus 4.1'i Google Cloud (Google yönetimli) ve Bedrock'ta, Claude Opus 4 ile Claude Sonnet 4'ü ise Google Cloud'da (Google yönetimli) hâlâ kullanılabilir olarak gösteriyor. Sürüm notlarına göre araştırmacılar bazı kaldırılmış modellere External Researcher Access Program üzerinden erişim talep edebiliyor; kullanımdan kaldırma sayfası da Anthropic'in model ağırlıklarını uzun süre saklamayı taahhüt ettiğini belirtiyor.
+
+## Kendi kullanımınızı nasıl kontrol edersiniz
+
+Anthropic, kaldırılma tarihinden önce kullanımdan kalkan modellere giden çağrıları bulmak için Claude Console'daki Usage sayfasından kullanım verisini dışa aktarmayı öneriyor; bu dosya istekleri API anahtarı ve modele göre ayırıyor. Anthropic'in ürünleri ve faturalandırması hakkında daha fazlası [Anthropic sayfamızda](/tr/anthropic/).
+
+Anthropic'in politikasının diğer laboratuvarlarla karşılaştırması [yapay zekâ modeli emeklilik politikaları](/tr/blog/yapay-zeka-model-emeklilik-politikalari/) yazısında, Claude modellerinin ne kadar süre kullanımda kaldığı [yapay zekâ modellerinin ömrü](/tr/blog/yapay-zeka-modellerinin-omru/) yazısında, Claude Opus 4.5'in 2027'deki kapanışı ise diğer laboratuvarlarınkiyle birlikte [2027'de kapanacak yapay zekâ modelleri](/tr/blog/2027-de-kapanacak-yapay-zeka-modelleri/) yazısında.

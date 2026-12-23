@@ -1,0 +1,20 @@
+{
+  "id": "mistral-7b",
+  "slug": "mistral-7b",
+  "name": "Mistral 7B",
+  "companyId": "mistral",
+  "status": "current",
+  "releaseDate": "2023-09-27",
+  "modalities": ["text"],
+  "pricing": {
+    "inputPerMTok": 0.25,
+    "outputPerMTok": 0.25,
+    "currency": "USD",
+    "asOf": "2026-12-23",
+    "sourceUrl": "https://docs.mistral.ai/inference/pricing"
+  },
+  "summary": {
+    "en": "Mistral AI's first model, a 7.3-billion-parameter text model released on September 27, 2023 under Apache 2.0, with weights on Hugging Face. Mistral said it beat Llama 2 13B on all of its benchmarks. Mistral's docs still list Mistral 7B as generally available at $0.25 per million input and output tokens, while the older endpoint versions 0.1 to 0.3, including open-mistral-7b, are listed as retired on March 30, 2025.",
+    "tr": "Mistral AI'nin ilk modeli: 27 Eylül 2023'te Apache 2.0 lisansıyla, ağırlıkları Hugging Face'te olacak şekilde yayımlanan 7,3 milyar parametreli bir metin modeli. Mistral, kendi testlerinin hepsinde Llama 2 13B'yi geçtiğini söyledi. Mistral'in belgeleri Mistral 7B'yi bugün de genel kullanımda ve milyon girdi ve çıktı tokeni başına 0,25 dolar fiyatla gösteriyor; open-mistral-7b dahil 0.1 ile 0.3 arasındaki eski uç nokta sürümleri ise 30 Mart 2025'te emekliye ayrılmış olarak listeleniyor."
+  }
+}

@@ -1,0 +1,98 @@
+---
+title: "AI export controls timeline: US rules and model access"
+description: "A dated timeline of US export rules on AI chips and model weights from 2022 to 2026, and of the one model suspension a tracked lab attributed to them."
+lang: en
+translationKey: ai-export-controls-timeline
+type: timeline
+publishedAt: 2026-12-23
+updatedAt: 2026-12-23
+companies:
+  - anthropic
+models:
+  - claude-fable-5
+  - claude-mythos-5-2
+  - claude-opus-4-8
+topics:
+  - business
+  - history
+summary:
+  - "From October 2022 the US Commerce Department's Bureau of Industry and Security (BIS) has published rules controlling exports of advanced AI chips, including controls tied to China."
+  - "A January 2025 rule added a new control on AI model weights, for closed models trained with more than 10^26 operations; BIS removed it in a rule of 19 November 2026."
+  - "Anthropic says US export controls on Claude Fable 5 and Mythos 5 from 12 June 2026 led it to suspend both for all users; the controls were lifted on 30 June and Fable 5 returned on 1 July."
+  - "We found no statement by the other nine labs we track attributing a change in model availability to US export controls."
+sources:
+  - title: "Claude Platform release notes"
+    url: "https://platform.claude.com/docs/en/release-notes/overview"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-23
+  - title: "Implementation of Additional Export Controls: Certain Advanced Computing and Semiconductor Manufacturing Items; Supercomputer and Semiconductor End Use; Entity List Modification"
+    url: "https://www.federalregister.gov/documents/2022/10/13/2022-21658/implementation-of-additional-export-controls-certain-advanced-computing-and-semiconductor"
+    publisher: "US Federal Register (Bureau of Industry and Security)"
+    retrievedAt: 2026-12-23
+  - title: "Implementation of Additional Export Controls: Certain Advanced Computing Items; Supercomputer and Semiconductor End Use; Updates and Corrections"
+    url: "https://www.federalregister.gov/documents/2023/10/25/2023-23055/implementation-of-additional-export-controls-certain-advanced-computing-items-supercomputer-and"
+    publisher: "US Federal Register (Bureau of Industry and Security)"
+    retrievedAt: 2026-12-23
+  - title: "Foreign-Produced Direct Product Rule Additions, and Refinements to Controls for Advanced Computing and Semiconductor Manufacturing Items"
+    url: "https://www.federalregister.gov/documents/2024/12/05/2024-28270/foreign-produced-direct-product-rule-additions-and-refinements-to-controls-for-advanced-computing"
+    publisher: "US Federal Register (Bureau of Industry and Security)"
+    retrievedAt: 2026-12-23
+  - title: "Framework for Artificial Intelligence Diffusion"
+    url: "https://www.federalregister.gov/documents/2025/01/15/2025-00636/framework-for-artificial-intelligence-diffusion"
+    publisher: "US Federal Register (Bureau of Industry and Security)"
+    retrievedAt: 2026-12-23
+  - title: "Enhanced Favorable Treatment for the United Arab Emirates Under the Export Administration Regulations"
+    url: "https://www.federalregister.gov/documents/2026/07/14/2026-14132/enhanced-favorable-treatment-for-the-united-arab-emirates-under-the-export-administration"
+    publisher: "US Federal Register (Bureau of Industry and Security)"
+    retrievedAt: 2026-12-23
+  - title: "Addressing Remote Access to Advanced Semiconductors"
+    url: "https://www.federalregister.gov/documents/2026/11/19/2026-23529/addressing-remote-access-to-advanced-semiconductors"
+    publisher: "US Federal Register (Bureau of Industry and Security)"
+    retrievedAt: 2026-12-23
+  - title: "Statement on the US government directive to suspend access to Fable 5 and Mythos 5"
+    url: "https://www.anthropic.com/news/fable-mythos-access"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-23
+  - title: "Redeploying Claude Fable 5"
+    url: "https://www.anthropic.com/news/redeploying-fable-5"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-23
+draft: false
+---
+
+US export controls on AI began with chips. Since October 2022 the Commerce Department's Bureau of Industry and Security (BIS) has published rules restricting exports of advanced chips and chip-making equipment. In January 2025 it added a control on the weights of the largest closed AI models and removed it in November 2026. As far as we found, only one lab we track has tied a change in model availability to export controls: Anthropic suspended Claude Fable 5 and Claude Mythos 5 for all users from 12 June 2026 after, in its words, the US government applied export controls to both models; Fable 5 returned on 1 July after the controls were lifted on 30 June.
+
+This timeline lists the rules only as BIS published them, with the dates the Federal Register gives, and the effect on models only as the vendor described it. It is not legal advice; anyone affected should read the rules themselves.
+
+## The rules, 2022 to 2026
+
+| Date | Rule or action | What it covers |
+| --- | --- | --- |
+| 7 October 2022 | Interim final rule on advanced computing and semiconductor manufacturing items, published 13 October 2022 | New controls on advanced computing chips, computers containing them and certain chip-making equipment, and wider controls tied to supercomputer and semiconductor end uses in China |
+| 25 October 2023 | Rule updating and correcting the 2022 controls, effective 17 November 2023 | Revisions to the advanced computing and supercomputer controls first released on 7 October 2022 |
+| 2 December 2024 | Interim final rule on foreign-produced direct product rules, published 5 December 2024 | New controls on certain chip-making equipment and new foreign direct product rules for advanced computing and semiconductor manufacturing items |
+| 13 January 2025 | Framework for Artificial Intelligence Diffusion, published 15 January 2025 | Revised chip controls by destination and a new control on AI model weights, for closed-weight models trained with more than 10^26 operations; compliance from 15 May 2025 |
+| May 2025 | BIS announces the rescission of the AI Diffusion Rule | According to BIS's later rule, the AI Diffusion Rule "has never been enforced" |
+| 10 July 2026 | Rule on enhanced treatment for the United Arab Emirates, published 14 July 2026 | License-free access to advanced computing items for the UAE government and approved commercial entities |
+| 19 November 2026 | Interim final rule "Addressing Remote Access to Advanced Semiconductors" | New restrictions on overseas data centres supplying compute to companies headquartered in Country Group D:5 or Macau; licence requirement for advanced chips to Indonesia, Malaysia, Singapore, Thailand and Brazil; formal rescission of the AI Diffusion Rule and removal of the model-weights control (ECCN 4E091) |
+
+Of the rules listed here, the January 2025 rule was the only one that reached AI models directly. It required a licence to export the weights of any closed-weight model trained with more than 10^26 computational operations and said BIS was "not imposing controls on the model weights of open-weight models". The November 2026 rule removed that control, stating that destination-based or end-use licence requirements are "a more effective approach" to the risks of transferring model weights. It also added an "is informed" process, under which BIS can tell a specific company that a licence is needed for specified items.
+
+## The one model suspension a lab attributed to export controls
+
+Anthropic released Claude Fable 5 to all customers and Claude Mythos 5, built on the same underlying model with fewer safeguards, to a small group of Project Glasswing partners on 9 June 2026. What followed, according to Anthropic's two statements:
+
+| Date | Event, as Anthropic describes it |
+| --- | --- |
+| 12 June 2026 | The US government issues "an export control directive to suspend all access to Fable 5 and Mythos 5 by any foreign national, whether inside or outside the United States". Anthropic receives it at 5:21pm Eastern time and disables both models for all customers, because it had "no reliable way to verify nationality in real-time". Other Anthropic models are not affected. |
+| 26 June 2026 | The US government approves restoring Mythos 5 for a set of US organisations; Anthropic says by 30 June that it has restored access for them. |
+| 30 June 2026 | Anthropic says the export controls on Fable 5 and Mythos 5 "have been lifted". |
+| 1 July 2026 | Fable 5 becomes available again to users worldwide on the Claude Platform, Claude.ai, Claude Code and Claude Cowork; access through AWS, Google Cloud and Microsoft Foundry is to follow. |
+
+Anthropic wrote that the directive did not give specific details of the national security concern, and that it understood the government had become aware of a report by Amazon researchers describing a way to bypass Fable 5's safeguards. Its 30 June statement says it trained an improved safety classifier that blocks the reported technique in over 99 percent of cases, sends blocked Fable 5 requests to [Claude Opus 4.8](/models/claude-opus-4-8/) instead, and that researchers from the Commerce Department's Center for AI Standards and Innovation tested its safeguards. We found no BIS publication of the 12 June directive itself; it is not among the rules in the Federal Register listed above, so the account here rests on Anthropic's statements.
+
+Anthropic has since released two more pairs on the same pattern, Fable 5.1 and Mythos 5.1 (the latter for Project Glasswing participants) on 1 September and [Claude Fable 5.2](/models/claude-fable-5-2/) and [Claude Mythos 5.2](/models/claude-mythos-5-2/) on 9 November 2026. Our [Anthropic history](/blog/anthropic-history-timeline/) and [Claude versions history](/blog/claude-versions-model-history/) place these releases in the company's wider timeline, and the [Claude Fable 5](/models/claude-fable-5/) page has the model's current status.
+
+## The other labs
+
+We found no statement from OpenAI, Google, Meta, Microsoft, xAI, Mistral AI, DeepSeek, Alibaba Cloud or Moonshot AI attributing a change in the availability of one of their models to US export controls, as of 23 December 2026. That does not mean the rules have no effect on them; the chip rules govern where hardware can be shipped and who can rent it. OpenAI's current models and prices are on the [OpenAI overview](/openai/). For each lab's policy on retiring models, as opposed to suspending them, see [AI model deprecation policies](/blog/ai-model-deprecation-policies/).

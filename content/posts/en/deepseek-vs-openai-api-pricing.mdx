@@ -1,0 +1,123 @@
+---
+title: "DeepSeek vs OpenAI API pricing: what the same work costs"
+description: "DeepSeek vs OpenAI API prices in December 2026, worked through three defined workloads, with DeepSeek peak and off-peak rates and the limits of price alone."
+lang: en
+translationKey: deepseek-vs-openai-api-pricing
+type: comparison
+publishedAt: 2026-12-22
+updatedAt: 2026-12-22
+companies:
+  - deepseek
+  - openai
+models:
+  - deepseek-v4-1-flash
+  - deepseek-v4-pro
+  - gpt-6-3-astra
+  - gpt-6-2-sol
+  - gpt-6-1-terra
+  - gpt-6-luna
+topics:
+  - comparisons
+  - api-pricing
+summary:
+  - "Per million input / output tokens, DeepSeek charges $0.30 / $1.20 (Flash) and $1.32 / $3.96 (V4-Pro) at peak; OpenAI's four tiers run from $0.10 / $0.50 to $8 / $40."
+  - "On a chat workload of 3M input and 0.8M output tokens, costs range from $0.70 on GPT-6 Luna to $56 on GPT-6.3 Astra."
+  - "DeepSeek's off-peak hours halve its rates; OpenAI's Batch API halves OpenAI's, for work that can wait."
+  - "Prices say nothing about output quality, and tokenizers differ, so the same text is not the same number of tokens on both."
+sources:
+  - title: "Models & Pricing"
+    url: "https://api-docs.deepseek.com/quick_start/pricing"
+    publisher: "DeepSeek"
+    retrievedAt: 2026-12-22
+  - title: "Change Log"
+    url: "https://api-docs.deepseek.com/updates"
+    publisher: "DeepSeek"
+    retrievedAt: 2026-12-22
+  - title: "OpenAI API pricing"
+    url: "https://developers.openai.com/api/docs/pricing"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-22
+  - title: "Models & Pricing, archived 2 March 2025"
+    url: "https://web.archive.org/web/20250302032242/https://api-docs.deepseek.com/quick_start/pricing"
+    publisher: "Internet Archive"
+    retrievedAt: 2026-12-22
+  - title: "Models & Pricing, archived 1 May 2026"
+    url: "https://web.archive.org/web/20260501050639/https://api-docs.deepseek.com/quick_start/pricing"
+    publisher: "Internet Archive"
+    retrievedAt: 2026-12-22
+  - title: "Models & Pricing, archived 14 June 2026"
+    url: "https://web.archive.org/web/20260614190551/https://api-docs.deepseek.com/quick_start/pricing/"
+    publisher: "Internet Archive"
+    retrievedAt: 2026-12-22
+  - title: "OpenAI API models"
+    url: "https://developers.openai.com/api/docs/models"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-22
+draft: false
+---
+
+At standard rates, DeepSeek's two API models sit between OpenAI's cheapest tier and its middle ones. DeepSeek-V4.1-Flash costs $0.30 per million input tokens and $1.20 per million output tokens at peak, more than GPT-6 Luna ($0.10 / $0.50) and less than GPT-6.1 Terra ($1 / $5). DeepSeek-V4-Pro, at $1.32 / $3.96, costs more than Terra on input and less on output. This article prices three defined workloads on all six models, using both vendors' pricing pages as read on 22 December 2026.
+
+## The two line-ups and their rates
+
+All prices are in US dollars per million tokens, for ordinary (uncached) input. For DeepSeek the standard rate is the peak rate; its off-peak rate is half. OpenAI's rates are its standard rates for requests up to 272,000 input tokens.
+
+| Provider | Model | Input / output per 1M (standard) | Context window | Max output | Image input |
+| --- | --- | --- | --- | --- | --- |
+| OpenAI | GPT-6 Luna | $0.10 / $0.50 | 1.05M | 128K | Yes |
+| DeepSeek | DeepSeek-V4.1-Flash | $0.30 / $1.20 | 1M | 384K | Yes |
+| OpenAI | GPT-6.1 Terra | $1 / $5 | 1.05M | 128K | Yes |
+| DeepSeek | DeepSeek-V4-Pro | $1.32 / $3.96 | 1M | 384K | No |
+| OpenAI | GPT-6.2 Sol | $2 / $10 | 1.05M | 128K | Yes |
+| OpenAI | GPT-6.3 Astra | $8 / $40 | 1.05M | 128K | Yes |
+
+Rows are ordered by input price. The order says what each model costs, not how good its answers are. [OpenAI](/openai/) sells four general-purpose tiers; [DeepSeek](/deepseek/) sells two models, both with thinking and non-thinking modes.
+
+## Three workloads, defined
+
+Each workload is a month of requests with fixed token counts, all input uncached and every request well under OpenAI's 272,000-token long-context threshold.
+
+- **A. Support chat:** 1,000 requests of 3,000 input and 800 output tokens, so 3 million input and 0.8 million output tokens.
+- **B. Document summaries:** 100 documents of 50,000 input tokens, each summarised in 2,000 output tokens, so 5 million input and 0.2 million output tokens.
+- **C. Coding agent:** 200 agent steps of 40,000 input and 4,000 output tokens, so 8 million input and 0.8 million output tokens.
+
+## What each workload costs
+
+| Model | Input / output per 1M | A. Support chat | B. Summaries | C. Coding agent |
+| --- | --- | ---: | ---: | ---: |
+| GPT-6 Luna | $0.10 / $0.50 | $0.70 | $0.60 | $1.20 |
+| DeepSeek-V4.1-Flash, off-peak | $0.15 / $0.60 off-peak discount | $0.93 | $0.87 | $1.68 |
+| DeepSeek-V4.1-Flash, peak | $0.30 / $1.20 | $1.86 | $1.74 | $3.36 |
+| DeepSeek-V4-Pro, off-peak | $0.66 / $1.98 off-peak discount | $3.56 | $3.70 | $6.86 |
+| GPT-6.1 Terra | $1 / $5 | $7.00 | $6.00 | $12.00 |
+| DeepSeek-V4-Pro, peak | $1.32 / $3.96 | $7.13 | $7.39 | $13.73 |
+| GPT-6.2 Sol | $2 / $10 | $14.00 | $12.00 | $24.00 |
+| GPT-6.3 Astra | $8 / $40 | $56.00 | $48.00 | $96.00 |
+
+The arithmetic for workload A on DeepSeek-V4-Pro at peak: 3 × $1.32 + 0.8 × $3.96 = $7.13, rounded to the cent. On GPT-6.1 Terra it is 3 × $1 + 0.8 × $5 = $7.00. Costs are rounded to the cent.
+
+Three things stand out. First, GPT-6 Luna is the cheapest option in every workload, at 34 to 38 percent of Flash's peak cost. Second, V4-Pro at peak costs more than GPT-6.1 Terra in all three workloads, from 2 percent more on the support chat to 23 percent more on the input-heavy summaries; its lower output rate narrows the gap when answers are long. Third, the spread is wide: workload C costs $1.20 on Luna and $96 on GPT-6.3 Astra, an 80-fold difference.
+
+## Rules that change the result
+
+The table uses headline rates. Each vendor has rules that move the bill.
+
+**Time of day at DeepSeek.** DeepSeek's off-peak rate, half the peak rate, applies outside 01:00 to 04:00 and 06:00 to 10:00 UTC on weekdays, and all weekend and on Chinese public holidays. A team that can schedule work into those hours pays the off-peak rows above. At off-peak rates, V4-Pro costs 51 to 62 percent of what GPT-6.1 Terra costs on the three workloads.
+
+**Batch and background processing at OpenAI.** OpenAI lists Batch API rates at half the standard rate on all four tiers, and Flex processing at the same half rate on GPT-6.1 Terra and GPT-6 Luna. Background requests on all four cost 30 percent less with a two-hour completion window and 40 percent less with an eight-hour window. For work that can wait, OpenAI's discounts and DeepSeek's off-peak hours do a similar job. DeepSeek's pricing page lists no batch tier.
+
+**Cached input.** Both vendors bill repeated prompt prefixes at a lower rate. DeepSeek charges $0.006 per million cache-hit tokens on Flash and $0.044 on V4-Pro at peak. OpenAI lists cached input at $0.01 per million on Luna, $0.05 on Terra, $0.10 on Sol and $0.40 on Astra. Agents that resend a long, stable context, like workload C, can see much lower bills on either side.
+
+**Long prompts.** OpenAI bills a request above 272,000 input tokens at twice the input rate and one and a half times the output rate, for the whole request. DeepSeek's pricing page shows one rate per model for its full 1M-token context. Workloads with very long prompts shift in DeepSeek's favour.
+
+## The limits of a price-only comparison
+
+This comparison prices tokens. It does not measure whether a model finishes the task, and neither vendor's pricing page offers a primary benchmark we can cite here, so no ranking by quality is implied.
+
+Token counts are not portable. Each vendor uses its own tokenizer, so the same document can be a different number of tokens on DeepSeek and on OpenAI. The workloads above assume identical counts to isolate the price.
+
+Reasoning adds output. Both line-ups offer thinking modes, and the reasoning a model writes before its answer is generated text; DeepSeek's 2025 pricing page, for example, billed it as output. A model that reasons longer on the same task produces a larger output bill than the table's fixed counts suggest.
+
+Prices move. DeepSeek changed V4-Pro's standard rate twice after its April 2026 launch, so any comparison like this one holds for the date on it. Our articles on [DeepSeek API pricing](/blog/deepseek-api-pricing/) and [how to read AI API pricing](/blog/how-to-read-ai-api-pricing/) cover the price history and the arithmetic, and the [AI API pricing table](/pricing/) shows today's rates for every model we track. For model-level detail, see the pages for [DeepSeek-V4-Pro](/models/deepseek-v4-pro/) and [GPT-6.2 Sol](/models/gpt-6-2-sol/).
+
+Model Ledger is independent and not affiliated with DeepSeek or OpenAI.

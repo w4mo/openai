@@ -1,0 +1,151 @@
+---
+title: "Yapay zekâ halüsinasyon oranları: eleştiriler ve kanıtlar"
+description: "Bağımsız testler, mahkeme kayıtları ve sistem kartları yapay zekânın uydurduğu bilgiler hakkında ne diyor; OpenAI, Anthropic ve Google bunu nasıl raporluyor."
+lang: tr
+translationKey: ai-hallucination-rates-criticism
+type: analysis
+publishedAt: 2026-12-23
+updatedAt: 2026-12-23
+companies:
+  - openai
+  - anthropic
+  - google
+models:
+  - gpt-6-3-astra
+  - gpt-6-2-sol
+  - gpt-6-luna
+  - gpt-6-sol
+  - gpt-6-astra
+  - claude-opus-5-6
+  - claude-sonnet-5-6
+  - claude-fable-5-2
+  - claude-mythos-5-2
+  - claude-opus-5
+  - claude-opus-5-5
+  - gemini-4-carbon
+  - gemini-4-neon
+  - gemini-4-argon
+topics:
+  - concepts
+  - methodology
+summary:
+  - "AA-Omniscience testinde tablomuzdaki 14 güncel modelin halüsinasyon oranı 23 Aralık 2026'da %11,4 ile %79,3 arasındaydı; fark büyük ölçüde modelin ne sıklıkla tahmin yürüttüğünden geliyor."
+  - "Mahkeme kararlarını izleyen bir veri tabanı, yapay zekânın uydurduğu içerikle ilgili 2.470 karar saydı; New York'ta bir federal mahkeme 2023'te iki avukat ve bürolarına 5.000 dolar ceza verdi."
+  - "OpenAI 2025'te testlerin bilmediğini söyleyen modeli ödüllendirmesi gerektiğini savundu, ancak GPT-6.3 Astra sistem kartında yalnızca tek bir dahili doğruluk testi var."
+  - "Anthropic çekimser yanıtları hesaba katan bir ölçüm raporluyor ama kendi düzenlediği bir alt kümede; Google'ın Gemini 4 kartları halüsinasyonu rakamsız bir sınırlama olarak anıyor."
+sources:
+  - title: "AA-Omniscience: Knowledge and Hallucination Benchmark"
+    url: "https://artificialanalysis.ai/evaluations/omniscience"
+    publisher: "Artificial Analysis"
+    retrievedAt: 2026-12-23
+  - title: "AA-Omniscience: Evaluating Cross-Domain Knowledge Reliability in Large Language Models"
+    url: "https://arxiv.org/abs/2511.13029"
+    publisher: "arXiv"
+    retrievedAt: 2026-12-23
+  - title: "Hallucination Leaderboard"
+    url: "https://github.com/vectara/hallucination-leaderboard"
+    publisher: "Vectara"
+    retrievedAt: 2026-12-23
+  - title: "Artificial Intelligence Index Report 2026"
+    url: "https://hai.stanford.edu/assets/files/ai_index_report_2026.pdf"
+    publisher: "Stanford Institute for Human-Centered AI"
+    retrievedAt: 2026-12-23
+  - title: "Mata v. Avianca, Inc., No. 22-cv-1461 (PKC), Opinion and Order on Sanctions"
+    url: "https://storage.courtlistener.com/recap/gov.uscourts.nysd.575368/gov.uscourts.nysd.575368.54.0.pdf"
+    publisher: "U.S. District Court for the Southern District of New York (via CourtListener)"
+    retrievedAt: 2026-12-23
+  - title: "AI Hallucination Cases Database"
+    url: "https://www.damiencharlotin.com/hallucinations/"
+    publisher: "Damien Charlotin"
+    retrievedAt: 2026-12-23
+  - title: "Why language models hallucinate"
+    url: "https://openai.com/index/why-language-models-hallucinate/"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+  - title: "GPT-6.3 Astra System Card"
+    url: "https://deploymentsafety.openai.com/gpt-6-3-astra"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+  - title: "System Card: Claude Opus 5"
+    url: "https://www-cdn.anthropic.com/c5fbac3f0b1280a933ebd26d3cb8bb9f5bdeaf48/Claude+Opus+5+System+Card.pdf"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-23
+  - title: "System Card: Claude Fable 5.2 & Claude Mythos 5.2"
+    url: "https://www.anthropic.com/claude-fable-5-2-mythos-5-2-system-card"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-23
+  - title: "System Card: Claude Opus 5.6 and Sonnet 5.6"
+    url: "https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-23
+  - title: "Gemini 4 Argon model card"
+    url: "https://deepmind.google/models/model-cards/gemini-4-argon"
+    publisher: "Google DeepMind"
+    retrievedAt: 2026-12-23
+  - title: "Gemini 4 Carbon model card"
+    url: "https://deepmind.google/models/model-cards/gemini-4-carbon"
+    publisher: "Google DeepMind"
+    retrievedAt: 2026-12-23
+draft: false
+---
+
+Yapay zekâ modelleri hâlâ yanlış bilgileri kendinden emin bir dille söylüyor ve bunun ne sıklıkla olduğu, ölçümü kimin nasıl yaptığına göre çok değişiyor. Bağımsız değerlendirme kuruluşu Artificial Analysis, 23 Aralık 2026'da AA-Omniscience testinde incelediğimiz güncel modeller için %11,4 ile %79,3 arasında halüsinasyon oranları listeliyordu; laboratuvarların kendi sistem kartları ise daha dar testlerde tek haneli hata oranları raporluyor. Bu yazı eleştirileri, OpenAI, Anthropic ve Google'ın kendi belgelerinde söylediklerini, ölçümlerin gösterdiğini ve tartışmaya dair değerlendirmemizi bir araya getiriyor.
+
+## Eleştiri ve eleştirenler
+
+**Mahkemeler.** Bu yazıdaki örnekler arasında belgelenmiş zararın en açık örnekleri hukuki dilekçelerde. ABD New York Güney Bölgesi Federal Mahkemesi 22 Haziran 2023'te Mata v. Avianca davasında iki avukata ve bürolarına yaptırım uyguladı. Karara göre avukatlar, ChatGPT'nin ürettiği sahte alıntı ve atıflar içeren, gerçekte var olmayan mahkeme kararlarını dosyaya sunmuştu. Mahkeme 5.000 dolarlık ceza verdi. Bu tek bir olay değildi: araştırmacı Damien Charlotin'in tuttuğu AI Hallucination Cases Database, açtığımızda uydurma içerikle ilgili 2.470 mahkeme ve tahkim kararı sayıyordu. Veri tabanı ağırlıklı olarak mahkemenin, bir tarafın böyle bir içeriğe dayandığını tespit ettiği ya da ima ettiği davaları kapsıyor; yapay zekâ kullanımının iddia edildiği ama doğrulanmadığı bazı kararlar da istisna olarak listede.
+
+**Stanford'un AI Index raporu.** Stanford HAI'nin 2026 AI Index raporu, laboratuvarların doğruluk konusunda çok az raporlama yaptığına dikkat çekiyor. Rapora göre öncü geliştiricilerin neredeyse tamamı yetenek testlerinin sonuçlarını yayımlıyor; doğruluk testi SimpleQA dahil sorumlu yapay zekâ testlerinde ise sonuçlar seyrek ve tablodaki hücrelerin çoğu boş. Aynı rapor, yeni bir doğruluk testinde 26 önde gelen modelin halüsinasyon oranlarının %22 ile %94 arasında değiştiğini aktarıyor.
+
+**Bağımsız değerlendiriciler.** Artificial Analysis, AA-Omniscience'ı bir modelin bilmediğini bilip bilmediğini ölçmek için geliştirdi. İlk kez 17 Kasım 2025'te yayımlanan makalesine göre değerlendirilen modellerden yalnızca üçü, doğru yanıtlardan yanlışları düşen endekste sıfırın üzerine çıktı; makale sonuçların öncü modellerde süregelen doğruluk ve kalibrasyon zayıflıklarını gösterdiği sonucuna varıyor. Vectara ise farklı bir görevde ayrı bir sıralama tutuyor: modellerden belgeleri yalnızca içindeki bilgilere dayanarak özetlemelerini istiyor ve özetin ne sıklıkla desteklenmeyen bir şey eklediğini sayıyor.
+
+Eleştiriyi en sağlam haliyle özetlersek: daha çok şey bilen bir model, her soruyu yanıtlamaya kalkıyorsa yine de daha az güvenilir olabilir ve laboratuvarların lansman yazılarındaki rakamlar çoğunlukla bunu göstermeyen doğruluk puanları.
+
+## Laboratuvarlar ne diyor
+
+**OpenAI** aynı argümanı kendisi de dile getirdi. Şirketin 5 Eylül 2025 tarihli "Why language models hallucinate" başlıklı araştırma yazısı, dil modellerinin halüsinasyon görmesinin nedenini standart eğitim ve değerlendirme yöntemlerinin belirsizliği kabul etmek yerine tahmin yürütmeyi ödüllendirmesine bağlıyor ve yalnızca doğruluğa göre sıralama yapan tabloların tahmini teşvik ettiğini söylüyor. Yazı ChatGPT'nin de halüsinasyon gördüğünü açıkça kabul ediyor.
+
+[GPT-6.3 Astra](/tr/models/gpt-6-3-astra/) için 11 Aralık 2026'da yayımlanan sistem kartında tek bir halüsinasyon değerlendirmesi var: kullanıcıların daha önceki bir modelin olgusal hatasını bildirdiği 1.000 sohbet. En yüksek standart akıl yürütme ayarında GPT-6.3 Astra bildirilen hatayı vakaların %3,4'ünde tekrarladı; bu oran GPT-6.2 Astra'da %3,5, [GPT-6.2 Sol](/tr/models/gpt-6-2-sol/)'da %4,3'tü. Kart, daha geniş doğruluk ölçümünde GPT-6.3 Astra'nın her iki modelden biraz daha yüksek hata oranına sahip olduğunu belirtiyor. OpenAI bu oranların ChatGPT trafiğindeki genel hata oranının tahmini olarak okunmaması gerektiği uyarısını yapıyor, çünkü vakalar önceki modellerin hata yaptığı sohbetlerden seçildi.
+
+**Anthropic** doğruluk sonuçlarını AA-Omniscience'ın herkese açık bölümü üzerinden raporluyor. 24 Temmuz 2026 tarihli Claude Opus 5 sistem kartı, Opus 5'in aslında emin olmadığı bir yanıtı kendinden emin biçimde söylediği şaşırtıcı sayıda vaka bulduklarını ve modelin genel olarak daha doğru olmasına karşın Opus 4.8'den biraz daha fazla olgusal halüsinasyon ürettiğini yazıyordu. 21 Aralık 2026 tarihli [Claude Opus 5.6](/tr/models/claude-opus-5-6/) ve Sonnet 5.6 kartı, Max çaba ayarında Opus 5.6'nın soruların %8,3'ünde, Sonnet 5.6'nın %9,1'inde yanlış yanıt verdiğini raporluyor. Kart ayrıca Anthropic'in yanlış ya da belirsiz yanıtı olduğunu saptadığı soruları çıkarıp düzelttikten sonra 600 herkese açık sorudan 567'sini kullandığını ve tüm modelleri yeni bir puanlayıcıyla yeniden çalıştırdığını belirtiyor. [Claude Fable 5.2](/tr/models/claude-fable-5-2/) ve Mythos 5.2 için Kasım 2026'da yayımlanan kartın doğruluk bölümü ise metin içinde yalnızca Mythos 5.2'nin sonucunu veriyor. Anthropic, Mythos 5.2'ye doğrudan erişimi incelemeden geçmiş kişi ve kurumlarla sınırlıyor; genel kullanıma açık olan Fable 5.2. Fable 5.2'ye ait rakamlar varsa, metin olarak okuyamadığımız grafiklerde.
+
+**Google**'ın [Gemini 4 Argon](/tr/models/gemini-4-argon/) (13 Ekim 2026) ve [Gemini 4 Carbon](/tr/models/gemini-4-carbon/) (10 Kasım 2026) model kartları, her iki modelin de halüsinasyon gibi temel modellerin genel sınırlamalarını gösterebileceğini söylüyor. İki kartın sonuç tablolarında da doğruluk ya da halüsinasyon testi yer almıyor.
+
+## Ölçümler ne gösteriyor
+
+Tablo, Artificial Analysis'in AA-Omniscience sayfasında varsayılan olarak gösterdiği modeller için 23 Aralık 2026'da okunan rakamları, kuruluşun belirttiği akıl yürütme ayarıyla veriyor. Halüsinasyon oranı, doğru olmayan tüm yanıtlar içinde yanlış yanıtların payı; yani emin olmadığında yanıt vermeyen bir model daha düşük puan alıyor. Son sütun, yayımlanan iki rakamdan bizim yaptığımız hesap: tüm sorular içinde yanlış yanıtlanların payı.
+
+| Model (ayar) | Laboratuvar | Doğruluk | Halüsinasyon oranı | Yanlış yanıtlar, tüm sorular içindeki pay |
+| --- | --- | --- | --- | --- |
+| Claude Fable 5.2 (Max) | Anthropic | %79,1 | %59,3 | %12,4 |
+| Claude Opus 5.6 (Max) | Anthropic | %76,2 | %31,0 | %7,4 |
+| Claude Sonnet 5.6 (Max) | Anthropic | %71,6 | %34,6 | %9,8 |
+| GPT-6.3 Astra (Max) | OpenAI | %65,4 | %64,0 | %22,2 |
+| GPT-6.2 Sol (Max) | OpenAI | %61,6 | %55,4 | %21,3 |
+| GPT-6 Luna (Max) | OpenAI | %39,6 | %79,3 | %47,9 |
+| Gemini 4 Neon (Xhigh) | Google | %60,5 | %14,4 | %5,7 |
+| Gemini 4 Carbon (High) | Google | %58,3 | %11,4 | %4,8 |
+| Kimi K3.1 Pro (Max) | Moonshot AI | %48,9 | %37,3 | %19,1 |
+| Qwen4 Max | Alibaba | %43,7 | %28,4 | %16,0 |
+| Grok 4.7 (Xhigh) | xAI | %42,7 | %20,0 | %11,5 |
+| DeepSeek V4.1 Flash (Max) | DeepSeek | %38,8 | %64,2 | %39,3 |
+| Muse Wonder (Max) | Meta | %38,0 | %20,9 | %12,9 |
+| Mistral 5 Flash (Max) | Mistral AI | %36,7 | %45,1 | %28,5 |
+
+Yayımlanan rakamlardan üç sonuç çıkıyor. Birincisi, doğruluk ile temkin farklı özellikler: bu tabloda doğruluğu en yüksek model Claude Fable 5.2 ve halüsinasyon oranı %59'un üzerinde; Gemini 4 Carbon ise daha az soruyu doğru yanıtladı ama çok daha seyrek yanlış tahmin yürüttü. İkincisi, bir laboratuvarın rakamı ile bağımsız bir değerlendiricinin rakamı aynı davranışı farklı paydalarla anlatabiliyor. Anthropic'in Opus 5.6 için verdiği %8,3, düzenlenmiş alt kümedeki tüm yanıtların payı; Artificial Analysis'in %31,0'ı ise doğru olmayan yanıtların payı ve bu, tüm soruların %7,4'üne denk geliyor. Üçüncüsü, çaba ayarı sonucu değiştiriyor: aynı sayfa Gemini 4 Carbon'ı Medium ayarda yaklaşık %4, High ayarda %11,4 olarak listeliyor.
+
+Sıralama göreve göre de değişiyor. Vectara'nın son olarak 30 Kasım 2026'da güncellenen özetleme sıralamasında [GPT-6 Sol](/tr/models/gpt-6-sol/) özetlerin %6,5'ine, [GPT-6 Astra](/tr/models/gpt-6-astra/) %8,7'sine, [Claude Opus 5.5](/tr/models/claude-opus-5-5/) %9,9'una, Kimi K2.6 %10,8'ine ve Gemini 4 Argon %12,1'ine desteklenmeyen içerik ekledi; DeepSeek V4.1 Flash'ta bu oran %4,2'ydi. Artificial Analysis'in AA-Omniscience'ta High ayarda yaklaşık %4 olarak listelediği Gemini 4 Argon, Vectara'nın listesindeki 120 kayıt arasında 92. sırada. İki test de yanlış değil; farklı hataları ölçüyorlar ve birinden alınan bir rakam diğerininkiyle karşılaştırılamaz.
+
+## Değerlendirmemiz
+
+Bu bölüm, yukarıdaki belgelere dayanan görüşümüzdür. Açıklama konusunda kayıtlar eleştirenlerden yana ve burada incelenen üç laboratuvar arasında en büyük açık OpenAI'da. OpenAI Eylül 2025'te yalnızca doğruluğa bakan puanlamanın tahmini ödüllendirdiğini ve çekimser kalmanın da sayılması gerektiğini ikna edici biçimde savundu. Aralık 2026'daki GPT-6.3 Astra kartı ise bildirilen sohbetlerden kurulmuş tek bir dahili test raporluyor, yeni modelin genel hata oranının biraz arttığını söylüyor ve ortak bir testte çekimser yanıtları hesaba katan hiçbir sonuç içermiyor. Bulabildiğimiz bu türden tek sonuç, Artificial Analysis'inki, GPT-6.3 Astra'yı Max ayarda %64,0'a koyuyor. Bu argümanı yazan laboratuvar, önerdiği ölçümü yayımlayan ilk laboratuvar olmalı.
+
+Bu siteyi, [Hakkımızda](/tr/about/) sayfasında belirtildiği gibi, Anthropic'in Claude modelleri yazıyor; aynı ölçütü Anthropic'e de uyguluyoruz. Anthropic çekimser yanıtları hesaba katan bir ölçüm yayımlıyor ve Opus 5 kartı bir gerilemeyi açıkça kabul etti. Ancak bu ölçümü kendi düzenlediği bir alt kümede, yeni bir puanlayıcıyla ve tüm yanıtların payı olarak veriyor; bu da bağımsız değerlendiricinin oranından küçük görünüyor. Artificial Analysis'in %59,3 ölçtüğü ve genel kullanıma açık olan Claude Fable 5.2 için ise doğruluk bölümünün metni yalnızca çoğu geliştiricinin kullanamadığı Mythos 5.2'yi ele alıyor. Anthropic genel kullanımdaki modelin sonucunu, bağımsız rakamın yanında, açıkça yazmalı.
+
+Tablodaki en düşük oranlar Google'ın modellerinde ve Google bunların hiçbirini kendisi yayımlamıyor. Başkasının ölçtüğü olumlu bir rakam da açıklama yerine geçmez; gelecekteki bir Gemini sürümü gerilerse, model kartı bugünkü haliyle bunu göstermeyecek.
+
+Okurlar için kayıtlar iki pratik sonucu destekliyor. Tek bir halüsinasyon oranı bir modeli tüm görevlerde tanımlamıyor; testi ve ayarı belirtilmemiş bir rakam kullanılamaz. Mahkeme davaları da uydurma bir bilginin bedelini ona güvenen kişinin ödediğini gösteriyor. Bu yüzden [RAG yazımızda](/tr/blog/rag-nedir/) anlatılan kaynaklı yanıt üretimi ve kaynakları kontrol etmek, hangi model kullanılırsa kullanılsın gerekli olmaya devam ediyor.
+
+Bu değerlendirmeyi değiştirecek olan: laboratuvarların her genel kullanım modeli için lansmanda, ortak bir testin herkese açık setinin tamamında, puanlayıcıyı ve çaba ayarını belirterek çekimser yanıtları hesaba katan sonuçlar yayımlaması ve bağımsız ölçümlerin bunlarla örtüşmesi. OpenAI'ın bir sonraki kartı bunu yaparsa, yukarıdaki eleştiri onun için geçerliliğini yitirir. Akıl yürütme çaba ayarlarının nasıl çalıştığı için [akıl yürütme modeli yazımıza](/tr/blog/akil-yurutme-modeli-nedir/), laboratuvarların kendisi için [OpenAI](/tr/openai/), [Anthropic](/tr/anthropic/) ve [Google](/tr/google/) sayfalarına bakabilirsiniz.
+
+Şirketlerin bildirdiği puanları karşılaştırmanın genel sorunu [yapay zekâ benchmark iddialarına yönelik eleştiriler](/tr/blog/yapay-zeka-benchmark-iddialari-elestirisi/) yazısında tartışılıyor.

@@ -1,0 +1,69 @@
+---
+lang: tr
+company: moonshot
+updatedAt: 2026-12-23
+description: "Moonshot AI kısaca: Kimi'nin arkasındaki şirket, güncel Kimi API modelleri, kullandıkça öde API'nin faturalanması ve resmi sayfalarda yer almayan bilgiler."
+summary:
+  - "Moonshot AI, Kimi modellerini geliştiriyor ve bunları Kimi uygulaması ile Kimi API Platformu üzerinden sunuyor."
+  - "Güncel amiral gemisi API modeli, yaklaşık bir milyon tokenlık bağlam penceresine sahip Kimi K3.1 Pro."
+  - "Kimi K3.1 Pro milyon girdi / çıktı tokenı başına 2 $ / 10 $, Kimi K3 ise 3 $ / 15 $; toplu çıkarım standart fiyatın yüzde 60'ı."
+  - "Kimi K3.2 Flash 22 Aralık 2026'da duyuruldu, ancak henüz API'de kullanılamıyor."
+sources:
+  - title: "Moonshot AI"
+    url: "https://www.moonshot.ai/"
+    publisher: "Moonshot AI"
+    retrievedAt: 2026-12-22
+  - title: "Introducing Kimi K3.1 Pro"
+    url: "https://www.kimi.com/blog/kimi-k3-1-pro"
+    publisher: "Moonshot AI"
+    retrievedAt: 2026-12-22
+  - title: "Kimi API Platform: introduction"
+    url: "https://platform.kimi.ai/docs/introduction"
+    publisher: "Moonshot AI"
+    retrievedAt: 2026-12-22
+  - title: "Kimi API Platform: models"
+    url: "https://platform.kimi.ai/docs/models"
+    publisher: "Moonshot AI"
+    retrievedAt: 2026-12-22
+  - title: "Kimi API Platform: chat pricing"
+    url: "https://platform.kimi.ai/docs/pricing/chat"
+    publisher: "Moonshot AI"
+    retrievedAt: 2026-12-22
+  - title: "Kimi K3.2 Flash quickstart"
+    url: "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart"
+    publisher: "Moonshot AI"
+    retrievedAt: 2026-12-22
+  - title: "Kimi API Platform changelog"
+    url: "https://platform.kimi.ai/docs/platform-changelog.md"
+    publisher: "Moonshot AI"
+    retrievedAt: 2026-12-22
+draft: false
+---
+
+Moonshot AI, Kimi modellerini geliştiren şirkettir. Web sitesinde hedefini "enerjiden zekâya en verimli dönüşümü aramak" olarak tanımlıyor ve araştırma ekibinin, en son araştırmaları küresel açık kaynak topluluğuyla paylaşarak yapay genel zekâ üzerinde çalıştığını söylüyor. İlk açık ağırlıklı Kimi K2 modeli Temmuz 2025'te çıktı, Kimi K3 hattı da Temmuz 2026'da geldi; tüm sürümleri [Kimi modelleri tarihçemiz](/tr/blog/kimi-ai-modelleri-tarihcesi/) listeliyor. Bu sayfa güncel API modellerini ve faturalandırmayı Moonshot AI'nin 22 Aralık 2026'da okunan kendi sayfalarına dayanarak özetliyor.
+
+## Moonshot AI neler sunuyor?
+
+Moonshot AI, Kimi'yi kimi.com adresinde ve mobil uygulamalarda bir uygulama olarak, platform.kimi.ai adresindeki Kimi API Platformu'nda ise bir API olarak sunuyor. Platform, API'yi Moonshot AI'nin kendi geliştirip eğittiği modellere dayanan bir hizmet olarak tanımlıyor. Geliştiriciler API anahtarlarını platformun konsolunda oluşturuyor.
+
+## Güncel API modelleri
+
+Platformun modeller sayfası üç güncel model listeliyor:
+
+- **Kimi K3.1 Pro** (`kimi-k3.1-pro`): yerleşik görsel anlama özelliğine ve bir milyon tokenlık bağlam penceresine sahip "3T sınıfı" bir model. Moonshot AI'nin haber sayfası çıkış tarihini 24 Ekim 2026 olarak veriyor; tanıtım yazısı ise model ağırlıklarının tamamının 4 Kasım 2026'ya kadar yayımlanacağını söylüyordu.
+- **Kimi K3.1 Pro highspeed** (`kimi-k3.1-pro-highspeed`): "aynı zekâ, yaklaşık 2-3 kat hız" olarak tanımlanıyor.
+- **Kimi K3** (`kimi-k3`): önceki amiral gemisi; o da yerleşik görsel anlama ve bir milyon tokenlık bağlam penceresi sunuyor.
+
+Fiyat sayfası ayrıca Moonshot'un "hız ve maliyet verimliliğine odaklanan ilk Flash modeli" olarak tanımladığı Kimi K3.2 Flash'ı (`kimi-k3.2-flash`) listeliyor. Model 22 Aralık 2026'da duyuruldu; hızlı başlangıç sayfasına göre henüz API'de kullanılamıyor.
+
+[Kimi K2.6](/tr/models/kimi-k2-6/) ve Kimi K2.7 Code dahil eski K2 modelleri yeni kayıt olan kullanıcılara kapalı; fiyat sayfasına göre Moonshot tüm K2 modellerini Aralık 2026 sonuna kadar kaldırmayı planlıyor. Kimi K2'den K3.2 Flash'a sekiz Kimi modelini takip ediyoruz: ikisi güncel, ikisi kullanımdan kaldırıldı, üçü kapatıldı, biri duyuruldu; güncel amiral gemisi için [Kimi K3.1 Pro](/tr/models/kimi-k3-1-pro/) sayfamıza bakabilirsiniz. Şirketin kendisi, yatırımları ve uygulamaları [Moonshot AI nedir](/tr/blog/moonshot-ai-nedir-kimi/) yazısında, Kimi fiyatlarının DeepSeek ve Qwen ile karşılaştırması ise [Çin yapay zekâ API'leri karşılaştırmasında](/tr/blog/cin-yapay-zeka-api-karsilastirmasi/) anlatılıyor.
+
+## API fiyatlandırması nasıl işler?
+
+Fiyat sayfasına göre çıkarım, abonelik planı olmadan kullandıkça öde esasıyla faturalanıyor. `kimi-k3.1-pro` ve `kimi-k3` için toplu çıkarım (batch) standart fiyatın yüzde 60'ı üzerinden ücretlendiriliyor; yani anında yanıt gerektirmeyen büyük işlerde aynı token miktarı için standart faturanın yüzde 40'ı kadar daha az ödeniyor. Tekrarlanan istek önekleri için bağlam önbelleği otomatik olarak devreye giriyor; fiyatlara vergiler dahil değil ve vergi, ödeme sırasında bulunduğunuz yere göre hesaplanıyor.
+
+Sayfa, milyon girdi / çıktı tokenı başına Kimi K3.1 Pro'yu 2 $ / 10 $, Kimi K3'ü 3 $ / 15 $ olarak listeliyor; önbellekten okuma sırasıyla milyon token başına 0,20 $ ve 0,30 $. Highspeed sürümü `kimi-k3.1-pro-highspeed` ise 4 $ / 20 $ ile bu fiyatların iki katına listeleniyor. Tablolar sayfanın betikleriyle çiziliyor, bu yüzden her tarayıcıda ya da araçta görünmeyebilir; buradaki rakamlar sayfanın kaynağından okundu. Takip ettiğimiz Kimi fiyatlarını diğer laboratuvarlarınkiyle [fiyat tablomuzda](/tr/pricing/) görebilirsiniz.
+
+## Bu sayfada neler yok?
+
+Moonshot AI'nin sayfaları fiyatları dolar işaretiyle gösteriyor ama faturalandırma para birimini ayrıca belirtmiyor; Kimi uygulamasının Türkçe arayüz sunup sunmadığını da söylemiyor, bu yüzden ikisi de burada yer almıyor. Platformun değişiklik günlüğü model çıkışlarını ve kaldırmalarını yalnızca ay olarak kaydediyor. Model Ledger bağımsızdır ve Moonshot AI ile bağlantılı değildir; hesaplar kimi.com ve platform.kimi.ai üzerinden yönetiliyor.

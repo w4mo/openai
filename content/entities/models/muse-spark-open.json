@@ -1,0 +1,14 @@
+{
+  "id": "muse-spark-open",
+  "slug": "muse-spark-open",
+  "name": "Muse Spark Open",
+  "companyId": "meta",
+  "status": "current",
+  "releaseDate": "2026-10-15",
+  "contextWindowTokens": 1048576,
+  "modalities": ["text", "image", "audio", "video"],
+  "summary": {
+    "en": "Meta's open-weight Muse model, released on October 15, 2026: a natively multimodal mixture-of-experts with 816 billion total and 42 billion active parameters that takes text, image, audio and video input and has a 1,048,576-token context window. The weights are published on Hugging Face, Amazon SageMaker AI, Google Cloud Model Garden and Microsoft Foundry under Meta's own Muse Model License, which has limited commercial terms. Meta does not sell it on its own Model API, so no first-party price is recorded; other providers host it.",
+    "tr": "Meta'nın açık ağırlıklı Muse modeli; 15 Ekim 2026'da yayımlandı. Toplam 816 milyar, etkin 42 milyar parametreli, doğuştan çok kipli (multimodal) bir uzmanlar karışımı (MoE) modeli; metin, görsel, ses ve video girdisi alıyor ve 1.048.576 tokenlık bağlam penceresi var. Ağırlıklar Hugging Face, Amazon SageMaker AI, Google Cloud Model Garden ve Microsoft Foundry'de, ticari kullanımı sınırlı koşullara bağlayan Meta'ya özgü Muse Model License ile yayımlandı. Meta onu kendi Model API'sinde satmadığı için burada birinci taraf fiyatı yok; başka sağlayıcılar barındırıyor."
+  }
+}

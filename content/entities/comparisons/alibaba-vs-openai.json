@@ -1,0 +1,16 @@
+{
+  "id": "alibaba-vs-openai",
+  "kind": "companies",
+  "items": [
+    "openai",
+    "alibaba"
+  ],
+  "title": {
+    "en": "OpenAI vs Alibaba Cloud: GPT and Qwen API prices",
+    "tr": "OpenAI ile Alibaba Cloud: GPT ve Qwen API fiyatları"
+  },
+  "intro": {
+    "en": "Alibaba Cloud sells the Qwen models, also known as Tongyi Qianwen, through its Model Studio platform, which also hosts third-party models such as DeepSeek and Kimi. Its current text line-up is Qwen4-Max at $1.50 / $4.50 per million input / output tokens, Qwen3.7-Plus at $0.40 / $1.60 and Qwen3.8-Flash at $0.15 / $0.47, each with a 1M-token context and image and video understanding. Those are Model Studio's international (Singapore) list prices, and Alibaba's prices differ by deployment region. Qwen3.7-Plus is also tiered by prompt size, rising to $1.20 / $4.80 above 256,000 tokens. On OpenAI's side, GPT-6.3 Astra costs $8 / $40, GPT-6.2 Sol $2 / $10 and GPT-6 Luna $0.10 / $0.50 (all December 22, 2026), and every GPT-6 model has a 1,050,000-token window. Alibaba also releases some Qwen models as open weights, such as Qwen4-35B-A3B in December 2026; OpenAI's API models are closed. The comparison is limited to published prices and specifications and says nothing about quality.",
+    "tr": "Alibaba Cloud, Tongyi Qianwen adıyla da bilinen Qwen modellerini Model Studio platformunda satıyor; platformda DeepSeek ve Kimi gibi üçüncü taraf modeller de var. Güncel metin modelleri milyon girdi / çıktı tokenı başına 1,50 $ / 4,50 $'lık Qwen4-Max, 0,40 $ / 1,60 $'lık Qwen3.7-Plus ve 0,15 $ / 0,47 $'lık Qwen3.8-Flash; hepsinde 1 milyon token bağlam ile görsel ve video anlama var. Bunlar Model Studio'nun uluslararası (Singapur) liste fiyatları; Alibaba'nın fiyatları dağıtım bölgesine göre değişiyor. Qwen3.7-Plus ayrıca istem boyutuna göre kademeli: 256.000 tokenın üstünde 1,20 $ / 4,80 $. OpenAI tarafında GPT-6.3 Astra 8 $ / 40 $, GPT-6.2 Sol 2 $ / 10 $, GPT-6 Luna 0,10 $ / 0,50 $ (tümü 22 Aralık 2026) ve tüm GPT-6 modellerinde pencere 1.050.000 token. Alibaba bazı Qwen modellerini açık ağırlıklı da yayımlıyor (örneğin Aralık 2026'da Qwen4-35B-A3B); OpenAI'ın API modelleri kapalı. Karşılaştırma yayımlanmış fiyat ve özelliklerle sınırlı, kalite hakkında bir şey söylemiyor."
+  }
+}

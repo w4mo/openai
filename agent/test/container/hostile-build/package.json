@@ -1,0 +1,8 @@
+{
+  "name": "hostile-web",
+  "private": true,
+  "scripts": {
+    "build": "node probe.cjs",
+    "content:check": "node probe.cjs"
+  }
+}

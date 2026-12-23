@@ -1,0 +1,29 @@
+---
+title: "A post with a broken internal link"
+description: "Failing-build fixture: the body links to an article that does not exist, which must fail the build naming this file and the line."
+lang: en
+translationKey: has-broken-link
+type: analysis
+publishedAt: 2026-12-10
+updatedAt: 2026-12-10
+companies:
+  - openai
+models:
+  - orbit-2
+topics:
+  - pricing-notes
+summary:
+  - "Broken."
+  - "Link."
+sources:
+  - title: "OpenAI pricing"
+    url: "https://openai.com/api/pricing"
+    retrievedAt: 2026-12-10
+  - title: "OpenAI models"
+    url: "https://openai.com/api/models"
+    retrievedAt: 2026-12-10
+---
+
+A valid paragraph.
+
+This sentence links to [a missing article](/blog/no-such-post/).

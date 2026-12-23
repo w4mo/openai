@@ -1,0 +1,221 @@
+# nginx server for the Model Ledger static export (web/out).
+#
+# Rendered at container start by the image's entrypoint (envsubst on
+# /etc/nginx/templates/*.template -> /etc/nginx/conf.d/). Only ${CANONICAL_HOST}
+# is substituted (NGINX_ENVSUBST_FILTER); every other $variable is nginx's.
+# Included inside the image's `http {}` block.
+#
+# The container sits behind Coolify's TLS-terminating proxy, so it listens on
+# plain HTTP 8080 and never builds absolute http:// redirects itself.
+
+# ---------------------------------------------------------------- variables --
+
+# The CSP map is keyed by full page paths (e.g. /tr/compare/a-vs-b/index.html).
+map_hash_bucket_size 256;
+map_hash_max_size 8192;
+
+# Only the canonical production host may be indexed. Coolify's generated
+# domains, extra domains and the bare server IP get `noindex`.
+map $host $ml_robots {
+    "${CANONICAL_HOST}"  "";
+    default              "noindex, nofollow";
+}
+
+# HSTS only for the canonical host (browsers ignore it over plain HTTP anyway;
+# the proxy terminates TLS and passes this header through).
+map $host $ml_hsts {
+    "${CANONICAL_HOST}"  "max-age=63072000";
+    default              "";
+}
+
+# Cache policy keyed by the URI actually served (after try_files / error_page,
+# so a 404 for a missing /_next/static/ file is not cached as immutable).
+map $uri $ml_cache {
+    ~^/_next/static/                         "public, max-age=31536000, immutable";
+    /healthz                                 "no-store";
+    /version.txt                             "no-store";
+    ~^/og/.+\.(png|jpe?g|webp)$              "public, max-age=86400, stale-while-revalidate=604800";
+    ~(^|/)(feed|sitemap[^/]*)\.xml$          "public, max-age=3600, stale-while-revalidate=86400";
+    ~^(/tr)?/(robots|llms|llms-full)\.txt$         "public, max-age=3600, stale-while-revalidate=86400";
+    ~\.(ico|png|jpe?g|gif|webp|avif|svg|woff2?)$  "public, max-age=86400";
+    # RSC payloads (`index.txt`, `__next.*.txt`; fetched by client navigations
+    # and the header links' prefetches) reference the build's hashed chunks
+    # and must match the HTML of the same deploy, so they revalidate like the
+    # HTML (ETag -> 304, ~200 bytes) instead of being cached for a time.
+    ~(^|/)(index|__next\.[^/]*)\.txt$          "public, max-age=0, must-revalidate";
+    # HTML keeps stable names: always revalidate (ETag).
+    default                                  "public, max-age=0, must-revalidate";
+}
+
+# Per-page sha256 hashes of Next's inline bootstrap scripts (generated at image
+# build time by deploy/prepare-static.mjs).
+map $uri $ml_script_hashes {
+    include /etc/nginx/csp-hashes.map;
+    default "";
+}
+
+# ------------------------------------------------------------------ server --
+
+server {
+    listen 8080 default_server;
+    server_name _;
+
+    root /usr/share/nginx/html;
+    index index.html;
+
+    server_tokens off;
+    # Relative Location headers: correct behind the HTTPS proxy, no :8080 leaks.
+    absolute_redirect off;
+    port_in_redirect off;
+
+    charset utf-8;
+    charset_types text/plain text/css text/xml application/javascript application/json
+                  application/xml application/rss+xml application/manifest+json image/svg+xml;
+
+    # Client IPs in access logs (Coolify's proxy is on a private Docker network).
+    set_real_ip_from 10.0.0.0/8;
+    set_real_ip_from 172.16.0.0/12;
+    set_real_ip_from 192.168.0.0/16;
+    real_ip_header X-Forwarded-For;
+    real_ip_recursive on;
+
+    sendfile on;
+    tcp_nopush on;
+
+    # Precompressed .gz files from the build first, on-the-fly gzip otherwise.
+    # `gzip_proxied any`: requests arrive through the proxy.
+    gzip on;
+    gzip_static on;
+    gzip_vary on;
+    gzip_proxied any;
+    gzip_comp_level 5;
+    gzip_min_length 1024;
+    gzip_types text/plain text/css text/xml application/javascript application/json
+               application/xml application/rss+xml application/manifest+json
+               image/svg+xml image/x-icon;
+
+    # Headers for every response (also 3xx/4xx: `always`). No `add_header` in
+    # any location below, so these are always inherited. Empty values (robots
+    # and HSTS off the canonical host) are not sent.
+    add_header Cache-Control $ml_cache always;
+    add_header X-Content-Type-Options "nosniff" always;
+    add_header Referrer-Policy "strict-origin-when-cross-origin" always;
+    add_header Permissions-Policy "accelerometer=(), browsing-topics=(), camera=(), display-capture=(), geolocation=(), gyroscope=(), magnetometer=(), microphone=(), payment=(), usb=()" always;
+    add_header X-Frame-Options "DENY" always;
+    add_header Cross-Origin-Opener-Policy "same-origin" always;
+    # CSP: scripts only from self plus this page's inline-script hashes, styles
+    # only from self; no 'unsafe-inline' anywhere. MDX table alignment is a
+    # `data-align` attribute styled by the stylesheet, and web/scripts/check-html.mjs
+    # fails the build check on any inline `style=` attribute in the export.
+    add_header Content-Security-Policy "default-src 'self'; script-src 'self' $ml_script_hashes; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; manifest-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'" always;
+    add_header Strict-Transport-Security $ml_hsts always;
+    add_header X-Robots-Tag $ml_robots always;
+
+    # ---- One canonical URL per page, reached in ONE 301 hop ----------------
+    # The canonical form of a path is: single slashes, no `index.html`, a trailing
+    # slash on directories, and (host) the apex over https. Every non-canonical
+    # form (`//`, `/x/index.html`, `/x` without the slash, www.) is mapped to the
+    # final URL in a single redirect, whatever the combination, so crawlers never
+    # follow a chain. `$ml_target` is built from the RAW request URI (not `$uri`,
+    # which is decoded and would allow header injection); every step only edits
+    # text that already is in the request, and it always starts with exactly one `/`.
+    #
+    # `/\` (backslash, \x5c): browsers read it as `//`, which would turn the
+    # redirect into a protocol-relative open redirect.
+    if ($request_uri ~ "^/\x5c") {
+        return 404;
+    }
+    set $ml_target $request_uri;
+    # Collapse runs of slashes in the path (not the query). Each pass removes the
+    # first run; seven passes cover any sane URL, anything stranger is a 404.
+    if ($ml_target ~ "^(?=/)([^?]*?)//+(.*)$") { set $ml_target "$1/$2"; }
+    if ($ml_target ~ "^(?=/)([^?]*?)//+(.*)$") { set $ml_target "$1/$2"; }
+    if ($ml_target ~ "^(?=/)([^?]*?)//+(.*)$") { set $ml_target "$1/$2"; }
+    if ($ml_target ~ "^(?=/)([^?]*?)//+(.*)$") { set $ml_target "$1/$2"; }
+    if ($ml_target ~ "^(?=/)([^?]*?)//+(.*)$") { set $ml_target "$1/$2"; }
+    if ($ml_target ~ "^(?=/)([^?]*?)//+(.*)$") { set $ml_target "$1/$2"; }
+    if ($ml_target ~ "^(?=/)([^?]*?)//+(.*)$") { set $ml_target "$1/$2"; }
+    if ($ml_target ~ "^(?=/)[^?]*//") {
+        return 404;
+    }
+    # /x/index.html -> /x/ (one URL per page).
+    if ($ml_target ~ "^(/(?:[^?]*/)?)index\.html(\?.*)?$") {
+        set $ml_target "$1$2";
+    }
+    # /x -> /x/ when /x is a directory (the pages are x/index.html). Two ifs,
+    # because nginx has no `and`: the flag is "dn" only when both hold.
+    set $ml_dir "";
+    if (-d $document_root$uri) {
+        set $ml_dir "d";
+    }
+    if ($ml_target ~ "^(/[^?]*[^/?])(\?.*)?$") {
+        set $ml_noslash "$1";
+        set $ml_query "$2";
+        set $ml_dir "${ml_dir}n";
+    }
+    if ($ml_dir = "dn") {
+        set $ml_target "${ml_noslash}/${ml_query}";
+    }
+
+    # www -> apex (also configurable in Coolify; this is the fallback when both
+    # hostnames point at the container). Scheme is https: production is TLS-only.
+    # The path is already canonical here, so this is the only hop.
+    if ($host = "www.${CANONICAL_HOST}") {
+        return 301 https://${CANONICAL_HOST}$ml_target;
+    }
+    if ($ml_target != $request_uri) {
+        return 301 $ml_target;
+    }
+
+    # A directory without index.html (e.g. /_next/ or /blog/x/page/) makes the
+    # index module answer 403; serve it as a real 404 instead.
+    error_page 404 /404.html;
+    error_page 403 =404 /404.html;
+
+    location / {
+        # `$uri/` (not `$uri/index.html`) so a directory without the trailing
+        # slash gets nginx's 301 to the slash URL instead of a duplicate 200.
+        try_files $uri $uri/ =404;
+    }
+
+    # Turkish tree: /tr/404.html (Turkish 404 document exported by the build,
+    # web/scripts/finalize-404.mjs), else the shared one.
+    location /tr/ {
+        error_page 404 /tr/404.html;
+        error_page 403 =404 /tr/404.html;
+        try_files $uri $uri/ =404;
+    }
+    location = /tr/404.html {
+        internal;
+        # Asked for directly, the internal location answers 404 and, without this
+        # line, the server-level error_page would show the English body.
+        error_page 404 /tr/404.html;
+        try_files /tr/404.html /404.html =404;
+    }
+
+    # The 404 document only exists as an error body; Next's /404/ and
+    # /_not-found/ exports would otherwise be soft-404 URLs answering 200.
+    location = /404.html { internal; }
+    location ~ ^/(404|_not-found)(/|$) { return 404; }
+
+    location ^~ /_next/static/ {
+        try_files $uri =404;
+    }
+
+    location ~ (^|/)feed\.xml$ {
+        types { }
+        default_type application/rss+xml;
+        try_files $uri =404;
+    }
+    location ~* \.xml$ {
+        types { }
+        default_type application/xml;
+        try_files $uri =404;
+    }
+
+    location = /healthz {
+        access_log off;
+        default_type text/plain;
+        return 200 "ok\n";
+    }
+}

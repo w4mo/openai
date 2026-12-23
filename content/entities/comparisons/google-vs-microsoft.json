@@ -1,0 +1,16 @@
+{
+  "id": "google-vs-microsoft",
+  "kind": "companies",
+  "items": [
+    "google",
+    "microsoft"
+  ],
+  "title": {
+    "en": "Google vs Microsoft: Gemini, Phi and MAI models",
+    "tr": "Google ile Microsoft: Gemini, Phi ve MAI modelleri"
+  },
+  "intro": {
+    "en": "This page lists only the models each company makes itself: Gemini from Google DeepMind, and Phi and MAI from Microsoft, with OpenAI's models on Azure counted under OpenAI. Microsoft's own list is short, five current models against ten current Gemini models (as of December 23, 2026). Its flagship, by Microsoft AI's own description, is MAI-Thinking-1, a text-only reasoning model in preview in Microsoft Foundry since June 2, 2026, at $2 / $8 per million input / output tokens within a 256,000-token budget; Foundry lists the preview for retirement on March 2, 2027. Google's Gemini 3.1 Pro, also a preview, costs $2 / $12 with a 1,048,576-token input limit, and Gemini 4 Carbon costs $4 / $20. At the small end, Phi-4-mini at $0.075 / $0.30 with a 131,072-token context is the cheapest model on either side, below Gemini 2.5 Flash-Lite at $0.10 / $0.40 (all December 22, 2026) (Foundry lists it for retirement on January 17, 2027). Every current Gemini model reads text, images, audio and video; among Microsoft's, only Phi-4-multimodal goes beyond text, adding images and audio. No quality comparison is made.",
+    "tr": "Bu sayfa yalnızca her şirketin kendi geliştirdiği modelleri listeliyor: Google DeepMind'ın Gemini'si ile Microsoft'un Phi ve MAI modelleri. Azure'daki OpenAI modelleri OpenAI altında sayılıyor. Microsoft'un kendi listesi kısa: 10 güncel Gemini modeline karşı 5 güncel model (23 Aralık 2026 itibarıyla). Microsoft AI'ın kendi tanımıyla amiral gemisi, 2 Haziran 2026'dan beri Microsoft Foundry'de önizlemede olan ve yalnızca metinle çalışan akıl yürütme modeli MAI-Thinking-1; 256.000 tokenlık bütçeyle milyon girdi / çıktı tokenı başına 2 $ / 8 $; kapanış tarihi 2 Mart 2027. Yine önizlemedeki Gemini 3.1 Pro 1.048.576 tokenlık girdi sınırıyla 2 $ / 12 $, Gemini 4 Carbon ise 4 $ / 20 $. Alt uçta 131.072 token bağlamlı, 0,075 $ / 0,30 $'lık Phi-4-mini iki taraftaki en ucuz model; 0,10 $ / 0,40 $'lık Gemini 2.5 Flash-Lite'ın altında (tümü 22 Aralık 2026) (Foundry kapanış tarihini 17 Ocak 2027 olarak listeliyor). Tüm güncel Gemini modelleri metin, görsel, ses ve video okuyor; Microsoft'ta metnin ötesine geçen yalnızca Phi-4-multimodal (görsel ve ses). Kalite karşılaştırması yapılmıyor."
+  }
+}

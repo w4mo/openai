@@ -1,0 +1,30 @@
+{
+  "id": "o4-mini",
+  "slug": "o4-mini",
+  "name": "o4-mini",
+  "companyId": "openai",
+  "status": "retired",
+  "replacedBy": {
+    "modelId": "gpt-5-6-terra",
+    "sourceUrl": "https://developers.openai.com/api/docs/deprecations#past-deprecations"
+  },
+  "releaseDate": "2025-04-16",
+  "retirementDate": "2026-10-23",
+  "contextWindowTokens": 200000,
+  "modalities": [
+    "text",
+    "image"
+  ],
+  "priceHistory": [
+    {
+      "date": "2025-04-16",
+      "inputPerMTok": 1.1,
+      "outputPerMTok": 4.4,
+      "sourceUrl": "https://developers.openai.com/api/docs/models/o4-mini"
+    }
+  ],
+  "summary": {
+    "en": "Fast, low-cost reasoning model released alongside o3 on 16 April 2025, which OpenAI described as its best-performing model on AIME 2024 and 2025 at the time. It accepted text and images, had a 200,000-token context and cost $1.10 input and $4.40 output per million tokens. GPT-5 mini succeeded it; the API shut it down on 23 October 2026. OpenAI's deprecations page lists GPT-5.6 Terra as the replacement.",
+    "tr": "16 Nisan 2025'te o3 ile birlikte çıkan hızlı ve ucuz akıl yürütme modeli; OpenAI onu o dönem AIME 2024 ve 2025'te en iyi sonucu veren modeli olarak tanımladı. Metin ve görsel alıyordu, bağlamı 200.000 tokendı, fiyatı milyon token başına 1,10 dolar girdi ve 4,40 dolar çıktıydı. Halefi GPT-5 mini oldu; API'de 23 Ekim 2026'da kapatıldı. OpenAI'ın kullanımdan kaldırma sayfasında gösterilen yeni model: GPT-5.6 Terra."
+  }
+}

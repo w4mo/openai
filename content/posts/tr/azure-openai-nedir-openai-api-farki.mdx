@@ -1,0 +1,132 @@
+---
+title: "Azure OpenAI nedir? OpenAI API ile farkları"
+description: "GPT modellerini Microsoft'tan ya da OpenAI'dan almak: liste fiyatları aynı, ama emeklilik kuralları, veri bölgesi, girdi türleri ve faturalama farklı."
+lang: tr
+translationKey: azure-openai-vs-openai-api
+type: comparison
+publishedAt: 2026-12-22
+updatedAt: 2026-12-23
+companies:
+  - openai
+  - microsoft
+models:
+  - gpt-6-3-astra
+  - gpt-6-2-sol
+  - gpt-6-1-terra
+  - gpt-6-luna
+  - gpt-4o
+  - gpt-5-1
+topics:
+  - comparisons
+  - api-pricing
+summary:
+  - "Microsoft Foundry'nin parçası olan Azure OpenAI, OpenAI API'siyle aynı GPT modellerini satıyor; GPT-6.3 Astra standart küresel oranda iki tarafta da milyon token başına 8 $ / 40 $."
+  - "İşlemeyi ABD, AB veya Asya-Pasifik içinde tutmak Azure'da yüzde 10 daha pahalı; OpenAI da 5 Mart 2026 ve sonrasında çıkan modellerde bölgesel işleme için yüzde 10 ekliyor."
+  - "Emeklilik kuralları farklı: OpenAI genel kullanımdaki modeller için en az 6 ay önceden haber veriyor, Microsoft en az 60 gün önceden haber ve 6 ya da 12 aylık asgari ömür taahhüt ediyor."
+  - "Foundry, GPT-6.3 Astra için lansmanda yalnızca metin ve görsel kabul etti; OpenAI'ın kendi API'si ses de alıyor."
+sources:
+  - title: "Foundry Models sold by Azure"
+    url: "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure"
+    publisher: "Microsoft"
+    retrievedAt: 2026-12-22
+  - title: "Foundry Models lifecycle and support policy"
+    url: "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirements"
+    publisher: "Microsoft"
+    retrievedAt: 2026-12-22
+  - title: "Understanding deployment types in Microsoft Foundry Models"
+    url: "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/deployment-types"
+    publisher: "Microsoft"
+    retrievedAt: 2026-12-22
+  - title: "Azure OpenAI Service pricing"
+    url: "https://azure.microsoft.com/en-us/pricing/details/cognitive-services/openai-service/"
+    publisher: "Microsoft"
+    retrievedAt: 2026-12-22
+  - title: "Azure Retail Prices API, GPT-6 meters"
+    url: "https://prices.azure.com/api/retail/prices?$filter=productName%20eq%20'Azure%20OpenAI%20GPT6'%20and%20armRegionName%20eq%20'eastus2'"
+    publisher: "Microsoft"
+    retrievedAt: 2026-12-22
+  - title: "Microsoft Cloud at Ignite 2021"
+    url: "https://blogs.microsoft.com/blog/2021/11/02/microsoft-cloud-at-ignite-2021-metaverse-ai-and-hyperconnectivity-in-a-hybrid-world/"
+    publisher: "Microsoft"
+    retrievedAt: 2026-12-22
+  - title: "OpenAI API pricing"
+    url: "https://developers.openai.com/api/docs/pricing"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-22
+  - title: "OpenAI API deprecations"
+    url: "https://developers.openai.com/api/docs/deprecations"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-22
+  - title: "GPT-6.3 Astra model page"
+    url: "https://developers.openai.com/api/docs/models/gpt-6.3-astra"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-22
+  - title: "The next phase of the Microsoft OpenAI partnership"
+    url: "https://blogs.microsoft.com/blog/2026/04/27/the-next-phase-of-the-microsoft-openai-partnership/"
+    publisher: "Microsoft"
+    retrievedAt: 2026-12-22
+draft: false
+---
+
+Azure OpenAI, Microsoft'un OpenAI modellerini satma biçimi: OpenAI'ın kendi API'si üzerinden sunduğu GPT modellerinin aynısı, Microsoft'un veri merkezlerinde barındırılıyor ve bir Azure aboneliği üzerinden faturalanıyor. Bugün Microsoft'un yapay zekâ modelleri platformu Microsoft Foundry'nin bir parçası. Standart küresel oranlarda liste fiyatları OpenAI'ınkiyle aynı; ama iki yol, isteklerin nerede işlendiği, bir modelin ne kadar süre kullanılabildiği, modelin lansmanda hangi girdileri kabul ettiği ve faturayı kimin kestiği konusunda ayrılıyor.
+
+Aşağıdaki her bilgi Microsoft'un Learn belgelerinden ve Azure fiyat listesinden, OpenAI'ın API belgelerinden geliyor; hepsi 22 Aralık 2026'da okundu. Karşılaştırma yalnızca belgelenmiş koşulları kapsıyor; iki sağlayıcının sayfaları da hız veya güvenilirlik ölçmediği için bunlar yazının konusu değil.
+
+## İki yol bir bakışta
+
+| | OpenAI API | Microsoft Foundry'de Azure OpenAI |
+| --- | --- | --- |
+| Faturayı kim kesiyor | OpenAI, bir API organizasyonu üzerinden | Microsoft, bir Azure aboneliği üzerinden |
+| Sunulan GPT-6 modelleri | GPT-6.3 Astra, 6.2 Sol, 6.1 Terra, 6 Luna ve daha eskileri | Aynı adlar, `gpt-6.3-astra` gibi kimliklerle |
+| GPT-6.3 Astra girdileri | Metin, görsel, ses | Lansmanda metin ve görsel |
+| Veri konumu seçenekleri | Bölgesel işleme (veri yerleşimi) için +%10 | Küresel, Data Zone (ABD, AB, Asya-Pasifik) veya tek Azure coğrafyası |
+| Ayrılmış kapasite | Kullanılan sayfalarda fiyatlanmıyor (belgelerde Reserved Tier bölümü var) | Provisioned throughput units (PTU) |
+| Toplu işlem (batch) | Standart oranın yarısı | Global Standard'a göre %50 indirim, 24 saat hedefi |
+| Genel kullanımdaki model emekliye ayrılmadan önce haber süresi | En az 6 ay | En az 60 gün |
+| Emeklilikten sonra | Standart API üzerinden istek kabul etmiyor | İstekler `410 Gone` döndürüyor |
+
+Microsoft'un sattığı modellerin listelendiği Learn sayfası, `gpt-6-astra`'dan `gpt-6.3-astra`'ya kadar GPT-6 neslinin tamamını listeliyor; her biri OpenAI'ın yayımladığı 1.050.000 tokenlık bağlam penceresi, en fazla 922.000 token girdi ve en fazla 128.000 token çıktıyla. Microsoft ayrıca Azure'un sattığı modellerin Azure aboneliği üzerinden faturalandığını, Azure hizmet düzeyi sözleşmeleri kapsamında olduğunu ve Microsoft tarafından desteklendiğini belirtiyor.
+
+## Fiyatlar
+
+Microsoft'un herkese açık fiyat sayfası okuduğumuzda GPT-6 fiyatlarının yerinde yer tutucular gösteriyordu ve GPT-6.3 Astra'yı henüz listelemiyordu; bu yüzden aşağıdaki oranlar, aynı ölçüm kalemlerini döndüren Microsoft Azure Retail Prices API'sinden, East US 2 bölgesi için alındı. OpenAI'ın oranları kendi API fiyat sayfasından.
+
+| Model | OpenAI API, standart | Azure Global Standard | Azure Data Zone (veri yerleşimi) |
+| --- | --- | --- | --- |
+| GPT-6.3 Astra | 8 $ / 40 $ | 8 $ / 40 $ | 8,80 $ / 44 $ |
+| GPT-6.2 Sol | 2 $ / 10 $ | 2 $ / 10 $ | 2,20 $ / 11 $ |
+| GPT-6 Luna | 0,10 $ / 0,50 $ | 0,10 $ / 0,50 $ | 0,11 $ / 0,55 $ |
+
+Fiyatlar, 272.000 tokena kadar istemler için milyon girdi / çıktı tokenı başına ABD doları. İki sağlayıcı da bu boyutun üstünde daha yüksek uzun bağlam oranları uyguluyor; GPT-6.3 Astra için uzun bağlam oranı iki yolda da 16 $ / 60 $.
+
+İki nokta öne çıkıyor. Varsayılan küresel katmanda Microsoft'tan almak, token başına OpenAI'dan almakla aynı tutuyor. Ve iki sağlayıcı da işlemeyi bir bölgede tutmak için yüzde 10 ek ücret alıyor: OpenAI'ın fiyat sayfası 5 Mart 2026 ve sonrasında çıkan modellerde bölgesel işleme için yüzde 10 ekliyor, Azure'un Data Zone ölçüm kalemleri de küresel olanlardan yüzde 10 yüksek. GPT-6.1 Terra da aynı düzeni izliyor: bölgesel Data Zone ölçüm kalemleri 1,10 $ / 5,50 $ gösteriyor.
+
+Azure ayrıca token başına ücret yerine provisioned throughput units üzerinden ayrılmış kapasite de satıyor. Takip ettiğimiz her modelin OpenAI'daki doğrudan oranları [fiyat tablomuzda](/tr/pricing/).
+
+## İstekler nerede işleniyor
+
+Microsoft'un dağıtım türleri sayfası üç işleme kapsamı tanımlıyor. Küresel dağıtımlarda veriler herhangi bir Azure bölgesinde işlenebiliyor. Data Zone dağıtımları verileri yalnızca ABD, AB veya Asya-Pasifik içinde işliyor; AB bölgesi Azure EU Data Boundary'yi izliyor. Standard ve Regional Provisioned dağıtımları istemleri ve yanıtları tek bir Azure coğrafyası içinde tutuyor.
+
+Yeni modellerde sıralama önemli. Microsoft'a göre Global Standard yeni bir model çıktığında ilk açılan, en düşük fiyatlı ve en geniş bölge kapsamına sahip seçenek; ardından Data Zone geliyor, tek coğrafyalı dağıtımlar ise en son ve garanti edilmiş bir tarih olmadan geliyor. Bir modele tek bir ülke içinde ihtiyaç duyan kullanıcı, Azure'da küresel bir müşteriden daha uzun bekleyebilir.
+
+## Emeklilik kuralları
+
+İki yolun en çok ayrıldığı nokta burası.
+
+OpenAI'ın kullanımdan kaldırma sayfası, güvenlik veya uyumluluk kaygıları daha hızlı bir takvim gerektirmedikçe genel kullanımdaki modellerin emekliye ayrılmadan en az 6 ay önce haber verildiğini ve etkilenen müşterilere e-posta ile ve belgelerde bildirim yapıldığını söylüyor.
+
+Microsoft'un yaşam döngüsü sayfası kendi takvimini belirliyor. Her genel kullanım modeline lansman sırasında bir emeklilik tarihi veriliyor: "hızlı gelişen model aileleri" için en az 6 ay, amiral gemisi modeller için 12 ay sonrası; emeklilikten önce de en az 60 gün haber veriliyor. Microsoft bir modeli kullanımdan kaldırılma aşamasında 6 aya kadar uzatabiliyor; bu sürede modeli yalnızca mevcut müşteriler dağıtabiliyor. Önizleme modelleri 15 gün önceden haberle emekliye ayrılabiliyor. Emeklilik tarihleri talep üzerine uzatılmıyor ve emekliye ayrılan modeller her isteğe `410 Gone` ile yanıt veriyor.
+
+Bu yüzden aynı modelin iki farklı bitiş tarihi ve yerine geçen modeli olabiliyor. [GPT-4o](/tr/models/gpt-4o/) için tarihler denk geliyor: OpenAI modeli 14 Ocak 2027'de kapatıyor ve [GPT-6 Luna](/tr/models/gpt-6-luna/) modeline geçilmesini öneriyor; Microsoft ise GPT-4o'nun Mayıs 2024 sürümünü aynı gün emekliye ayırıyor ve Global Standard ile Data Zone Standard dağıtımlarını otomatik olarak [GPT-5.1](/tr/models/gpt-5-1/) modeline yükseltiyor. Azure'daki provisioned dağıtımlar otomatik yükseltilmiyor. [Model kullanımdan kaldırma politikaları rehberimiz](/tr/blog/yapay-zeka-model-emeklilik-politikalari/) bu kuralları diğer laboratuvarlarınkiyle karşılaştırıyor.
+
+## Lansmandaki özellikler
+
+Microsoft'un model tablosu, Microsoft Foundry'nin `gpt-6.3-astra` için lansmanda yalnızca metin ve görsel kabul ettiğini, ses ve video kabul etmediğini belirtiyor; oysa modelin kendisi ses girdisini destekliyor. OpenAI'ın model sayfası [GPT-6.3 Astra](/tr/models/gpt-6-3-astra/) için metin, görsel ve ses girdisi listeliyor. Microsoft ayrıca güvenlik sistemleri yüksek risk tespit ettiğinde Astra'nın Azure'da ek güvenlik denetimleri uygulayabileceğini söylüyor. Model adı aynı olsa da özellikler bir yolda geride kalabiliyor.
+
+Kota da farklı işliyor. Microsoft'a göre bazı Azure kota katmanlarının GPT-6 ailesini dağıtmadan önce kota talep etmesi gerekiyor.
+
+## İki yol neden var
+
+Microsoft, 2 Kasım 2021'de Ignite konferansında başlangıçta yalnızca davetle erişilebilen Azure OpenAI Service'i duyurduğundan beri OpenAI modellerini satıyor. Ortaklık koşulları 27 Nisan 2026'da değişti: OpenAI artık ürünlerini herhangi bir bulut sağlayıcısında sunabiliyor, Microsoft birincil bulut ortağı olarak kalıyor ve Microsoft'un OpenAI modelleri üzerindeki lisansı 2032'ye kadar sürüyor ama artık münhasır değil. [Microsoft genel bakış sayfamız](/tr/microsoft/) bu geçmişi, [OpenAI genel bakış sayfamız](/tr/openai/) ise doğrudan yolu anlatıyor.
+
+İki seçenek arasında karar veren bir ekip için belgelenmiş denge şu: bir yanda faturalama ve veri konumu, öbür yanda OpenAI'ın daha uzun emeklilik bildirimi ve her girdi türüne daha erken erişim. Model Ledger iki şirketten de bağımsızdır ve iki platformun hesaplarına erişimi yoktur.

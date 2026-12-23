@@ -1,0 +1,12 @@
+{
+  "id": "gpt-5-vs-o3",
+  "kind": "models",
+  "items": [
+    "o3",
+    "gpt-5"
+  ],
+  "intro": {
+    "en": "o3 was OpenAI's reasoning model from April 16, 2025, and GPT-5, released on August 7, 2025, is listed in OpenAI's docs as its successor. o3 launched at $10 per million input tokens and $40 per million output tokens. On June 10, 2025 OpenAI cut that by 80% to $2 / $8, saying the model itself was unchanged. GPT-5 then came in at $1.25 / $10, lower than the reduced o3 on input and higher on output. The context window doubled from 200,000 tokens to 400,000, of which 272,000 can be input, and the output limit went from 100,000 tokens to 128,000. Both took text and images. They also left the API on the same day: OpenAI shut down o3 and GPT-5 on December 11, 2026, so neither can be called today and the table shows no current price for them. The figures quoted here are the last published prices and limits. How the two scored on reasoning tests is not compared on this page.",
+    "tr": "o3, OpenAI'ın 16 Nisan 2025'te çıkan akıl yürütme modeliydi; 7 Ağustos 2025'te yayımlanan GPT-5, OpenAI belgelerinde onun ardılı olarak geçiyor. o3 milyon girdi tokenı başına 10 $, milyon çıktı tokenı başına 40 $ ile çıktı. OpenAI 10 Haziran 2025'te modelin kendisinin değişmediğini belirterek fiyatı %80 indirdi ve 2 $ / 8 $ yaptı. Ardından GPT-5 1,25 $ / 10 $ ile geldi: indirimli o3'e göre girdide daha ucuz, çıktıda daha pahalı. Bağlam penceresi 200.000 tokendan 400.000 tokena (272.000'i girdi) iki katına çıktı, çıktı sınırı da 100.000 tokendan 128.000 tokena yükseldi. İkisi de metin ve görsel alıyordu. API'den de aynı gün ayrıldılar: OpenAI o3 ve GPT-5'i 11 Aralık 2026'da kapattı; bu nedenle ikisi de bugün çağrılamıyor ve tabloda güncel fiyatları yok. Burada aktarılan rakamlar yayımlanmış son fiyatlar ve sınırlar. İki modelin akıl yürütme testlerindeki sonuçları bu sayfada karşılaştırılmıyor."
+  }
+}

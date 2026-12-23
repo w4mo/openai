@@ -1,0 +1,38 @@
+{
+  "id": "claude-2",
+  "slug": "claude-2",
+  "name": "Claude 2",
+  "aliases": [
+    "Claude 2.0"
+  ],
+  "companyId": "anthropic",
+  "status": "retired",
+  "replacedBy": {
+    "modelId": "claude-opus-4-8",
+    "sourceUrl": "https://platform.claude.com/docs/en/about-claude/model-deprecations#deprecation-history"
+  },
+  "releaseDate": "2023-07-11",
+  "retirementDate": "2025-07-21",
+  "contextWindowTokens": 100000,
+  "modalities": [
+    "text"
+  ],
+  "priceHistory": [
+    {
+      "date": "2023-07-11",
+      "inputPerMTok": 11.02,
+      "outputPerMTok": 32.68,
+      "sourceUrl": "https://www.anthropic.com/news/claude-2"
+    },
+    {
+      "date": "2023-11-21",
+      "inputPerMTok": 8,
+      "outputPerMTok": 24,
+      "sourceUrl": "https://www.anthropic.com/news/claude-2-1"
+    }
+  ],
+  "summary": {
+    "en": "Claude 2 was released on July 11, 2023 with a 100K token context window and a public chat beta in the US and UK, and was Anthropic's flagship until Claude 2.1. It launched at $11.02 per million prompt tokens and $32.68 per million completion tokens; with the Claude 2.1 release in November 2023 the price fell to $8 / $24. Its API ID was claude-2.0. It was deprecated on January 21, 2025 and retired on July 21, 2025. Anthropic's deprecation page names Claude Opus 4.8 as the recommended replacement.",
+    "tr": "Claude 2, 11 Temmuz 2023'te 100K token bağlam penceresiyle ve ABD ile Birleşik Krallık'ta herkese açık bir sohbet betasıyla çıktı; Claude 2.1'e kadar Anthropic'in amiral gemisiydi. Milyon istem tokenı için 11,02 $, milyon tamamlama tokenı için 32,68 $ fiyatla başladı; Kasım 2023'te Claude 2.1 ile fiyat 8 $ / 24 $'a indi. API kimliği claude-2.0 idi. 21 Ocak 2025'te kullanımdan kaldırma süreci başladı ve 21 Temmuz 2025'te emekliye ayrıldı. Anthropic'in kullanımdan kaldırma sayfasında önerilen yeni model: Claude Opus 4.8."
+  }
+}

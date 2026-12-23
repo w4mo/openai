@@ -1,0 +1,132 @@
+---
+title: "What is a token in AI? How each lab counts them"
+description: "A token is the unit AI models read, write and bill by. Each lab's own rule of thumb for converting tokens to words, side by side, and how to count them."
+lang: en
+translationKey: what-is-a-token-in-ai
+type: explainer
+publishedAt: 2026-12-23
+updatedAt: 2026-12-23
+companies:
+  - openai
+  - anthropic
+  - google
+  - deepseek
+  - mistral
+  - xai
+models:
+  - claude-opus-4-6
+  - claude-opus-4-7
+topics:
+  - concepts
+  - api-pricing
+summary:
+  - "A token is a chunk of text, often part of a word, that a model reads and writes; vendors meter context windows and prices in tokens, not words."
+  - "OpenAI and Google both say a token is about 4 characters of English; DeepSeek gives 0.3 tokens per English character and Qwen 3 to 4 characters per token."
+  - "Anthropic's current tokenizer fits about 555,000 words in 1 million tokens, against about 750,000 on models before Claude Opus 4.7."
+  - "The labs present these ratios as estimates; OpenAI, Anthropic and Google offer counting endpoints, and DeepSeek, Mistral AI and OpenAI publish tokenizers for local counts."
+sources:
+  - title: "Understanding and counting tokens"
+    url: "https://help.openai.com/en/articles/4936856-what-are-tokens-and-how-to-count-them"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+  - title: "Counting tokens"
+    url: "https://developers.openai.com/api/docs/guides/token-counting"
+    publisher: "OpenAI"
+    retrievedAt: 2026-12-23
+  - title: "Models overview"
+    url: "https://platform.claude.com/docs/en/about-claude/models/overview"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-23
+  - title: "Token counting"
+    url: "https://platform.claude.com/docs/en/build-with-claude/token-counting"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-23
+  - title: "Claude API pricing"
+    url: "https://platform.claude.com/docs/en/about-claude/pricing"
+    publisher: "Anthropic"
+    retrievedAt: 2026-12-23
+  - title: "Understand and count tokens"
+    url: "https://aistudio.google.com/docs/tokens"
+    publisher: "Google"
+    retrievedAt: 2026-12-23
+  - title: "Token & Token Usage"
+    url: "https://api-docs.deepseek.com/quick_start/token_usage"
+    publisher: "DeepSeek"
+    retrievedAt: 2026-12-23
+  - title: "Key Concepts"
+    url: "https://qwen.readthedocs.io/en/latest/getting_started/concepts.html"
+    publisher: "Qwen team, Alibaba"
+    retrievedAt: 2026-12-23
+  - title: "Open-source tokenizers released in mistral-common"
+    url: "https://docs.mistral.ai/resources/release-notes/2024-04-17-mistral-common-tokenizers-release"
+    publisher: "Mistral AI"
+    retrievedAt: 2026-12-23
+  - title: "Tokens and pricing"
+    url: "https://docs.grok.com/build/agents-window/learn/tokens-pricing"
+    publisher: "SpaceX Super Intelligence"
+    retrievedAt: 2026-12-23
+draft: false
+---
+
+A token is the unit of text a language model reads and writes. A token can be a whole word, part of a word, a single character or a punctuation mark, and AI labs measure both their context windows and their API prices in tokens rather than words. OpenAI's rule of thumb is that one token is about four characters, or three-quarters of a word, of English text. Other labs publish different ratios, and the same sentence produces a different count on each lab's models.
+
+This explainer sets the labs' own conversion rules side by side, as published on their documentation pages on 23 December 2026, and shows how to get an exact count. How tokens turn into a bill is covered in our guide on [how to read AI API pricing](/blog/how-to-read-ai-api-pricing/).
+
+## How a tokenizer splits text
+
+Before a model sees a prompt, a tokenizer cuts the text into pieces from a fixed vocabulary. Common words tend to be one token; rarer or longer words are split. xAI's introductory course on tokens gives the example that "hello" might be a single token while "understanding" could become "under", "stand" and "ing". Punctuation and spaces can be tokens of their own.
+
+Small differences matter. OpenAI's help article on tokens points out that "red", "Red" and " red" with a leading space are not identical text, so they can map to different tokens. The Qwen team's documentation describes its tokenizer as byte-level Byte Pair Encoding, a subword method that builds the vocabulary from frequent character sequences.
+
+Because each lab trains its own tokenizer, a token is not a fixed amount of text across vendors. It is not even fixed across one vendor's models, as the Anthropic example below shows.
+
+## Each lab's rule of thumb
+
+The table collects the conversion each lab publishes, in its own terms, and the ratio that follows from it. The last two columns are our arithmetic from the published figures, not numbers the vendors print.
+
+| Lab | Published rule of thumb | Where it is published | English characters per token (derived) | Words in 1M tokens (derived) |
+| --- | --- | --- | --- | --- |
+| OpenAI | 1 token is about 4 characters or three-quarters of a word; 100 tokens about 75 words | Help Center, "Understanding and counting tokens" | about 4 | about 750,000 |
+| Google | A token is about 4 characters; 100 tokens about 60 to 80 English words | Gemini API docs, "Understand and count tokens" | about 4 | about 600,000 to 800,000 |
+| Anthropic | 1M tokens is roughly 555k words or 2.5M Unicode characters on the current tokenizer | Models overview | about 2.5 (all Unicode text) | about 555,000 |
+| Anthropic, models before Claude Opus 4.7 | About 750k words in 1M tokens | Models overview | not stated | about 750,000 |
+| DeepSeek | 1 English character is about 0.3 token; 1 Chinese character about 0.6 token | API docs, "Token & Token Usage" | about 3.3 | not stated |
+| Qwen (Alibaba) | 1 token is 3 to 4 characters of English and 1.5 to 1.8 characters of Chinese | Qwen docs, "Key Concepts" | 3 to 4 | not stated |
+
+Every one of these sources presents its figure as an estimate. OpenAI calls its ratios "estimates, not exact counts" and adds that "other languages can have different relationships between characters, words, and tokens". DeepSeek says the ratios vary between models because tokenization methods differ, and that the real number is the one in the API's usage results. Mistral AI and xAI do not publish a ratio on the pages we checked; Mistral instead publishes its tokenizers so developers can count locally.
+
+For readers writing in Turkish, Chinese or any language other than English, the English ratios above do not carry over. Of the pages in the table, only DeepSeek's and Qwen's give a figure for a second language, and in both cases that language is Chinese.
+
+## The same text, a different count
+
+The clearest case of a tokenizer changing the count is at Anthropic. Its models overview says the current tokenizer, introduced with [Claude Opus 4.7](/models/claude-opus-4-7/), fits about 555,000 words in a million tokens, while earlier models fit about 750,000. Its token-counting guide puts the effect another way: the same input "produces approximately 30 percent more tokens than on earlier models", with the exact increase depending on the content.
+
+Price per token did not move with it. Anthropic's pricing page lists [Claude Opus 4.6](/models/claude-opus-4-6/) and Claude Opus 4.7 at the same $5 per million input tokens and $25 per million output tokens. Text that came to 1 million input tokens on Opus 4.6 would come to roughly 1.3 million on Opus 4.7, about $6.50 instead of $5 of input, if the 30 percent average holds for that text. Anthropic tells developers migrating from older models not to reuse old token counts to estimate costs.
+
+The lesson applies to any comparison across labs: a lower price per million tokens is only lower per word if the two tokenizers cut text the same way. OpenAI's help article makes the same point, that a lower per-million price "does not necessarily produce a lower total cost". Our [pricing table](/pricing/) lists prices per token as each vendor publishes them.
+
+## Images, audio and other inputs
+
+Tokens are not only text. Google's documentation states that all input to the Gemini API is tokenized, including images, video and audio. An image no larger than 384 pixels on both sides counts as 258 tokens; larger images are cut into 768 by 768 pixel tiles of 258 tokens each, and audio counts as 32 tokens per second. Google's page gives two different figures for video depending on the processing mode, so we leave video out here.
+
+OpenAI's counting guide warns that estimating images and files with a formula such as characters divided by four is inaccurate, and that tool definitions and schemas add tokens that are hard to count locally. Requests also carry formatting tokens for message roles and boundaries that never appear in your own text.
+
+Which models accept images and audio at all is covered in our [multimodal LLM list](/blog/multimodal-llm-list/).
+
+## How to count tokens exactly
+
+Each lab offers a way to get the real number before or after a request:
+
+- OpenAI has an input token count endpoint that takes the same input as the Responses API, including images, files and tools, and returns the count the model will receive. For plain text it points to its open-source tiktoken library.
+- Anthropic's token counting endpoint is free to use, subject to its own rate limits, and counts under the tokenizer of the model you name. Anthropic says the result is an estimate that can differ from the billed count "by a small amount".
+- Google's Gemini API has a `count_tokens` method, and responses report token usage.
+- DeepSeek offers a downloadable demo tokenizer and says the usage field in each response is the actual count.
+- Mistral AI open-sourced three versions of its tokenizers in the `mistral-common` library on 17 April 2024, so that tokens can be counted locally the same way its API counts them.
+
+For budgeting after the fact, the usage figures returned with each response are the reference; DeepSeek's page says so in as many words.
+
+## Tokens you do not see
+
+Some billed tokens never appear as text. OpenAI's help article says reasoning tokens "are not visible as answer text, but they count toward output usage and are billed as output tokens". How the labs meter and bill that thinking is the subject of our explainer on [what a reasoning model is](/blog/what-is-a-reasoning-model/).
+
+Tokens also set the size limit of a request: the [context window](/blog/what-is-a-context-window/) is a token budget, so the tokenizer decides how many words fit. Repeated tokens at the start of a prompt can be billed at a lower rate, which is explained in [what prompt caching is](/blog/what-is-prompt-caching/). For OpenAI's current models and prices, see the [OpenAI overview](/openai/).
