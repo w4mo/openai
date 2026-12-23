@@ -26,7 +26,12 @@ import localFont from "next/font/local";
  * (Inter 400-700, Source Serif 4 400-700). Only `latin` is preloaded (~100 KB
  * for both families). English pages never need `latin-ext`; Turkish pages
  * fetch it on demand for ğ, ş, İ (ç, ö, ü and ı are in `latin`). Preloading
- * `latin-ext` too cost every English page 127 KB it never used. Measured with
+ * `latin-ext` too cost every English page 127 KB it never used. Turkish pages
+ * do not even need the full `latin-ext` files (127 KB): the `latin-ext-tr`
+ * faces (Ğ ğ İ Ş ş and ₺ only, ~3 KB each, built from them by
+ * scripts/subset-fonts.sh) are declared right after them and win for those
+ * code points, so the big files load only for other latin-ext characters
+ * (Polish, Czech, ... names), never on a Turkish page. Measured with
  * `npm run test:perf`: Turkish LCP and CLS are unchanged without the preload.
  *
  * `display: swap` plus metric-adjusted fallbacks ("Inter Fallback" on Arial,
@@ -121,6 +126,20 @@ const interLatinExt = localFont({
     { prop: "unicode-range", value: "U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF" },
   ],
 });
+/* Turkish letters and the lira sign only (Ğ ğ İ Ş ş ₺), a ~3 KB subset of the file above; declared after it so it wins for these code points. */
+const interLatinExtTr = localFont({
+  src: "./fonts/inter-latin-ext-tr.woff2",
+  weight: "100 900",
+  style: "normal",
+  display: "swap",
+  preload: false,
+  adjustFontFallback: false,
+  variable: "--font-inter-latin-ext-tr",
+  declarations: [
+    { prop: "font-family", value: "Inter" },
+    { prop: "unicode-range", value: "U+011E-011F, U+0130, U+015E-015F, U+20BA" },
+  ],
+});
 const interLatin = localFont({
   src: "./fonts/inter-latin.woff2",
   weight: "100 900",
@@ -202,6 +221,20 @@ const serifLatinExt = localFont({
     { prop: "unicode-range", value: "U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF" },
   ],
 });
+/* Turkish letters only, see interLatinExtTr. */
+const serifLatinExtTr = localFont({
+  src: "./fonts/source-serif-4-latin-ext-tr.woff2",
+  weight: "200 900",
+  style: "normal",
+  display: "swap",
+  preload: false,
+  adjustFontFallback: false,
+  variable: "--font-source-serif-latin-ext-tr",
+  declarations: [
+    { prop: "font-family", value: "'Source Serif 4'" },
+    { prop: "unicode-range", value: "U+011E-011F, U+0130, U+015E-015F, U+20BA" },
+  ],
+});
 const serifLatin = localFont({
   src: "./fonts/source-serif-4-latin.woff2",
   weight: "200 900",
@@ -224,12 +257,14 @@ export const fontClassName = [
   interGreek,
   interVietnamese,
   interLatinExt,
+  interLatinExtTr,
   interLatin,
   serifCyrillicExt,
   serifCyrillic,
   serifGreek,
   serifVietnamese,
   serifLatinExt,
+  serifLatinExtTr,
   serifLatin,
 ]
   .map((f) => f.variable)

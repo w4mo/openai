@@ -31,6 +31,9 @@
 // Warnings are only reported: the same lengths on articles (og:type article).
 // JSON-LD structured data: scripts/check-structured-data.mjs (errors).
 //
+// Size budgets per page type (scripts/check-budget.mjs), also errors: gzipped HTML, font bytes the
+// page would download (unicode-range aware), estimated first load.
+//
 // Affiliation claims (scripts/check-affiliation.mjs), also errors: the agent's full
 // affiliation rule over every page's rendered text, title, metas, JSON-LD and alt text, the
 // RSS feeds and llms.txt (this script therefore runs under tsx: `npm run check:html`).
@@ -43,6 +46,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { checkAffiliation } from "./check-affiliation.mjs";
+import { checkBuildBudget } from "./check-budget.mjs";
 import { checkLinkGraph } from "./check-links.mjs";
 import { checkSeoFiles } from "./check-seo.mjs";
 import { checkStructuredData } from "./check-structured-data.mjs";
@@ -439,10 +443,19 @@ if (graph.errors.length) {
 errors += graph.errors.length;
 console.log(`\n${graph.report}`);
 
+// Size budgets per page type (scripts/check-budget.mjs): gzipped HTML, font bytes, estimated first load.
+const budget = checkBuildBudget(outDir);
+if (budget.errors.length) {
+  console.log("\nBuild size budgets");
+  for (const e of budget.errors) console.log(`  ERROR  ${e}`);
+}
+errors += budget.errors.length;
+
 const noindexed = [...byFile].filter(([, i]) => isNoindex(i)).map(([f]) => urlOf(path.relative(outDir, f)));
 console.log(`\nnoindex: ${noindexed.join(" ")}`);
 console.log(`sitemap: ${pagesCompared} indexable page(s) match their sitemap entry (canonical, hreflang)`);
 console.log(`og:image: ${ogReferences} of ${pages.length} page(s) reference a share image${ogReferences === 0 ? " (reference check inactive)" : ""}`);
+console.log(`size budgets: ${budget.rows.length} page(s) within their page type's HTML, font and first-load budget`);
 console.log(`structured data: ${structuredData.graphs} page graph(s), ${structuredData.nodes} distinct node id(s)`);
 console.log(`\ncheck-html: ${allPages.length} pages, ${errors} error(s), ${warnings} warning(s)`);
 process.exit(errors > 0 ? 1 : 0);

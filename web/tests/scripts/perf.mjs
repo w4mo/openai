@@ -45,7 +45,7 @@ const WEB = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "../..");
 const REPO = path.resolve(WEB, "..");
 const RUNS = Number(process.env.PERF_RUNS ?? 3);
 
-/** Pages measured: both home pages, an article per language, the OpenAI hub per language (its long-form overview), a model page, pricing, the archive. */
+/** Pages measured: both home pages, an article per language, the OpenAI hub per language (its long-form overview), a model page, pricing, the archive, and the heaviest pages per type. */
 const PAGES = [
   "/",
   "/tr/",
@@ -56,6 +56,14 @@ const PAGES = [
   "/models/gpt-6-3-astra/",
   "/pricing/",
   "/blog/",
+  // The heaviest pages per type by gzipped HTML (`node scripts/check-budget.mjs out --report`): the
+  // comparison tables, the other company hubs, the heaviest articles.
+  "/compare/",
+  "/tr/compare/",
+  "/anthropic/",
+  "/tr/anthropic/",
+  "/blog/ai-labs-compared-2026/",
+  "/tr/blog/yapay-zeka-sirketleri-karsilastirma-2026/",
 ];
 
 /** Volume fixture pages (60 posts per language): first feed page (20 cards) and the archive (first 50 entries). */
@@ -69,7 +77,9 @@ const FLOORS = { performance: 95, seo: 100, accessibility: 95, "best-practices":
  * (2026-12-22, container) with headroom:
  *   JS 144 KB on every page (Next/React runtime; no client components)
  *   transfer 304-311 KB (en), 390-438 KB (tr: + latin-ext fonts on demand)
- *   fonts 99 KB (en), 182-224 KB (tr); 27-29 requests incl. header prefetches
+ *   fonts 99 KB (en), 104 KB (tr: the latin-ext files are replaced by 7 KB Ğ ğ İ Ş ş ₺ subsets;
+ *     the full ones, 127 KB, once pushed /tr/openai/ to 529 KB); 27-29 requests incl. header prefetches
+ *   (scripts/check-budget.mjs, part of check:html, guards the HTML and font part of this without Docker)
  *   LCP 0.75-0.90 s, CLS 0, TBT < 40 ms
  */
 const BUDGETS = {
